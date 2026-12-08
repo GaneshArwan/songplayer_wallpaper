@@ -1,0 +1,866 @@
+[
+  {
+    "title": {
+      "ja": "Remember",
+      "romaji": "Remember",
+      "ko": "Remember",
+      "zh": "Remember",
+      "id": "Remember",
+      "en": "Remember"
+    },
+    "artist": {
+      "ja": "yuigot & 月見ヤチヨ",
+      "romaji": "yuigot & Tsukimi Yachiyo",
+      "ko": "yuigot & 루나미 야치요",
+      "zh": "yuigot & 月见八千代",
+      "id": "yuigot & Tsukimi Yachiyo",
+      "en": "yuigot & Tsukimi Yachiyo"
+    },
+    "musicFile": "music/Remember.flac",
+    "coverImage": "cover/Remember.png",
+    "default": true,
+    "default_bg": 2,
+    "mv": "mv/Remember.webm",
+    "subtitle": {
+      "ja": "subtitle/Remember_ja.ass",
+      "romaji": "subtitle/Remember_romaji.ass",
+      "ko": "subtitle/Remember_ko.ass",
+      "zh": "subtitle/Remember_zh.ass",
+      "id": "subtitle/Remember_id.ass",
+      "en": "subtitle/Remember_en.ass"
+    },
+    "durationSec": 232.617
+  },
+  {
+    "title": {
+      "ja": "星降る海",
+      "romaji": "Hoshifuru Umi",
+      "ko": "별이 내리는 바다",
+      "zh": "星降之海",
+      "id": "Lautan Bintang Jatuh",
+      "en": "Star-Falling Sea"
+    },
+    "artist": {
+      "ja": "Aqu3ra & 月見ヤチヨ",
+      "romaji": "Aqu3ra & Tsukimi Yachiyo",
+      "ko": "Aqu3ra & 루나미 야치요",
+      "zh": "Aqu3ra & 月见八千代",
+      "id": "Aqu3ra & Tsukimi Yachiyo",
+      "en": "Aqu3ra & Tsukimi Yachiyo"
+    },
+    "musicFile": "music/星降る海.flac",
+    "coverImage": "cover/星降る海.png",
+    "default": true,
+    "default_bg": 3,
+    "mv": "mv/星降る海.webm",
+    "subtitle": {
+      "ja": "subtitle/星降る海_ja.ass",
+      "romaji": "subtitle/星降る海_romaji.ass",
+      "ko": "subtitle/星降る海_ko.ass",
+      "zh": "subtitle/星降る海_zh.ass",
+      "id": "subtitle/星降る海_id.ass",
+      "en": "subtitle/星降る海_en.ass"
+    },
+    "durationSec": 253.441
+  },
+  {
+    "title": {
+      "ja": "私は、わたしの事が好き。",
+      "romaji": "Watashi wa, Watashi no Koto ga Suki.",
+      "ko": "나는 내가 좋아.",
+      "zh": "我喜欢这样的自己。",
+      "id": "Aku Suka Diriku Sendiri.",
+      "en": "I Like Myself."
+    },
+    "artist": {
+      "ja": "Honeyworks & かぐや",
+      "romaji": "HoneyWorks & Kaguya",
+      "ko": "Honeyworks & 카구야",
+      "zh": "HoneyWorks & 辉夜姬",
+      "id": "HoneyWorks & Kaguya",
+      "en": "HoneyWorks & Kaguya"
+    },
+    "musicFile": "music/私は、わたしの事が好き.flac",
+    "coverImage": "cover/私は、わたしの事が好き.png",
+    "default": true,
+    "default_bg": 4,
+    "mv": "mv/私は、わたしの事が好き.webm",
+    "subtitle": {
+      "ja": "subtitle/私は、わたしの事が好き_ja.ass",
+      "romaji": "subtitle/私は、わたしの事が好き_romaji.ass",
+      "ko": "subtitle/私は、わたしの事が好き_ko.ass",
+      "zh": "subtitle/私は、わたしの事が好き_zh.ass",
+      "id": "subtitle/私は、わたしの事が好き_id.ass",
+      "en": "subtitle/私は、わたしの事が好き_en.ass"
+    },
+    "durationSec": 251.423
+  },
+  {
+    "title": {
+      "ja": "ハッピーシンセサイザ (COVER)",
+      "romaji": "Happy Synthesizer (COVER)",
+      "ko": "해피 신디사이저 (COVER)",
+      "zh": "快乐合成器 (COVER)",
+      "id": "Happy Synthesizer (COVER)",
+      "en": "Happy Synthesizer (COVER)"
+    },
+    "artist": {
+      "ja": "yuigot & かぐや",
+      "romaji": "yuigot & Kaguya",
+      "ko": "yuigot & 카구야",
+      "zh": "yuigot & 辉夜姬",
+      "id": "yuigot & Kaguya",
+      "en": "yuigot & Kaguya"
+    },
+    "musicFile": "music/ハッピーシンセサイザ.flac",
+    "coverImage": "cover/ハッピーシンセサイザ.png",
+    "default": true,
+    "default_bg": 5,
+    "mv": "mv/ハッピーシンセサイザ.webm",
+    "subtitle": {
+      "ja": "subtitle/ハッピーシンセサイザ_ja.ass",
+      "romaji": "subtitle/ハッピーシンセサイザ_romaji.ass",
+      "ko": "subtitle/ハッピーシンセサイザ_ko.ass",
+      "zh": "subtitle/ハッピーシンセサイザ_zh.ass",
+      "id": "subtitle/ハッピーシンセサイザ_id.ass",
+      "en": "subtitle/ハッピーシンセサイザ_en.ass"
+    },
+    "durationSec": 107.128
+  },
+  {
+    "title": {
+      "ja": "ワールドイズマイン CPK! Remix",
+      "romaji": "World is Mine CPK! Remix",
+      "ko": "World is Mine CPK! Remix",
+      "zh": "世界第一公主殿下 CPK! Remix",
+      "id": "World is Mine CPK! Remix",
+      "en": "World is Mine CPK! Remix"
+    },
+    "artist": {
+      "ja": "ryo (supercell) & かぐや & 月見ヤチヨ",
+      "romaji": "ryo (supercell) & Kaguya & Tsukimi Yachiyo",
+      "ko": "ryo (supercell) & 카구야 & 루나미 야치요",
+      "zh": "ryo (supercell) & 辉夜姬 & 月见八千代",
+      "id": "ryo (supercell) & Kaguya & Tsukimi Yachiyo",
+      "en": "ryo (supercell) & Kaguya & Tsukimi Yachiyo"
+    },
+    "musicFile": "music/ワールドイズマイン.flac",
+    "coverImage": "cover/ワールドイズマイン.png",
+    "default": true,
+    "default_bg": 6,
+    "mv": "mv/ワールドイズマイン.webm",
+    "subtitle": {
+      "ja": "subtitle/ワールドイズマイン_ja.ass",
+      "romaji": "subtitle/ワールドイズマイン_romaji.ass",
+      "ko": "subtitle/ワールドイズマイン_ko.ass",
+      "zh": "subtitle/ワールドイズマイン_zh.ass",
+      "id": "subtitle/ワールドイズマイン_id.ass",
+      "en": "subtitle/ワールドイズマイン_en.ass"
+    },
+    "durationSec": 226.734
+  },
+  {
+    "title": {
+      "ja": "Ex-Otogibanashi",
+      "romaji": "Ex-Otogibanashi",
+      "ko": "Ex-Otogibanashi",
+      "zh": "Ex-Otogibanashi",
+      "id": "Ex-Otogibanashi",
+      "en": "Ex-Otogibanashi"
+    },
+    "artist": {
+      "ja": "ryo (supercell) & かぐや & 月見ヤチヨ",
+      "romaji": "ryo (supercell) & Kaguya & Tsukimi Yachiyo",
+      "ko": "ryo (supercell) & 카구야 & 루나미 야치요",
+      "zh": "ryo (supercell) & 辉夜姬 & 月见八千代",
+      "id": "ryo (supercell) & Kaguya & Tsukimi Yachiyo",
+      "en": "ryo (supercell) & Kaguya & Tsukimi Yachiyo"
+    },
+    "musicFile": "music/Ex-Otogibanashi.flac",
+    "coverImage": "cover/Ex-Otogibanashi.png",
+    "default": true,
+    "default_bg": 7,
+    "mv": "mv/Ex-Otogibanashi.webm",
+    "subtitle": {
+      "ja": "subtitle/Ex-Otogibanashi_ja.ass",
+      "romaji": "subtitle/Ex-Otogibanashi_romaji.ass",
+      "ko": "subtitle/Ex-Otogibanashi_ko.ass",
+      "zh": "subtitle/Ex-Otogibanashi_zh.ass",
+      "id": "subtitle/Ex-Otogibanashi_id.ass",
+      "en": "subtitle/Ex-Otogibanashi_en.ass"
+    },
+    "durationSec": 218.841
+  },
+  {
+    "title": {
+      "ja": "瞬間、シンフォニー。",
+      "romaji": "Shunkan, Symphony.",
+      "ko": "순간, 심포니.",
+      "zh": "瞬间，交响曲。",
+      "id": "Sekejap, Simfoni.",
+      "en": "Instant, Symphony."
+    },
+    "artist": {
+      "ja": "40mP & かぐや",
+      "romaji": "40mP & Kaguya",
+      "ko": "40mP & 카구야",
+      "zh": "40mP & 辉夜姬",
+      "id": "40mP & Kaguya",
+      "en": "40mP & Kaguya"
+    },
+    "musicFile": "music/瞬間、シンフォニー.flac",
+    "coverImage": "cover/瞬間、シンフォニー.png",
+    "default": true,
+    "default_bg": 8,
+    "mv": "mv/瞬間、シンフォニー.webm",
+    "subtitle": {
+      "ja": "subtitle/瞬間、シンフォニー_ja.ass",
+      "romaji": "subtitle/瞬間、シンフォニー_romaji.ass",
+      "ko": "subtitle/瞬間、シンフォニー_ko.ass",
+      "zh": "subtitle/瞬間、シンフォニー_zh.ass",
+      "id": "subtitle/瞬間、シンフォニー_id.ass",
+      "en": "subtitle/瞬間、シンフォニー_en.ass"
+    },
+    "durationSec": 260.228
+  },
+  {
+    "title": {
+      "ja": "Reply",
+      "romaji": "Reply",
+      "ko": "Reply",
+      "zh": "Reply",
+      "id": "Reply",
+      "en": "Reply"
+    },
+    "artist": {
+      "ja": "kz & かぐや",
+      "romaji": "kz & Kaguya",
+      "ko": "kz & 카구야",
+      "zh": "kz & 辉夜姬",
+      "id": "kz & Kaguya",
+      "en": "kz & Kaguya"
+    },
+    "musicFile": "music/Reply.flac",
+    "coverImage": "cover/Reply.png",
+    "default": true,
+    "default_bg": 9,
+    "mv": "mv/Reply.webm",
+    "subtitle": {
+      "ja": "subtitle/Reply_ja.ass",
+      "romaji": "subtitle/Reply_romaji.ass",
+      "ko": "subtitle/Reply_ko.ass",
+      "zh": "subtitle/Reply_zh.ass",
+      "id": "subtitle/Reply_id.ass",
+      "en": "subtitle/Reply_en.ass"
+    },
+    "durationSec": 269.343
+  },
+  {
+    "title": {
+      "ja": "ray (CPK! Ver.)",
+      "romaji": "ray (CPK! Ver.)",
+      "ko": "ray (CPK! Ver.)",
+      "zh": "ray (CPK! Ver.)",
+      "id": "ray (CPK! Ver.)",
+      "en": "ray (CPK! Ver.)"
+    },
+    "artist": {
+      "ja": "かぐや & 月見ヤチヨ",
+      "romaji": "Kaguya & Tsukimi Yachiyo",
+      "ko": "카구야 & 루나미 야치요",
+      "zh": "辉夜姬 & 月见八千代",
+      "id": "Kaguya & Tsukimi Yachiyo",
+      "en": "Kaguya & Tsukimi Yachiyo"
+    },
+    "musicFile": "music/ray.flac",
+    "coverImage": "cover/ray.png",
+    "default": true,
+    "default_bg": 10,
+    "mv": "mv/ray.webm",
+    "subtitle": {
+      "ja": "subtitle/ray_ja.ass",
+      "romaji": "subtitle/ray_romaji.ass",
+      "ko": "subtitle/ray_ko.ass",
+      "zh": "subtitle/ray_zh.ass",
+      "id": "subtitle/ray_id.ass",
+      "en": "subtitle/ray_en.ass"
+    },
+    "durationSec": 301.617
+  },
+  {
+    "title": {
+      "ja": "メルト CPK! Remix (かぐや ver.)",
+      "romaji": "Melt CPK! Remix (Kaguya ver.)",
+      "ko": "멜트 CPK! Remix (카구야 ver.)",
+      "zh": "融化 CPK! Remix (辉夜姬 ver.)",
+      "id": "Melt CPK! Remix (Kaguya ver.)",
+      "en": "Melt CPK! Remix (Kaguya ver.)"
+    },
+    "artist": {
+      "ja": "ryo (supercell) & かぐや",
+      "romaji": "ryo (supercell) & Kaguya",
+      "ko": "ryo (supercell) & 카구야",
+      "zh": "ryo (supercell) & 辉夜姬",
+      "id": "ryo (supercell) & Kaguya",
+      "en": "ryo (supercell) & Kaguya"
+    },
+    "musicFile": "music/melt.flac",
+    "coverImage": "cover/melt.png",
+    "default": true,
+    "default_bg": 11,
+    "mv": "mv/melt.webm",
+    "subtitle": {
+      "ja": "subtitle/melt_ja.ass",
+      "romaji": "subtitle/melt_romaji.ass",
+      "ko": "subtitle/melt_ko.ass",
+      "zh": "subtitle/melt_zh.ass",
+      "id": "subtitle/melt_id.ass",
+      "en": "subtitle/melt_en.ass"
+    },
+    "durationSec": 271.628
+  },
+  {
+    "title": {
+      "ja": "Ex-Otogibanashi (月見ヤチヨ ver.)",
+      "romaji": "Ex-Otogibanashi (Tsukimi Yachiyo ver.)",
+      "ko": "Ex-Otogibanashi (야치요 ver.)",
+      "zh": "Ex-Otogibanashi (月见八千代 ver.)",
+      "id": "Ex-Otogibanashi (Tsukimi Yachiyo ver.)",
+      "en": "Ex-Otogibanashi (Tsukimi Yachiyo ver.)"
+    },
+    "artist": {
+      "ja": "ryo (supercell) & 月見ヤチヨ",
+      "romaji": "ryo (supercell) & Tsukimi Yachiyo",
+      "ko": "ryo (supercell) & 루나미 야치요",
+      "zh": "ryo (supercell) & 月见八千代",
+      "id": "ryo (supercell) & Tsukimi Yachiyo",
+      "en": "ryo (supercell) & Tsukimi Yachiyo"
+    },
+    "musicFile": "music/Ex-Otogibanashi_ya.mp3",
+    "coverImage": "cover/Ex-Otogibanashi.png",
+    "default": true,
+    "default_bg": 7,
+    "mv": "mv/Ex-Otogibanashi.webm",
+    "subtitle": {
+      "ja": "subtitle/Ex-Otogibanashi_ya_ja.ass",
+      "romaji": "subtitle/Ex-Otogibanashi_ya_romaji.ass",
+      "ko": "subtitle/Ex-Otogibanashi_ya_ko.ass",
+      "zh": "subtitle/Ex-Otogibanashi_ya_zh.ass",
+      "id": "subtitle/Ex-Otogibanashi_ya_id.ass",
+      "en": "subtitle/Ex-Otogibanashi_ya_en.ass"
+    },
+    "durationSec": 216.744
+  },
+  {
+    "title": {
+      "ja": "ロンリーユニバース (COVER)",
+      "romaji": "Lonely Universe (COVER)",
+      "ko": "론리 유니버스 (COVER)",
+      "zh": "孤独宇宙 (COVER)",
+      "id": "Lonely Universe (COVER)",
+      "en": "Lonely Universe (COVER)"
+    },
+    "artist": {
+      "ja": "Aqu3ra & 月見ヤチヨ",
+      "romaji": "Aqu3ra & Tsukimi Yachiyo",
+      "ko": "Aqu3ra & 루나미 야치요",
+      "zh": "Aqu3ra & 月见八千代",
+      "id": "Aqu3ra & Tsukimi Yachiyo",
+      "en": "Aqu3ra & Tsukimi Yachiyo"
+    },
+    "musicFile": "music/ロンリーユニバース.mp3",
+    "coverImage": "cover/ロンリーユニバース.png",
+    "default": true,
+    "default_bg": 12,
+    "mv": "mv/ロンリーユニバース.webm",
+    "subtitle": {
+      "ja": "subtitle/ロンリーユニバース_ja.ass",
+      "romaji": "subtitle/ロンリーユニバース_romaji.ass",
+      "ko": "subtitle/ロンリーユニバース_ko.ass",
+      "zh": "subtitle/ロンリーユニバース_zh.ass",
+      "id": "subtitle/ロンリーユニバース_id.ass",
+      "en": "subtitle/ロンリーユニバース_en.ass"
+    },
+    "durationSec": 221.424
+  },
+  {
+    "title": {
+      "ja": "竹取オーバーナイトセンセーション (COVER)",
+      "romaji": "Taketori Overnight Sensation (COVER)",
+      "ko": "타케토리 오버나이트 센세이션 (COVER)",
+      "zh": "竹取一夜狂潮 (COVER)",
+      "id": "Taketori Overnight Sensation (COVER)",
+      "en": "Taketori Overnight Sensation (COVER)"
+    },
+    "artist": {
+      "ja": "Honeyworks & かぐや",
+      "romaji": "HoneyWorks & Kaguya",
+      "ko": "Honeyworks & 카구야",
+      "zh": "HoneyWorks & 辉夜姬",
+      "id": "HoneyWorks & Kaguya",
+      "en": "HoneyWorks & Kaguya"
+    },
+    "musicFile": "music/竹取オーバーナイトセンセーション.mp3",
+    "coverImage": "cover/竹取オーバーナイトセンセーション.png",
+    "default": true,
+    "default_bg": 13,
+    "mv": "mv/竹取オーバーナイトセンセーション.webm",
+    "subtitle": {
+      "ja": "subtitle/竹取オーバーナイトセンセーション_ja.ass",
+      "romaji": "subtitle/竹取オーバーナイトセンセーション_romaji.ass",
+      "ko": "subtitle/竹取オーバーナイトセンセーション_ko.ass",
+      "zh": "subtitle/竹取オーバーナイトセンセーション_zh.ass",
+      "id": "subtitle/竹取オーバーナイトセンセーション_id.ass",
+      "en": "subtitle/竹取オーバーナイトセンセーション_en.ass"
+    },
+    "durationSec": 247.8
+  },
+  {
+    "title": {
+      "ja": "トリノコシティ (COVER)",
+      "romaji": "Torinoko City (COVER)",
+      "ko": "토리노코시티 (COVER)",
+      "zh": "被遗忘的都市 (COVER)",
+      "id": "Torinoko City (COVER)",
+      "en": "Torinoko City (COVER)"
+    },
+    "artist": {
+      "ja": "40mp & 月見ヤチヨ",
+      "romaji": "40mP & Tsukimi Yachiyo",
+      "ko": "40mp & 루나미 야치요",
+      "zh": "40mP & 月见八千代",
+      "id": "40mP & Tsukimi Yachiyo",
+      "en": "40mP & Tsukimi Yachiyo"
+    },
+    "musicFile": "music/トリノコシティ.mp3",
+    "coverImage": "cover/トリノコシティ.png",
+    "default": true,
+    "default_bg": 14,
+    "mv": "mv/トリノコシティ.webm",
+    "subtitle": {
+      "ja": "subtitle/トリノコシティ_ja.ass",
+      "romaji": "subtitle/トリノコシティ_romaji.ass",
+      "ko": "subtitle/トリノコシティ_ko.ass",
+      "zh": "subtitle/トリノコシティ_zh.ass",
+      "id": "subtitle/トリノコシティ_id.ass",
+      "en": "subtitle/トリノコシティ_en.ass"
+    },
+    "durationSec": 205.344
+  },
+  {
+    "title": {
+      "ja": "夢をみる島 (COVER)",
+      "romaji": "Yume wo Miru Shima (COVER)",
+      "ko": "꿈꾸는 섬 (COVER)",
+      "zh": "梦见之岛 (COVER)",
+      "id": "Pulau Pemimpi (COVER)",
+      "en": "Dreaming Island (COVER)"
+    },
+    "artist": {
+      "ja": "yuigot & かぐや",
+      "romaji": "yuigot & Kaguya",
+      "ko": "yuigot & 카구야",
+      "zh": "yuigot & 辉夜姬",
+      "id": "yuigot & Kaguya",
+      "en": "yuigot & Kaguya"
+    },
+    "musicFile": "music/夢をみる島.mp3",
+    "coverImage": "cover/夢をみる島.png",
+    "default": true,
+    "default_bg": 15,
+    "mv": "mv/夢をみる島.webm",
+    "subtitle": {
+      "ja": "subtitle/夢をみる島_ja.ass",
+      "romaji": "subtitle/夢をみる島_romaji.ass",
+      "ko": "subtitle/夢をみる島_ko.ass",
+      "zh": "subtitle/夢をみる島_zh.ass",
+      "id": "subtitle/夢をみる島_id.ass",
+      "en": "subtitle/夢をみる島_en.ass"
+    },
+    "durationSec": 220.44
+  },
+  {
+    "title": {
+      "ja": "Tell Your World (COVER)",
+      "romaji": "Tell Your World (COVER)",
+      "ko": "Tell Your World (COVER)",
+      "zh": "Tell Your World (COVER)",
+      "id": "Tell Your World (COVER)",
+      "en": "Tell Your World (COVER)"
+    },
+    "artist": {
+      "ja": "kz & 月見ヤチヨ",
+      "romaji": "kz & Tsukimi Yachiyo",
+      "ko": "kz & 루나미 야치요",
+      "zh": "kz & 月见八千代",
+      "id": "kz & Tsukimi Yachiyo",
+      "en": "kz & Tsukimi Yachiyo"
+    },
+    "musicFile": "music/Tell Your World.mp3",
+    "coverImage": "cover/Tell Your World.png",
+    "default": true,
+    "default_bg": 16,
+    "mv": "mv/Tell Your World.webm",
+    "subtitle": {
+      "ja": "subtitle/Tell Your World_ja.ass",
+      "romaji": "subtitle/Tell Your World_romaji.ass",
+      "ko": "subtitle/Tell Your World_ko.ass",
+      "zh": "subtitle/Tell Your World_zh.ass",
+      "id": "subtitle/Tell Your World_id.ass",
+      "en": "subtitle/Tell Your World_en.ass"
+    },
+    "durationSec": 255.216
+  },
+  {
+    "title": {
+      "ja": "TSUKUYOMI",
+      "romaji": "TSUKUYOMI",
+      "ko": "TSUKUYOMI",
+      "zh": "TSUKUYOMI",
+      "id": "TSUKUYOMI",
+      "en": "TSUKUYOMI"
+    },
+    "artist": {
+      "ja": "コーニッシュ",
+      "romaji": "Conisch",
+      "ko": "코니시",
+      "zh": "康尼什",
+      "id": "Conisch",
+      "en": "Conisch"
+    },
+    "musicFile": "music/TSUKUYOMI.mp3",
+    "coverImage": "cover/orig.jpg",
+    "default": false,
+    "default_bg": 17,
+    "mv": "",
+    "subtitle": {
+      "ja": "",
+      "romaji": "",
+      "ko": "",
+      "zh": "",
+      "id": "",
+      "en": ""
+    },
+    "durationSec": 155.472
+  },
+  {
+    "title": {
+      "ja": "OnyXXX",
+      "romaji": "OnyXXX",
+      "ko": "OnyXXX",
+      "zh": "OnyXXX",
+      "id": "OnyXXX",
+      "en": "OnyXXX"
+    },
+    "artist": {
+      "ja": "コーニッシュ & Black onyX",
+      "romaji": "Conisch & Black onyX",
+      "ko": "코니시 & Black onyX",
+      "zh": "康尼什 & Black onyX",
+      "id": "Conisch & Black onyX",
+      "en": "Conisch & Black onyX"
+    },
+    "musicFile": "music/OnyXXX.mp3",
+    "coverImage": "cover/orig.jpg",
+    "default": false,
+    "default_bg": 17,
+    "mv": "",
+    "subtitle": {
+      "ja": "",
+      "romaji": "",
+      "ko": "",
+      "zh": "",
+      "id": "",
+      "en": ""
+    },
+    "durationSec": 109.416
+  },
+  {
+    "title": {
+      "ja": "IROHA meets KAGUyA",
+      "romaji": "IROHA meets KAGUyA",
+      "ko": "IROHA meets KAGUyA",
+      "zh": "IROHA meets KAGUyA",
+      "id": "IROHA meets KAGUyA",
+      "en": "IROHA meets KAGUyA"
+    },
+    "artist": {
+      "ja": "コーニッシュ",
+      "romaji": "Conisch",
+      "ko": "코니시",
+      "zh": "康尼什",
+      "id": "Conisch",
+      "en": "Conisch"
+    },
+    "musicFile": "music/IROHA meets KAGUyA.mp3",
+    "coverImage": "cover/orig.jpg",
+    "default": false,
+    "default_bg": 17,
+    "mv": "",
+    "subtitle": {
+      "ja": "",
+      "romaji": "",
+      "ko": "",
+      "zh": "",
+      "id": "",
+      "en": ""
+    },
+    "durationSec": 166.8
+  },
+  {
+    "title": {
+      "ja": "ヤチヨカップ優勝！",
+      "romaji": "Yachiyo Cup Yuushou!",
+      "ko": "야치요 컵 우승!",
+      "zh": "八千代杯夺冠！",
+      "id": "Juara Piala Yachiyo!",
+      "en": "Yachiyo Cup Victory!"
+    },
+    "artist": {
+      "ja": "コーニッシュ",
+      "romaji": "Conisch",
+      "ko": "코니시",
+      "zh": "康尼什",
+      "id": "Conisch",
+      "en": "Conisch"
+    },
+    "musicFile": "music/ヤチヨカップ優勝！.mp3",
+    "coverImage": "cover/orig.jpg",
+    "default": false,
+    "default_bg": 17,
+    "mv": "",
+    "subtitle": {
+      "ja": "",
+      "romaji": "",
+      "ko": "",
+      "zh": "",
+      "id": "",
+      "en": ""
+    },
+    "durationSec": 208.872
+  },
+  {
+    "title": {
+      "ja": "零ゆる光彩",
+      "romaji": "Ayuru Kousai",
+      "ko": "사라져가는 광채",
+      "zh": "渐逝的光彩",
+      "id": "Kilau yang Memudar",
+      "en": "Fading Radiance"
+    },
+    "artist": {
+      "ja": "コーニッシュ",
+      "romaji": "Conisch",
+      "ko": "코니시",
+      "zh": "康尼什",
+      "id": "Conisch",
+      "en": "Conisch"
+    },
+    "musicFile": "music/零ゆる光彩.mp3",
+    "coverImage": "cover/orig.jpg",
+    "default": false,
+    "default_bg": 17,
+    "mv": "",
+    "subtitle": {
+      "ja": "",
+      "romaji": "",
+      "ko": "",
+      "zh": "",
+      "id": "",
+      "en": ""
+    },
+    "durationSec": 175.416
+  },
+  {
+    "title": {
+      "ja": "うつし世の姫",
+      "romaji": "Utsushiyo no Hime",
+      "ko": "현세의 공주",
+      "zh": "现世之姬",
+      "id": "Putri Dunia Fana",
+      "en": "Princess of the Mortal World"
+    },
+    "artist": {
+      "ja": "コーニッシュ",
+      "romaji": "Conisch",
+      "ko": "코니시",
+      "zh": "康尼什",
+      "id": "Conisch",
+      "en": "Conisch"
+    },
+    "musicFile": "music/うつし世の姫.mp3",
+    "coverImage": "cover/orig.jpg",
+    "default": false,
+    "default_bg": 17,
+    "mv": "",
+    "subtitle": {
+      "ja": "",
+      "romaji": "",
+      "ko": "",
+      "zh": "",
+      "id": "",
+      "en": ""
+    },
+    "durationSec": 133.992
+  },
+  {
+    "title": {
+      "ja": "IROHA'S Dancing All Night",
+      "romaji": "IROHA'S Dancing All Night",
+      "ko": "IROHA'S Dancing All Night",
+      "zh": "IROHA'S Dancing All Night",
+      "id": "IROHA'S Dancing All Night",
+      "en": "IROHA'S Dancing All Night"
+    },
+    "artist": {
+      "ja": "コーニッシュ",
+      "romaji": "Conisch",
+      "ko": "코니시",
+      "zh": "康尼什",
+      "id": "Conisch",
+      "en": "Conisch"
+    },
+    "musicFile": "music/IROHA'S Dancing All Night.mp3",
+    "coverImage": "cover/orig.jpg",
+    "default": false,
+    "default_bg": 17,
+    "mv": "",
+    "subtitle": {
+      "ja": "",
+      "romaji": "",
+      "ko": "",
+      "zh": "",
+      "id": "",
+      "en": ""
+    },
+    "durationSec": 90.144
+  },
+  {
+    "title": {
+      "ja": "FUSHI",
+      "romaji": "FUSHI",
+      "ko": "FUSHI",
+      "zh": "FUSHI",
+      "id": "FUSHI",
+      "en": "FUSHI"
+    },
+    "artist": {
+      "ja": "コーニッシュ",
+      "romaji": "Conisch",
+      "ko": "코니시",
+      "zh": "康尼什",
+      "id": "Conisch",
+      "en": "Conisch"
+    },
+    "musicFile": "music/FUSHI.mp3",
+    "coverImage": "cover/orig.jpg",
+    "default": false,
+    "default_bg": 17,
+    "mv": "",
+    "subtitle": {
+      "ja": "",
+      "romaji": "",
+      "ko": "",
+      "zh": "",
+      "id": "",
+      "en": ""
+    },
+    "durationSec": 82.248
+  },
+  {
+    "title": {
+      "ja": "ヤチヨ絵巻",
+      "romaji": "Yachiyo Emaki",
+      "ko": "야치요 두루마리",
+      "zh": "八千代绘卷",
+      "id": "Gulungan Lukisan Yachiyo",
+      "en": "Yachiyo Picture Scroll"
+    },
+    "artist": {
+      "ja": "コーニッシュ",
+      "romaji": "Conisch",
+      "ko": "코니시",
+      "zh": "康尼什",
+      "id": "Conisch",
+      "en": "Conisch"
+    },
+    "musicFile": "music/ヤチヨ絵巻.mp3",
+    "coverImage": "cover/orig.jpg",
+    "default": false,
+    "default_bg": 17,
+    "mv": "",
+    "subtitle": {
+      "ja": "",
+      "romaji": "",
+      "ko": "",
+      "zh": "",
+      "id": "",
+      "en": ""
+    },
+    "durationSec": 117.888
+  },
+  {
+    "title": {
+      "ja": "満ちる月のセレナーデ ～八千年の旅～",
+      "romaji": "Michiruzuki no Serenade ~Hachisennen no Tabi~",
+      "ko": "보름달의 세레나데 ~팔천 년의 여행~",
+      "zh": "满月小夜曲 ～八千年之旅～",
+      "id": "Serenada Bulan Purnama ~Perjalanan 8000 Tahun~",
+      "en": "Full Moon Serenade ~Journey of Eight Thousand Years~"
+    },
+    "artist": {
+      "ja": "コーニッシュ",
+      "romaji": "Conisch",
+      "ko": "코니시",
+      "zh": "康尼什",
+      "id": "Conisch",
+      "en": "Conisch"
+    },
+    "musicFile": "music/Full Moon Serenade.mp3",
+    "coverImage": "cover/orig.jpg",
+    "default": false,
+    "default_bg": 17,
+    "mv": "",
+    "subtitle": {
+      "ja": "",
+      "romaji": "",
+      "ko": "",
+      "zh": "",
+      "id": "",
+      "en": ""
+    },
+    "durationSec": 224.808
+  },
+  {
+    "title": {
+      "ja": "超かぐや姫！",
+      "romaji": "Chou Kaguya-hime!",
+      "ko": "초 카구야 공주!",
+      "zh": "超时空辉夜姬！",
+      "id": "Super Putri Kaguya!",
+      "en": "Super Princess Kaguya!"
+    },
+    "artist": {
+      "ja": "コーニッシュ",
+      "romaji": "Conisch",
+      "ko": "코니시",
+      "zh": "康尼什",
+      "id": "Conisch",
+      "en": "Conisch"
+    },
+    "musicFile": "music/超かぐや姫！.mp3",
+    "coverImage": "cover/orig.jpg",
+    "default": false,
+    "default_bg": 17,
+    "mv": "",
+    "subtitle": {
+      "ja": "",
+      "romaji": "",
+      "ko": "",
+      "zh": "",
+      "id": "",
+      "en": ""
+    },
+    "durationSec": 131.28
+  }
+]

@@ -1,0 +1,113 @@
+﻿[Script Info]
+Title: 瞬間、シンフォニー [EN]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: F,Arial,54,&H00C28AFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: M,Arial,54,&H00FFB86F,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:19.23,0:00:20.36,Default,,0,0,0,,{\kf11}{\kf8}No {\kf18}matter {\kf23}what {\kf53}kind
+Dialogue: 0,0:00:20.36,0:00:21.18,Default,,0,0,0,,{\kf18}{\kf18}of {\kf46}tomorrow
+Dialogue: 0,0:00:21.18,0:00:23.02,Default,,0,0,0,,{\kf52}comes {\kf109}along,
+Dialogue: 0,0:00:23.02,0:00:25.18,Default,,0,0,0,,{\kf21}{\kf25}so {\kf50}that {\kf24}we {\kf37}can {\kf59}smile,
+Dialogue: 0,0:00:25.18,0:00:28.68,Default,,0,0,0,,{\kf36}let {\kf25}us {\kf38}live {\kf18}in {\kf36}this {\kf55}present {\kf132}moment.
+Dialogue: 0,0:00:28.68,0:00:30.30,Default,,0,0,0,,{\kf24}{\kf31}Even {\kf107}though
+Dialogue: 0,0:00:30.30,0:00:32.69,Default,,0,0,0,,{\kf17}I {\kf75}decided {\kf116}that,
+Dialogue: 0,0:00:32.69,0:00:33.88,Default,,0,0,0,,{\kf14}{\kf21}an {\kf84}unchanging
+Dialogue: 0,0:00:33.88,0:00:34.82,Default,,0,0,0,,{\kf94}today
+Dialogue: 0,0:00:34.82,0:00:38.29,Default,,0,0,0,,{\kf29}is {\kf50}what {\kf5}I {\kf71}still {\kf49}dream {\kf136}of.
+Dialogue: 0,0:00:38.29,0:00:40.79,Default,,0,0,0,,{\kf23}{\kf40}With {\kf18}a {\kf26}more {\kf91}impulsive {\kf52}sound,
+Dialogue: 0,0:00:40.79,0:00:43.22,Default,,0,0,0,,{\kf14}{\kf43}with {\kf18}a {\kf33}more {\kf84}emotional {\kf51}song,
+Dialogue: 0,0:00:43.22,0:00:45.84,Default,,0,0,0,,{\kf24}{\kf7}a {\kf93}symphony {\kf62}that {\kf76}colors
+Dialogue: 0,0:00:46.02,0:00:47.94,Default,,0,0,0,,{\kf59}this {\kf133}farewell.
+Dialogue: 0,0:00:47.94,0:00:50.40,Default,,0,0,0,,{\kf18}{\kf39}The {\kf87}scenery {\kf6}I {\kf86}yearned {\kf10}for
+Dialogue: 0,0:00:50.40,0:00:52.76,Default,,0,0,0,,{\kf67}was {\kf45}far {\kf115}more
+Dialogue: 0,0:00:52.76,0:00:55.04,Default,,0,0,0,,{\kf17}{\kf104}complicated {\kf31}than {\kf10}I {\kf66}thought,
+Dialogue: 0,0:00:55.04,0:00:56.15,Default,,0,0,0,,{\kf91}freer,
+Dialogue: 0,0:00:56.15,0:00:57.18,Default,,0,0,0,,{\kf5}{\kf22}more {\kf76}beautiful,
+Dialogue: 0,0:00:57.18,0:01:00.07,Default,,0,0,0,,{\kf21}and {\kf14}so {\kf241}fleeting.
+Dialogue: 0,0:01:02.05,0:01:04.47,Default,,0,0,0,,{\kf16}{\kf27}Even {\kf13}if {\kf56}thousands {\kf13}of {\kf30}years {\kf26}pass {\kf48}by,
+Dialogue: 0,0:01:04.47,0:01:07.17,Default,,0,0,0,,{\kf18}{\kf20}even {\kf10}if {\kf20}tens {\kf10}of {\kf47}thousands {\kf15}of {\kf23}years {\kf17}pass {\kf85}by,
+Dialogue: 0,0:01:07.17,0:01:08.05,Default,,0,0,0,,{\kf15}{\kf73}surely
+Dialogue: 0,0:01:08.05,0:01:09.80,Default,,0,0,0,,{\kf48}this {\kf80}single {\kf47}second
+Dialogue: 0,0:01:09.80,0:01:11.91,Default,,0,0,0,,{\kf53}will {\kf77}continue {\kf18}on {\kf63}forever.
+Dialogue: 0,0:01:11.91,0:01:14.04,Default,,0,0,0,,{\kf20}{\kf71}Things {\kf44}that {\kf78}begin,
+Dialogue: 0,0:01:14.04,0:01:16.71,Default,,0,0,0,,{\kf76}things {\kf39}that {\kf38}come {\kf18}to {\kf8}an {\kf84}end,
+Dialogue: 0,0:01:16.71,0:01:17.69,Default,,0,0,0,,{\kf21}{\kf77}gently,
+Dialogue: 0,0:01:17.69,0:01:19.11,Default,,0,0,0,,{\kf45}right {\kf44}now, {\kf46}that {\kf7}you
+Dialogue: 0,0:01:19.11,0:01:22.77,Default,,0,0,0,,{\kf119}smiled {\kf98}for {\kf129}me.
+Dialogue: 0,0:01:22.77,0:01:25.16,Default,,0,0,0,,{\kf14}{\kf25}If {\kf81}that {\kf45}is {\kf74}what
+Dialogue: 0,0:01:25.16,0:01:26.65,Default,,0,0,0,,{\kf24}is {\kf69}called {\kf47}destiny,
+Dialogue: 0,0:01:26.65,0:01:27.29,Default,,0,0,0,,{\kf18}{\kf46}everything,
+Dialogue: 0,0:01:27.29,0:01:31.52,Default,,0,0,0,,{\kf11}I {\kf35}will {\kf20}try {\kf22}to {\kf97}embrace {\kf21}it {\kf182}tight.
+Dialogue: 0,0:01:31.52,0:01:33.25,Default,,0,0,0,,{\kf9}{\kf50}Ah, {\kf38}the {\kf76}world
+Dialogue: 0,0:01:33.25,0:01:35.07,Default,,0,0,0,,{\kf39}with {\kf38}rich {\kf105}colors
+Dialogue: 0,0:01:35.07,0:01:36.83,Default,,0,0,0,,{\kf40}is {\kf136}overflowing,
+Dialogue: 0,0:01:36.83,0:01:38.10,Default,,0,0,0,,{\kf20}{\kf36}both {\kf71}tears
+Dialogue: 0,0:01:38.10,0:01:39.32,Default,,0,0,0,,{\kf37}and {\kf85}smiles,
+Dialogue: 0,0:01:39.32,0:01:43.38,Default,,0,0,0,,{\kf142}illuminating {\kf30}all {\kf12}of {\kf217}them.
+Dialogue: 0,0:02:02.36,0:02:04.52,Default,,0,0,0,,{\kf16}{\kf7}A {\kf89}dramatic {\kf101}turnaround,
+Dialogue: 0,0:02:04.52,0:02:06.24,Default,,0,0,0,,{\kf32}such {\kf8}a {\kf106}thing
+Dialogue: 0,0:02:06.24,0:02:08.40,Default,,0,0,0,,{\kf19}{\kf15}I {\kf30}am {\kf44}not {\kf109}expecting,
+Dialogue: 0,0:02:08.40,0:02:11.93,Default,,0,0,0,,{\kf46}nor {\kf22}do {\kf10}I {\kf36}even {\kf25}want {\kf19}to {\kf63}expect {\kf120}it.
+Dialogue: 0,0:02:11.93,0:02:15.64,Default,,0,0,0,,{\kf17}{\kf181}Meeting {\kf57}with {\kf101}you,
+Dialogue: 0,0:02:15.64,0:02:17.12,Default,,0,0,0,,{\kf21}{\kf35}no {\kf92}greater
+Dialogue: 0,0:02:17.12,0:02:18.87,Default,,0,0,0,,{\kf90}miracle {\kf37}than {\kf48}that
+Dialogue: 0,0:02:18.87,0:02:21.58,Default,,0,0,0,,{\kf57}could {\kf41}ever {\kf163}exist.
+Dialogue: 0,0:02:21.58,0:02:22.23,Default,,0,0,0,,{\kf14}{\kf5}A {\kf22}little {\kf24}bit,
+Dialogue: 0,0:02:22.23,0:02:24.01,Default,,0,0,0,,{\kf13}I {\kf52}want {\kf15}to {\kf21}act {\kf19}like {\kf6}a {\kf52}grown-up,
+Dialogue: 0,0:02:24.01,0:02:24.63,Default,,0,0,0,,{\kf12}{\kf23}as {\kf27}if
+Dialogue: 0,0:02:24.63,0:02:26.51,Default,,0,0,0,,{\kf11}I {\kf78}understand {\kf27}things {\kf4}a {\kf25}little {\kf41}better.
+Dialogue: 0,0:02:26.51,0:02:31.10,Default,,0,0,0,,{\kf17}{\kf22}The {\kf106}bitterness {\kf30}of {\kf128}swallowed {\kf156}words,
+Dialogue: 0,0:02:31.10,0:02:33.53,Default,,0,0,0,,{\kf21}{\kf83}like {\kf69}that {\kf70}moon
+Dialogue: 0,0:02:33.53,0:02:36.05,Default,,0,0,0,,{\kf112}hiding {\kf28}its {\kf94}back,
+Dialogue: 0,0:02:36.05,0:02:36.90,Default,,0,0,0,,{\kf6}{\kf79}always,
+Dialogue: 0,0:02:36.90,0:02:37.82,Default,,0,0,0,,{\kf40}human {\kf52}beings
+Dialogue: 0,0:02:37.82,0:02:39.23,Default,,0,0,0,,{\kf66}all {\kf75}hide
+Dialogue: 0,0:02:39.23,0:02:40.61,Default,,0,0,0,,{\kf20}{\kf19}their {\kf14}true {\kf85}feelings
+Dialogue: 0,0:02:40.61,0:02:41.98,Default,,0,0,0,,{\kf14}in {\kf109}secret,
+Dialogue: 0,0:02:41.98,0:02:46.10,Default,,0,0,0,,{\kf13}{\kf26}and {\kf26}put {\kf18}on {\kf7}a {\kf148}shining {\kf174}front.
+Dialogue: 0,0:02:48.01,0:02:50.44,Default,,0,0,0,,{\kf11}{\kf16}I {\kf54}have {\kf20}to {\kf30}go {\kf112}back,
+Dialogue: 0,0:02:50.44,0:02:52.82,Default,,0,0,0,,{\kf9}{\kf12}I {\kf46}have {\kf14}to {\kf70}return {\kf67}home,
+Dialogue: 0,0:02:52.82,0:02:53.61,Default,,0,0,0,,{\kf11}{\kf68}because
+Dialogue: 0,0:02:53.61,0:02:55.22,Default,,0,0,0,,{\kf80}that {\kf58}too {\kf23}is
+Dialogue: 0,0:02:55.22,0:02:57.84,Default,,0,0,0,,{\kf15}a {\kf99}destiny {\kf77}worthy {\kf26}of {\kf42}love.
+Dialogue: 0,0:02:57.84,0:02:59.91,Default,,0,0,0,,{\kf20}{\kf37}Until {\kf27}the {\kf37}very {\kf86}end,
+Dialogue: 0,0:02:59.91,0:03:02.29,Default,,0,0,0,,{\kf23}{\kf23}hey, {\kf32}until {\kf26}the {\kf40}very {\kf85}end,
+Dialogue: 0,0:03:02.29,0:03:03.34,Default,,0,0,0,,{\kf23}{\kf82}still
+Dialogue: 0,0:03:03.34,0:03:07.15,Default,,0,0,0,,{\kf36}a {\kf104}new {\kf237}melody
+Dialogue: 0,0:03:07.15,0:03:10.50,Default,,0,0,0,,{\kf18}{\kf17}I {\kf74}want {\kf40}to {\kf52}keep {\kf17}on {\kf117}singing.
+Dialogue: 0,0:03:10.50,0:03:11.57,Default,,0,0,0,,{\kf114}Play
+Dialogue: 0,0:03:11.57,0:03:13.28,Default,,0,0,0,,{\kf38}an {\kf133}endless
+Dialogue: 0,0:03:13.28,0:03:16.43,Default,,0,0,0,,{\kf315}melody.
+Dialogue: 0,0:03:20.62,0:03:21.90,Default,,0,0,0,,{\kf20}{\kf28}Even {\kf14}if {\kf66}thousands
+Dialogue: 0,0:03:21.90,0:03:23.62,Default,,0,0,0,,{\kf25}of {\kf52}years {\kf34}pass {\kf56}by,
+Dialogue: 0,0:03:23.62,0:03:24.27,Default,,0,0,0,,{\kf19}{\kf13}even {\kf6}if {\kf12}tens {\kf4}of {\kf11}thousands
+Dialogue: 0,0:03:24.27,0:03:26.35,Default,,0,0,0,,{\kf27}of {\kf54}years {\kf33}pass {\kf84}by,
+Dialogue: 0,0:03:26.35,0:03:27.30,Default,,0,0,0,,{\kf16}{\kf79}surely
+Dialogue: 0,0:03:27.30,0:03:29.05,Default,,0,0,0,,{\kf43}this {\kf80}single {\kf52}second
+Dialogue: 0,0:03:29.05,0:03:31.16,Default,,0,0,0,,{\kf47}will {\kf79}continue {\kf18}on {\kf67}forever.
+Dialogue: 0,0:03:31.16,0:03:33.28,Default,,0,0,0,,{\kf17}{\kf68}Things {\kf46}that {\kf81}begin,
+Dialogue: 0,0:03:33.28,0:03:35.94,Default,,0,0,0,,{\kf73}things {\kf38}that {\kf37}come {\kf18}to {\kf10}an {\kf83}end,
+Dialogue: 0,0:03:35.94,0:03:36.89,Default,,0,0,0,,{\kf17}{\kf78}gently,
+Dialogue: 0,0:03:36.89,0:03:38.35,Default,,0,0,0,,{\kf45}right {\kf44}now, {\kf46}that {\kf11}you
+Dialogue: 0,0:03:38.35,0:03:41.98,Default,,0,0,0,,{\kf121}cried {\kf96}for {\kf128}me.
+Dialogue: 0,0:03:41.98,0:03:44.36,Default,,0,0,0,,{\kf14}{\kf23}If {\kf81}that {\kf46}is {\kf74}what
+Dialogue: 0,0:03:44.36,0:03:45.85,Default,,0,0,0,,{\kf24}is {\kf66}called {\kf53}destiny,
+Dialogue: 0,0:03:45.85,0:03:46.50,Default,,0,0,0,,{\kf17}{\kf48}everything,
+Dialogue: 0,0:03:46.50,0:03:50.68,Default,,0,0,0,,{\kf11}I {\kf34}will {\kf19}try {\kf21}to {\kf100}embrace {\kf19}it {\kf164}tight.
+Dialogue: 0,0:03:50.68,0:03:52.46,Default,,0,0,0,,{\kf15}{\kf49}Ah, {\kf35}the {\kf79}world
+Dialogue: 0,0:03:52.46,0:03:54.29,Default,,0,0,0,,{\kf37}with {\kf37}rich {\kf109}colors
+Dialogue: 0,0:03:54.29,0:03:56.02,Default,,0,0,0,,{\kf39}is {\kf133}overflowing,
+Dialogue: 0,0:03:56.02,0:03:57.18,Default,,0,0,0,,{\kf21}{\kf95}everything
+Dialogue: 0,0:03:57.18,0:03:58.93,Default,,0,0,0,,{\kf54}plays {\kf11}a {\kf110}melody
+Dialogue: 0,0:03:58.93,0:04:01.81,Default,,0,0,0,,{\kf20}of {\kf82}heartfelt {\kf186}blessing.

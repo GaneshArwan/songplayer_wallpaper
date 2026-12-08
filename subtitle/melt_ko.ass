@@ -1,0 +1,110 @@
+﻿[Script Info]
+Title: melt [KO]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: F,Arial,54,&H00C28AFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: M,Arial,54,&H00FFB86F,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.30,0:00:02.40,Default,,0,0,0,,{\kf13}{\kf88}멜트
+Dialogue: 0,0:00:02.40,0:00:05.49,Default,,0,0,0,,{\kf147}녹아버릴 {\kf63}것만 {\kf99}같아
+Dialogue: 0,0:00:06.40,0:00:06.96,Default,,0,0,0,,{\kf5}{\kf32}Drops
+Dialogue: 0,0:00:16.74,0:00:17.28,Default,,0,0,0,,{\kf21}{\kf8}Okay
+Dialogue: 0,0:00:27.66,0:00:29.61,Default,,0,0,0,,{\kf18}{\kf83}아침에 {\kf33}눈을 {\kf61}뜨면
+Dialogue: 0,0:00:29.61,0:00:31.97,Default,,0,0,0,,{\kf118}가장 {\kf118}먼저
+Dialogue: 0,0:00:31.97,0:00:33.19,Default,,0,0,0,,{\kf122}떠오르는
+Dialogue: 0,0:00:33.19,0:00:36.21,Default,,0,0,0,,{\kf124}네 {\kf171}얼굴
+Dialogue: 0,0:00:38.02,0:00:40.10,Default,,0,0,0,,{\kf17}{\kf40}큰 {\kf71}마음 {\kf80}먹고
+Dialogue: 0,0:00:40.10,0:00:42.00,Default,,0,0,0,,{\kf106}앞머리를 {\kf54}잘라 {\kf30}봤어
+Dialogue: 0,0:00:42.00,0:00:43.82,Default,,0,0,0,,{\kf44}「무슨 {\kf19}일 {\kf111}있었어?」라는
+Dialogue: 0,0:00:43.82,0:00:46.39,Default,,0,0,0,,{\kf93}말이 {\kf52}듣고 {\kf112}싶어서
+Dialogue: 0,0:00:47.79,0:00:50.36,Default,,0,0,0,,{\kf17}{\kf105}핑크 {\kf135}스커트
+Dialogue: 0,0:00:50.36,0:00:52.88,Default,,0,0,0,,{\kf113}꽃모양 {\kf139}머리핀을
+Dialogue: 0,0:00:52.88,0:00:53.99,Default,,0,0,0,,{\kf28}{\kf83}꽂고
+Dialogue: 0,0:00:53.99,0:00:55.50,Default,,0,0,0,,{\kf103}나갈 {\kf48}거야
+Dialogue: 0,0:00:55.50,0:00:57.12,Default,,0,0,0,,{\kf157}오늘의
+Dialogue: 0,0:00:57.12,0:00:58.51,Default,,0,0,0,,{\kf20}{\kf119}나는
+Dialogue: 0,0:00:58.51,0:01:01.08,Default,,0,0,0,,{\kf178}귀엽단 {\kf79}말야!
+Dialogue: 0,0:01:01.08,0:01:03.67,Default,,0,0,0,,{\kf4}(귀엽단 {\kf15}말야!)
+Dialogue: 0,0:01:03.67,0:01:06.44,Default,,0,0,0,,{\kf12}(귀엽단 {\kf7}말야!)
+Dialogue: 0,0:01:08.70,0:01:09.98,Default,,0,0,0,,{\kf13}{\kf24}멜트
+Dialogue: 0,0:01:09.98,0:01:13.01,Default,,0,0,0,,{\kf4}{\kf64}녹아 {\kf67}버릴 {\kf60}것만 {\kf104}같아
+Dialogue: 0,0:01:13.01,0:01:15.03,Default,,0,0,0,,{\kf25}{\kf177}좋아한다고는
+Dialogue: 0,0:01:15.03,0:01:16.41,Default,,0,0,0,,{\kf138}절대로
+Dialogue: 0,0:01:16.41,0:01:18.34,Default,,0,0,0,,{\kf42}말 {\kf151}못해…
+Dialogue: 0,0:01:18.34,0:01:19.30,Default,,0,0,0,,{\kf11}{\kf85}하지만
+Dialogue: 0,0:01:19.43,0:01:20.33,Default,,0,0,0,,{\kf103}멜트
+Dialogue: 0,0:01:20.33,0:01:23.48,Default,,0,0,0,,{\kf8}{\kf95}눈조차 {\kf34}못 {\kf165}마주치겠어
+Dialogue: 0,0:01:23.48,0:01:25.55,Default,,0,0,0,,{\kf16}{\kf94}'사랑을 {\kf37}위한 {\kf55}사랑' {\kf10}따윈
+Dialogue: 0,0:01:25.55,0:01:26.71,Default,,0,0,0,,{\kf116}안해
+Dialogue: 0,0:01:26.71,0:01:29.29,Default,,0,0,0,,{\kf249}나는
+Dialogue: 0,0:01:29.29,0:01:30.62,Default,,0,0,0,,{\kf17}{\kf116}그야
+Dialogue: 0,0:01:30.62,0:01:33.91,Default,,0,0,0,,{\kf310}너를
+Dialogue: 0,0:01:33.91,0:01:35.06,Default,,0,0,0,,{\kf26}{\kf80}…좋아하는걸
+Dialogue: 0,0:01:45.53,0:01:47.55,Default,,0,0,0,,{\kf15}{\kf171}일기예보가
+Dialogue: 0,0:01:47.55,0:01:48.84,Default,,0,0,0,,{\kf7}{\kf84}거짓말을 {\kf38}했어
+Dialogue: 0,0:01:48.84,0:01:50.47,Default,,0,0,0,,{\kf76}하늘이 {\kf65}뚫린 {\kf22}듯
+Dialogue: 0,0:01:50.47,0:01:53.94,Default,,0,0,0,,{\kf140}비가 {\kf207}내리네
+Dialogue: 0,0:01:55.73,0:01:56.70,Default,,0,0,0,,{\kf14}{\kf83}가방에
+Dialogue: 0,0:01:56.70,0:01:57.92,Default,,0,0,0,,{\kf26}고이 {\kf87}넣어둔
+Dialogue: 0,0:01:57.92,0:01:59.20,Default,,0,0,0,,{\kf10}{\kf69}접이식 {\kf49}우산
+Dialogue: 0,0:01:59.20,0:02:01.28,Default,,0,0,0,,{\kf108}기쁘지 {\kf97}않다고
+Dialogue: 0,0:02:01.28,0:02:02.78,Default,,0,0,0,,{\kf14}{\kf136}한숨을
+Dialogue: 0,0:02:02.78,0:02:03.97,Default,,0,0,0,,{\kf119}쉬었던
+Dialogue: 0,0:02:03.97,0:02:05.63,Default,,0,0,0,,{\kf75}그 {\kf91}순간
+Dialogue: 0,0:02:05.63,0:02:07.92,Default,,0,0,0,,{\kf14}{\kf56}「별 {\kf45}수 {\kf114}없으니
+Dialogue: 0,0:02:07.92,0:02:10.77,Default,,0,0,0,,{\kf285}씌워줄게」라며
+Dialogue: 0,0:02:10.77,0:02:12.94,Default,,0,0,0,,{\kf121}옆에 {\kf96}있는
+Dialogue: 0,0:02:12.94,0:02:14.99,Default,,0,0,0,,{\kf56}네가 {\kf145}웃잖아
+Dialogue: 0,0:02:14.99,0:02:16.06,Default,,0,0,0,,{\kf17}{\kf90}사랑에
+Dialogue: 0,0:02:16.06,0:02:17.51,Default,,0,0,0,,{\kf145}빠지는
+Dialogue: 0,0:02:17.51,0:02:18.87,Default,,0,0,0,,{\kf95}소리가 {\kf41}났어
+Dialogue: 0,0:02:18.87,0:02:20.15,Default,,0,0,0,,{\kf32}(빠지는)
+Dialogue: 0,0:02:20.15,0:02:21.54,Default,,0,0,0,,{\kf8}{\kf10}(소리가 {\kf110}났어)
+Dialogue: 0,0:02:21.54,0:02:22.73,Default,,0,0,0,,{\kf8}{\kf8}(빠지는)
+Dialogue: 0,0:02:22.73,0:02:24.25,Default,,0,0,0,,{\kf87}(소리가 {\kf65}났어)
+Dialogue: 0,0:02:26.67,0:02:27.75,Default,,0,0,0,,{\kf5}{\kf16}멜트
+Dialogue: 0,0:02:27.75,0:02:30.94,Default,,0,0,0,,{\kf85}숨이 {\kf74}막힐 {\kf35}것 {\kf113}같아
+Dialogue: 0,0:02:30.94,0:02:32.90,Default,,0,0,0,,{\kf15}{\kf82}너에게 {\kf49}닿고 {\kf38}있는
+Dialogue: 0,0:02:32.90,0:02:34.18,Default,,0,0,0,,{\kf14}{\kf114}오른손이
+Dialogue: 0,0:02:34.18,0:02:36.22,Default,,0,0,0,,{\kf140}떨리고 {\kf64}있어
+Dialogue: 0,0:02:36.22,0:02:38.17,Default,,0,0,0,,{\kf157}두근거리는 {\kf38}가슴
+Dialogue: 0,0:02:38.17,0:02:41.45,Default,,0,0,0,,{\kf81}반씩 {\kf75}나눠 {\kf36}쓴 {\kf116}우산
+Dialogue: 0,0:02:41.45,0:02:43.28,Default,,0,0,0,,{\kf81}손만 {\kf102}뻗으면
+Dialogue: 0,0:02:43.28,0:02:44.64,Default,,0,0,0,,{\kf14}{\kf33}닿을 {\kf89}거리잖아
+Dialogue: 0,0:02:44.64,0:02:47.11,Default,,0,0,0,,{\kf244}어쩌지…!
+Dialogue: 0,0:02:47.11,0:02:48.34,Default,,0,0,0,,{\kf19}{\kf104}마음아
+Dialogue: 0,0:02:48.34,0:02:49.75,Default,,0,0,0,,{\kf141}닿아라
+Dialogue: 0,0:02:49.75,0:02:52.10,Default,,0,0,0,,{\kf191}너에게
+Dialogue: 0,0:02:52.10,0:02:52.65,Default,,0,0,0,,{\kf7}{\kf49}부탁이야
+Dialogue: 0,0:02:52.65,0:02:55.90,Default,,0,0,0,,{\kf197}시간을 {\kf122}멈춰줘
+Dialogue: 0,0:02:55.90,0:02:57.70,Default,,0,0,0,,{\kf18}{\kf27}울 {\kf56}것만 {\kf35}같단 {\kf44}말야
+Dialogue: 0,0:02:57.70,0:02:58.53,Default,,0,0,0,,{\kf15}{\kf68}그래도
+Dialogue: 0,0:02:58.53,0:03:01.39,Default,,0,0,0,,{\kf282}기뻐서
+Dialogue: 0,0:03:01.39,0:03:03.31,Default,,0,0,0,,{\kf16}{\kf37}죽을 {\kf47}것만 {\kf91}같아!
+Dialogue: 0,0:03:04.04,0:03:04.69,Default,,0,0,0,,{\kf48}Okay
+Dialogue: 0,0:03:44.47,0:03:45.55,Default,,0,0,0,,{\kf21}{\kf80}멜트
+Dialogue: 0,0:03:45.55,0:03:48.72,Default,,0,0,0,,{\kf87}역에 {\kf109}도착해 {\kf115}버려…
+Dialogue: 0,0:03:48.72,0:03:50.70,Default,,0,0,0,,{\kf21}{\kf57}이제 {\kf56}만날 {\kf23}수 {\kf41}없어
+Dialogue: 0,0:03:50.70,0:03:52.09,Default,,0,0,0,,{\kf18}{\kf121}가까우면서도
+Dialogue: 0,0:03:52.09,0:03:53.96,Default,,0,0,0,,{\kf187}멀다구
+Dialogue: 0,0:03:53.96,0:03:54.99,Default,,0,0,0,,{\kf18}{\kf85}그러니
+Dialogue: 0,0:03:55.10,0:03:56.03,Default,,0,0,0,,{\kf94}멜트
+Dialogue: 0,0:03:56.03,0:03:57.43,Default,,0,0,0,,{\kf82}손을 {\kf58}잡으며
+Dialogue: 0,0:03:57.43,0:03:59.07,Default,,0,0,0,,{\kf59}걷고 {\kf102}싶어!
+Dialogue: 0,0:03:59.07,0:04:01.07,Default,,0,0,0,,{\kf24}{\kf65}벌써 {\kf111}바이바이
+Dialogue: 0,0:04:01.07,0:04:02.50,Default,,0,0,0,,{\kf18}{\kf125}해야만
+Dialogue: 0,0:04:02.50,0:04:04.99,Default,,0,0,0,,{\kf39}하는 {\kf194}거야?
+Dialogue: 0,0:04:04.99,0:04:06.32,Default,,0,0,0,,{\kf15}{\kf65}지금 {\kf53}당장
+Dialogue: 0,0:04:06.32,0:04:07.60,Default,,0,0,0,,{\kf128}나를
+Dialogue: 0,0:04:07.60,0:04:09.74,Default,,0,0,0,,{\kf182}끌어안아줘!
+Dialogue: 0,0:04:09.74,0:04:10.74,Default,,0,0,0,,{\kf10}{\kf26}…그냥 {\kf16}해본 {\kf45}말이야

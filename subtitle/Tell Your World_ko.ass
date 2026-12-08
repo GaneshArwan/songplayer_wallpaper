@@ -1,0 +1,95 @@
+﻿[Script Info]
+Title: Tell Your World [KO]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: F,Arial,54,&H00C28AFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: M,Arial,54,&H00FFB86F,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:25.61,0:00:28.20,Default,,0,0,0,,{\kf6}{\kf53}형태 {\kf55}없는 {\kf145}마음을
+Dialogue: 0,0:00:28.20,0:00:31.84,Default,,0,0,0,,{\kf111}잊지 {\kf174}않도록
+Dialogue: 0,0:00:31.84,0:00:34.18,Default,,0,0,0,,{\kf16}{\kf83}틀에 {\kf135}박힌
+Dialogue: 0,0:00:34.18,0:00:36.80,Default,,0,0,0,,{\kf262}레이아웃을
+Dialogue: 0,0:00:36.80,0:00:38.25,Default,,0,0,0,,{\kf142}지웠어
+Dialogue: 0,0:00:38.25,0:00:40.69,Default,,0,0,0,,{\kf18}{\kf55}문득 {\kf171}흥얼거린
+Dialogue: 0,0:00:40.96,0:00:41.96,Default,,0,0,0,,{\kf16}{\kf111}프레이즈를
+Dialogue: 0,0:00:41.96,0:00:44.66,Default,,0,0,0,,{\kf176}붙잡아서
+Dialogue: 0,0:00:44.66,0:00:47.04,Default,,0,0,0,,{\kf20}{\kf80}가슴에 {\kf138}간직한
+Dialogue: 0,0:00:47.04,0:00:48.66,Default,,0,0,0,,{\kf21}{\kf71}말을 {\kf70}실어
+Dialogue: 0,0:00:48.66,0:00:52.66,Default,,0,0,0,,{\kf119}하늘에 {\kf159}풀어놓는 {\kf116}거야
+Dialogue: 0,0:00:52.66,0:00:55.98,Default,,0,0,0,,{\kf16}{\kf52}네게 {\kf95}전하고 {\kf79}싶은 {\kf78}것이
+Dialogue: 0,0:00:55.98,0:00:59.08,Default,,0,0,0,,{\kf7}{\kf50}네게 {\kf93}보내고 {\kf79}싶은 {\kf80}것이
+Dialogue: 0,0:00:59.08,0:01:00.22,Default,,0,0,0,,{\kf19}{\kf95}수많은
+Dialogue: 0,0:01:00.22,0:01:02.20,Default,,0,0,0,,{\kf62}점은 {\kf83}선이 {\kf53}되어
+Dialogue: 0,0:01:02.20,0:01:05.47,Default,,0,0,0,,{\kf25}{\kf24}먼 {\kf134}저편으로 {\kf144}울려퍼져
+Dialogue: 0,0:01:05.47,0:01:08.69,Default,,0,0,0,,{\kf16}{\kf51}네게 {\kf95}전하고 {\kf80}싶은 {\kf75}말이
+Dialogue: 0,0:01:08.69,0:01:11.80,Default,,0,0,0,,{\kf15}{\kf46}네게 {\kf75}보내고 {\kf69}싶은 {\kf106}소리가
+Dialogue: 0,0:01:11.80,0:01:12.99,Default,,0,0,0,,{\kf27}{\kf31}몇 {\kf61}개의
+Dialogue: 0,0:01:12.99,0:01:15.09,Default,,0,0,0,,{\kf68}선은 {\kf81}원이 {\kf56}되어
+Dialogue: 0,0:01:15.09,0:01:17.48,Default,,0,0,0,,{\kf15}{\kf45}모든 {\kf47}것을 {\kf127}이어가
+Dialogue: 0,0:01:17.48,0:01:21.75,Default,,0,0,0,,{\kf18}{\kf384}어디에라도
+Dialogue: 0,0:01:21.75,0:01:24.71,Default,,0,0,0,,{\kf8}{\kf284}Ah...
+Dialogue: 0,0:01:37.49,0:01:39.91,Default,,0,0,0,,{\kf17}{\kf90}새하얗게 {\kf135}맑았던
+Dialogue: 0,0:01:39.91,0:01:41.17,Default,,0,0,0,,{\kf126}빛은
+Dialogue: 0,0:01:41.17,0:01:43.88,Default,,0,0,0,,{\kf49}너를 {\kf122}닮았어
+Dialogue: 0,0:01:43.88,0:01:46.18,Default,,0,0,0,,{\kf17}{\kf81}가린 {\kf132}손의
+Dialogue: 0,0:01:46.18,0:01:50.29,Default,,0,0,0,,{\kf108}틈을 {\kf158}지나는 {\kf132}소리가
+Dialogue: 0,0:01:50.29,0:01:51.91,Default,,0,0,0,,{\kf15}{\kf49}문득 {\kf98}움직인
+Dialogue: 0,0:01:51.91,0:01:56.71,Default,,0,0,0,,{\kf192}손가락이 {\kf51}새긴 {\kf133}리듬에
+Dialogue: 0,0:01:56.71,0:01:59.14,Default,,0,0,0,,{\kf12}{\kf81}내게 {\kf150}있는
+Dialogue: 0,0:01:59.14,0:02:00.75,Default,,0,0,0,,{\kf12}{\kf50}모든 {\kf43}말을 {\kf56}실어
+Dialogue: 0,0:02:00.75,0:02:04.69,Default,,0,0,0,,{\kf110}하늘에 {\kf159}풀어놓는 {\kf124}거야
+Dialogue: 0,0:02:04.69,0:02:07.92,Default,,0,0,0,,{\kf15}{\kf50}네게 {\kf94}전하고 {\kf81}싶은 {\kf77}것이
+Dialogue: 0,0:02:07.92,0:02:11.10,Default,,0,0,0,,{\kf13}{\kf50}네게 {\kf93}보내고 {\kf79}싶은 {\kf76}것이
+Dialogue: 0,0:02:11.10,0:02:12.18,Default,,0,0,0,,{\kf16}{\kf92}수많은
+Dialogue: 0,0:02:12.18,0:02:14.27,Default,,0,0,0,,{\kf66}점은 {\kf82}선이 {\kf60}되어
+Dialogue: 0,0:02:14.27,0:02:17.51,Default,,0,0,0,,{\kf17}{\kf26}먼 {\kf138}저편까지 {\kf142}파고들어
+Dialogue: 0,0:02:17.51,0:02:20.69,Default,,0,0,0,,{\kf12}{\kf51}네게 {\kf94}전하고 {\kf80}싶은 {\kf78}말이
+Dialogue: 0,0:02:20.69,0:02:23.85,Default,,0,0,0,,{\kf16}{\kf45}네게 {\kf76}보내고 {\kf68}싶은 {\kf110}소리가
+Dialogue: 0,0:02:23.85,0:02:25.02,Default,,0,0,0,,{\kf23}{\kf29}몇 {\kf65}개의
+Dialogue: 0,0:02:25.02,0:02:27.11,Default,,0,0,0,,{\kf64}선은 {\kf81}원이 {\kf59}되어
+Dialogue: 0,0:02:27.11,0:02:29.44,Default,,0,0,0,,{\kf16}{\kf44}모든 {\kf46}것을 {\kf127}이어가
+Dialogue: 0,0:02:29.44,0:02:33.70,Default,,0,0,0,,{\kf22}{\kf381}어디에라도
+Dialogue: 0,0:02:33.70,0:02:36.92,Default,,0,0,0,,{\kf16}{\kf261}Ah...
+Dialogue: 0,0:02:36.92,0:02:40.16,Default,,0,0,0,,{\kf11}{\kf279}Ah...
+Dialogue: 0,0:02:40.16,0:02:43.15,Default,,0,0,0,,{\kf9}{\kf273}Ah...
+Dialogue: 0,0:02:43.15,0:02:44.66,Default,,0,0,0,,{\kf7}{\kf144}연주하던
+Dialogue: 0,0:02:44.66,0:02:46.25,Default,,0,0,0,,{\kf100}변하지 {\kf59}않는
+Dialogue: 0,0:02:46.25,0:02:49.76,Default,,0,0,0,,{\kf20}{\kf91}날들을 {\kf98}의심치 {\kf112}않고
+Dialogue: 0,0:02:49.76,0:02:52.34,Default,,0,0,0,,{\kf10}{\kf120}아침은 {\kf128}누군가가
+Dialogue: 0,0:02:52.34,0:02:54.15,Default,,0,0,0,,{\kf88}주는 {\kf92}것이라
+Dialogue: 0,0:02:54.15,0:02:55.85,Default,,0,0,0,,{\kf148}생각했었어
+Dialogue: 0,0:02:55.85,0:02:57.50,Default,,0,0,0,,{\kf21}{\kf144}한순간이라도
+Dialogue: 0,0:02:57.50,0:02:59.08,Default,,0,0,0,,{\kf158}믿었던
+Dialogue: 0,0:02:59.08,0:03:02.53,Default,,0,0,0,,{\kf47}소리 {\kf124}풍경을 {\kf147}흔들어
+Dialogue: 0,0:03:02.53,0:03:05.45,Default,,0,0,0,,{\kf13}{\kf255}가르쳐줘
+Dialogue: 0,0:03:05.45,0:03:08.06,Default,,0,0,0,,{\kf17}{\kf244}너만의
+Dialogue: 0,0:03:08.06,0:03:11.95,Default,,0,0,0,,{\kf330}세계
+Dialogue: 0,0:03:11.95,0:03:15.08,Default,,0,0,0,,{\kf7}{\kf52}네가 {\kf94}전하고 {\kf81}싶은 {\kf77}것은
+Dialogue: 0,0:03:15.08,0:03:18.27,Default,,0,0,0,,{\kf16}{\kf51}네가 {\kf93}보내고 {\kf80}싶은 {\kf78}것은
+Dialogue: 0,0:03:18.27,0:03:19.31,Default,,0,0,0,,{\kf20}{\kf84}수많은
+Dialogue: 0,0:03:19.31,0:03:21.50,Default,,0,0,0,,{\kf72}점은 {\kf84}선이 {\kf58}되어
+Dialogue: 0,0:03:21.50,0:03:24.64,Default,,0,0,0,,{\kf16}{\kf73}저너머 {\kf86}멀리 {\kf139}울려퍼져
+Dialogue: 0,0:03:24.64,0:03:27.83,Default,,0,0,0,,{\kf19}{\kf51}네가 {\kf94}전하고 {\kf80}싶은 {\kf75}말이
+Dialogue: 0,0:03:27.83,0:03:31.05,Default,,0,0,0,,{\kf21}{\kf46}네가 {\kf75}보내고 {\kf69}싶은 {\kf111}소리는
+Dialogue: 0,0:03:31.05,0:03:32.08,Default,,0,0,0,,{\kf21}{\kf30}몇 {\kf52}개의
+Dialogue: 0,0:03:32.08,0:03:34.27,Default,,0,0,0,,{\kf79}선은 {\kf80}원이 {\kf57}되어
+Dialogue: 0,0:03:34.27,0:03:36.71,Default,,0,0,0,,{\kf15}{\kf49}모든 {\kf46}것을 {\kf123}이어가
+Dialogue: 0,0:03:36.71,0:03:40.96,Default,,0,0,0,,{\kf15}{\kf374}어디에라도
+Dialogue: 0,0:03:40.96,0:03:41.86,Default,,0,0,0,,{\kf9}{\kf81}Ah...
+Dialogue: 0,0:03:41.86,0:03:44.82,Default,,0,0,0,,{\kf260}Ah...
+Dialogue: 0,0:03:44.82,0:03:46.65,Default,,0,0,0,,{\kf22}{\kf161}Ah...
+Dialogue: 0,0:03:46.65,0:03:47.46,Default,,0,0,0,,{\kf14}{\kf66}Ah...
+Dialogue: 0,0:03:47.46,0:03:48.23,Default,,0,0,0,,{\kf77}Ah...
+Dialogue: 0,0:03:48.23,0:03:50.56,Default,,0,0,0,,{\kf233}Ah...
+Dialogue: 0,0:03:50.56,0:03:51.42,Default,,0,0,0,,{\kf9}{\kf77}Ah...
+Dialogue: 0,0:03:51.42,0:03:55.09,Default,,0,0,0,,{\kf365}Ah...

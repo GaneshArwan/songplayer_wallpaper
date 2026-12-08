@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Power (Recommended)",
+    "builtin": true,
+    "state": {
+      "performanceMode": "power",
+      "bgMode": "song_mv_small",
+      "isBgMouseAnim": true,
+      "visEnabled": true,
+      "isPlayerFolded": false,
+      "isSubtitleVisible": true,
+      "isKaraokeWipe": true,
+      "isSingerColors": true,
+      "leftSubLang": "ja",
+      "rightSubLang": "romaji",
+      "subLayout": "stacked",
+      "subLayoutMode": "stacked"
+    }
+  },
+  {
+    "name": "Efficient (Ultra Low Power)",
+    "builtin": true,
+    "state": {
+      "performanceMode": "efficient",
+      "bgMode": "image",
+      "isBgSlideshow": false,
+      "isBgMouseAnim": false,
+      "visEnabled": false,
+      "isPlayerFolded": false,
+      "isSubtitleVisible": true,
+      "isKaraokeWipe": false,
+      "isSingerColors": false,
+      "leftSubLang": "ja",
+      "rightSubLang": "romaji",
+      "subLayout": "stacked",
+      "subLayoutMode": "stacked"
+    }
+  },
+  {
+    "name": "MV Cinema",
+    "builtin": true,
+    "state": {
+      "performanceMode": "power",
+      "bgMode": "song_mv_full",
+      "isBgMouseAnim": true,
+      "visEnabled": false,
+      "isPlayerFolded": true,
+      "isSubtitleVisible": false,
+      "closeSettingsOnLoad": true,
+      "isKaraokeWipe": true,
+      "isSingerColors": true,
+      "leftSubLang": "ja",
+      "rightSubLang": "romaji",
+      "subLayout": "stacked",
+      "subLayoutMode": "stacked"
+    }
+  }
+]

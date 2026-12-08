@@ -1,0 +1,106 @@
+﻿[Script Info]
+Title: 星降る海 [EN]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: F,Arial,54,&H00C28AFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: M,Arial,54,&H00FFB86F,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.15,0:00:03.45,Default,,0,0,0,,{\kf10}{\kf41}Passing {\kf40}through {\kf97}thousands {\kf42}of
+Dialogue: 0,0:00:03.45,0:00:07.09,Default,,0,0,0,,{\kf14}{\kf65}Turns {\kf27}of {\kf71}time, {\kf88}right {\kf99}now
+Dialogue: 0,0:00:07.09,0:00:10.64,Default,,0,0,0,,{\kf10}{\kf39}We {\kf164}finally {\kf142}met
+Dialogue: 0,0:00:10.64,0:00:11.83,Default,,0,0,0,,{\kf11}{\kf29}Look {\kf79}here
+Dialogue: 0,0:00:11.83,0:00:15.37,Default,,0,0,0,,{\kf10}{\kf18}So {\kf35}that {\kf17}we {\kf44}won't {\kf35}lose {\kf44}sight {\kf18}of {\kf35}each {\kf98}other
+Dialogue: 0,0:00:15.37,0:00:21.48,Default,,0,0,0,,{\kf13}{\kf53}Don't {\kf42}ever {\kf32}let {\kf37}go {\kf150}of {\kf54}my {\kf158}hand
+Dialogue: 0,0:00:38.70,0:00:42.65,Default,,0,0,0,,{\kf27}{\kf78}Listen {\kf129}closely {\kf22}to {\kf34}the {\kf105}sound
+Dialogue: 0,0:00:42.65,0:00:45.10,Default,,0,0,0,,{\kf14}Of {\kf63}shooting {\kf45}stars {\kf89}falling {\kf34}down
+Dialogue: 0,0:00:45.10,0:00:48.24,Default,,0,0,0,,{\kf104}Painting {\kf70}the {\kf104}dark {\kf36}ocean
+Dialogue: 0,0:00:48.24,0:00:52.23,Default,,0,0,0,,{\kf60}With {\kf10}a {\kf121}thousand {\kf96}sparkling {\kf112}lights
+Dialogue: 0,0:00:52.23,0:00:54.26,Default,,0,0,0,,{\kf10}{\kf35}Reflected {\kf15}on {\kf21}the {\kf51}water's {\kf71}surface
+Dialogue: 0,0:00:54.26,0:00:57.83,Default,,0,0,0,,{\kf10}{\kf37}Our {\kf90}shadows {\kf73}softly {\kf147}blend
+Dialogue: 0,0:00:57.83,0:00:59.67,Default,,0,0,0,,{\kf15}{\kf7}A {\kf36}quiet {\kf30}vow {\kf29}we {\kf67}whispered
+Dialogue: 0,0:00:59.67,0:01:01.72,Default,,0,0,0,,{\kf78}Beneath {\kf31}the {\kf80}starlit {\kf16}sky
+Dialogue: 0,0:01:01.72,0:01:04.10,Default,,0,0,0,,{\kf12}{\kf39}Even {\kf19}if {\kf29}the {\kf48}waves {\kf39}wash {\kf20}it {\kf32}away
+Dialogue: 0,0:01:04.10,0:01:06.18,Default,,0,0,0,,{\kf31}These {\kf79}feelings {\kf40}will {\kf58}remain
+Dialogue: 0,0:01:06.18,0:01:06.82,Default,,0,0,0,,{\kf56}Star-falling {\kf8}sea
+Dialogue: 0,0:01:06.82,0:01:07.30,Default,,0,0,0,,{\kf24}Dazzling {\kf8}and {\kf6}so {\kf10}vast
+Dialogue: 0,0:01:07.30,0:01:07.72,Default,,0,0,0,,{\kf2}Carrying {\kf4}all {\kf12}our {\kf24}dreams
+Dialogue: 0,0:01:07.72,0:01:08.58,Default,,0,0,0,,{\kf1}To {\kf1}a {\kf1}place {\kf13}beyond {\kf21}the {\kf49}horizon
+Dialogue: 0,0:01:08.58,0:01:09.17,Default,,0,0,0,,{\kf9}{\kf5}In {\kf11}this {\kf13}quiet {\kf21}night
+Dialogue: 0,0:01:09.17,0:01:09.67,Default,,0,0,0,,{\kf3}I {\kf13}want {\kf7}to {\kf11}stay {\kf9}with {\kf7}you
+Dialogue: 0,0:01:09.67,0:01:10.11,Default,,0,0,0,,{\kf2}Listening {\kf4}to {\kf13}the {\kf25}melody
+Dialogue: 0,0:01:10.11,0:01:10.59,Default,,0,0,0,,{\kf1}Of {\kf1}the {\kf1}cosmos {\kf22}drifting {\kf6}by
+Dialogue: 0,0:01:10.59,0:01:13.33,Default,,0,0,0,,{\kf81}Passing {\kf58}through {\kf100}thousands {\kf35}of
+Dialogue: 0,0:01:13.33,0:01:15.32,Default,,0,0,0,,{\kf4}{\kf49}Turns {\kf19}of {\kf49}time, {\kf49}right {\kf29}now
+Dialogue: 0,0:01:15.32,0:01:16.95,Default,,0,0,0,,{\kf12}{\kf19}We {\kf68}finally {\kf59}met
+Dialogue: 0,0:01:16.95,0:01:19.13,Default,,0,0,0,,{\kf83}Look {\kf123}here
+Dialogue: 0,0:01:20.38,0:01:21.92,Default,,0,0,0,,{\kf17}{\kf8}So {\kf17}that {\kf8}we {\kf21}won't {\kf17}lose {\kf20}sight {\kf9}of {\kf16}each {\kf21}other
+Dialogue: 0,0:01:21.92,0:01:24.26,Default,,0,0,0,,{\kf11}{\kf40}Don't {\kf31}ever {\kf24}let {\kf16}go {\kf34}of {\kf43}my {\kf35}hand
+Dialogue: 0,0:01:24.26,0:01:27.74,Default,,0,0,0,,{\kf11}{\kf83}Listen {\kf90}closely {\kf19}to {\kf27}the {\kf114}sound
+Dialogue: 0,0:01:27.74,0:01:31.37,Default,,0,0,0,,{\kf24}{\kf27}Of {\kf85}shooting {\kf38}stars {\kf85}falling {\kf104}down
+Dialogue: 0,0:01:31.37,0:01:33.76,Default,,0,0,0,,{\kf17}{\kf41}Painting {\kf26}the {\kf35}dark {\kf120}ocean
+Dialogue: 0,0:01:33.76,0:01:37.26,Default,,0,0,0,,{\kf12}{\kf63}With {\kf8}a {\kf74}thousand {\kf68}sparkling {\kf125}lights
+Dialogue: 0,0:01:37.26,0:01:40.90,Default,,0,0,0,,{\kf22}{\kf84}Reflected {\kf19}on {\kf27}the {\kf96}water's {\kf116}surface
+Dialogue: 0,0:01:40.90,0:01:42.15,Default,,0,0,0,,{\kf15}{\kf8}Our {\kf20}shadows {\kf43}softly {\kf39}blend
+Dialogue: 0,0:01:42.15,0:01:44.78,Default,,0,0,0,,{\kf8}{\kf12}A {\kf58}quiet {\kf34}vow {\kf27}we {\kf124}whispered
+Dialogue: 0,0:01:44.78,0:01:46.81,Default,,0,0,0,,{\kf65}Beneath {\kf28}the {\kf74}starlit {\kf36}sky
+Dialogue: 0,0:01:46.81,0:01:50.38,Default,,0,0,0,,{\kf18}{\kf48}Even {\kf25}if {\kf36}the {\kf60}waves {\kf49}wash {\kf24}it {\kf97}away
+Dialogue: 0,0:01:50.38,0:01:53.69,Default,,0,0,0,,{\kf11}{\kf73}These {\kf111}feelings {\kf47}will {\kf89}remain
+Dialogue: 0,0:01:53.69,0:01:55.20,Default,,0,0,0,,{\kf13}{\kf90}Star-falling {\kf48}sea
+Dialogue: 0,0:01:55.20,0:02:00.47,Default,,0,0,0,,{\kf9}{\kf96}Dazzling {\kf35}and {\kf87}so {\kf251}vast
+Dialogue: 0,0:02:09.01,0:02:13.04,Default,,0,0,0,,{\kf25}{\kf152}Carrying {\kf51}all {\kf39}our {\kf136}dreams
+Dialogue: 0,0:02:13.04,0:02:14.75,Default,,0,0,0,,{\kf8}To {\kf3}a {\kf19}place {\kf44}beyond {\kf21}the {\kf76}horizon
+Dialogue: 0,0:02:14.75,0:02:18.47,Default,,0,0,0,,{\kf49}In {\kf65}this {\kf112}quiet {\kf146}night
+Dialogue: 0,0:02:18.47,0:02:19.85,Default,,0,0,0,,{\kf30}{\kf5}I {\kf19}want {\kf10}to {\kf19}stay {\kf30}with {\kf25}you
+Dialogue: 0,0:02:19.85,0:02:22.44,Default,,0,0,0,,{\kf100}Listening {\kf21}to {\kf30}the {\kf108}melody
+Dialogue: 0,0:02:22.44,0:02:24.75,Default,,0,0,0,,{\kf19}{\kf11}Of {\kf16}the {\kf65}cosmos {\kf113}drifting {\kf7}by
+Dialogue: 0,0:02:24.75,0:02:28.10,Default,,0,0,0,,{\kf43}The {\kf81}gentle {\kf48}tide {\kf74}rolls {\kf89}in
+Dialogue: 0,0:02:28.10,0:02:29.71,Default,,0,0,0,,{\kf17}{\kf24}Leaving {\kf28}stardust {\kf9}on {\kf31}the {\kf52}shore
+Dialogue: 0,0:02:29.71,0:02:32.03,Default,,0,0,0,,{\kf43}Every {\kf47}single {\kf40}grain {\kf15}of {\kf87}sand
+Dialogue: 0,0:02:32.03,0:02:34.18,Default,,0,0,0,,{\kf11}{\kf53}Holds {\kf11}a {\kf64}memory {\kf22}we {\kf53}adore
+Dialogue: 0,0:02:34.18,0:02:36.57,Default,,0,0,0,,{\kf11}No {\kf33}matter {\kf31}what {\kf90}tomorrow {\kf74}brings
+Dialogue: 0,0:02:36.57,0:02:37.12,Default,,0,0,0,,{\kf3}I {\kf16}won't {\kf6}be {\kf18}afraid {\kf5}at {\kf7}all
+Dialogue: 0,0:02:37.12,0:02:37.57,Default,,0,0,0,,{\kf15}Because {\kf13}having {\kf4}you {\kf10}beside {\kf3}me
+Dialogue: 0,0:02:37.57,0:02:38.01,Default,,0,0,0,,{\kf1}Is {\kf1}the {\kf8}greatest {\kf15}gift {\kf8}of {\kf11}all
+Dialogue: 0,0:02:38.01,0:02:38.82,Default,,0,0,0,,{\kf29}Star-falling {\kf18}sea
+Dialogue: 0,0:02:38.82,0:02:39.45,Default,,0,0,0,,{\kf15}{\kf21}Shining {\kf6}so {\kf21}clear
+Dialogue: 0,0:02:39.45,0:02:39.97,Default,,0,0,0,,{\kf44}Star-falling {\kf8}sea
+Dialogue: 0,0:02:39.97,0:02:40.41,Default,,0,0,0,,{\kf1}When {\kf1}you {\kf18}are {\kf24}near
+Dialogue: 0,0:02:40.41,0:02:40.89,Default,,0,0,0,,{\kf1}Let's {\kf1}make {\kf1}a {\kf7}wish {\kf20}together
+Dialogue: 0,0:02:40.89,0:02:43.61,Default,,0,0,0,,{\kf16}{\kf19}On {\kf27}the {\kf77}brightest {\kf72}falling {\kf61}star
+Dialogue: 0,0:02:43.61,0:02:45.62,Default,,0,0,0,,{\kf27}May {\kf28}our {\kf36}love {\kf46}shine {\kf64}forever
+Dialogue: 0,0:02:45.62,0:02:49.61,Default,,0,0,0,,{\kf12}{\kf39}No {\kf87}matter {\kf98}where {\kf39}we {\kf95}are
+Dialogue: 0,0:02:49.61,0:02:52.57,Default,,0,0,0,,{\kf5}{\kf49}Passing {\kf78}through {\kf108}thousands {\kf56}of
+Dialogue: 0,0:02:52.57,0:02:54.39,Default,,0,0,0,,{\kf34}Turns {\kf12}of {\kf30}time, {\kf46}right {\kf44}now
+Dialogue: 0,0:02:54.39,0:02:56.07,Default,,0,0,0,,{\kf30}We {\kf78}finally {\kf60}met
+Dialogue: 0,0:02:56.07,0:02:59.06,Default,,0,0,0,,{\kf139}Look {\kf131}here
+Dialogue: 0,0:02:59.06,0:03:01.42,Default,,0,0,0,,{\kf11}{\kf11}So {\kf21}that {\kf10}we {\kf37}won't {\kf41}lose {\kf26}sight {\kf11}of {\kf23}each {\kf45}other
+Dialogue: 0,0:03:01.42,0:03:03.76,Default,,0,0,0,,{\kf75}Don't {\kf51}ever {\kf20}let {\kf12}go {\kf8}of {\kf9}my {\kf59}hand
+Dialogue: 0,0:03:03.76,0:03:08.61,Default,,0,0,0,,{\kf365}Star-falling {\kf116}sea
+Dialogue: 0,0:03:09.69,0:03:11.24,Default,,0,0,0,,{\kf17}{\kf34}Where {\kf42}dreams {\kf28}come {\kf34}alive
+Dialogue: 0,0:03:11.24,0:03:13.54,Default,,0,0,0,,{\kf10}{\kf166}Star-falling {\kf54}sea
+Dialogue: 0,0:03:13.54,0:03:17.16,Default,,0,0,0,,{\kf14}{\kf58}Where {\kf123}feelings {\kf167}survive
+Dialogue: 0,0:03:17.16,0:03:18.55,Default,,0,0,0,,{\kf12}{\kf32}Holding {\kf35}your {\kf34}hand {\kf26}tight
+Dialogue: 0,0:03:18.55,0:03:20.69,Default,,0,0,0,,{\kf54}Under {\kf22}the {\kf58}midnight {\kf80}glow
+Dialogue: 0,0:03:20.69,0:03:23.08,Default,,0,0,0,,{\kf16}{\kf29}Watching {\kf22}the {\kf36}stars {\kf29}fall {\kf107}down
+Dialogue: 0,0:03:23.08,0:03:26.65,Default,,0,0,0,,{\kf11}{\kf84}Into {\kf49}the {\kf62}sea {\kf151}below
+Dialogue: 0,0:03:26.65,0:03:30.24,Default,,0,0,0,,{\kf14}{\kf14}A {\kf106}peaceful {\kf101}silence {\kf124}falls
+Dialogue: 0,0:03:30.24,0:03:31.40,Default,,0,0,0,,{\kf11}{\kf17}Across {\kf9}the {\kf49}endless {\kf30}blue
+Dialogue: 0,0:03:31.40,0:03:34.88,Default,,0,0,0,,{\kf13}{\kf32}My {\kf58}heart {\kf59}beats {\kf68}only {\kf70}for {\kf48}you
+Dialogue: 0,0:03:34.88,0:03:36.23,Default,,0,0,0,,{\kf9}In {\kf13}the {\kf85}star-falling {\kf27}sea
+Dialogue: 0,0:03:36.23,0:03:38.62,Default,,0,0,0,,{\kf6}{\kf116}Forever {\kf50}and {\kf66}ever
+Dialogue: 0,0:03:38.62,0:03:40.69,Default,,0,0,0,,{\kf42}With {\kf54}all {\kf36}my {\kf73}love
+Dialogue: 0,0:03:40.69,0:03:43.00,Default,,0,0,0,,{\kf161}Star-falling {\kf70}sea
+Dialogue: 0,0:03:43.00,0:03:44.51,Default,,0,0,0,,{\kf13}{\kf39}Good {\kf99}night
+Dialogue: 0,0:03:44.51,0:03:50.27,Default,,0,0,0,,{\kf9}{\kf39}My {\kf313}dearest {\kf215}one
+Dialogue: 0,0:03:56.95,0:04:00.97,Default,,0,0,0,,{\kf14}{\kf217}Star-falling {\kf106}sea
+Dialogue: 0,0:04:01.71,0:04:07.50,Default,,0,0,0,,{\kf10}{\kf148}Until {\kf421}tomorrow

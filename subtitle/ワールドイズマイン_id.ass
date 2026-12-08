@@ -1,0 +1,128 @@
+﻿[Script Info]
+Title: ワールドイズマイン [ID]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: F,Arial,54,&H00C28AFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: M,Arial,54,&H00FFB86F,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.24,0:00:02.06,B,B,0,0,0,,{\kf27}{\kf30}Tuan {\kf63}putri {\kf62}paling
+Dialogue: 0,0:00:02.06,0:00:04.03,B,B,0,0,0,,{\kf60}nomor {\kf40}satu {\kf33}di {\kf64}dunia
+Dialogue: 0,0:00:04.03,0:00:06.52,B,B,0,0,0,,{\kf28}{\kf43}Cara {\kf178}memperlakukanku
+Dialogue: 0,0:00:06.52,0:00:12.52,B,B,0,0,0,,{\kf66}tolong {\kf378}dipahami
+Dialogue: 0,0:00:12.52,0:00:13.80,F,F,0,0,0,,{\kf17}{\kf14}ya {\kf39}kan?
+Dialogue: 0,0:00:28.70,0:00:29.54,F,F,0,0,0,,{\kf28}{\kf56}Pertama
+Dialogue: 0,0:00:29.54,0:00:30.88,F,F,0,0,0,,{\kf58}Harus {\kf48}sadar {\kf28}pada
+Dialogue: 0,0:00:30.88,0:00:31.94,F,F,0,0,0,,{\kf34}gaya {\kf48}rambutku {\kf24}yang
+Dialogue: 0,0:00:31.94,0:00:33.45,F,F,0,0,0,,{\kf55}berbeda {\kf35}dari {\kf61}biasanya
+Dialogue: 0,0:00:33.45,0:00:34.08,M,M,0,0,0,,{\kf26}{\kf37}Kedua
+Dialogue: 0,0:00:34.08,0:00:34.84,M,M,0,0,0,,{\kf31}Harus {\kf17}melihat {\kf22}dengan {\kf6}baik
+Dialogue: 0,0:00:34.84,0:00:36.64,M,M,0,0,0,,{\kf78}sampai {\kf17}ke {\kf85}sepatuku
+Dialogue: 0,0:00:36.64,0:00:37.26,M,M,0,0,0,,{\kf15}{\kf26}Mengerti {\kf21}kan?
+Dialogue: 0,0:00:37.26,0:00:37.89,F,F,0,0,0,,{\kf11}{\kf52}Ketiga
+Dialogue: 0,0:00:37.89,0:00:39.52,F,F,0,0,0,,{\kf46}Untuk {\kf38}setiap {\kf24}satu {\kf49}kataku
+Dialogue: 0,0:00:39.52,0:00:40.56,F,F,0,0,0,,{\kf8}{\kf57}jawablah {\kf39}dengan
+Dialogue: 0,0:00:40.56,0:00:41.84,F,F,0,0,0,,{\kf33}tiga {\kf42}kalimat {\kf50}pujian
+Dialogue: 0,0:00:41.84,0:00:43.26,M,M,0,0,0,,{\kf12}{\kf33}Kalau {\kf38}sudah {\kf59}mengerti
+Dialogue: 0,0:00:43.26,0:00:44.56,M,M,0,0,0,,{\kf40}tangan {\kf30}kananmu {\kf24}masih {\kf33}nganggur {\kf3}tuh
+Dialogue: 0,0:00:44.56,0:00:46.08,M,M,0,0,0,,{\kf41}cepat {\kf24}lakukan {\kf87}sesuatu!
+Dialogue: 0,0:00:46.08,0:00:47.10,F,F,0,0,0,,{\kf21}{\kf81}Lagian
+Dialogue: 0,0:00:47.10,0:00:48.28,F,F,0,0,0,,{\kf16}{\kf39}aku {\kf29}sama {\kf34}sekali
+Dialogue: 0,0:00:48.28,0:00:50.21,F,F,0,0,0,,{\kf56}tidak {\kf44}bersikap {\kf29}manja {\kf56}kok
+Dialogue: 0,0:00:50.21,0:00:51.21,M,M,0,0,0,,{\kf14}{\kf37}Aku {\kf49}cuma
+Dialogue: 0,0:00:51.21,0:00:53.50,M,M,0,0,0,,{\kf87}ingin {\kf46}kau {\kf96}berpikir
+Dialogue: 0,0:00:53.50,0:00:54.30,M,M,0,0,0,,{\kf35}dari {\kf19}lubuk {\kf26}hatimu
+Dialogue: 0,0:00:54.30,0:00:55.42,M,M,0,0,0,,{\kf58}bahwa {\kf17}aku {\kf37}imut
+Dialogue: 0,0:00:55.42,0:00:56.33,M,M,0,0,0,,{\kf34}(ingin {\kf54}dipuji)
+Dialogue: 0,0:00:56.33,0:00:57.52,M,M,0,0,0,,{\kf63}(memang {\kf33}imut)
+Dialogue: 0,0:00:57.52,0:00:58.47,M,M,0,0,0,,{\kf49}(memang {\kf31}imut)
+Dialogue: 0,0:00:58.47,0:00:59.44,M,M,0,0,0,,{\kf28}(memang {\kf71}imut)
+Dialogue: 0,0:00:59.44,0:01:00.46,M,M,0,0,0,,{\kf34}(ingin {\kf68}dipuji)
+Dialogue: 0,0:01:00.46,0:01:01.30,M,M,0,0,0,,{\kf63}(memang {\kf12}imut)
+Dialogue: 0,0:01:01.30,0:01:03.04,B,B,0,0,0,,{\kf21}{\kf28}Tuan {\kf65}putri {\kf60}paling
+Dialogue: 0,0:01:03.04,0:01:05.15,B,B,0,0,0,,{\kf65}nomor {\kf39}satu {\kf27}di {\kf80}dunia
+Dialogue: 0,0:01:05.15,0:01:07.61,B,B,0,0,0,,{\kf18}{\kf106}Sadarilah {\kf58}dong, {\kf34}hei {\kf30}hei
+Dialogue: 0,0:01:07.61,0:01:09.43,B,B,0,0,0,,{\kf20}{\kf47}Membuatku {\kf38}menunggu {\kf15}itu {\kf63}kelewatan!
+Dialogue: 0,0:01:09.43,0:01:11.25,B,B,0,0,0,,{\kf140}Memangnya {\kf42}kamu
+Dialogue: 0,0:01:11.25,0:01:13.38,B,B,0,0,0,,{\kf93}menganggapku {\kf58}siapa {\kf62}sih?
+Dialogue: 0,0:01:13.38,0:01:15.70,B,B,0,0,0,,{\kf11}{\kf57}Entah {\kf82}kenapa {\kf74}nih
+Dialogue: 0,0:01:15.70,0:01:16.85,B,B,0,0,0,,{\kf21}{\kf21}aku {\kf21}lagi {\kf52}pengin
+Dialogue: 0,0:01:16.85,0:01:20.16,B,B,0,0,0,,{\kf45}makanan {\kf21}yang {\kf264}manis!
+Dialogue: 0,0:01:21.35,0:01:22.88,M,M,0,0,0,,{\kf16}{\kf43}Sekarang {\kf19}juga {\kf52}lho
+Dialogue: 0,0:01:29.31,0:01:30.46,F,F,0,0,0,,{\kf11}{\kf31}Hey {\kf73}baby~?
+Dialogue: 0,0:01:37.98,0:01:38.70,F,F,0,0,0,,{\kf28}{\kf44}Kekurangan?
+Dialogue: 0,0:01:38.70,0:01:39.52,F,F,0,0,0,,{\kf30}Itu {\kf40}pasti {\kf17}cuma
+Dialogue: 0,0:01:39.52,0:01:40.71,F,F,0,0,0,,{\kf59}salah {\kf30}sangka {\kf30}imutku
+Dialogue: 0,0:01:40.71,0:01:42.72,M,M,0,0,0,,{\kf14}{\kf34}Tidak {\kf49}boleh {\kf83}mengeluh {\kf21}ya
+Dialogue: 0,0:01:42.72,0:01:43.29,M,M,0,0,0,,{\kf40}Dengar {\kf17}deh
+Dialogue: 0,0:01:43.29,0:01:44.38,M,M,0,0,0,,{\kf77}ceritaku {\kf20}tadi {\kf12}itu
+Dialogue: 0,0:01:44.38,0:01:45.76,M,M,0,0,0,,{\kf38}didengarkan {\kf54}baik-baik {\kf39}nggak {\kf7}sih?
+Dialogue: 0,0:01:45.76,0:01:46.64,M,M,0,0,0,,{\kf43}Sebentar {\kf45}dong...
+Dialogue: 0,0:01:46.64,0:01:47.56,F,F,0,0,0,,{\kf10}{\kf21}Oh {\kf28}iya, {\kf18}satu {\kf15}lagi
+Dialogue: 0,0:01:47.56,0:01:48.65,F,F,0,0,0,,{\kf55}Pangeran {\kf37}berkuda {\kf17}putih
+Dialogue: 0,0:01:48.65,0:01:49.88,F,F,0,0,0,,{\kf47}Sudah {\kf22}pasti {\kf33}begitu {\kf21}kan?
+Dialogue: 0,0:01:49.88,0:01:50.97,F,F,0,0,0,,{\kf10}{\kf18}Cepat {\kf20}datang {\kf61}menjemputku
+Dialogue: 0,0:01:50.97,0:01:52.41,M,M,0,0,0,,{\kf15}{\kf42}Kalau {\kf43}sudah {\kf44}paham
+Dialogue: 0,0:01:52.41,0:01:53.11,M,M,0,0,0,,{\kf51}berlututlah {\kf6}di {\kf13}depanku
+Dialogue: 0,0:01:53.11,0:01:55.20,M,M,0,0,0,,{\kf31}Pegang {\kf39}tanganku {\kf28}lalu {\kf27}panggil {\kf31}"Tuan {\kf53}Putri"
+Dialogue: 0,0:01:55.20,0:01:56.25,F,F,0,0,0,,{\kf20}{\kf84}Lagian
+Dialogue: 0,0:01:56.25,0:01:57.49,F,F,0,0,0,,{\kf15}{\kf41}aku {\kf29}sama {\kf39}sekali
+Dialogue: 0,0:01:57.49,0:01:59.34,F,F,0,0,0,,{\kf52}tidak {\kf43}bersikap {\kf28}manja {\kf50}kok
+Dialogue: 0,0:01:59.34,0:02:00.31,M,M,0,0,0,,{\kf16}{\kf51}Tapi {\kf26}ya
+Dialogue: 0,0:02:00.31,0:02:01.90,M,M,0,0,0,,{\kf22}{\kf51}kalau {\kf67}sedikit {\kf19}saja
+Dialogue: 0,0:02:01.90,0:02:03.46,M,M,0,0,0,,{\kf57}kau {\kf103}memarahiku {\kf9}sih
+Dialogue: 0,0:02:03.46,0:02:04.63,M,M,0,0,0,,{\kf56}masih {\kf26}boleh {\kf35}kok?
+Dialogue: 0,0:02:04.63,0:02:05.69,M,M,0,0,0,,{\kf43}(memarahiku)
+Dialogue: 0,0:02:05.69,0:02:06.60,M,M,0,0,0,,{\kf43}(boleh {\kf21}kok?)
+Dialogue: 0,0:02:06.60,0:02:07.45,M,M,0,0,0,,{\kf46}(boleh {\kf38}kok?)
+Dialogue: 0,0:02:07.45,0:02:08.72,M,M,0,0,0,,{\kf69}(boleh {\kf57}kok?)
+Dialogue: 0,0:02:08.72,0:02:09.74,M,M,0,0,0,,{\kf96}(memarahiku)
+Dialogue: 0,0:02:09.74,0:02:10.43,M,M,0,0,0,,{\kf37}(boleh {\kf31}kok?)
+Dialogue: 0,0:02:10.43,0:02:12.12,B,B,0,0,0,,{\kf22}{\kf21}Di {\kf92}dunia {\kf34}ini
+Dialogue: 0,0:02:12.12,0:02:14.35,B,B,0,0,0,,{\kf50}pangeran {\kf16}yang {\kf23}hanya {\kf56}milikku {\kf78}seorang
+Dialogue: 0,0:02:14.35,0:02:16.89,B,B,0,0,0,,{\kf13}{\kf99}Sadarilah {\kf49}dong, {\kf53}lihat {\kf26}tuh
+Dialogue: 0,0:02:16.89,0:02:18.64,B,B,0,0,0,,{\kf5}{\kf74}Tanganku {\kf28}lagi {\kf57}kosong {\kf11}lho
+Dialogue: 0,0:02:18.64,0:02:20.48,B,B,0,0,0,,{\kf76}Pangeran {\kf39}yang {\kf69}pendiam
+Dialogue: 0,0:02:20.48,0:02:22.62,B,B,0,0,0,,{\kf28}dan {\kf28}teramat {\kf34}kaku {\kf38}tak {\kf81}ramah
+Dialogue: 0,0:02:22.62,0:02:24.96,B,B,0,0,0,,{\kf46}Aduh {\kf87}kenapa {\kf81}sih!
+Dialogue: 0,0:02:24.96,0:02:27.73,B,B,0,0,0,,{\kf15}{\kf49}Cepat {\kf73}sadar {\kf105}dong!
+Dialogue: 0,0:02:27.73,0:02:29.81,B,B,0,0,0,,{\kf20}{\kf82}Sudah {\kf106}pasti
+Dialogue: 0,0:02:29.81,0:02:31.06,B,B,0,0,0,,{\kf9}{\kf71}kamu {\kf45}itu
+Dialogue: 0,0:02:31.06,0:02:32.88,B,B,0,0,0,,{\kf60}nggak {\kf36}paham {\kf28}sama {\kf58}sekali!
+Dialogue: 0,0:02:32.88,0:02:37.37,B,B,0,0,0,,{\kf10}{\kf88}Memang {\kf47}nggak {\kf65}peka {\kf239}ya...
+Dialogue: 0,0:02:43.06,0:02:45.34,M,M,0,0,0,,{\kf19}{\kf70}Kue {\kf49}tart {\kf90}pendek
+Dialogue: 0,0:02:45.62,0:02:47.18,M,M,0,0,0,,{\kf40}dengan {\kf56}stroberi {\kf20}di {\kf68}atasnya
+Dialogue: 0,0:02:47.18,0:02:49.38,F,F,0,0,0,,{\kf16}{\kf102}Puding {\kf66}lembut {\kf42}leleh
+Dialogue: 0,0:02:49.38,0:02:51.47,F,F,0,0,0,,{\kf60}dari {\kf35}telur {\kf47}pilihan {\kf67}terbaik
+Dialogue: 0,0:02:51.47,0:02:51.98,B,B,0,0,0,,{\kf15}{\kf36}Semuanya
+Dialogue: 0,0:02:51.98,0:02:52.50,B,B,0,0,0,,{\kf52}semuanya
+Dialogue: 0,0:02:52.50,0:02:53.56,B,B,0,0,0,,{\kf49}kutahan {\kf29}dulu {\kf28}deh...
+Dialogue: 0,0:02:53.56,0:02:54.68,M,M,0,0,0,,{\kf11}{\kf42}Jangan {\kf26}kira {\kf16}aku {\kf17}ini
+Dialogue: 0,0:02:54.68,0:02:55.61,M,M,0,0,0,,{\kf24}gadis {\kf22}yang {\kf22}manja {\kf25}lho
+Dialogue: 0,0:02:55.61,0:02:56.52,F,F,0,0,0,,{\kf30}Aku {\kf35}juga {\kf26}kalau
+Dialogue: 0,0:02:56.52,0:02:57.55,F,F,0,0,0,,{\kf42}serius {\kf24}pasti {\kf24}bisa {\kf13}kok!
+Dialogue: 0,0:02:57.55,0:02:59.80,B,B,0,0,0,,{\kf41}Nanti {\kf60}menyesal {\kf54}sendiri {\kf33}lho {\kf37}ya
+Dialogue: 0,0:03:05.69,0:03:06.47,B,B,0,0,0,,{\kf15}{\kf19}Sudah {\kf26}tentu {\kf18}dong!
+Dialogue: 0,0:03:06.47,0:03:07.46,B,B,0,0,0,,{\kf53}Soalnya {\kf26}aku {\kf20}ini
+Dialogue: 0,0:03:07.46,0:03:09.19,B,B,0,0,0,,{\kf42}tuan {\kf66}putri {\kf65}paling
+Dialogue: 0,0:03:09.19,0:03:11.28,B,B,0,0,0,,{\kf61}nomor {\kf38}satu {\kf30}di {\kf80}dunia
+Dialogue: 0,0:03:11.28,0:03:12.48,B,B,0,0,0,,{\kf13}{\kf60}Perhatikan {\kf47}aku
+Dialogue: 0,0:03:12.48,0:03:13.80,B,B,0,0,0,,{\kf62}terus {\kf31}dengan {\kf18}baik {\kf12}ya
+Dialogue: 0,0:03:13.80,0:03:14.56,B,B,0,0,0,,{\kf8}{\kf26}Nanti {\kf27}aku {\kf13}pergi {\kf2}ke
+Dialogue: 0,0:03:14.56,0:03:15.58,B,B,0,0,0,,{\kf37}tempat {\kf31}lain {\kf27}beneran {\kf7}lho?
+Dialogue: 0,0:03:15.58,0:03:16.64,B,B,0,0,0,,{\kf106}Tiba-tiba
+Dialogue: 0,0:03:16.64,0:03:17.67,B,B,0,0,0,,{\kf21}Mendadak {\kf16}kau {\kf51}memelukku {\kf15}erat
+Dialogue: 0,0:03:17.67,0:03:19.59,B,B,0,0,0,,{\kf13}{\kf46}Mendadak {\kf85}begini, {\kf48}eh?!
+Dialogue: 0,0:03:19.59,0:03:21.92,B,B,0,0,0,,{\kf73}"Bahaya {\kf57}nanti {\kf65}keserempet {\kf38}lho"
+Dialogue: 0,0:03:21.92,0:03:26.30,B,B,0,0,0,,{\kf11}{\kf31}Katamu {\kf24}sambil {\kf36}membuang {\kf19}muka {\kf20}ke {\kf297}samping
+Dialogue: 0,0:03:26.30,0:03:29.24,B,B,0,0,0,,{\kf16}{\kf49}...Kamu {\kf31}yang {\kf20}begini {\kf14}jauh {\kf20}lebih {\kf44}berbahaya {\kf44}tau!
+Dialogue: 0,0:03:35.39,0:03:36.65,F,F,0,0,0,,{\kf45}{\kf12}Hey {\kf36}baby~?

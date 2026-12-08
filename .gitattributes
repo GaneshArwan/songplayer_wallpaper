@@ -1,0 +1,11 @@
+# Keep script line endings safe across OSes
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# Exclude GitHub CI, Git metadata, docs, and license from Download ZIP / git archive
+.github/ export-ignore
+.gitignore export-ignore
+.gitattributes export-ignore
+docs/ export-ignore
+README.md export-ignore
+LICENSE export-ignore

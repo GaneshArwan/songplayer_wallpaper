@@ -1,0 +1,113 @@
+﻿[Script Info]
+Title: 瞬間、シンフォニー [ROMAJI]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: F,Arial,54,&H00C28AFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: M,Arial,54,&H00FFB86F,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:19.23,0:00:20.36,Default,,0,0,0,,{\kf11}{\kf10}D{\kf11}o{\kf10}n{\kf36}n{\kf35}a
+Dialogue: 0,0:00:20.36,0:00:21.18,Default,,0,0,0,,{\kf18}{\kf30}A{\kf15}s{\kf15}u {\kf2}g{\kf2}a
+Dialogue: 0,0:00:21.18,0:00:23.02,Default,,0,0,0,,{\kf20}K{\kf21}i{\kf15}t{\kf16}e {\kf44}m{\kf45}o
+Dialogue: 0,0:00:23.02,0:00:25.18,Default,,0,0,0,,{\kf21}{\kf15}W{\kf15}a{\kf15}r{\kf15}a{\kf31}e{\kf14}r{\kf14}u {\kf16}y{\kf16}o{\kf15}u {\kf15}n{\kf14}i
+Dialogue: 0,0:00:25.18,0:00:28.68,Default,,0,0,0,,{\kf39}I{\kf19}m{\kf20}a {\kf13}w{\kf13}o {\kf31}i{\kf14}k{\kf14}i{\kf17}t{\kf16}e {\kf7}y{\kf7}u{\kf44}k{\kf43}o{\kf43}u
+Dialogue: 0,0:00:28.68,0:00:30.30,Default,,0,0,0,,{\kf24}{\kf10}S{\kf11}o{\kf10}u {\kf31}y{\kf30}a{\kf30}t{\kf8}t{\kf8}e
+Dialogue: 0,0:00:30.30,0:00:32.69,Default,,0,0,0,,{\kf22}K{\kf23}i{\kf7}m{\kf8}e{\kf15}t{\kf15}a {\kf14}n{\kf13}o {\kf45}n{\kf46}i
+Dialogue: 0,0:00:32.69,0:00:33.88,Default,,0,0,0,,{\kf14}{\kf15}K{\kf16}a{\kf15}w{\kf15}a{\kf15}r{\kf15}a{\kf7}n{\kf7}u
+Dialogue: 0,0:00:33.88,0:00:34.82,Default,,0,0,0,,{\kf14}K{\kf15}y{\kf14}o{\kf19}u {\kf16}w{\kf16}o
+Dialogue: 0,0:00:34.82,0:00:38.29,Default,,0,0,0,,{\kf18}Y{\kf18}u{\kf19}m{\kf18}e{\kf7}m{\kf7}i{\kf21}t{\kf22}e {\kf10}s{\kf11}h{\kf10}i{\kf17}m{\kf16}a{\kf13}u {\kf67}y{\kf66}o
+Dialogue: 0,0:00:38.29,0:00:40.79,Default,,0,0,0,,{\kf23}{\kf10}M{\kf10}o{\kf10}t{\kf15}t{\kf15}o {\kf7}s{\kf7}h{\kf7}o{\kf11}u{\kf7}d{\kf7}o{\kf15}u{\kf12}t{\kf11}e{\kf12}k{\kf12}i {\kf7}n{\kf7}a {\kf15}o{\kf8}t{\kf8}o {\kf7}d{\kf7}e
+Dialogue: 0,0:00:40.79,0:00:43.22,Default,,0,0,0,,{\kf14}{\kf10}M{\kf10}o{\kf10}t{\kf15}t{\kf15}o {\kf7}k{\kf8}a{\kf14}n{\kf10}j{\kf10}o{\kf10}u{\kf12}t{\kf11}e{\kf11}k{\kf12}i {\kf7}n{\kf7}a {\kf16}u{\kf7}t{\kf8}a {\kf9}d{\kf10}e
+Dialogue: 0,0:00:43.22,0:00:45.84,Default,,0,0,0,,{\kf24}{\kf8}S{\kf7}a{\kf15}y{\kf16}o{\kf8}n{\kf8}a{\kf15}r{\kf15}a {\kf14}w{\kf15}o {\kf36}i{\kf17}r{\kf18}o{\kf18}d{\kf18}o{\kf5}r{\kf5}u
+Dialogue: 0,0:00:46.02,0:00:47.94,Default,,0,0,0,,{\kf11}S{\kf1}y{\kf1}m{\kf1}p{\kf82}h{\kf32}o{\kf16}n{\kf48}y
+Dialogue: 0,0:00:47.94,0:00:50.40,Default,,0,0,0,,{\kf18}{\kf31}A{\kf15}k{\kf15}o{\kf16}g{\kf15}a{\kf14}r{\kf15}e{\kf8}t{\kf8}a {\kf13}k{\kf14}e{\kf10}s{\kf11}h{\kf11}i{\kf15}k{\kf16}i {\kf1}w{\kf1}a
+Dialogue: 0,0:00:50.40,0:00:52.76,Default,,0,0,0,,{\kf32}O{\kf15}m{\kf16}o{\kf9}t{\kf8}t{\kf8}e{\kf15}t{\kf15}a {\kf8}y{\kf8}o{\kf6}r{\kf7}i {\kf40}m{\kf40}o
+Dialogue: 0,0:00:52.76,0:00:55.04,Default,,0,0,0,,{\kf17}{\kf11}Z{\kf10}u{\kf10}t{\kf29}t{\kf29}o {\kf12}f{\kf11}u{\kf11}k{\kf12}u{\kf15}z{\kf15}a{\kf9}t{\kf10}s{\kf10}u {\kf9}d{\kf8}e
+Dialogue: 0,0:00:55.04,0:00:56.15,Default,,0,0,0,,{\kf14}J{\kf14}i{\kf8}y{\kf8}u{\kf15}u {\kf16}d{\kf16}e
+Dialogue: 0,0:00:56.15,0:00:57.18,Default,,0,0,0,,{\kf5}{\kf9}K{\kf10}i{\kf10}r{\kf10}e{\kf10}i {\kf25}d{\kf24}e
+Dialogue: 0,0:00:57.18,0:01:00.07,Default,,0,0,0,,{\kf10}H{\kf10}a{\kf10}k{\kf9}a{\kf10}n{\kf10}a{\kf5}k{\kf5}u{\kf103}t{\kf104}e
+Dialogue: 0,0:01:02.05,0:01:04.47,Default,,0,0,0,,{\kf16}{\kf8}N{\kf8}a{\kf17}n{\kf7}z{\kf8}e{\kf15}n {\kf7}n{\kf8}e{\kf15}n {\kf7}g{\kf8}a {\kf9}t{\kf10}a{\kf10}t{\kf10}t{\kf10}a{\kf10}t{\kf23}t{\kf23}e
+Dialogue: 0,0:01:04.47,0:01:07.17,Default,,0,0,0,,{\kf18}{\kf7}N{\kf8}a{\kf14}n {\kf7}m{\kf8}a{\kf14}n {\kf8}n{\kf7}e{\kf15}n {\kf8}g{\kf7}a {\kf11}t{\kf10}a{\kf10}t{\kf10}t{\kf9}a{\kf9}t{\kf43}t{\kf42}e
+Dialogue: 0,0:01:07.17,0:01:08.05,Default,,0,0,0,,{\kf15}{\kf11}K{\kf10}i{\kf11}t{\kf20}t{\kf21}o
+Dialogue: 0,0:01:08.05,0:01:09.80,Default,,0,0,0,,{\kf17}K{\kf16}o{\kf8}n{\kf7}o {\kf30}i{\kf10}c{\kf10}h{\kf10}i {\kf13}b{\kf14}y{\kf13}o{\kf20}u {\kf3}w{\kf4}a
+Dialogue: 0,0:01:09.80,0:01:11.91,Default,,0,0,0,,{\kf26}E{\kf27}i{\kf14}e{\kf15}n {\kf15}n{\kf15}i {\kf6}t{\kf6}s{\kf6}u{\kf9}z{\kf9}u{\kf10}i{\kf7}t{\kf7}e {\kf8}y{\kf8}u{\kf11}k{\kf12}u
+Dialogue: 0,0:01:11.91,0:01:14.04,Default,,0,0,0,,{\kf20}{\kf16}H{\kf15}a{\kf16}j{\kf16}i{\kf15}m{\kf15}a{\kf15}r{\kf15}u {\kf7}k{\kf7}o{\kf28}t{\kf28}o
+Dialogue: 0,0:01:14.04,0:01:16.71,Default,,0,0,0,,{\kf48}O{\kf16}w{\kf15}a{\kf15}r{\kf16}i {\kf14}y{\kf15}u{\kf16}k{\kf15}u {\kf7}k{\kf6}o{\kf40}t{\kf40}o
+Dialogue: 0,0:01:16.71,0:01:17.69,Default,,0,0,0,,{\kf21}{\kf11}S{\kf10}o{\kf11}t{\kf22}t{\kf23}o
+Dialogue: 0,0:01:17.69,0:01:19.11,Default,,0,0,0,,{\kf29}I{\kf14}m{\kf15}a, {\kf19}k{\kf19}i{\kf19}m{\kf19}i {\kf4}g{\kf4}a
+Dialogue: 0,0:01:19.11,0:01:22.77,Default,,0,0,0,,{\kf18}W{\kf18}a{\kf18}r{\kf18}a{\kf9}t{\kf8}t{\kf8}e {\kf22}k{\kf22}u{\kf14}r{\kf15}e{\kf31}t{\kf32}a {\kf29}k{\kf29}o{\kf27}t{\kf28}o
+Dialogue: 0,0:01:22.77,0:01:25.16,Default,,0,0,0,,{\kf14}{\kf9}S{\kf8}o{\kf8}r{\kf8}e {\kf14}w{\kf14}o {\kf30}u{\kf30}n{\kf15}m{\kf15}e{\kf31}i {\kf8}d{\kf8}a {\kf13}t{\kf14}o
+Dialogue: 0,0:01:25.16,0:01:26.65,Default,,0,0,0,,{\kf48}I{\kf45}u{\kf7}n{\kf8}a{\kf16}r{\kf16}a
+Dialogue: 0,0:01:26.65,0:01:27.29,Default,,0,0,0,,{\kf18}{\kf10}Z{\kf11}e{\kf20}n{\kf3}b{\kf2}u
+Dialogue: 0,0:01:27.29,0:01:31.52,Default,,0,0,0,,{\kf17}D{\kf17}a{\kf10}k{\kf10}i{\kf7}s{\kf8}h{\kf7}i{\kf29}m{\kf30}e{\kf21}t{\kf21}e {\kf10}m{\kf9}i{\kf64}y{\kf64}o{\kf64}u
+Dialogue: 0,0:01:31.52,0:01:33.25,Default,,0,0,0,,{\kf9}{\kf31}A{\kf30}h, {\kf10}s{\kf11}e{\kf10}k{\kf11}a{\kf20}i {\kf20}g{\kf21}a
+Dialogue: 0,0:01:33.25,0:01:35.07,Default,,0,0,0,,{\kf27}I{\kf14}r{\kf13}o{\kf14}d{\kf13}o{\kf29}r{\kf29}i {\kf22}n{\kf21}i
+Dialogue: 0,0:01:35.07,0:01:36.83,Default,,0,0,0,,{\kf28}M{\kf28}i{\kf7}c{\kf8}h{\kf7}i{\kf19}t{\kf18}e {\kf10}y{\kf11}u{\kf20}k{\kf20}u
+Dialogue: 0,0:01:36.83,0:01:38.10,Default,,0,0,0,,{\kf20}{\kf10}N{\kf10}a{\kf11}m{\kf10}i{\kf10}d{\kf10}a {\kf23}m{\kf23}o
+Dialogue: 0,0:01:38.10,0:01:39.32,Default,,0,0,0,,{\kf33}E{\kf10}g{\kf10}a{\kf20}o {\kf24}m{\kf25}o
+Dialogue: 0,0:01:39.32,0:01:43.38,Default,,0,0,0,,{\kf36}T{\kf36}e{\kf19}r{\kf20}a{\kf7}s{\kf6}h{\kf7}i{\kf19}t{\kf20}e {\kf11}y{\kf11}u{\kf104}k{\kf105}u
+Dialogue: 0,0:02:02.36,0:02:04.52,Default,,0,0,0,,{\kf16}{\kf10}D{\kf11}o{\kf10}n{\kf31}d{\kf30}e{\kf30}n{\kf15}g{\kf15}a{\kf30}e{\kf5}s{\kf5}h{\kf5}i
+Dialogue: 0,0:02:04.52,0:02:06.24,Default,,0,0,0,,{\kf13}N{\kf13}a{\kf28}n{\kf46}t{\kf46}e
+Dialogue: 0,0:02:06.24,0:02:08.40,Default,,0,0,0,,{\kf19}{\kf15}K{\kf15}i{\kf15}t{\kf14}a{\kf30}i {\kf10}s{\kf9}h{\kf10}i{\kf15}t{\kf15}e {\kf18}i{\kf15}n{\kf16}a{\kf1}i
+Dialogue: 0,0:02:08.40,0:02:11.93,Default,,0,0,0,,{\kf22}K{\kf22}i{\kf15}t{\kf15}a{\kf29}i {\kf6}s{\kf6}h{\kf6}i{\kf9}t{\kf8}a{\kf13}k{\kf13}u {\kf15}m{\kf15}o {\kf15}n{\kf14}a{\kf118}i
+Dialogue: 0,0:02:11.93,0:02:15.64,Default,,0,0,0,,{\kf17}{\kf31}K{\kf30}i{\kf31}m{\kf31}i {\kf15}t{\kf15}o {\kf12}m{\kf11}e{\kf12}g{\kf12}u{\kf14}r{\kf14}i{\kf16}a{\kf16}t{\kf39}t{\kf40}a
+Dialogue: 0,0:02:15.64,0:02:17.12,Default,,0,0,0,,{\kf21}{\kf9}S{\kf10}o{\kf14}r{\kf15}e {\kf29}i{\kf11}j{\kf10}o{\kf11}u {\kf9}n{\kf9}o
+Dialogue: 0,0:02:17.12,0:02:18.87,Default,,0,0,0,,{\kf19}D{\kf19}o{\kf18}n{\kf15}d{\kf15}e{\kf15}n{\kf11}g{\kf12}a{\kf22}e{\kf10}s{\kf9}h{\kf10}i
+Dialogue: 0,0:02:18.87,0:02:21.58,Default,,0,0,0,,{\kf19}N{\kf18}a{\kf10}n {\kf15}t{\kf15}e{\kf10}n{\kf9}a{\kf9}i{\kf8}k{\kf8}a{\kf70}r{\kf70}a
+Dialogue: 0,0:02:21.58,0:02:22.23,Default,,0,0,0,,{\kf14}{\kf8}C{\kf7}h{\kf8}o{\kf7}t{\kf10}t{\kf11}o
+Dialogue: 0,0:02:22.23,0:02:24.01,Default,,0,0,0,,{\kf34}O{\kf18}t{\kf17}o{\kf9}n{\kf9}a{\kf10}b{\kf9}u{\kf10}t{\kf8}t{\kf8}e {\kf7}m{\kf7}i{\kf8}t{\kf8}a{\kf16}i
+Dialogue: 0,0:02:24.01,0:02:24.63,Default,,0,0,0,,{\kf12}{\kf8}C{\kf7}h{\kf8}o{\kf8}t{\kf10}t{\kf9}o
+Dialogue: 0,0:02:24.63,0:02:26.51,Default,,0,0,0,,{\kf19}D{\kf20}a{\kf15}k{\kf16}e {\kf7}w{\kf8}a{\kf10}k{\kf11}a{\kf11}t{\kf8}t{\kf7}a {\kf7}m{\kf6}i{\kf8}t{\kf8}a{\kf25}i
+Dialogue: 0,0:02:26.51,0:02:31.10,Default,,0,0,0,,{\kf17}{\kf8}N{\kf8}o{\kf15}m{\kf15}i{\kf7}k{\kf7}o{\kf31}n{\kf15}d{\kf15}a {\kf18}k{\kf19}o{\kf18}t{\kf19}o{\kf15}b{\kf16}a {\kf14}n{\kf15}o {\kf26}n{\kf27}i{\kf26}g{\kf26}a{\kf41}s{\kf41}a
+Dialogue: 0,0:02:31.10,0:02:33.53,Default,,0,0,0,,{\kf21}{\kf15}S{\kf16}e{\kf16}n{\kf15}a{\kf15}k{\kf16}a {\kf14}w{\kf15}o {\kf11}k{\kf12}a{\kf11}k{\kf11}u{\kf10}s{\kf11}h{\kf10}i{\kf12}t{\kf12}a
+Dialogue: 0,0:02:33.53,0:02:36.05,Default,,0,0,0,,{\kf50}A{\kf15}n{\kf14}o {\kf8}t{\kf7}s{\kf8}u{\kf12}k{\kf11}i {\kf7}n{\kf7}o {\kf5}y{\kf5}o{\kf5}u {\kf40}n{\kf40}i
+Dialogue: 0,0:02:36.05,0:02:36.90,Default,,0,0,0,,{\kf6}{\kf11}I{\kf7}t{\kf8}s{\kf7}u {\kf23}m{\kf23}o
+Dialogue: 0,0:02:36.90,0:02:37.82,Default,,0,0,0,,{\kf15}H{\kf14}i{\kf15}t{\kf14}o {\kf17}w{\kf17}a
+Dialogue: 0,0:02:37.82,0:02:39.23,Default,,0,0,0,,{\kf14}M{\kf15}i{\kf15}n{\kf14}a{\kf7}j{\kf7}i{\kf7}b{\kf7}u{\kf15}n {\kf20}n{\kf20}o
+Dialogue: 0,0:02:39.23,0:02:40.61,Default,,0,0,0,,{\kf20}{\kf8}K{\kf9}i{\kf7}m{\kf7}o{\kf5}c{\kf4}h{\kf5}i {\kf36}w{\kf37}o
+Dialogue: 0,0:02:40.61,0:02:41.98,Default,,0,0,0,,{\kf8}K{\kf8}a{\kf7}k{\kf8}u{\kf5}s{\kf6}h{\kf5}i{\kf38}t{\kf38}e
+Dialogue: 0,0:02:41.98,0:02:46.10,Default,,0,0,0,,{\kf13}{\kf12}K{\kf12}a{\kf12}g{\kf12}a{\kf12}y{\kf12}a{\kf20}i{\kf30}t{\kf31}e {\kf44}m{\kf44}i{\kf7}s{\kf8}e{\kf71}t{\kf72}a
+Dialogue: 0,0:02:48.01,0:02:50.44,Default,,0,0,0,,{\kf11}{\kf16}K{\kf15}a{\kf31}e{\kf8}r{\kf7}a{\kf14}n{\kf13}a{\kf16}k{\kf15}u{\kf32}c{\kf33}h{\kf32}a
+Dialogue: 0,0:02:50.44,0:02:52.82,Default,,0,0,0,,{\kf9}{\kf15}K{\kf15}a{\kf30}e{\kf8}r{\kf8}a{\kf15}n{\kf14}a{\kf17}k{\kf17}u{\kf23}c{\kf24}h{\kf23}a
+Dialogue: 0,0:02:52.82,0:02:53.61,Default,,0,0,0,,{\kf11}{\kf10}D{\kf10}a {\kf10}t{\kf19}t{\kf19}e
+Dialogue: 0,0:02:53.61,0:02:55.22,Default,,0,0,0,,{\kf19}S{\kf20}o{\kf16}r{\kf15}e {\kf21}m{\kf22}o {\kf14}m{\kf14}a{\kf10}t{\kf10}a
+Dialogue: 0,0:02:55.22,0:02:57.84,Default,,0,0,0,,{\kf35}A{\kf35}i{\kf16}s{\kf16}u{\kf14}b{\kf15}e{\kf15}k{\kf15}i {\kf30}u{\kf30}n{\kf9}m{\kf10}e{\kf19}i
+Dialogue: 0,0:02:57.84,0:02:59.91,Default,,0,0,0,,{\kf20}{\kf12}S{\kf11}a{\kf24}i{\kf17}g{\kf18}o {\kf12}m{\kf13}a{\kf40}d{\kf40}e
+Dialogue: 0,0:02:59.91,0:03:02.29,Default,,0,0,0,,{\kf23}{\kf10}N{\kf9}e{\kf10}e, {\kf11}s{\kf12}a{\kf23}i{\kf14}g{\kf15}o {\kf14}m{\kf15}a{\kf36}d{\kf37}e
+Dialogue: 0,0:03:02.29,0:03:03.34,Default,,0,0,0,,{\kf23}{\kf16}M{\kf15}a{\kf25}d{\kf26}a
+Dialogue: 0,0:03:03.34,0:03:07.15,Default,,0,0,0,,{\kf33}A{\kf16}t{\kf16}a{\kf17}r{\kf16}a{\kf10}s{\kf11}h{\kf10}i{\kf28}i {\kf16}m{\kf16}e{\kf23}l{\kf23}o{\kf13}d{\kf31}y {\kf49}w{\kf49}o
+Dialogue: 0,0:03:07.15,0:03:10.50,Default,,0,0,0,,{\kf18}{\kf37}U{\kf18}t{\kf18}a{\kf48}i {\kf10}t{\kf10}s{\kf9}u{\kf15}z{\kf15}u{\kf7}k{\kf7}e{\kf15}t{\kf16}e {\kf30}i{\kf24}t{\kf25}a{\kf13}i
+Dialogue: 0,0:03:10.50,0:03:11.57,Default,,0,0,0,,{\kf33}O{\kf10}w{\kf10}a{\kf11}r{\kf10}a{\kf17}n{\kf16}a{\kf6}{\kf1}i
+Dialogue: 0,0:03:11.57,0:03:13.28,Default,,0,0,0,,{\kf17}S{\kf17}e{\kf34}n{\kf15}r{\kf15}i{\kf10}t{\kf10}s{\kf10}u {\kf21}w{\kf22}o
+Dialogue: 0,0:03:13.28,0:03:16.43,Default,,0,0,0,,{\kf19}K{\kf19}a{\kf19}n{\kf19}a{\kf28}d{\kf27}e{\kf12}t{\kf12}e {\kf80}y{\kf80}o
+Dialogue: 0,0:03:20.62,0:03:21.90,Default,,0,0,0,,{\kf20}{\kf13}N{\kf13}a{\kf26}n{\kf14}z{\kf14}e{\kf28}n
+Dialogue: 0,0:03:21.90,0:03:23.62,Default,,0,0,0,,{\kf11}N{\kf11}e{\kf21}n {\kf8}g{\kf7}a {\kf10}t{\kf9}a{\kf10}t{\kf11}t{\kf10}a{\kf10}t{\kf24}t{\kf25}e
+Dialogue: 0,0:03:23.62,0:03:24.27,Default,,0,0,0,,{\kf19}{\kf8}N{\kf9}a{\kf16}n {\kf3}m{\kf3}a{\kf7}n
+Dialogue: 0,0:03:24.27,0:03:26.35,Default,,0,0,0,,{\kf12}N{\kf11}e{\kf24}n {\kf7}g{\kf7}a {\kf10}t{\kf10}a{\kf10}t{\kf10}t{\kf10}a{\kf10}t{\kf38}t{\kf39}e
+Dialogue: 0,0:03:26.35,0:03:27.30,Default,,0,0,0,,{\kf16}{\kf11}K{\kf10}i{\kf11}t{\kf23}t{\kf24}o
+Dialogue: 0,0:03:27.30,0:03:29.05,Default,,0,0,0,,{\kf14}K{\kf14}o{\kf8}n{\kf7}o {\kf30}i{\kf10}c{\kf10}h{\kf10}i {\kf13}b{\kf14}y{\kf13}o{\kf20}u {\kf6}w{\kf6}a
+Dialogue: 0,0:03:29.05,0:03:31.16,Default,,0,0,0,,{\kf24}E{\kf23}i{\kf16}e{\kf16}n {\kf14}n{\kf15}i {\kf6}t{\kf6}s{\kf6}u{\kf9}z{\kf9}u{\kf10}i{\kf7}t{\kf7}e {\kf8}y{\kf8}u{\kf13}k{\kf14}u
+Dialogue: 0,0:03:31.16,0:03:33.28,Default,,0,0,0,,{\kf17}{\kf15}H{\kf15}a{\kf15}j{\kf15}i{\kf16}m{\kf16}a{\kf15}r{\kf14}u {\kf7}k{\kf8}o{\kf29}t{\kf30}o
+Dialogue: 0,0:03:33.28,0:03:35.94,Default,,0,0,0,,{\kf45}O{\kf15}w{\kf16}a{\kf15}r{\kf15}i {\kf14}y{\kf14}u{\kf16}k{\kf15}u {\kf7}k{\kf8}o{\kf40}t{\kf39}o
+Dialogue: 0,0:03:35.94,0:03:36.89,Default,,0,0,0,,{\kf17}{\kf10}S{\kf11}o{\kf11}t{\kf23}t{\kf23}o
+Dialogue: 0,0:03:36.89,0:03:38.35,Default,,0,0,0,,{\kf29}I{\kf14}m{\kf15}a, {\kf19}k{\kf19}i{\kf19}m{\kf19}i {\kf6}g{\kf6}a
+Dialogue: 0,0:03:38.35,0:03:41.98,Default,,0,0,0,,{\kf24}N{\kf24}a{\kf29}i{\kf8}t{\kf7}e {\kf22}k{\kf23}u{\kf16}r{\kf17}e{\kf29}t{\kf29}a {\kf31}k{\kf31}o{\kf27}t{\kf28}o
+Dialogue: 0,0:03:41.98,0:03:44.36,Default,,0,0,0,,{\kf14}{\kf8}S{\kf8}o{\kf7}r{\kf8}e {\kf15}w{\kf15}o {\kf29}u{\kf29}n{\kf15}m{\kf16}e{\kf31}i {\kf9}d{\kf8}a {\kf13}t{\kf13}o
+Dialogue: 0,0:03:44.36,0:03:45.85,Default,,0,0,0,,{\kf47}I{\kf43}u{\kf8}n{\kf8}a{\kf18}r{\kf19}a
+Dialogue: 0,0:03:45.85,0:03:46.50,Default,,0,0,0,,{\kf17}{\kf10}Z{\kf11}e{\kf21}n{\kf3}b{\kf3}u
+Dialogue: 0,0:03:46.50,0:03:50.68,Default,,0,0,0,,{\kf17}D{\kf16}a{\kf10}k{\kf10}i{\kf7}s{\kf6}h{\kf7}i{\kf29}m{\kf30}e{\kf22}t{\kf23}e {\kf9}m{\kf9}i{\kf57}y{\kf58}o{\kf58}u
+Dialogue: 0,0:03:50.68,0:03:52.46,Default,,0,0,0,,{\kf15}{\kf30}A{\kf30}h, {\kf9}s{\kf9}e{\kf11}k{\kf11}a{\kf21}i {\kf21}g{\kf21}a
+Dialogue: 0,0:03:52.46,0:03:54.29,Default,,0,0,0,,{\kf26}I{\kf13}r{\kf13}o{\kf13}d{\kf13}o{\kf30}r{\kf30}i {\kf22}n{\kf23}i
+Dialogue: 0,0:03:54.29,0:03:56.02,Default,,0,0,0,,{\kf27}M{\kf27}i{\kf7}c{\kf8}h{\kf7}i{\kf19}t{\kf18}e {\kf10}y{\kf10}u{\kf19}k{\kf20}u
+Dialogue: 0,0:03:56.02,0:03:57.18,Default,,0,0,0,,{\kf21}{\kf10}S{\kf10}u{\kf9}b{\kf10}e{\kf11}t{\kf11}e {\kf17}g{\kf17}a
+Dialogue: 0,0:03:57.18,0:03:58.93,Default,,0,0,0,,{\kf14}S{\kf15}h{\kf14}u{\kf11}k{\kf11}u{\kf21}f{\kf20}u{\kf20}k{\kf21}u {\kf14}w{\kf14}o
+Dialogue: 0,0:03:58.93,0:04:01.81,Default,,0,0,0,,{\kf17}K{\kf17}a{\kf17}n{\kf17}a{\kf11}d{\kf10}e{\kf21}t{\kf21}e {\kf19}i{\kf69}r{\kf69}u

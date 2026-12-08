@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' blob: data: file:; media-src 'self' blob: file:; connect-src 'self' file:; object-src 'none'; base-uri 'none'">
+    <title>Custom Song Player Wallpaper</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="vendor/fontawesome/css/fontawesome.min.css">
+    <link rel="stylesheet" href="vendor/fontawesome/css/solid.min.css">
+    <link rel="stylesheet" href="vendor/fontawesome/css/brands.min.css">
+</head>
+<body>
+    <div id="app-wrapper" tabindex="-1">
+        <div id="bg-container" data-transition="crossfade">
+            <div id="bg-layer-1" class="bg-layer active"></div>
+            <div id="bg-layer-2" class="bg-layer"></div>
+        </div>
+        <div id="local-video-container">
+            <video id="local-video" style="width: 100%; height: 100%; object-fit: cover; pointer-events: none; transition: opacity 0.4s; opacity: 0;" muted playsinline></video>
+        </div>
+        <div class="bg-overlay"></div>
+
+        <main class="container">
+            <div class="top-row">
+                <section class="player-widget glass">
+                    <div id="player-inner-content" style="display: flex; flex-direction: column; gap: 2vh; width: 100%; transition: opacity 0.3s ease;">
+                        <div class="cover-wrapper" id="cover-wrapper" tabindex="0" role="button" aria-label="Toggle Playlist" aria-expanded="false">
+                            <div class="cover-blur" id="cover-blur"></div>
+                            <img id="cover-img" alt="Album Cover">
+                            <div id="cover-fallback" class="cover-fallback" style="display: none;" aria-hidden="true"><i class="fas fa-music"></i></div>
+                        </div>
+                        <div class="track-info">
+                            <h1 id="track-title" class="thin-font">Loading...</h1>
+                            <h2 id="track-artist" class="thin-font"></h2>
+                        </div>
+
+                        <div class="progress-area">
+                            <div class="progress-container" id="progress-container">
+                                <div class="progress-hover-fill" id="progress-hover-fill"></div>
+                                <div class="progress-bar" id="progress-bar"></div>
+                                <div class="progress-thumb" id="progress-thumb"></div>
+                                <div class="progress-hover-tooltip thin-font" id="progress-hover-tooltip" aria-hidden="true">0:00</div>
+                            </div>
+                            <div class="time-info thin-font">
+                                <span id="current-time">0:00</span>
+                                <span id="total-time">0:00</span>
+                            </div>
+                        </div>
+
+                        <div class="controls">
+                            <button id="btn-shuffle" type="button" class="control-btn" title="Shuffle: Off" aria-label="Toggle Shuffle" aria-pressed="false"><i class="fas fa-random"></i></button>
+                            <button id="btn-prev" type="button" class="control-btn" title="Previous" aria-label="Previous Track" data-i18n-title="prevTrack"><i class="fas fa-step-backward"></i></button>
+                            <button id="btn-play" type="button" class="control-btn play-btn" title="Play / Pause" aria-label="Play / Pause" data-i18n-title="playPause"><i class="fas fa-play"></i></button>
+                            <button id="btn-next" type="button" class="control-btn" title="Next" aria-label="Next Track" data-i18n-title="nextTrack"><i class="fas fa-step-forward"></i></button>
+                            <button id="btn-repeat" type="button" class="control-btn" title="Repeat Mode" aria-label="Repeat Mode"><i class="fas fa-redo"></i></button>
+                        </div>
+
+                        <div class="volume-container">
+                            <i id="mute-icon" class="fas fa-volume-up control-btn" role="button" tabindex="0" title="Mute / Unmute" aria-label="Mute / Unmute" aria-pressed="false" data-i18n-title="muteUnmute" style="font-size: 1.8vh; width: 3vh; height: 3vh; display: flex; justify-content: center; align-items: center; margin-right: 1.5vh;"></i>
+                            <div class="progress-container" id="volume-progress-container" style="margin-bottom: 0; flex-grow: 1;">
+                                <div class="progress-bar" id="volume-bar" style="width: 100%;"></div>
+                                <div class="progress-thumb" id="volume-thumb" style="left: 100%;"></div>
+                            </div>
+                        </div>
+                        <audio id="audio-player"></audio>
+                    </div>
+                </section>
+
+                <section class="playlist-widget glass" id="playlist-widget">
+                    <div class="playlist-header thin-font">
+                        <div style="display: flex; align-items: center; gap: 1vh; min-width: 0;">
+                            <input type="checkbox" id="pl-select-all" class="pl-checkbox" title="Select All" aria-label="Select All Songs" data-i18n-title="selectAll">
+                            <div id="playlist-switcher" class="pl-switcher">
+                                <button id="pl-dropdown-btn" type="button" class="pl-dropdown-trigger thin-font" aria-haspopup="listbox" aria-expanded="false" aria-controls="pl-dropdown-menu" title="Switch or Manage Playlists" data-i18n-title="switchPlaylists">
+                                    <span id="pl-dropdown-label" class="pl-dropdown-label">Playlist</span>
+                                    <i class="fas fa-chevron-down pl-dropdown-caret" aria-hidden="true"></i>
+                                </button>
+                                <div id="pl-dropdown-menu" class="pl-dropdown-menu" style="display: none;" role="dialog" aria-label="Playlists Menu">
+                                    <div id="pl-dropdown-list" class="pl-dropdown-list" role="listbox" aria-label="Available Playlists"></div>
+                                    <button id="pl-new-trigger-btn" type="button" class="pl-new-trigger-btn thin-font" title="Create New Playlist" aria-label="Create New Playlist" data-i18n-title="createNewPlaylist">
+                                        <i class="fas fa-plus" aria-hidden="true"></i>
+                                        <span data-i18n="newPlaylist">New Playlist</span>
+                                    </button>
+                                    <div id="pl-dropdown-manage" class="pl-dropdown-manage" style="display: none;">
+                                        <div class="pl-manage-input-row">
+                                            <input type="text" id="pl-name-input" class="preset-input pl-name-input thin-font" placeholder="New playlist name..." aria-label="Playlist name" data-i18n-placeholder="newPlaylistPlaceholder" maxlength="32" autocomplete="off" spellcheck="false" inputmode="text">
+                                            <button id="pl-kbd-btn" class="pl-inline-icon-btn thin-font" type="button" title="Toggle On-Screen Keyboard (Desktop mode)" aria-label="Toggle Playlist On-Screen Keyboard" aria-expanded="false" aria-controls="pl-osk"><i class="fas fa-keyboard" aria-hidden="true"></i></button>
+                                            <button id="pl-save-name-btn" type="button" class="pl-inline-icon-btn confirm thin-font" title="Save" aria-label="Save Playlist Name" data-i18n-title="saveBtn"><i class="fas fa-check" aria-hidden="true"></i></button>
+                                            <button id="pl-cancel-rename-btn" type="button" class="pl-inline-icon-btn cancel thin-font" title="Cancel" aria-label="Cancel Editing" data-i18n-title="cancelBtn"><i class="fas fa-times" aria-hidden="true"></i></button>
+                                        </div>
+                                        <div id="pl-osk" class="preset-osk" style="display: none;" role="group" aria-label="Playlist On-Screen Keyboard"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pl-lang-controls">
+                            <button id="pl-lang-ja" type="button" class="sub-btn active" data-pl-lang="ja" aria-pressed="true" title="Japanese Track Titles" aria-label="Japanese Track Titles" data-i18n-title="plLangJa">JA</button>
+                            <button id="pl-lang-ro" type="button" class="sub-btn" data-pl-lang="romaji" aria-pressed="false" title="Romaji Track Titles" aria-label="Romaji Track Titles" data-i18n-title="plLangRo">RO</button>
+                            <button id="pl-lang-en" type="button" class="sub-btn" data-pl-lang="en" aria-pressed="false" title="English Track Titles" aria-label="English Track Titles" data-i18n-title="plLangEn">EN</button>
+                            <button id="pl-lang-ko" type="button" class="sub-btn" data-pl-lang="ko" aria-pressed="false" title="Korean Track Titles" aria-label="Korean Track Titles" data-i18n-title="plLangKo">KO</button>
+                            <button id="pl-lang-zh" type="button" class="sub-btn" data-pl-lang="zh" aria-pressed="false" title="Chinese Track Titles" aria-label="Chinese Track Titles" data-i18n-title="plLangZh">ZH</button>
+                            <button id="pl-lang-id" type="button" class="sub-btn" data-pl-lang="id" aria-pressed="false" title="Indonesian Track Titles" aria-label="Indonesian Track Titles" data-i18n-title="plLangId">ID</button>
+                        </div>
+                    </div>
+                    <div class="pl-search-row" id="pl-search-row">
+                        <div class="pl-search-input-wrap">
+                            <i class="fas fa-search pl-search-icon" aria-hidden="true"></i>
+                            <input type="text" id="pl-search-input" class="pl-search-input thin-font" placeholder="Search songs..." aria-label="Search songs" data-i18n-placeholder="searchSongsPlaceholder" maxlength="48" autocomplete="off" spellcheck="false" inputmode="text">
+                            <button id="pl-search-clear-btn" type="button" class="pl-inline-icon-btn" style="display: none;" title="Clear" aria-label="Clear Search" data-i18n-title="oskClear"><i class="fas fa-times" aria-hidden="true"></i></button>
+                            <button id="pl-search-kbd-btn" type="button" class="pl-inline-icon-btn" title="Toggle On-Screen Keyboard (Desktop mode)" aria-label="Toggle Search On-Screen Keyboard" aria-expanded="false" aria-controls="pl-search-osk"><i class="fas fa-keyboard" aria-hidden="true"></i></button>
+                            <button id="pl-add-song-btn" type="button" class="pl-inline-icon-btn" title="Add Custom Song" aria-label="Add Custom Song" data-i18n-title="addSongTitle"><i class="fas fa-plus" aria-hidden="true"></i></button>
+                        </div>
+                        <div id="pl-search-osk" class="preset-osk pl-search-osk" style="display: none;" role="group" aria-label="Playlist Search On-Screen Keyboard"></div>
+                    </div>
+                    <div class="playlist-items" id="playlist-items"></div>
+                    <div class="playlist-footer thin-font">
+                        <div style="display: flex; align-items: center; gap: 0.7vh;">
+                            <span data-i18n="totalSelectedTime">Total Selected Time</span>
+                            <button id="pl-restore-songs-btn" type="button" class="inline-restore-btn thin-font" style="display: none;" title="Restore Removed Songs"></button>
+                        </div>
+                        <span id="playlist-total-time">0:00</span>
+                    </div>
+                </section>
+            </div>
+
+            <div class="bottom-row" style="position: relative; display: flex; align-items: stretch; gap: 3vh; width: 100%;">
+                <section class="clock-widget glass settings-container">
+                    <button id="player-fold-btn" type="button" class="active" title="Toggle Player" aria-label="Toggle Player" aria-pressed="true" data-i18n-title="togglePlayer" style="position: absolute; top: 1.5vh; left: 1.5vh; font-size: 1.8vh; cursor: pointer; color: rgba(255,255,255,0.7); z-index: 10; transition: color 0.2s; background: none; border: none; padding: 0; font-family: inherit; display: inline-flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-music"></i>
+                    </button>
+
+                    <button id="settings-btn" type="button" class="settings-icon" title="Settings & Presets" aria-label="Settings & Presets" aria-expanded="false" aria-controls="settings-widget" data-i18n-title="settingsPresets">
+                        <i class="fas fa-cog"></i>
+                    </button>
+
+                    <button id="subtitle-btn" type="button" class="subtitle-icon active" title="Toggle Subtitles" aria-label="Toggle Subtitles" aria-pressed="true" data-i18n-title="toggleSubtitles">
+                        <i class="fas fa-closed-captioning"></i>
+                    </button>
+                    <div id="time-display" class="thin-font time-text">00:00:00</div>
+                    <div id="date-display" class="thin-font date-text">2026. 01. 01. THU</div>
+                </section>
+
+                <section id="subtitle-widget" class="glass show" data-sub-state="0" data-sub-layout="stacked">
+                    <div id="sub-toolbar" class="sub-toolbar">
+                        <div class="sub-controls sub-controls-left" role="group" aria-label="Top or Left Subtitle Language">
+                            <button type="button" class="sub-btn" data-side="left" data-lang="ja" title="Japanese Subtitles" aria-label="Left Japanese Subtitles" data-i18n-title="subLangJa" aria-pressed="false">JA</button>
+                            <button type="button" class="sub-btn" data-side="left" data-lang="romaji" title="Romaji Subtitles" aria-label="Left Romaji Subtitles" data-i18n-title="subLangRo" aria-pressed="false">RO</button>
+                            <button type="button" class="sub-btn" data-side="left" data-lang="en" title="English Subtitles" aria-label="Left English Subtitles" data-i18n-title="subLangEn" aria-pressed="false">EN</button>
+                            <button type="button" class="sub-btn" data-side="left" data-lang="ko" title="Korean Subtitles" aria-label="Left Korean Subtitles" data-i18n-title="subLangKo" aria-pressed="false">KO</button>
+                            <button type="button" class="sub-btn" data-side="left" data-lang="zh" title="Chinese Subtitles" aria-label="Left Chinese Subtitles" data-i18n-title="subLangZh" aria-pressed="false">ZH</button>
+                            <button type="button" class="sub-btn" data-side="left" data-lang="id" title="Indonesian Subtitles" aria-label="Left Indonesian Subtitles" data-i18n-title="subLangId" aria-pressed="false">ID</button>
+                        </div>
+                        <div class="sub-layout-controls" id="sub-layout-controls">
+                            <div class="sub-layout-group" role="group" aria-label="Subtitle Layout">
+                                <button type="button" class="sub-layout-btn active" data-layout="stacked" title="Stacked Subtitles (up to 2 languages)" aria-pressed="true" data-i18n="subStack" data-i18n-title="subStackTitle">Stack</button>
+                                <button type="button" class="sub-layout-btn" data-layout="side-by-side" title="Side-by-Side Subtitles (up to 2 languages)" aria-pressed="false" data-i18n="subSplit" data-i18n-title="subSplitTitle">Split</button>
+                            </div>
+                        </div>
+                        <div class="sub-controls sub-controls-right" role="group" aria-label="Bottom or Right Subtitle Language">
+                            <button type="button" class="sub-btn" data-side="right" data-lang="ja" title="Japanese Subtitles" aria-label="Right Japanese Subtitles" data-i18n-title="subLangJa" aria-pressed="false">JA</button>
+                            <button type="button" class="sub-btn" data-side="right" data-lang="romaji" title="Romaji Subtitles" aria-label="Right Romaji Subtitles" data-i18n-title="subLangRo" aria-pressed="false">RO</button>
+                            <button type="button" class="sub-btn" data-side="right" data-lang="en" title="English Subtitles" aria-label="Right English Subtitles" data-i18n-title="subLangEn" aria-pressed="false">EN</button>
+                            <button type="button" class="sub-btn" data-side="right" data-lang="ko" title="Korean Subtitles" aria-label="Right Korean Subtitles" data-i18n-title="subLangKo" aria-pressed="false">KO</button>
+                            <button type="button" class="sub-btn" data-side="right" data-lang="zh" title="Chinese Subtitles" aria-label="Right Chinese Subtitles" data-i18n-title="subLangZh" aria-pressed="false">ZH</button>
+                            <button type="button" class="sub-btn" data-side="right" data-lang="id" title="Indonesian Subtitles" aria-label="Right Indonesian Subtitles" data-i18n-title="subLangId" aria-pressed="false">ID</button>
+                        </div>
+                    </div>
+
+                    <div id="subtitle-layout">
+                        <div id="sub-side-left" class="sub-side">
+                            <div id="subtitle-container-left" class="sub-text-container">
+                                <div class="current-sub thin-font"><div class="sub-line sub-ja"></div><div class="sub-line sub-romaji"></div></div>
+                                <div class="next-sub thin-font"><div class="sub-line sub-ja"></div><div class="sub-line sub-romaji"></div></div>
+                            </div>
+                        </div>
+                        <div id="sub-divider"></div>
+                        <div id="sub-side-right" class="sub-side" style="display: none;">
+                            <div id="subtitle-container-right" class="sub-text-container">
+                                <div class="current-sub thin-font"></div>
+                                <div class="next-sub thin-font"></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="settings-widget" class="glass settings-panel">
+                    <div class="settings-column">
+                        <div class="thin-font settings-title" data-i18n="bgTitle">Background</div>
+                        <div class="settings-card settings-section-first">
+                            <label class="settings-label">
+                                <input type="radio" name="bg-mode" value="song_mv_full"> <span data-i18n="bgMvFull">MV (Full Screen)</span>
+                            </label>
+                            <label class="settings-label">
+                                <input type="radio" name="bg-mode" value="song_mv_small" checked> <span data-i18n="bgMvSmall">MV (Small Window)</span>
+                            </label>
+                            <label class="settings-label">
+                                <input type="radio" name="bg-mode" value="image"> <span data-i18n="bgImage">Image</span>
+                            </label>
+                        </div>
+                        <div class="settings-card">
+                            <div class="settings-stepper-row">
+                                <span class="thin-font settings-stepper-label" data-i18n="bgSize">BG Size</span>
+                                <div class="settings-stepper-ctrl">
+                                    <button id="bg-size-down" type="button" class="control-btn settings-step-btn" title="Decrease BG Size" aria-label="Decrease BG Size"><i class="fas fa-minus"></i></button>
+                                    <span id="bg-size-display" class="thin-font settings-val-wide">1.00X</span>
+                                    <button id="bg-size-up" type="button" class="control-btn settings-step-btn" title="Increase BG Size" aria-label="Increase BG Size"><i class="fas fa-plus"></i></button>
+                                </div>
+                            </div>
+                            <div class="settings-stepper-row">
+                                <span class="thin-font settings-stepper-label" data-i18n="bgXOffset">BG X-Offset</span>
+                                <div class="settings-stepper-ctrl">
+                                    <button id="bg-x-down" type="button" class="control-btn settings-step-btn" title="Move BG Left" aria-label="Move BG Left"><i class="fas fa-arrow-left"></i></button>
+                                    <span id="bg-x-display" class="thin-font settings-val-wide">0</span>
+                                    <button id="bg-x-up" type="button" class="control-btn settings-step-btn" title="Move BG Right" aria-label="Move BG Right"><i class="fas fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+                            <div class="settings-stepper-row">
+                                <span class="thin-font settings-stepper-label" data-i18n="bgYOffset">BG Y-Offset</span>
+                                <div class="settings-stepper-ctrl">
+                                    <button id="bg-y-down" type="button" class="control-btn settings-step-btn" title="Move BG Down" aria-label="Move BG Down"><i class="fas fa-arrow-down"></i></button>
+                                    <span id="bg-y-display" class="thin-font settings-val-wide">0</span>
+                                    <button id="bg-y-up" type="button" class="control-btn settings-step-btn" title="Move BG Up" aria-label="Move BG Up"><i class="fas fa-arrow-up"></i></button>
+                                </div>
+                            </div>
+                            <label class="settings-label">
+                                <input type="checkbox" id="chk-bg-mouse-anim" checked> <span data-i18n="bgMouseAnim">BG Mouse Animation</span>
+                            </label>
+                        </div>
+                        <div class="settings-card">
+                            <div class="thin-font settings-subhead" data-i18n="filterTitle">FILTER</div>
+                            <div class="settings-stepper-row">
+                                <span class="thin-font settings-stepper-label" data-i18n="brightness">Brightness</span>
+                                <div class="settings-stepper-ctrl">
+                                    <button id="bg-brightness-down" type="button" class="control-btn settings-step-btn" title="Decrease Brightness" aria-label="Decrease Brightness"><i class="fas fa-minus"></i></button>
+                                    <span id="bg-brightness-display" class="thin-font settings-val-sm">50</span>
+                                    <button id="bg-brightness-up" type="button" class="control-btn settings-step-btn" title="Increase Brightness" aria-label="Increase Brightness"><i class="fas fa-plus"></i></button>
+                                </div>
+                            </div>
+                            <div class="settings-stepper-row">
+                                <span class="thin-font settings-stepper-label" data-i18n="saturation">Saturation</span>
+                                <div class="settings-stepper-ctrl">
+                                    <button id="bg-saturation-down" type="button" class="control-btn settings-step-btn" title="Decrease Saturation" aria-label="Decrease Saturation"><i class="fas fa-minus"></i></button>
+                                    <span id="bg-saturation-display" class="thin-font settings-val-sm">60</span>
+                                    <button id="bg-saturation-up" type="button" class="control-btn settings-step-btn" title="Increase Saturation" aria-label="Increase Saturation"><i class="fas fa-plus"></i></button>
+                                </div>
+                            </div>
+                            <div class="settings-stepper-row">
+                                <span class="thin-font settings-stepper-label" data-i18n="contrast">Contrast</span>
+                                <div class="settings-stepper-ctrl">
+                                    <button id="bg-contrast-down" type="button" class="control-btn settings-step-btn" title="Decrease Contrast" aria-label="Decrease Contrast"><i class="fas fa-minus"></i></button>
+                                    <span id="bg-contrast-display" class="thin-font settings-val-sm">52</span>
+                                    <button id="bg-contrast-up" type="button" class="control-btn settings-step-btn" title="Increase Contrast" aria-label="Increase Contrast"><i class="fas fa-plus"></i></button>
+                                </div>
+                            </div>
+                            <div class="settings-stepper-row">
+                                <span class="thin-font settings-stepper-label" data-i18n="blur">Blur</span>
+                                <div class="settings-stepper-ctrl">
+                                    <button id="bg-blur-down" type="button" class="control-btn settings-step-btn" title="Decrease Blur" aria-label="Decrease Blur"><i class="fas fa-minus"></i></button>
+                                    <span id="bg-blur-display" class="thin-font settings-val-sm">0</span>
+                                    <button id="bg-blur-up" type="button" class="control-btn settings-step-btn" title="Increase Blur" aria-label="Increase Blur"><i class="fas fa-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="image-nav-container" class="settings-column settings-divider" style="display: flex;">
+                        <div class="thin-font settings-title" data-i18n="selectBgTitle">Select BG Image</div>
+
+                        <div id="bg-grid-wrapper">
+                            <div id="bg-grid"></div>
+                            <div id="bg-scrollbar" aria-hidden="true">
+                                <div id="bg-scroll-track">
+                                    <div id="bg-scroll-thumb"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; justify-content: space-between; gap: 0.9vh; margin-top: 0.4vh; width: 100%;">
+                            <button id="bg-grid-up-btn" type="button" class="control-btn glass" title="Previous Background Row" aria-label="Previous Background Row" style="flex: 1; height: 3.1vh; border-radius: 0.7vh; font-size: 1.4vh; cursor: pointer;"><i class="fas fa-chevron-up"></i></button>
+                            <button id="bg-grid-down-btn" type="button" class="control-btn glass" title="Next Background Row" aria-label="Next Background Row" style="flex: 1; height: 3.1vh; border-radius: 0.7vh; font-size: 1.4vh; cursor: pointer;"><i class="fas fa-chevron-down"></i></button>
+                        </div>
+
+                        <div style="display: flex; justify-content: space-between; gap: 0.9vh; width: 100%;">
+                            <button id="bg-grid-double-up-btn" type="button" class="control-btn glass" title="Previous Background Page" aria-label="Previous Background Page" style="flex: 1; height: 3.1vh; border-radius: 0.7vh; font-size: 1.4vh; cursor: pointer;"><i class="fas fa-angles-up"></i></button>
+                            <button id="bg-grid-double-down-btn" type="button" class="control-btn glass" title="Next Background Page" aria-label="Next Background Page" style="flex: 1; height: 3.1vh; border-radius: 0.7vh; font-size: 1.4vh; cursor: pointer;"><i class="fas fa-angles-down"></i></button>
+                        </div>
+
+                        <div id="default-bg-action-container" style="margin-top: 0.4vh; display: flex; justify-content: flex-start; width: 100%;">
+                            <label class="settings-label">
+                                <input type="checkbox" id="chk-use-default-bg" checked> <span data-i18n="useSongDefault">Use Song's Default</span>
+                            </label>
+                        </div>
+                        <label class="settings-label" title="Automatically cycle through all background images in a loop" data-i18n-title="slideshowTitle">
+                            <input type="checkbox" id="chk-bg-slideshow"> <span data-i18n="slideshow">Slideshow</span>
+                        </label>
+                        <div id="bg-slideshow-every-row" class="settings-stepper-row" style="display: none;">
+                            <span class="thin-font settings-stepper-label" data-i18n="everyLabel">Every</span>
+                            <div class="settings-stepper-ctrl">
+                                <button id="bg-slideshow-down" type="button" class="control-btn settings-step-btn" title="Decrease Slideshow Interval" aria-label="Decrease Slideshow Interval"><i class="fas fa-minus"></i></button>
+                                <span id="bg-slideshow-display" class="thin-font settings-val-wide">15s</span>
+                                <button id="bg-slideshow-up" type="button" class="control-btn settings-step-btn" title="Increase Slideshow Interval" aria-label="Increase Slideshow Interval"><i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="bg-custom-actions">
+                            <button id="bg-add-btn" type="button" class="inline-add-btn thin-font" title="Add Custom Background" data-i18n-title="addBgTitle">
+                                <i class="fas fa-plus" aria-hidden="true"></i> <span data-i18n="addBgBtn">Add BG</span>
+                            </button>
+                            <input type="file" id="bg-file-input" accept=".png,.jpg,.jpeg,.webp,.gif,.avif,.bmp,image/*" multiple style="display: none;">
+                        </div>
+                        <button id="bg-restore-btn" type="button" class="inline-restore-btn thin-font" style="display: none; width: 100%; margin-top: 0.4vh;" title="Restore Removed Backgrounds"></button>
+                    </div>
+
+                    <div class="settings-column settings-divider">
+                        <div class="thin-font settings-title" data-i18n="layoutTitle">Layout</div>
+                        <div class="settings-card settings-section-first">
+                            <label class="settings-label">
+                                <input type="checkbox" id="chk-show-furigana" checked>
+                                <span data-i18n="showRuby">Show Ruby</span>
+                            </label>
+                            <label class="settings-label" title="Fills each lyric line in time with the song's vocal phrasing" data-i18n-title="karaokeWipeTitle">
+                                <input type="checkbox" id="chk-karaoke-wipe" checked>
+                                <span data-i18n="karaokeWipe">Karaoke Wipe</span>
+                            </label>
+                            <label class="settings-label" title="Colors lines by singer on duet & group tracks" data-i18n-title="singerColorsTitle">
+                                <input type="checkbox" id="chk-singer-colors" checked>
+                                <span data-i18n="singerColors">Singer Colors</span>
+                            </label>
+                            <label class="settings-label">
+                                <input type="checkbox" id="mirror-layout-checkbox">
+                                <span data-i18n="mirrorLayout">Mirror Layout</span>
+                            </label>
+                            <label class="settings-label">
+                                <input type="checkbox" id="center-y-checkbox">
+                                <span data-i18n="centerVertically">Center Vertically</span>
+                            </label>
+                        </div>
+                        <div class="settings-card">
+                            <div class="settings-stepper-row">
+                                <span class="thin-font settings-stepper-label" data-i18n="layoutX">Layout X</span>
+                                <div class="settings-stepper-ctrl">
+                                    <button id="layout-x-down" type="button" class="control-btn settings-step-btn" title="Move Layout Left" aria-label="Move Layout Left"><i class="fas fa-arrow-left"></i></button>
+                                    <span id="layout-x-display" class="thin-font settings-val-sm">0</span>
+                                    <button id="layout-x-up" type="button" class="control-btn settings-step-btn" title="Move Layout Right" aria-label="Move Layout Right"><i class="fas fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+                            <div class="settings-stepper-row">
+                                <span class="thin-font settings-stepper-label" data-i18n="layoutY">Layout Y</span>
+                                <div class="settings-stepper-ctrl">
+                                    <button id="layout-y-down" type="button" class="control-btn settings-step-btn" title="Move Layout Down" aria-label="Move Layout Down"><i class="fas fa-arrow-down"></i></button>
+                                    <span id="layout-y-display" class="thin-font settings-val-sm">0</span>
+                                    <button id="layout-y-up" type="button" class="control-btn settings-step-btn" title="Move Layout Up" aria-label="Move Layout Up"><i class="fas fa-arrow-up"></i></button>
+                                </div>
+                            </div>
+                            <div class="settings-stepper-row">
+                                <span class="thin-font settings-stepper-label" data-i18n="globalX">Global X</span>
+                                <div class="settings-stepper-ctrl">
+                                    <button id="global-x-down" type="button" class="control-btn settings-step-btn" title="Move Global Left" aria-label="Move Global Left"><i class="fas fa-arrow-left"></i></button>
+                                    <span id="global-x-display" class="thin-font settings-val-sm">0</span>
+                                    <button id="global-x-up" type="button" class="control-btn settings-step-btn" title="Move Global Right" aria-label="Move Global Right"><i class="fas fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+                            <div class="settings-stepper-row">
+                                <span class="thin-font settings-stepper-label" data-i18n="globalY">Global Y</span>
+                                <div class="settings-stepper-ctrl">
+                                    <button id="global-y-down" type="button" class="control-btn settings-step-btn" title="Move Global Down" aria-label="Move Global Down"><i class="fas fa-arrow-down"></i></button>
+                                    <span id="global-y-display" class="thin-font settings-val-sm">0</span>
+                                    <button id="global-y-up" type="button" class="control-btn settings-step-btn" title="Move Global Up" aria-label="Move Global Up"><i class="fas fa-arrow-up"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="settings-card">
+                            <div class="settings-stepper-row">
+                                <span class="thin-font settings-stepper-label" data-i18n="smallMvX">Small MV X</span>
+                                <div class="settings-stepper-ctrl">
+                                    <button id="mv-x-down" type="button" class="control-btn settings-step-btn" title="Move Small MV Left" aria-label="Move Small MV Left"><i class="fas fa-arrow-left"></i></button>
+                                    <span id="mv-x-display" class="thin-font settings-val-sm">0</span>
+                                    <button id="mv-x-up" type="button" class="control-btn settings-step-btn" title="Move Small MV Right" aria-label="Move Small MV Right"><i class="fas fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+                            <div class="settings-stepper-row">
+                                <span class="thin-font settings-stepper-label" data-i18n="smallMvY">Small MV Y</span>
+                                <div class="settings-stepper-ctrl">
+                                    <button id="mv-y-down" type="button" class="control-btn settings-step-btn" title="Move Small MV Down" aria-label="Move Small MV Down"><i class="fas fa-arrow-down"></i></button>
+                                    <span id="mv-y-display" class="thin-font settings-val-sm">0</span>
+                                    <button id="mv-y-up" type="button" class="control-btn settings-step-btn" title="Move Small MV Up" aria-label="Move Small MV Up"><i class="fas fa-arrow-up"></i></button>
+                                </div>
+                            </div>
+                            <div class="settings-stepper-row">
+                                <span class="thin-font settings-stepper-label" data-i18n="smallMvSize">Small MV Size</span>
+                                <div class="settings-stepper-ctrl">
+                                    <button id="mv-size-down" type="button" class="control-btn settings-step-btn" title="Decrease Small MV Size" aria-label="Decrease Small MV Size"><i class="fas fa-minus"></i></button>
+                                    <span id="mv-size-display" class="thin-font settings-val-wide">1.00x</span>
+                                    <button id="mv-size-up" type="button" class="control-btn settings-step-btn" title="Increase Small MV Size" aria-label="Increase Small MV Size"><i class="fas fa-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="settings-column settings-divider">
+                        <div class="thin-font settings-title" data-i18n="clockVisTitle">Clock &amp; Visualizer</div>
+                        <div class="settings-card settings-section-first">
+                            <label class="settings-label">
+                                <input type="checkbox" id="vis-toggle-checkbox" checked>
+                                <span data-i18n="visualizer">Visualizer</span>
+                            </label>
+                            <label class="settings-label">
+                                <input type="checkbox" id="chk-clock-24h" checked>
+                                <span data-i18n="clock24h">24-Hour Format</span>
+                            </label>
+                            <label class="settings-label">
+                                <input type="checkbox" id="chk-clock-sec" checked>
+                                <span data-i18n="showSeconds">Show Seconds</span>
+                            </label>
+                            <label class="settings-label">
+                                <input type="checkbox" id="chk-clock-time" checked>
+                                <span data-i18n="showTime">Show Time</span>
+                            </label>
+                            <label class="settings-label">
+                                <input type="checkbox" id="chk-clock-jst">
+                                <span data-i18n="useJst">Use JST (Tokyo)</span>
+                            </label>
+                            <label class="settings-label">
+                                <input type="checkbox" id="chk-clock-order" checked>
+                                <span data-i18n="timeOnTop">Time on Top</span>
+                            </label>
+                            <label class="settings-label" title="Keep the clock framed and docked in place even when other panels are hidden (uncheck for frameless draggable clock)" data-i18n-title="lockClockTitle">
+                                <input type="checkbox" id="chk-clock-lock">
+                                <span data-i18n="lockClock">Lock Clock</span>
+                            </label>
+                        </div>
+                        <div class="settings-card">
+                            <div class="settings-dropdown-row">
+                                <span class="thin-font settings-stepper-label" data-i18n="dateFormat">Date Format</span>
+                                <button id="clock-date-cycle-btn" type="button" class="clock-date-cycle-btn thin-font" title="Click to change date format" data-i18n-title="dateFormatTitle">DD/MM/YYYY</button>
+                            </div>
+                            <div class="perf-mode-group clock-weekday-group" role="group" aria-label="Weekday Display">
+                                <button type="button" class="seg-pill-btn clock-weekday-btn thin-font active" data-weekday="short">TUE</button>
+                                <button type="button" class="seg-pill-btn clock-weekday-btn thin-font" data-weekday="full">Tuesday</button>
+                                <button type="button" class="seg-pill-btn clock-weekday-btn thin-font" data-weekday="off" data-i18n="weekdayOff">Off</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="presets-column" class="settings-column settings-divider">
+                        <div class="thin-font settings-title" data-i18n="presetsTitle">Presets</div>
+                        <select id="preset-select" class="preset-select thin-font" style="display: none;" aria-label="Select Preset"></select>
+                        <div id="preset-custom-select" class="preset-custom-select thin-font" tabindex="0" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-controls="preset-custom-options" aria-label="Select Preset">
+                            <div id="preset-custom-selected" class="preset-custom-selected" data-i18n="selectPreset">Select Preset</div>
+                            <div id="preset-custom-options" class="preset-custom-options" style="display: none;" role="listbox"></div>
+                        </div>
+                        <div class="preset-name-row">
+                            <input type="text" id="preset-name-input" class="preset-input thin-font" placeholder="New preset name..." aria-label="New preset name" data-i18n-placeholder="newPresetPlaceholder" maxlength="48" autocomplete="off" spellcheck="false" inputmode="text">
+                            <button id="preset-kbd-btn" class="preset-kbd-btn thin-font" type="button" title="Toggle On-Screen Keyboard (Desktop mode)" aria-label="Toggle On-Screen Keyboard" aria-expanded="false" aria-controls="preset-osk"><i class="fas fa-keyboard"></i></button>
+                        </div>
+                        <div id="preset-osk" class="preset-osk" style="display: none;" role="group" aria-label="On-Screen Keyboard"></div>
+                        <div class="preset-btn-row">
+                            <button id="preset-load-btn" class="preset-btn thin-font" type="button" data-i18n="loadBtn">Load</button>
+                            <button id="preset-save-btn" class="preset-btn preset-btn-primary thin-font" type="button" data-i18n="saveNewBtn">Save New</button>
+                        </div>
+                        <div class="preset-btn-row preset-secondary-row" id="preset-secondary-row">
+                            <button id="preset-update-btn" class="preset-btn preset-btn-ghost thin-font" type="button" data-i18n="overwriteBtn">Overwrite</button>
+                            <button id="preset-delete-btn" class="preset-btn preset-btn-ghost preset-btn-danger thin-font" type="button" data-i18n="deleteBtn">Delete</button>
+                        </div>
+                        <div style="flex-grow: 1; min-height: 0.8vh;"></div>
+                        <div id="custom-transfer-row" class="settings-btn-pair" style="margin-bottom: 0.55vh;">
+                            <button id="export-custom-btn" type="button" class="glass thin-font settings-action-btn settings-action-compact" title="Export custom songs, BGs, settings, presets & playlists (.spbackup)" data-i18n-title="exportCustomTitle"><i class="fas fa-file-export" aria-hidden="true"></i> <span data-i18n="exportCustomBtn">Export</span></button>
+                            <button id="import-custom-btn" type="button" class="glass thin-font settings-action-btn settings-action-compact" title="Import custom backup (.spbackup)" data-i18n-title="importCustomTitle"><i class="fas fa-file-import" aria-hidden="true"></i> <span data-i18n="importCustomBtn">Import</span></button>
+                            <input type="file" id="import-custom-file-input" accept=".spbackup" style="display: none;">
+                        </div>
+                        <button id="credit-btn" type="button" class="glass thin-font settings-action-btn" style="margin-bottom: 0.55vh;" data-i18n="creditsBtn">Credits</button>
+                        <button id="reset-settings-btn" type="button" class="glass thin-font settings-action-btn settings-danger-btn" data-i18n="resetSettingsBtn">Reset Settings</button>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <div class="visualizer-container" style="display: none;">
+            <canvas id="visualizer"></canvas>
+        </div>
+        <div id="confirm-delete-modal" class="glass" role="dialog" aria-modal="true" aria-label="Confirm Delete">
+            <div class="confirm-delete-body thin-font">
+                <div class="confirm-delete-header">
+                    <div class="confirm-delete-icon-wrap">
+                        <i class="fas fa-trash-alt" aria-hidden="true"></i>
+                    </div>
+                    <h3 id="confirm-delete-title">Confirm Removal</h3>
+                </div>
+                <div id="confirm-delete-preview" class="confirm-delete-preview" style="display: none;">
+                    <img id="confirm-preview-thumb" class="confirm-preview-thumb" alt="Preview">
+                    <div class="confirm-preview-meta">
+                        <div id="confirm-preview-title" class="confirm-preview-title"></div>
+                        <div id="confirm-preview-sub" class="confirm-preview-sub"></div>
+                    </div>
+                </div>
+                <p id="confirm-delete-msg" class="confirm-delete-msg"></p>
+                <div id="confirm-delete-details" class="confirm-delete-details" style="display: none;"></div>
+                <label id="confirm-delete-option-row" class="confirm-delete-option-row" style="display: none;">
+                    <input type="checkbox" id="confirm-delete-option-chk">
+                    <span id="confirm-delete-option-label"></span>
+                </label>
+                <p id="confirm-delete-hint" class="confirm-delete-hint"></p>
+                <div class="confirm-delete-actions">
+                    <button id="confirm-delete-no" type="button" class="confirm-no-btn thin-font">
+                        <i class="fas fa-times" aria-hidden="true"></i> <span data-i18n="cancelBtn">Cancel</span>
+                    </button>
+                    <button id="confirm-delete-yes" type="button" class="confirm-yes-btn thin-font">
+                        <i class="fas fa-trash-alt" aria-hidden="true"></i> <span>Delete</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="restore-modal" class="glass" role="dialog" aria-modal="true" aria-label="Restore Items">
+            <div class="restore-modal-header thin-font">
+                <div class="restore-header-title-wrap">
+                    <i class="fas fa-trash-restore" aria-hidden="true"></i>
+                    <h2 id="restore-modal-title">Restore Deleted Items</h2>
+                </div>
+                <button id="close-restore-modal-btn" type="button" class="control-btn" aria-label="Close" style="width: 3vh; height: 3vh; font-size: 1.8vh;"><i class="fas fa-times"></i></button>
+            </div>
+            <div id="restore-items-list" class="restore-items-list thin-font"></div>
+            <div class="restore-modal-footer thin-font">
+                <button id="restore-all-btn" type="button" class="restore-all-btn thin-font">
+                    <i class="fas fa-undo" aria-hidden="true"></i> <span data-i18n="restoreAllBtn">Restore All</span>
+                </button>
+                <button id="empty-bin-btn" type="button" class="restore-empty-all-btn thin-font">
+                    <i class="fas fa-trash-alt" aria-hidden="true"></i> <span data-i18n="emptyBinBtn">Delete All Permanently</span>
+                </button>
+                <button id="restore-done-btn" type="button" class="restore-done-btn thin-font" data-i18n="doneBtn">Done</button>
+            </div>
+        </div>
+
+        <div id="add-song-modal" class="glass" role="dialog" aria-modal="true" aria-label="Add Custom Song">
+            <div class="restore-modal-header thin-font">
+                <div class="restore-header-title-wrap">
+                    <i class="fas fa-music" aria-hidden="true"></i>
+                    <h2 id="add-song-modal-title" data-i18n="addSongModalTitle">Add Custom Song</h2>
+                </div>
+                <button id="close-add-song-btn" type="button" class="control-btn" aria-label="Close" style="width: 3vh; height: 3vh; font-size: 1.8vh;"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="add-song-body thin-font">
+                <div class="add-song-field">
+                    <label for="add-song-title" class="add-song-label"><span data-i18n="addSongTitleLabel">Title</span> <span class="add-song-tag req" data-i18n="addSongRequiredTag">*</span></label>
+                    <div class="add-song-input-row">
+                        <input type="text" id="add-song-title" class="preset-input thin-font" maxlength="80" autocomplete="off" spellcheck="false" inputmode="text" required>
+                        <button id="add-song-title-kbd-btn" class="pl-inline-icon-btn thin-font" type="button" title="Toggle On-Screen Keyboard (Desktop mode)" aria-label="Toggle Title On-Screen Keyboard" aria-expanded="false" aria-controls="add-song-title-osk"><i class="fas fa-keyboard" aria-hidden="true"></i></button>
+                    </div>
+                    <div id="add-song-title-osk" class="preset-osk add-song-osk" style="display: none;" role="group" aria-label="Title On-Screen Keyboard"></div>
+                </div>
+                <div class="add-song-field">
+                    <label for="add-song-artist" class="add-song-label"><span data-i18n="addSongArtistLabel">Artist</span> <span class="add-song-tag" data-i18n="addSongOptionalTag">(Optional)</span></label>
+                    <div class="add-song-input-row">
+                        <input type="text" id="add-song-artist" class="preset-input thin-font" maxlength="80" autocomplete="off" spellcheck="false" inputmode="text">
+                        <button id="add-song-artist-kbd-btn" class="pl-inline-icon-btn thin-font" type="button" title="Toggle On-Screen Keyboard (Desktop mode)" aria-label="Toggle Artist On-Screen Keyboard" aria-expanded="false" aria-controls="add-song-artist-osk"><i class="fas fa-keyboard" aria-hidden="true"></i></button>
+                    </div>
+                    <div id="add-song-artist-osk" class="preset-osk add-song-osk" style="display: none;" role="group" aria-label="Artist On-Screen Keyboard"></div>
+                </div>
+                <div class="add-song-file-row">
+                    <label for="add-song-audio-input" class="add-song-pick-btn thin-font">
+                        <i class="fas fa-file-audio" aria-hidden="true"></i> <span data-i18n="addSongAudioLabel">Audio File</span> <span class="add-song-tag req" data-i18n="addSongRequiredTag">*</span>
+                    </label>
+                    <span id="add-song-audio-name" class="add-song-file-name" data-i18n="addSongNoFile">No file chosen</span>
+                    <button id="add-song-audio-clear" type="button" class="add-song-file-clear" aria-label="Clear audio file" style="display: none;">&times;</button>
+                    <input type="file" id="add-song-audio-input" accept=".mp3,.flac,.wav,.ogg,.m4a,.aac,.opus,audio/*" style="display: none;">
+                </div>
+                <div class="add-song-file-row">
+                    <label for="add-song-cover-input" class="add-song-pick-btn thin-font">
+                        <i class="fas fa-image" aria-hidden="true"></i> <span data-i18n="addSongCoverLabel">Cover Art</span> <span class="add-song-tag" data-i18n="addSongOptionalTag">(Optional)</span>
+                    </label>
+                    <span id="add-song-cover-name" class="add-song-file-name" data-i18n="addSongNoFile">No file chosen</span>
+                    <button id="add-song-cover-clear" type="button" class="add-song-file-clear" aria-label="Clear cover image" style="display: none;">&times;</button>
+                    <input type="file" id="add-song-cover-input" accept=".png,.jpg,.jpeg,.webp,.gif,.avif,.bmp,image/*" style="display: none;">
+                </div>
+                <div class="add-song-file-row">
+                    <label for="add-song-mv-input" class="add-song-pick-btn thin-font">
+                        <i class="fas fa-film" aria-hidden="true"></i> <span data-i18n="addSongMvLabel">MV / Video</span> <span class="add-song-tag" data-i18n="addSongOptionalTag">(Optional)</span>
+                    </label>
+                    <span id="add-song-mv-name" class="add-song-file-name" data-i18n="addSongNoFile">No file chosen</span>
+                    <button id="add-song-mv-clear" type="button" class="add-song-file-clear" aria-label="Clear MV video" style="display: none;">&times;</button>
+                    <input type="file" id="add-song-mv-input" accept=".webm,video/webm" style="display: none;">
+                </div>
+                <div class="add-song-file-row">
+                    <label for="add-song-default-bg-input" class="add-song-pick-btn thin-font">
+                        <i class="fas fa-image" aria-hidden="true"></i> <span data-i18n="addSongDefaultBgLabel">Default BG</span> <span class="add-song-tag" data-i18n="addSongOptionalTag">(Optional)</span>
+                    </label>
+                    <span id="add-song-default-bg-name" class="add-song-file-name" data-i18n="addSongNoFile">No file chosen</span>
+                    <button id="add-song-default-bg-clear" type="button" class="add-song-file-clear" aria-label="Clear default background" style="display: none;">&times;</button>
+                    <input type="file" id="add-song-default-bg-input" accept=".png,.jpg,.jpeg,.webp,.gif,.avif,.bmp,image/*" style="display: none;">
+                </div>
+                <div class="add-song-srt-section">
+                    <div class="add-song-file-row">
+                        <label for="add-song-srt-input" class="add-song-pick-btn thin-font">
+                            <i class="fas fa-closed-captioning" aria-hidden="true"></i> <span data-i18n="addSongSrtLabel">Subtitle .srt/.lrc/.ass</span> <span class="add-song-tag" data-i18n="addSongOptionalTag">(Optional)</span>
+                        </label>
+                        <span id="add-song-srt-format-hint" class="add-song-file-name" data-i18n="addSongSrtSuffixHint">_ja/_jp, _romaji/_ro, _en, _ko/_kr, _zh/_cn, _id (max 6)</span>
+                        <input type="file" id="add-song-srt-input" multiple style="display: none;">
+                    </div>
+                    <div id="add-song-srt-list" class="add-song-srt-list"></div>
+                    <div id="add-song-srt-error" class="add-song-srt-error" style="display: none;"></div>
+                </div>
+                <p id="add-song-hint" class="confirm-delete-hint" data-i18n="addSongHint">Cover art, MV (.webm), and subtitles (.srt/.lrc/.ass) are optional. Without audio, MV audio is used. Subtitles require a language suffix (_ja/_jp, _romaji/_ro, _en, _ko/_kr, _zh/_cn, _id); word-timed .lrc/.ass give exact mid-line karaoke speed (UTF-8/UTF-16/Shift-JIS; optional [M]/[F]/[A]/[B]/[S1]-[S8] singer tags).</p>
+            </div>
+            <div class="restore-modal-footer thin-font">
+                <button id="add-song-cancel-btn" type="button" class="confirm-no-btn thin-font" data-i18n="cancelBtn">Cancel</button>
+                <button id="add-song-save-btn" type="button" class="restore-done-btn thin-font" disabled data-i18n="addSongSubmitBtn">Add Song</button>
+            </div>
+        </div>
+
+        <div id="credit-modal" class="glass" role="dialog" aria-modal="true" aria-label="Credits">
+            <div class="credit-header thin-font">
+                <h2 data-i18n="creditsTitle">Credits</h2>
+                <button id="close-credit-btn" type="button" class="control-btn" aria-label="Close Credits" style="width: 3vh; height: 3vh; font-size: 2vh;"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="credit-body">
+                <div class="credit-content thin-font">
+                    <div class="credit-section">
+                    <h3 data-i18n="creditOriginal">Original Base Created by</h3>
+                    <div class="credit-item"><span>DACCHI</span></div>
+                </div>
+                <div class="credit-section">
+                    <h3 data-i18n="creditUpgraded">Upgraded &amp; Maintained by</h3>
+                    <div class="credit-item"><span>Noshiro</span></div>
+                </div>
+                <div class="credit-section">
+                    <h3 data-i18n="creditSongsMvs">Songs &amp; Most MVs</h3>
+                    <div class="credit-item">
+                        <span>『超かぐや姫 ! 』公式</span>
+                        <div class="credit-links">
+                            <i class="fab fa-youtube credit-icon" tabindex="0" role="button" data-link="https://www.youtube.com/channel/UCNrdR2m8fxDBNbxJDBFPFNQ" title="Copy YouTube Link"></i>
+                            <i class="fa-brands fa-x-twitter credit-icon" tabindex="0" role="button" data-link="https://x.com/Cho_KaguyaHime" title="Copy X Link"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="credit-section">
+                    <h3 data-i18n="creditMeltMv">Melt MV</h3>
+                    <div class="credit-item">
+                        <span>ryo (supercell)</span>
+                        <div class="credit-links">
+                            <i class="fab fa-youtube credit-icon" tabindex="0" role="button" data-link="https://www.youtube.com/@spclryo2673" title="Copy YouTube Link"></i>
+                            <i class="fa-brands fa-x-twitter credit-icon" tabindex="0" role="button" data-link="https://x.com/ryo_spcl" title="Copy X Link"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="credit-section">
+                    <h3 data-i18n="creditRayMv">ray MV</h3>
+                    <div class="credit-item">
+                        <span>あきねこ</span>
+                        <div class="credit-links">
+                            <i class="fab fa-youtube credit-icon" tabindex="0" role="button" data-link="https://www.youtube.com/@Akineko_01" title="Copy YouTube Link"></i>
+                            <i class="fa-brands fa-x-twitter credit-icon" tabindex="0" role="button" data-link="https://x.com/AKINeCO916" title="Copy X Link"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="credit-section">
+                    <h3 data-i18n="creditSpecialThanks">Special Thanks</h3>
+                    <div class="credit-item">
+                        <span>Korean CPK! Community</span>
+                        <div class="credit-links">
+                            <i class="fas fa-globe credit-icon" tabindex="0" role="button" data-link="https://gall.dcinside.com/mgallery/board/lists/?id=chokaguyahime" title="Copy Community Link"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="credit-section">
+                    <h3 data-i18n="creditKaraokeTiming">Karaoke Timing (CC-BY-SA 4.0)</h3>
+                    <div class="credit-item">
+                        <span>Kara.moe (Karaoke Mugen)</span>
+                        <div class="credit-links">
+                            <i class="fas fa-globe credit-icon" tabindex="0" role="button" data-link="https://kara.moe" title="Copy Kara.moe Link"></i>
+                            <i class="fa-brands fa-creative-commons credit-icon" tabindex="0" role="button" data-link="https://creativecommons.org/licenses/by-sa/4.0/" title="Copy CC-BY-SA 4.0 License Link"></i>
+                        </div>
+                    </div>
+                    <div class="credit-subnote" data-i18n="creditKaraokeAuthors">Authors: Azurys, HayatoKurokami, natsumi, Nemesise, Rinchama, Sodachi, TACHYON (timings adapted)</div>
+                </div>
+                <div class="credit-section">
+                    <h3 data-i18n="creditIcons">Icons (CC BY 4.0 / OFL 1.1 / MIT)</h3>
+                    <div class="credit-item">
+                        <span>Font Awesome Free 7.3.1</span>
+                        <div class="credit-links">
+                            <i class="fa-brands fa-font-awesome credit-icon" tabindex="0" role="button" data-link="https://fontawesome.com/license/free" title="Copy Font Awesome License Link"></i>
+                            <i class="fa-brands fa-creative-commons credit-icon" tabindex="0" role="button" data-link="https://creativecommons.org/licenses/by/4.0/" title="Copy CC BY 4.0 License Link"></i>
+                        </div>
+                    </div>
+                </div>
+                    <div class="credit-footer-note">
+                        <span data-i18n="creditRefNote">Korean Translation Reference: 레무0_0, kairan</span><br>
+                        <span data-i18n="creditDisclaimer1">This wallpaper is created for non-commercial, fan-made purposes only.</span><br>
+                        <span data-i18n="creditDisclaimer2">All copyrights to the music, videos, and original works belong to their respective creators.</span>
+                    </div>
+                </div>
+                <div id="credit-scrollbar">
+                    <button id="credit-scroll-up" type="button" aria-label="Scroll Credits Up" title="Scroll Credits Up"><i class="fas fa-chevron-up"></i></button>
+                    <div id="credit-scroll-track" aria-hidden="true">
+                        <div id="credit-scroll-thumb"></div>
+                    </div>
+                    <button id="credit-scroll-down" type="button" aria-label="Scroll Credits Down" title="Scroll Credits Down"><i class="fas fa-chevron-down"></i></button>
+                </div>
+            </div>
+        </div>
+        <div id="credit-toast" class="thin-font" data-i18n="copiedToast">✔ Copied!</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

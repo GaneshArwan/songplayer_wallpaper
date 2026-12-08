@@ -1,0 +1,68 @@
+﻿[Script Info]
+Title: ハッピーシンセサイザ [ID]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: F,Arial,54,&H00C28AFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: M,Arial,54,&H00FFB86F,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.01,0:00:03.27,Default,,0,0,0,,{\kf43}Happy {\kf83}Synthesizer
+Dialogue: 0,0:00:03.27,0:00:05.37,Default,,0,0,0,,{\kf43}Melodi {\kf36}yang {\kf43}mampu {\kf88}menjangkau
+Dialogue: 0,0:00:05.37,0:00:07.24,Default,,0,0,0,,{\kf57}lubuk {\kf45}hatimu {\kf85}terdalam
+Dialogue: 0,0:00:07.24,0:00:09.40,Default,,0,0,0,,{\kf24}akan {\kf50}kumainkan {\kf105}untukmu
+Dialogue: 0,0:00:16.39,0:00:18.05,Default,,0,0,0,,{\kf30}Cinta {\kf48}bertepuk {\kf40}sebelah {\kf40}tangan
+Dialogue: 0,0:00:18.05,0:00:20.00,Default,,0,0,0,,{\kf49}yang {\kf70}pupus {\kf74}fana
+Dialogue: 0,0:00:20.00,0:00:21.71,Default,,0,0,0,,{\kf39}Bila {\kf54}dikenang {\kf66}sekarang
+Dialogue: 0,0:00:21.71,0:00:23.60,Default,,0,0,0,,{\kf36}hanyalah {\kf17}bahan {\kf66}tertawaan {\kf37}ya
+Dialogue: 0,0:00:23.60,0:00:25.26,Default,,0,0,0,,{\kf46}Segala {\kf20}hal {\kf26}yang {\kf74}kupandang
+Dialogue: 0,0:00:25.26,0:00:27.20,Default,,0,0,0,,{\kf28}dulu {\kf43}tampak {\kf42}begitu {\kf65}bersinar
+Dialogue: 0,0:00:27.20,0:00:28.86,Default,,0,0,0,,{\kf5}{\kf91}Hari-hari {\kf44}indah {\kf26}itu
+Dialogue: 0,0:00:28.86,0:00:30.96,Default,,0,0,0,,{\kf28}kini {\kf56}tersenyum {\kf56}cerah
+Dialogue: 0,0:00:30.96,0:00:32.50,Default,,0,0,0,,{\kf25}Haruskah {\kf26}kita {\kf31}hanya {\kf61}belajar
+Dialogue: 0,0:00:32.50,0:00:34.51,Default,,0,0,0,,{\kf46}tentang {\kf26}cara {\kf59}menahan {\kf58}diri?
+Dialogue: 0,0:00:34.51,0:00:36.06,Default,,0,0,0,,{\kf50}"Cepatlah {\kf32}menjadi {\kf25}dewasa {\kf48}ya?"
+Dialogue: 0,0:00:36.06,0:00:38.07,Default,,0,0,0,,{\kf8}{\kf6}Tak {\kf15}perlu {\kf31}menjadi {\kf28}dewasa {\kf9}pun {\kf19}tak {\kf46}apa
+Dialogue: 0,0:00:38.07,0:00:39.64,Default,,0,0,0,,{\kf36}Banyak {\kf13}hal {\kf26}yang {\kf22}tak {\kf60}kutahu
+Dialogue: 0,0:00:39.64,0:00:40.78,Default,,0,0,0,,{\kf22}Namun {\kf23}bilang {\kf9}"aku {\kf23}tidak {\kf36}tahu"
+Dialogue: 0,0:00:40.78,0:00:41.76,Default,,0,0,0,,{\kf2}saja {\kf7}tak {\kf16}kuasa {\kf73}kuucapkan
+Dialogue: 0,0:00:41.76,0:00:43.32,Default,,0,0,0,,{\kf25}"Kalian {\kf25}sangat {\kf40}serasi {\kf66}sekali"
+Dialogue: 0,0:00:43.32,0:00:45.32,Default,,0,0,0,,{\kf13}Maaf {\kf13}aku {\kf20}telah {\kf48}berbohong {\kf75}padamu
+Dialogue: 0,0:00:45.32,0:00:46.61,Default,,0,0,0,,{\kf4}{\kf34}Happy {\kf91}Synthesizer
+Dialogue: 0,0:00:46.61,0:00:48.74,Default,,0,0,0,,{\kf40}Melodi {\kf33}yang {\kf47}mampu {\kf81}menjangkau
+Dialogue: 0,0:00:48.74,0:00:50.58,Default,,0,0,0,,{\kf48}lubuk {\kf44}hatimu {\kf92}terdalam
+Dialogue: 0,0:00:50.58,0:00:52.48,Default,,0,0,0,,{\kf20}akan {\kf46}kumainkan {\kf80}untukmu
+Dialogue: 0,0:00:52.48,0:00:54.42,Default,,0,0,0,,{\kf6}{\kf94}"Basa-basi" {\kf94}membosankan
+Dialogue: 0,0:00:54.42,0:00:56.02,Default,,0,0,0,,{\kf13}dan {\kf40}semua {\kf19}hal {\kf73}menyebalkan
+Dialogue: 0,0:00:56.02,0:00:57.79,Default,,0,0,0,,{\kf20}akan {\kf43}kuhapus {\kf45}bersih {\kf69}untukmu
+Dialogue: 0,0:00:57.79,0:01:00.02,Default,,0,0,0,,{\kf35}dengan {\kf27}nada {\kf37}musik {\kf55}ini
+Dialogue: 0,0:01:00.02,0:01:01.83,Default,,0,0,0,,{\kf34}Bagi {\kf54}diriku {\kf26}yang {\kf16}tak {\kf51}punya
+Dialogue: 0,0:01:01.83,0:01:03.57,Default,,0,0,0,,{\kf80}kelebihan {\kf24}apa {\kf22}pun {\kf45}ini
+Dialogue: 0,0:01:03.57,0:01:04.94,Default,,0,0,0,,{\kf38}Hanya {\kf38}satu {\kf23}hal {\kf38}kecil
+Dialogue: 0,0:01:04.94,0:01:07.15,Default,,0,0,0,,{\kf27}yang {\kf39}sanggup {\kf87}kulakukan
+Dialogue: 0,0:01:07.15,0:01:09.04,Default,,0,0,0,,{\kf8}{\kf67}Kata-kata {\kf30}jujur {\kf24}apa {\kf60}adanya
+Dialogue: 0,0:01:09.04,0:01:10.83,Default,,0,0,0,,{\kf26}yang {\kf47}membuat {\kf21}hati {\kf30}menari {\kf44}riang
+Dialogue: 0,0:01:10.83,0:01:14.17,Default,,0,0,0,,{\kf4}{\kf25}akan {\kf67}kusampaikan {\kf46}lewat {\kf38}suara {\kf154}elektronik
+Dialogue: 0,0:01:14.17,0:01:15.56,Default,,0,0,0,,{\kf30}Happy {\kf109}Synthesizer
+Dialogue: 0,0:01:15.56,0:01:17.62,Default,,0,0,0,,{\kf38}Lihatlah, {\kf46}hatimu {\kf34}jadi {\kf32}ceria {\kf32}kan?
+Dialogue: 0,0:01:17.62,0:01:19.40,Default,,0,0,0,,{\kf49}Melodi {\kf59}pengusap {\kf32}air {\kf38}mata
+Dialogue: 0,0:01:19.40,0:01:21.45,Default,,0,0,0,,{\kf20}akan {\kf45}kumainkan {\kf77}untukmu
+Dialogue: 0,0:01:21.45,0:01:23.26,Default,,0,0,0,,{\kf19}Tak {\kf33}perlu {\kf91}berpura-pura {\kf32}kuat
+Dialogue: 0,0:01:23.26,0:01:24.85,Default,,0,0,0,,{\kf33}bukanlah {\kf17}hal {\kf25}yang {\kf31}salah {\kf30}kan?
+Dialogue: 0,0:01:24.85,0:01:26.71,Default,,0,0,0,,{\kf41}Cukup {\kf145}jujurlah
+Dialogue: 0,0:01:26.71,0:01:28.91,Default,,0,0,0,,{\kf9}kepada {\kf31}dirimu {\kf55}sendiri {\kf35}saja
+Dialogue: 0,0:01:28.91,0:01:30.68,Default,,0,0,0,,{\kf22}Bagi {\kf58}diriku {\kf26}yang {\kf18}tak {\kf53}punya
+Dialogue: 0,0:01:30.68,0:01:32.47,Default,,0,0,0,,{\kf78}kelebihan {\kf21}apa {\kf23}pun {\kf35}ini
+Dialogue: 0,0:01:32.47,0:01:33.87,Default,,0,0,0,,{\kf28}Hanya {\kf36}satu {\kf23}hal {\kf53}kecil
+Dialogue: 0,0:01:33.87,0:01:36.12,Default,,0,0,0,,{\kf12}yang {\kf39}sanggup {\kf87}kulakukan
+Dialogue: 0,0:01:36.12,0:01:37.87,Default,,0,0,0,,{\kf57}Perasaan {\kf67}sederhana {\kf51}yang
+Dialogue: 0,0:01:37.87,0:01:39.70,Default,,0,0,0,,{\kf39}sedikit {\kf58}membuatku {\kf33}malu {\kf41}ini
+Dialogue: 0,0:01:39.70,0:01:43.13,Default,,0,0,0,,{\kf17}akan {\kf74}kusampaikan {\kf39}lewat {\kf38}suara {\kf147}elektronik

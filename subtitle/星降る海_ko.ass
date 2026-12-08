@@ -1,0 +1,106 @@
+﻿[Script Info]
+Title: 星降る海 [KO]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: F,Arial,54,&H00C28AFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: M,Arial,54,&H00FFB86F,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.15,0:00:03.45,Default,,0,0,0,,{\kf10}{\kf48}수 {\kf172}천의
+Dialogue: 0,0:00:03.45,0:00:07.09,Default,,0,0,0,,{\kf14}{\kf100}시간을 {\kf97}돌아, {\kf153}지금
+Dialogue: 0,0:00:07.09,0:00:10.64,Default,,0,0,0,,{\kf10}{\kf77}우리가 {\kf87}만나게 {\kf45}된 {\kf136}거야
+Dialogue: 0,0:00:10.64,0:00:11.83,Default,,0,0,0,,{\kf11}{\kf108}자,
+Dialogue: 0,0:00:11.83,0:00:15.37,Default,,0,0,0,,{\kf10}{\kf145}놓치지 {\kf199}않도록
+Dialogue: 0,0:00:15.37,0:00:21.48,Default,,0,0,0,,{\kf13}{\kf66}손을 {\kf67}놓지 {\kf393}말아줘
+Dialogue: 0,0:00:38.70,0:00:42.65,Default,,0,0,0,,{\kf27}{\kf117}있지, {\kf87}귀를 {\kf87}기울여 {\kf77}봐
+Dialogue: 0,0:00:42.65,0:00:45.10,Default,,0,0,0,,{\kf46}별이 {\kf87}내리는 {\kf112}소리가
+Dialogue: 0,0:00:45.10,0:00:48.24,Default,,0,0,0,,{\kf151}들리지 {\kf163}않니?
+Dialogue: 0,0:00:48.24,0:00:52.23,Default,,0,0,0,,{\kf60}좀 {\kf55}더 {\kf153}가까이 {\kf131}와줘
+Dialogue: 0,0:00:52.23,0:00:54.26,Default,,0,0,0,,{\kf10}{\kf71}아무도 {\kf122}모르는
+Dialogue: 0,0:00:54.26,0:00:57.83,Default,,0,0,0,,{\kf10}{\kf87}세계가 {\kf117}기다리고 {\kf143}있어
+Dialogue: 0,0:00:57.83,0:00:59.67,Default,,0,0,0,,{\kf15}{\kf88}손을 {\kf81}잡고
+Dialogue: 0,0:00:59.67,0:01:01.72,Default,,0,0,0,,{\kf109}춤을 {\kf96}추자
+Dialogue: 0,0:01:01.72,0:01:04.10,Default,,0,0,0,,{\kf12}{\kf116}시작의 {\kf110}신호가
+Dialogue: 0,0:01:04.10,0:01:06.18,Default,,0,0,0,,{\kf208}울리면
+Dialogue: 0,0:01:06.18,0:01:06.82,Default,,0,0,0,,{\kf64}노래해
+Dialogue: 0,0:01:06.82,0:01:07.30,Default,,0,0,0,,{\kf48}la-
+Dialogue: 0,0:01:07.30,0:01:07.72,Default,,0,0,0,,{\kf42}la-
+Dialogue: 0,0:01:07.72,0:01:08.58,Default,,0,0,0,,{\kf86}la-!!
+Dialogue: 0,0:01:08.58,0:01:09.17,Default,,0,0,0,,{\kf9}{\kf50}울려퍼져라
+Dialogue: 0,0:01:09.17,0:01:09.67,Default,,0,0,0,,{\kf50}la-
+Dialogue: 0,0:01:09.67,0:01:10.11,Default,,0,0,0,,{\kf44}la-
+Dialogue: 0,0:01:10.11,0:01:10.59,Default,,0,0,0,,{\kf31}la-!!
+Dialogue: 0,0:01:10.59,0:01:13.33,Default,,0,0,0,,{\kf143}어두운 {\kf131}길도
+Dialogue: 0,0:01:13.33,0:01:15.32,Default,,0,0,0,,{\kf4}{\kf195}달
+Dialogue: 0,0:01:15.32,0:01:16.95,Default,,0,0,0,,{\kf12}{\kf146}빛이
+Dialogue: 0,0:01:16.95,0:01:19.13,Default,,0,0,0,,{\kf71}비춰 {\kf24}줄 {\kf111}거야
+Dialogue: 0,0:01:20.38,0:01:21.92,Default,,0,0,0,,{\kf17}{\kf137}<ruby>하늘<rt>우주</rt></ruby>,
+Dialogue: 0,0:01:21.92,0:01:24.26,Default,,0,0,0,,{\kf11}{\kf70}바다 {\kf34}저 {\kf119}너머
+Dialogue: 0,0:01:24.26,0:01:27.74,Default,,0,0,0,,{\kf11}{\kf88}네가 {\kf88}있는 {\kf157}곳까지
+Dialogue: 0,0:01:27.74,0:01:31.37,Default,,0,0,0,,{\kf24}{\kf63}닿을 {\kf47}듯이 {\kf55}노래할 {\kf29}수 {\kf145}있을까
+Dialogue: 0,0:01:31.37,0:01:33.76,Default,,0,0,0,,{\kf17}{\kf29}어떤 {\kf193}순간에도
+Dialogue: 0,0:01:33.76,0:01:37.26,Default,,0,0,0,,{\kf12}{\kf134}여기서 {\kf204}기다릴게
+Dialogue: 0,0:01:37.26,0:01:40.90,Default,,0,0,0,,{\kf22}{\kf52}계속 {\kf117}기도하고 {\kf173}있으니까
+Dialogue: 0,0:01:40.90,0:01:42.15,Default,,0,0,0,,{\kf15}{\kf110}봐,
+Dialogue: 0,0:01:42.15,0:01:44.78,Default,,0,0,0,,{\kf8}{\kf138}반짝반짝 {\kf117}빛나는
+Dialogue: 0,0:01:44.78,0:01:46.81,Default,,0,0,0,,{\kf203}별은
+Dialogue: 0,0:01:46.81,0:01:50.38,Default,,0,0,0,,{\kf18}{\kf116}색바래지 {\kf58}않고 {\kf165}태고부터
+Dialogue: 0,0:01:50.38,0:01:53.69,Default,,0,0,0,,{\kf11}{\kf215}비춰오고 {\kf105}있어
+Dialogue: 0,0:01:53.69,0:01:55.20,Default,,0,0,0,,{\kf13}{\kf44}너와 {\kf94}함께
+Dialogue: 0,0:01:55.20,0:02:00.47,Default,,0,0,0,,{\kf9}{\kf102}도달할 {\kf33}수 {\kf334}있어
+Dialogue: 0,0:02:09.01,0:02:13.04,Default,,0,0,0,,{\kf25}{\kf175}마음속엔 {\kf87}만나고 {\kf116}싶은
+Dialogue: 0,0:02:13.04,0:02:14.75,Default,,0,0,0,,{\kf88}누군가가 {\kf83}있고
+Dialogue: 0,0:02:14.75,0:02:18.47,Default,,0,0,0,,{\kf186}나침반 {\kf186}같아
+Dialogue: 0,0:02:18.47,0:02:19.85,Default,,0,0,0,,{\kf30}{\kf108}조용히
+Dialogue: 0,0:02:19.85,0:02:22.44,Default,,0,0,0,,{\kf110}눈을 {\kf51}떠 {\kf98}봐
+Dialogue: 0,0:02:22.44,0:02:24.75,Default,,0,0,0,,{\kf19}{\kf86}보이는 {\kf126}것만이
+Dialogue: 0,0:02:24.75,0:02:28.10,Default,,0,0,0,,{\kf136}현실은 {\kf199}아니야
+Dialogue: 0,0:02:28.10,0:02:29.71,Default,,0,0,0,,{\kf17}{\kf43}너와 {\kf101}함께
+Dialogue: 0,0:02:29.71,0:02:32.03,Default,,0,0,0,,{\kf73}있는 {\kf159}세계는
+Dialogue: 0,0:02:32.03,0:02:34.18,Default,,0,0,0,,{\kf11}{\kf87}영원의 {\kf58}기억 {\kf58}속에
+Dialogue: 0,0:02:34.18,0:02:36.57,Default,,0,0,0,,{\kf239}잠들어
+Dialogue: 0,0:02:36.57,0:02:37.12,Default,,0,0,0,,{\kf55}노래해
+Dialogue: 0,0:02:37.12,0:02:37.57,Default,,0,0,0,,{\kf45}na-
+Dialogue: 0,0:02:37.57,0:02:38.01,Default,,0,0,0,,{\kf44}na-
+Dialogue: 0,0:02:38.01,0:02:38.82,Default,,0,0,0,,{\kf47}na-!!
+Dialogue: 0,0:02:38.82,0:02:39.45,Default,,0,0,0,,{\kf15}{\kf48}울려퍼져라
+Dialogue: 0,0:02:39.45,0:02:39.97,Default,,0,0,0,,{\kf52}na-
+Dialogue: 0,0:02:39.97,0:02:40.41,Default,,0,0,0,,{\kf44}na-
+Dialogue: 0,0:02:40.41,0:02:40.89,Default,,0,0,0,,{\kf30}na-!!
+Dialogue: 0,0:02:40.89,0:02:43.61,Default,,0,0,0,,{\kf16}{\kf116}밀물과 {\kf140}썰물이
+Dialogue: 0,0:02:43.61,0:02:45.62,Default,,0,0,0,,{\kf201}이끌어
+Dialogue: 0,0:02:45.62,0:02:49.61,Default,,0,0,0,,{\kf12}{\kf205}주는 {\kf153}걸
+Dialogue: 0,0:02:49.61,0:02:52.57,Default,,0,0,0,,{\kf5}{\kf134}끊어질 {\kf157}듯한
+Dialogue: 0,0:02:52.57,0:02:54.39,Default,,0,0,0,,{\kf34}꿈을 {\kf25}보게 {\kf107}되더라도
+Dialogue: 0,0:02:54.39,0:02:56.07,Default,,0,0,0,,{\kf91}괜찮을 {\kf77}거야
+Dialogue: 0,0:02:56.07,0:02:59.06,Default,,0,0,0,,{\kf84}혼자 {\kf74}두지 {\kf112}않을게
+Dialogue: 0,0:02:59.06,0:03:01.42,Default,,0,0,0,,{\kf11}{\kf43}몇 {\kf182}번이든
+Dialogue: 0,0:03:01.42,0:03:03.76,Default,,0,0,0,,{\kf129}서로의 {\kf105}인력으로
+Dialogue: 0,0:03:03.76,0:03:08.61,Default,,0,0,0,,{\kf330}끌어당길 {\kf151}거야
+Dialogue: 0,0:03:09.69,0:03:11.24,Default,,0,0,0,,{\kf17}{\kf138}<ruby>하늘<rt>우주</rt></ruby>,
+Dialogue: 0,0:03:11.24,0:03:13.54,Default,,0,0,0,,{\kf10}{\kf113}바다의 {\kf107}향기
+Dialogue: 0,0:03:13.54,0:03:17.16,Default,,0,0,0,,{\kf14}{\kf131}너에게 {\kf217}닿을까
+Dialogue: 0,0:03:17.16,0:03:18.55,Default,,0,0,0,,{\kf12}{\kf41}거리 {\kf69}같은 {\kf17}건
+Dialogue: 0,0:03:18.55,0:03:20.69,Default,,0,0,0,,{\kf91}없는 {\kf123}걸까
+Dialogue: 0,0:03:20.69,0:03:23.08,Default,,0,0,0,,{\kf16}{\kf41}어느 {\kf182}때라도
+Dialogue: 0,0:03:23.08,0:03:26.65,Default,,0,0,0,,{\kf11}{\kf88}분명 {\kf258}어딘가에서
+Dialogue: 0,0:03:26.65,0:03:30.24,Default,,0,0,0,,{\kf14}{\kf140}지켜보고 {\kf205}있을게
+Dialogue: 0,0:03:30.24,0:03:31.40,Default,,0,0,0,,{\kf11}{\kf105}봐,
+Dialogue: 0,0:03:31.40,0:03:34.88,Default,,0,0,0,,{\kf13}{\kf112}구겨질 {\kf100}만큼 {\kf123}웃던
+Dialogue: 0,0:03:34.88,0:03:36.23,Default,,0,0,0,,{\kf134}날을
+Dialogue: 0,0:03:36.23,0:03:38.62,Default,,0,0,0,,{\kf6}{\kf93}모아 {\kf139}엮어서
+Dialogue: 0,0:03:38.62,0:03:40.69,Default,,0,0,0,,{\kf205}미래로
+Dialogue: 0,0:03:40.69,0:03:43.00,Default,,0,0,0,,{\kf69}내딛는 {\kf28}그 {\kf134}너머에서도
+Dialogue: 0,0:03:43.00,0:03:44.51,Default,,0,0,0,,{\kf13}{\kf43}너와 {\kf95}함께
+Dialogue: 0,0:03:44.51,0:03:50.27,Default,,0,0,0,,{\kf9}{\kf116}마음을 {\kf451}울리며
+Dialogue: 0,0:03:56.95,0:04:00.97,Default,,0,0,0,,{\kf14}{\kf65}이뤄질 {\kf125}거야, {\kf133}지금
+Dialogue: 0,0:04:01.71,0:04:07.50,Default,,0,0,0,,{\kf10}{\kf177}이야기를 {\kf392}밟아나가자

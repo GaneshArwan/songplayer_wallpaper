@@ -1,0 +1,165 @@
+name: VirusTotal Repo Scan
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: virustotal-scan
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  virustotal:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Package Local Mode release zip for VirusTotal scan
+        run: |
+          git archive --format=zip --prefix=SongPlayer-LocalMode/ -o /tmp/SongPlayer-LocalMode.zip HEAD -- \
+            Run_SongPlayer.bat index.html style.css script.js project.json \
+            data.json karaoke.json presets.json bg_manifest.json scripts vendor
+          ls -lh /tmp/SongPlayer-LocalMode.zip
+
+      - name: Scan repository archive with VirusTotal API v3
+        id: vt
+        env:
+          VT_API_KEY: ${{ secrets.VT_API_KEY }}
+        run: |
+          if [ -z "$VT_API_KEY" ]; then
+            echo "VT_API_KEY secret is not configured; skipping scan."
+            echo "skipped=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          node - <<'EOF'
+          const fs = require('fs');
+          const crypto = require('crypto');
+
+          (async () => {
+            const apiKey = process.env.VT_API_KEY;
+            const fileBuf = fs.readFileSync('/tmp/SongPlayer-LocalMode.zip');
+            const sha256 = crypto.createHash('sha256').update(fileBuf).digest('hex');
+            if (!/^[a-f0-9]{64}$/.test(sha256)) throw new Error('Invalid archive SHA-256');
+
+            const fetchFileStats = async () => {
+              const fRes = await fetch(`https://www.virustotal.com/api/v3/files/${sha256}`, {
+                headers: { 'x-apikey': apiKey },
+                signal: AbortSignal.timeout(30000)
+              });
+              if (!fRes.ok) return null;
+              const fJson = await fRes.json();
+              const s = fJson?.data?.attributes?.last_analysis_stats;
+              if (!s) return null;
+              const count = Number(s.malicious || 0) + Number(s.suspicious || 0) + Number(s.undetected || 0) + Number(s.harmless || 0);
+              return count > 0 ? s : null;
+            };
+
+            let stats = await fetchFileStats();
+            if (!stats) {
+              const form = new FormData();
+              form.append('file', new Blob([fileBuf], { type: 'application/zip' }), 'SongPlayer-LocalMode.zip');
+
+              const upRes = await fetch('https://www.virustotal.com/api/v3/files', {
+                method: 'POST',
+                headers: { 'x-apikey': apiKey },
+                body: form,
+                signal: AbortSignal.timeout(30000)
+              });
+              if (upRes.status === 409) {
+                for (let i = 0; i < 60; i++) {
+                  await new Promise((r) => setTimeout(r, 5000));
+                  stats = await fetchFileStats();
+                  if (stats) break;
+                }
+              } else {
+                if (!upRes.ok) {
+                  throw new Error(`VirusTotal upload failed: ${upRes.status} ${await upRes.text()}`);
+                }
+                const upJson = await upRes.json();
+                const analysisId = String(upJson?.data?.id || '');
+                if (!/^[A-Za-z0-9_=.-]{8,256}$/.test(analysisId)) throw new Error('Invalid or missing VirusTotal analysis ID');
+
+                for (let i = 0; i < 60; i++) {
+                  await new Promise((r) => setTimeout(r, 5000));
+                  const anRes = await fetch(`https://www.virustotal.com/api/v3/analyses/${encodeURIComponent(analysisId)}`, {
+                    headers: { 'x-apikey': apiKey },
+                    signal: AbortSignal.timeout(30000)
+                  });
+                  if (anRes.ok) {
+                    const anJson = await anRes.json();
+                    if (anJson?.data?.attributes?.status === 'completed') {
+                      stats = anJson.data.attributes.stats;
+                      break;
+                    }
+                  }
+                  if (i % 4 === 3) {
+                    stats = await fetchFileStats();
+                    if (stats) break;
+                  }
+                }
+              }
+            }
+            if (!stats) throw new Error('Timed out waiting for VirusTotal analysis');
+
+            const malicious = Number(stats.malicious || 0);
+            const suspicious = Number(stats.suspicious || 0);
+            const total = malicious + suspicious + Number(stats.undetected || 0) + Number(stats.harmless || 0);
+            const flagged = malicious + suspicious;
+            const color = flagged === 0 ? 'brightgreen' : (malicious === 0 ? 'yellow' : 'red');
+            const message = flagged === 0 ? `0/${total} clean` : `${flagged}/${total} flagged`;
+
+            const reportUrl = `https://www.virustotal.com/gui/file/${sha256}`;
+            const badgeMsg = encodeURIComponent(message).replace(/-/g, '--');
+            const badgeUrl = `https://img.shields.io/badge/VirusTotal-${badgeMsg}-${color}?logo=virustotal`;
+            for (const docPath of ['README.md', 'docs/README.ja.md', 'docs/README.ko.md', 'docs/README.zh.md', 'docs/README.id.md']) {
+              if (!fs.existsSync(docPath)) continue;
+              const readme = fs.readFileSync(docPath, 'utf8');
+              const updatedReadme = readme.replace(
+                /\[!\[VirusTotal\]\([^\)]+\)\]\([^\)]+\)/,
+                `[![VirusTotal](${badgeUrl})](${reportUrl})`
+              );
+              fs.writeFileSync(docPath, updatedReadme);
+            }
+            console.log(`VirusTotal result: ${message} (${reportUrl})`);
+          })();
+          EOF
+
+      - name: Publish rolling Local Mode release zip
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          SHA256=$(sha256sum /tmp/SongPlayer-LocalMode.zip | awk '{print $1}')
+          NOTES="1-click Local Browser Mode companion for **超かぐや姫！ (Enhanced | Multi-Lang)** (Steam Workshop \`3844845621\`).
+
+          ### Quick Start
+          1. Subscribe to the Steam Workshop wallpaper so Steam downloads the bundled media.
+          2. Extract \`SongPlayer-LocalMode.zip\` to a permanent folder (e.g. \`Documents\\SongPlayer-LocalMode\`).
+          3. Double-click \`Run_SongPlayer.bat\` and choose \`[1]\` (auto-reads Steam Workshop \`3844845621\` media or copies locally; run \`[4]\` before deleting).
+
+          **SHA-256:** \`$SHA256\`"
+          if gh release view local-mode-latest >/dev/null 2>&1; then
+            gh release upload local-mode-latest /tmp/SongPlayer-LocalMode.zip --clobber
+            gh release edit local-mode-latest --latest --title "SongPlayer Local Mode (Latest)" --notes "$NOTES"
+          else
+            gh release create local-mode-latest /tmp/SongPlayer-LocalMode.zip --latest --title "SongPlayer Local Mode (Latest)" --notes "$NOTES"
+          fi
+
+      - name: Commit updated badge and report link
+        if: steps.vt.outputs.skipped != 'true' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md docs/README.*.md
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update VirusTotal scan badge [skip ci]"
+            git pull --rebase origin main
+            git push
+          fi

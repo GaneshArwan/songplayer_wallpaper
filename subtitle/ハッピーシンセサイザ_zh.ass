@@ -1,0 +1,68 @@
+﻿[Script Info]
+Title: ハッピーシンセサイザ [ZH]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: F,Arial,54,&H00C28AFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: M,Arial,54,&H00FFB86F,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.01,0:00:03.27,Default,,0,0,0,,{\kf25}快{\kf23}乐{\kf39}合{\kf17}成{\kf22}器
+Dialogue: 0,0:00:03.27,0:00:05.37,Default,,0,0,0,,{\kf17}能{\kf18}够{\kf21}直{\kf23}抵{\kf22}你{\kf21}心{\kf24}底{\kf24}深{\kf13}处{\kf27}的
+Dialogue: 0,0:00:05.37,0:00:07.24,Default,,0,0,0,,{\kf55}动{\kf30}听{\kf58}旋{\kf44}律
+Dialogue: 0,0:00:07.24,0:00:09.40,Default,,0,0,0,,{\kf20}就{\kf20}为{\kf19}你{\kf17}奏{\kf29}响{\kf74}哦
+Dialogue: 0,0:00:16.39,0:00:18.05,Default,,0,0,0,,{\kf31}虚{\kf31}幻{\kf32}凋{\kf26}零{\kf38}的
+Dialogue: 0,0:00:18.05,0:00:20.00,Default,,0,0,0,,{\kf36}淡{\kf52}淡{\kf37}单{\kf68}恋
+Dialogue: 0,0:00:20.00,0:00:21.71,Default,,0,0,0,,{\kf49}到{\kf34}了{\kf26}如{\kf50}今
+Dialogue: 0,0:00:21.71,0:00:23.60,Default,,0,0,0,,{\kf15}早{\kf16}已{\kf12}成{\kf13}了{\kf14}笑{\kf22}谈{\kf64}呢
+Dialogue: 0,0:00:23.60,0:00:25.26,Default,,0,0,0,,{\kf25}眼{\kf23}中{\kf21}映{\kf20}出{\kf21}的{\kf22}一{\kf34}切
+Dialogue: 0,0:00:25.26,0:00:27.20,Default,,0,0,0,,{\kf19}曾{\kf19}几{\kf19}何{\kf19}时{\kf19}都{\kf18}闪{\kf18}闪{\kf19}发{\kf28}光
+Dialogue: 0,0:00:27.20,0:00:28.86,Default,,0,0,0,,{\kf5}{\kf31}那{\kf36}些{\kf21}往{\kf15}昔{\kf34}岁{\kf24}月
+Dialogue: 0,0:00:28.86,0:00:30.96,Default,,0,0,0,,{\kf16}正{\kf16}灿{\kf14}烂{\kf12}地{\kf16}微{\kf12}笑{\kf17}着{\kf37}啊
+Dialogue: 0,0:00:30.96,0:00:32.50,Default,,0,0,0,,{\kf4}难{\kf8}道{\kf10}人{\kf11}必{\kf18}须{\kf17}只{\kf13}能{\kf14}去{\kf25}记{\kf23}住
+Dialogue: 0,0:00:32.50,0:00:34.51,Default,,0,0,0,,{\kf13}如{\kf18}何{\kf19}忍{\kf18}耐{\kf13}这{\kf26}件{\kf23}事{\kf15}吗{\kf44}？
+Dialogue: 0,0:00:34.51,0:00:36.06,Default,,0,0,0,,{\kf12}「{\kf12}快{\kf12}点{\kf12}长{\kf10}大{\kf11}变{\kf11}成{\kf7}大{\kf6}人{\kf12}吧{\kf14}？{\kf36}」
+Dialogue: 0,0:00:36.06,0:00:38.07,Default,,0,0,0,,{\kf8}{\kf7}其{\kf9}实{\kf16}不{\kf14}变{\kf15}大{\kf16}也{\kf10}可{\kf15}以{\kf52}哦
+Dialogue: 0,0:00:38.07,0:00:39.64,Default,,0,0,0,,{\kf14}世{\kf12}上{\kf13}有{\kf10}那{\kf12}么{\kf16}多{\kf16}不{\kf17}懂{\kf21}的{\kf26}事
+Dialogue: 0,0:00:39.64,0:00:40.78,Default,,0,0,0,,{\kf18}可{\kf11}我{\kf15}却{\kf7}连{\kf15}不{\kf19}知{\kf28}晓
+Dialogue: 0,0:00:40.78,0:00:41.76,Default,,0,0,0,,{\kf2}都{\kf11}难{\kf14}以{\kf14}启{\kf57}齿
+Dialogue: 0,0:00:41.76,0:00:43.32,Default,,0,0,0,,{\kf9}「{\kf9}你{\kf10}们{\kf10}真{\kf12}是{\kf15}太{\kf19}般{\kf20}配{\kf21}啦{\kf31}」
+Dialogue: 0,0:00:43.32,0:00:45.32,Default,,0,0,0,,{\kf10}抱{\kf10}歉{\kf19}说{\kf7}了{\kf10}违{\kf20}心{\kf18}的{\kf8}话{\kf67}呢
+Dialogue: 0,0:00:45.32,0:00:46.61,Default,,0,0,0,,{\kf4}{\kf28}快{\kf8}乐{\kf38}合{\kf16}成{\kf35}器
+Dialogue: 0,0:00:46.61,0:00:48.74,Default,,0,0,0,,{\kf16}能{\kf16}够{\kf21}直{\kf20}抵{\kf21}你{\kf26}心{\kf21}底{\kf22}深{\kf17}处{\kf21}的
+Dialogue: 0,0:00:48.74,0:00:50.58,Default,,0,0,0,,{\kf46}动{\kf30}听{\kf56}旋{\kf52}律
+Dialogue: 0,0:00:50.58,0:00:52.48,Default,,0,0,0,,{\kf17}就{\kf17}为{\kf16}你{\kf19}奏{\kf29}响{\kf48}哦
+Dialogue: 0,0:00:52.48,0:00:54.42,Default,,0,0,0,,{\kf6}{\kf26}无{\kf26}聊{\kf27}的{\kf15}「{\kf16}场{\kf26}面{\kf19}话{\kf33}」
+Dialogue: 0,0:00:54.42,0:00:56.02,Default,,0,0,0,,{\kf10}还{\kf15}有{\kf19}讨{\kf14}厌{\kf14}的{\kf14}事{\kf14}统{\kf15}统{\kf15}都{\kf15}会
+Dialogue: 0,0:00:56.02,0:00:57.79,Default,,0,0,0,,{\kf20}帮{\kf28}你{\kf21}抹{\kf31}消{\kf31}掉{\kf46}的
+Dialogue: 0,0:00:57.79,0:01:00.02,Default,,0,0,0,,{\kf10}就{\kf25}用{\kf22}这{\kf17}道{\kf25}音{\kf55}符
+Dialogue: 0,0:01:00.02,0:01:01.83,Default,,0,0,0,,{\kf32}对{\kf32}一{\kf29}无{\kf27}所{\kf26}长{\kf35}的
+Dialogue: 0,0:01:01.83,0:01:03.57,Default,,0,0,0,,{\kf28}我{\kf27}来{\kf25}说{\kf24}唯{\kf22}一{\kf45}的
+Dialogue: 0,0:01:03.57,0:01:04.94,Default,,0,0,0,,{\kf21}虽{\kf22}然{\kf29}微{\kf23}不{\kf15}足{\kf27}道
+Dialogue: 0,0:01:04.94,0:01:07.15,Default,,0,0,0,,{\kf19}却{\kf19}能{\kf17}做{\kf13}到{\kf26}的{\kf30}事{\kf29}情
+Dialogue: 0,0:01:07.15,0:01:09.04,Default,,0,0,0,,{\kf8}{\kf17}就{\kf18}用{\kf17}能{\kf16}让{\kf14}人{\kf14}心{\kf17}跳{\kf14}雀{\kf16}跃{\kf38}的
+Dialogue: 0,0:01:09.04,0:01:10.83,Default,,0,0,0,,{\kf24}毫{\kf24}无{\kf26}矫{\kf20}饰{\kf17}的{\kf20}话{\kf37}语
+Dialogue: 0,0:01:10.83,0:01:14.17,Default,,0,0,0,,{\kf4}{\kf24}借{\kf26}由{\kf24}电{\kf21}子{\kf39}音{\kf29}传{\kf27}给{\kf26}你{\kf114}吧
+Dialogue: 0,0:01:14.17,0:01:15.56,Default,,0,0,0,,{\kf24}快{\kf8}乐{\kf39}合{\kf15}成{\kf53}器
+Dialogue: 0,0:01:15.56,0:01:17.62,Default,,0,0,0,,{\kf3}你{\kf12}看{\kf4} {\kf24}心{\kf22}情{\kf26}变{\kf26}愉{\kf21}快{\kf18}了{\kf26}吧
+Dialogue: 0,0:01:17.62,0:01:19.40,Default,,0,0,0,,{\kf24}拭{\kf25}去{\kf25}泪{\kf19}水{\kf25}的{\kf30}旋{\kf30}律
+Dialogue: 0,0:01:19.40,0:01:21.45,Default,,0,0,0,,{\kf17}就{\kf16}为{\kf17}你{\kf16}奏{\kf25}响{\kf51}哦
+Dialogue: 0,0:01:21.45,0:01:23.26,Default,,0,0,0,,{\kf19}就{\kf20}算{\kf22}不{\kf22}逞{\kf22}强{\kf23}装{\kf22}坚{\kf25}强
+Dialogue: 0,0:01:23.26,0:01:24.85,Default,,0,0,0,,{\kf12}也{\kf10}没{\kf11}关{\kf14}系{\kf16}的{\kf15}吧{\kf1} {\kf18}说{\kf19}真{\kf20}的
+Dialogue: 0,0:01:24.85,0:01:26.71,Default,,0,0,0,,{\kf8}只{\kf13}要{\kf13}对{\kf16}自{\kf22}己{\kf23}坦{\kf20}诚{\kf23}一{\kf48}点
+Dialogue: 0,0:01:26.71,0:01:28.91,Default,,0,0,0,,{\kf2}那{\kf15}就{\kf20}足{\kf26}够{\kf34}了{\kf33}呀
+Dialogue: 0,0:01:28.91,0:01:30.68,Default,,0,0,0,,{\kf20}对{\kf39}一{\kf27}无{\kf25}所{\kf30}长{\kf36}的
+Dialogue: 0,0:01:30.68,0:01:32.47,Default,,0,0,0,,{\kf20}我{\kf31}来{\kf27}说{\kf21}唯{\kf23}一{\kf35}的
+Dialogue: 0,0:01:32.47,0:01:33.87,Default,,0,0,0,,{\kf16}虽{\kf16}然{\kf28}微{\kf23}不{\kf16}足{\kf41}道
+Dialogue: 0,0:01:33.87,0:01:36.12,Default,,0,0,0,,{\kf9}却{\kf14}能{\kf17}做{\kf13}到{\kf26}的{\kf30}事{\kf29}情
+Dialogue: 0,0:01:36.12,0:01:37.87,Default,,0,0,0,,{\kf7}把{\kf19}这{\kf30}份{\kf25}有{\kf19}点{\kf18}害{\kf10}羞{\kf47}的
+Dialogue: 0,0:01:37.87,0:01:39.70,Default,,0,0,0,,{\kf32}单{\kf31}纯{\kf49}心{\kf59}意
+Dialogue: 0,0:01:39.70,0:01:43.13,Default,,0,0,0,,{\kf16}借{\kf25}由{\kf30}电{\kf24}子{\kf31}音{\kf29}传{\kf27}给{\kf26}你{\kf107}吧

@@ -1,0 +1,92 @@
+﻿[Script Info]
+Title: トリノコシティ [KO]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: F,Arial,54,&H00C28AFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: M,Arial,54,&H00FFB86F,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:22.19,0:00:23.79,Default,,0,0,0,,{\kf13}{\kf69}0과 {\kf78}1이
+Dialogue: 0,0:00:23.79,0:00:25.54,Default,,0,0,0,,{\kf127}교차하는 {\kf48}지점
+Dialogue: 0,0:00:25.54,0:00:27.74,Default,,0,0,0,,{\kf10}{\kf210}실수투성이의
+Dialogue: 0,0:00:28.03,0:00:29.11,Default,,0,0,0,,{\kf16}{\kf104}커뮤니케이션
+Dialogue: 0,0:00:29.11,0:00:30.91,Default,,0,0,0,,{\kf101}당신의 {\kf79}이름은
+Dialogue: 0,0:00:30.91,0:00:32.62,Default,,0,0,0,,{\kf148}무엇인가요?
+Dialogue: 0,0:00:32.62,0:00:34.45,Default,,0,0,0,,{\kf13}{\kf95}10글자 {\kf75}이내로
+Dialogue: 0,0:00:34.45,0:00:36.38,Default,,0,0,0,,{\kf155}대답해줘
+Dialogue: 0,0:00:36.38,0:00:37.97,Default,,0,0,0,,{\kf13}{\kf84}과거와 {\kf62}미래가
+Dialogue: 0,0:00:37.97,0:00:39.97,Default,,0,0,0,,{\kf131}교차하는 {\kf55}지점
+Dialogue: 0,0:00:39.97,0:00:42.19,Default,,0,0,0,,{\kf23}갈 {\kf70}곳을 {\kf129}잃어버린
+Dialogue: 0,0:00:42.19,0:00:43.37,Default,,0,0,0,,{\kf68}지금 {\kf50}위치
+Dialogue: 0,0:00:43.37,0:00:45.14,Default,,0,0,0,,{\kf98}당신은 {\kf79}어째서
+Dialogue: 0,0:00:45.14,0:00:46.88,Default,,0,0,0,,{\kf70}살아가는 {\kf86}거야?
+Dialogue: 0,0:00:46.88,0:00:48.67,Default,,0,0,0,,{\kf9}{\kf105}100글자 {\kf65}이내로
+Dialogue: 0,0:00:48.67,0:00:50.72,Default,,0,0,0,,{\kf166}대답해줘
+Dialogue: 0,0:00:50.72,0:00:52.26,Default,,0,0,0,,{\kf154}역대
+Dialogue: 0,0:00:52.26,0:00:53.69,Default,,0,0,0,,{\kf143}최고
+Dialogue: 0,0:00:53.69,0:00:54.91,Default,,0,0,0,,{\kf17}{\kf105}속도의
+Dialogue: 0,0:00:54.91,0:00:56.47,Default,,0,0,0,,{\kf156}밤이
+Dialogue: 0,0:00:56.47,0:00:57.53,Default,,0,0,0,,{\kf6}{\kf86}밝아와
+Dialogue: 0,0:00:57.53,0:00:59.38,Default,,0,0,0,,{\kf14}{\kf171}균형을
+Dialogue: 0,0:00:59.38,0:01:02.36,Default,,0,0,0,,{\kf128}잡는 {\kf170}것도
+Dialogue: 0,0:01:02.36,0:01:04.67,Default,,0,0,0,,{\kf20}{\kf52}하지 {\kf75}못한 {\kf48}채
+Dialogue: 0,0:01:04.67,0:01:06.44,Default,,0,0,0,,{\kf9}{\kf71}나만 {\kf97}어딘가
+Dialogue: 0,0:01:06.44,0:01:08.22,Default,,0,0,0,,{\kf118}뒤떨어져 {\kf43}버렸어
+Dialogue: 0,0:01:08.22,0:01:09.93,Default,,0,0,0,,{\kf11}{\kf75}소리가 {\kf51}없는 {\kf34}세계
+Dialogue: 0,0:01:09.93,0:01:11.91,Default,,0,0,0,,{\kf124}꾸며진 {\kf69}세계
+Dialogue: 0,0:01:11.91,0:01:13.57,Default,,0,0,0,,{\kf68}상한 {\kf98}과일을
+Dialogue: 0,0:01:13.57,0:01:15.40,Default,,0,0,0,,{\kf90}버리는 {\kf20}것 {\kf50}뿐이라면
+Dialogue: 0,0:01:15.40,0:01:17.08,Default,,0,0,0,,{\kf27}두 {\kf52}명도 {\kf53}필요 {\kf36}없어
+Dialogue: 0,0:01:17.08,0:01:20.26,Default,,0,0,0,,{\kf81}혼자서 {\kf22}할 {\kf23}수 {\kf192}있으니까
+Dialogue: 0,0:01:33.22,0:01:34.92,Default,,0,0,0,,{\kf24}{\kf66}낮과 {\kf80}밤이
+Dialogue: 0,0:01:34.92,0:01:36.55,Default,,0,0,0,,{\kf126}교차하는 {\kf37}지점
+Dialogue: 0,0:01:36.55,0:01:37.58,Default,,0,0,0,,{\kf103}누군가를
+Dialogue: 0,0:01:37.58,0:01:39.12,Default,,0,0,0,,{\kf86}만나고 {\kf68}싶어도
+Dialogue: 0,0:01:39.12,0:01:40.14,Default,,0,0,0,,{\kf46}만날 {\kf24}수 {\kf32}없어서
+Dialogue: 0,0:01:40.14,0:01:41.94,Default,,0,0,0,,{\kf19}{\kf73}나의 {\kf88}이름은
+Dialogue: 0,0:01:41.94,0:01:43.70,Default,,0,0,0,,{\kf166}무엇인가요?
+Dialogue: 0,0:01:43.70,0:01:45.55,Default,,0,0,0,,{\kf16}{\kf93}10글자 {\kf76}이내로
+Dialogue: 0,0:01:45.55,0:01:47.47,Default,,0,0,0,,{\kf77}가르쳐 {\kf86}줘
+Dialogue: 0,0:01:47.47,0:01:49.07,Default,,0,0,0,,{\kf17}{\kf90}거짓과 {\kf53}사실이
+Dialogue: 0,0:01:49.07,0:01:50.85,Default,,0,0,0,,{\kf132}교차하는 {\kf46}지점
+Dialogue: 0,0:01:50.85,0:01:51.82,Default,,0,0,0,,{\kf13}{\kf84}호흡이
+Dialogue: 0,0:01:51.82,0:01:53.27,Default,,0,0,0,,{\kf92}멈출 {\kf53}듯한
+Dialogue: 0,0:01:53.27,0:01:54.45,Default,,0,0,0,,{\kf118}폐색감
+Dialogue: 0,0:01:54.45,0:01:56.18,Default,,0,0,0,,{\kf10}{\kf72}나는 {\kf91}어째서
+Dialogue: 0,0:01:56.18,0:01:57.96,Default,,0,0,0,,{\kf77}살아가는 {\kf79}거야?
+Dialogue: 0,0:01:57.96,0:01:59.86,Default,,0,0,0,,{\kf13}{\kf104}100글자 {\kf73}이내로
+Dialogue: 0,0:01:59.86,0:02:01.46,Default,,0,0,0,,{\kf69}가르쳐 {\kf89}줘
+Dialogue: 0,0:02:01.46,0:02:03.14,Default,,0,0,0,,{\kf17}{\kf150}좋아
+Dialogue: 0,0:02:03.14,0:02:04.05,Default,,0,0,0,,{\kf6}{\kf85}싫어
+Dialogue: 0,0:02:04.05,0:02:04.90,Default,,0,0,0,,{\kf85}좋아
+Dialogue: 0,0:02:04.90,0:02:05.66,Default,,0,0,0,,{\kf7}{\kf70}싫어
+Dialogue: 0,0:02:05.66,0:02:08.65,Default,,0,0,0,,{\kf119}그런 {\kf167}반복으로
+Dialogue: 0,0:02:08.65,0:02:11.28,Default,,0,0,0,,{\kf11}{\kf252}지쳐버린
+Dialogue: 0,0:02:11.28,0:02:13.51,Default,,0,0,0,,{\kf223}사랑은
+Dialogue: 0,0:02:13.51,0:02:15.67,Default,,0,0,0,,{\kf16}{\kf42}이제 {\kf69}필요 {\kf59}없어
+Dialogue: 0,0:02:15.67,0:02:17.04,Default,,0,0,0,,{\kf18}{\kf114}시간만
+Dialogue: 0,0:02:17.04,0:02:17.57,Default,,0,0,0,,{\kf53}언제나
+Dialogue: 0,0:02:17.57,0:02:19.29,Default,,0,0,0,,{\kf133}지나가고 {\kf28}있어
+Dialogue: 0,0:02:19.29,0:02:21.05,Default,,0,0,0,,{\kf15}{\kf161}1초마다
+Dialogue: 0,0:02:21.05,0:02:22.95,Default,,0,0,0,,{\kf96}무너져 {\kf40}가는 {\kf54}세계
+Dialogue: 0,0:02:22.95,0:02:24.67,Default,,0,0,0,,{\kf106}일그러진 {\kf66}경치에
+Dialogue: 0,0:02:24.67,0:02:26.41,Default,,0,0,0,,{\kf161}덮어씌워진
+Dialogue: 0,0:02:26.41,0:02:28.15,Default,,0,0,0,,{\kf14}{\kf149}<ruby>진실<rt>대답</rt></ruby>은 {\kf6}필요 {\kf5}없어
+Dialogue: 0,0:02:28.15,0:02:30.02,Default,,0,0,0,,{\kf161}거짓이면 {\kf26}돼
+Dialogue: 0,0:02:30.02,0:02:31.77,Default,,0,0,0,,{\kf80}나만 {\kf95}어딘가
+Dialogue: 0,0:02:31.77,0:02:33.53,Default,,0,0,0,,{\kf118}뒤떨어져 {\kf44}버렸어
+Dialogue: 0,0:02:33.53,0:02:35.33,Default,,0,0,0,,{\kf12}{\kf36}색 {\kf71}없는 {\kf61}세계
+Dialogue: 0,0:02:35.33,0:02:37.33,Default,,0,0,0,,{\kf99}꿈에서 {\kf29}본 {\kf57}세계
+Dialogue: 0,0:02:37.33,0:02:38.88,Default,,0,0,0,,{\kf60}상한 {\kf95}과일을
+Dialogue: 0,0:02:38.88,0:02:40.66,Default,,0,0,0,,{\kf112}버리는 {\kf49}것조차
+Dialogue: 0,0:02:40.66,0:02:42.37,Default,,0,0,0,,{\kf8}{\kf79}혼자선 {\kf85}못하겠어
+Dialogue: 0,0:02:42.37,0:02:46.23,Default,,0,0,0,,{\kf63}곁에 {\kf111}있어줬으면 {\kf212}해서

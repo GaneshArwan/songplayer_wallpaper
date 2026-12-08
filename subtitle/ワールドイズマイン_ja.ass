@@ -1,0 +1,128 @@
+﻿[Script Info]
+Title: ワールドイズマイン [JA]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: F,Arial,54,&H00C28AFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: M,Arial,54,&H00FFB86F,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.24,0:00:02.06,B,B,0,0,0,,{\kf27}{\kf27}<ruby>世<rt>せ</rt></ruby>{\kf94}<ruby>界<rt>かい</rt></ruby>{\kf34}で
+Dialogue: 0,0:00:02.06,0:00:04.03,B,B,0,0,0,,{\kf51}<ruby>一<rt>いち</rt></ruby>{\kf23}<ruby>番<rt>ばん</rt></ruby>{\kf24}お{\kf30}ひ{\kf25}め{\kf23}さ{\kf21}ま
+Dialogue: 0,0:00:04.03,0:00:06.52,B,B,0,0,0,,{\kf28}{\kf26}そ{\kf25}う{\kf39}い{\kf39}う{\kf80}<ruby>扱<rt>あつか</rt></ruby>{\kf12}い
+Dialogue: 0,0:00:06.52,0:00:12.52,B,B,0,0,0,,{\kf93}<ruby>心<rt>こころ</rt></ruby>{\kf44}{\kf53}<ruby>得<rt>え</rt></ruby>{\kf254}て
+Dialogue: 0,0:00:12.52,0:00:13.80,F,F,0,0,0,,{\kf17}{\kf21}よ{\kf32}ね
+Dialogue: 0,0:00:28.70,0:00:29.54,F,F,0,0,0,,{\kf28}{\kf14}そ{\kf11}の{\kf31}<ruby>一<rt>いち</rt></ruby>
+Dialogue: 0,0:00:29.54,0:00:30.88,F,F,0,0,0,,{\kf25}い{\kf27}つ{\kf11}も{\kf27}と{\kf32}<ruby>違<rt>ちが</rt></ruby>{\kf12}う
+Dialogue: 0,0:00:30.88,0:00:31.94,F,F,0,0,0,,{\kf55}<ruby>髪<rt>かみ</rt></ruby>{\kf31}<ruby>形<rt>がた</rt></ruby>{\kf20}に
+Dialogue: 0,0:00:31.94,0:00:33.45,F,F,0,0,0,,{\kf36}<ruby>気<rt>き</rt></ruby>{\kf16}が{\kf13}<ruby>付<rt>つ</rt></ruby>{\kf12}{\kf27}く{\kf34}こ{\kf13}と
+Dialogue: 0,0:00:33.45,0:00:34.08,M,M,0,0,0,,{\kf26}{\kf13}そ{\kf18}の{\kf6}<ruby>二<rt>に</rt></ruby>
+Dialogue: 0,0:00:34.08,0:00:34.84,M,M,0,0,0,,{\kf34}ち{\kf10}ゃ{\kf24}ん{\kf8}と
+Dialogue: 0,0:00:34.84,0:00:36.64,M,M,0,0,0,,{\kf56}<ruby>靴<rt>くつ</rt></ruby>{\kf22}ま{\kf17}で{\kf27}<ruby>見<rt>み</rt></ruby>{\kf22}る{\kf25}こ{\kf11}と
+Dialogue: 0,0:00:36.64,0:00:37.26,M,M,0,0,0,,{\kf15}{\kf13}い{\kf13}い{\kf21}ね？
+Dialogue: 0,0:00:37.26,0:00:37.89,F,F,0,0,0,,{\kf11}{\kf18}そ{\kf13}の{\kf21}<ruby>三<rt>さん</rt></ruby>
+Dialogue: 0,0:00:37.89,0:00:39.52,F,F,0,0,0,,{\kf28}わ{\kf13}た{\kf12}し{\kf16}の{\kf24}<ruby>一<rt>ひと</rt></ruby>{\kf26}<ruby>言<rt>こと</rt></ruby>{\kf10}に{\kf28}は
+Dialogue: 0,0:00:39.52,0:00:40.56,F,F,0,0,0,,{\kf8}{\kf25}<ruby>三<rt>みっ</rt></ruby>{\kf10}つ{\kf14}の{\kf27}<ruby>言<rt>こと</rt></ruby>{\kf8}<ruby>葉<rt>ば</rt></ruby>{\kf12}で
+Dialogue: 0,0:00:40.56,0:00:41.84,F,F,0,0,0,,{\kf40}<ruby>返<rt>へん</rt></ruby>{\kf16}<ruby>事<rt>じ</rt></ruby>{\kf10}す{\kf17}る{\kf8}こ{\kf34}と
+Dialogue: 0,0:00:41.84,0:00:43.26,M,M,0,0,0,,{\kf12}{\kf20}わ{\kf33}か{\kf23}っ{\kf27}た{\kf27}ら
+Dialogue: 0,0:00:43.26,0:00:44.56,M,M,0,0,0,,{\kf39}<ruby>右<rt>みぎ</rt></ruby>{\kf11}<ruby>手<rt>て</rt></ruby>{\kf16}が{\kf9}お{\kf17}<ruby>留<rt>る</rt></ruby>{\kf8}<ruby>守<rt>す</rt></ruby>{\kf17}な{\kf10}の{\kf3}を
+Dialogue: 0,0:00:44.56,0:00:46.08,M,M,0,0,0,,{\kf37}な{\kf8}ん{\kf12}と{\kf14}か{\kf26}し{\kf55}て！
+Dialogue: 0,0:00:46.08,0:00:47.10,F,F,0,0,0,,{\kf21}{\kf31}べ{\kf23}つ{\kf27}に
+Dialogue: 0,0:00:47.10,0:00:48.28,F,F,0,0,0,,{\kf16}{\kf28}わ{\kf18}が{\kf10}ま{\kf16}ま{\kf17}な{\kf8}ん{\kf5}て
+Dialogue: 0,0:00:48.28,0:00:50.21,F,F,0,0,0,,{\kf38}<ruby>言<rt>い</rt></ruby>{\kf16}っ{\kf16}て{\kf11}な{\kf12}い{\kf12}ん{\kf16}だ{\kf11}か{\kf53}ら
+Dialogue: 0,0:00:50.21,0:00:51.21,M,M,0,0,0,,{\kf14}{\kf29}キ{\kf27}ミ{\kf30}に
+Dialogue: 0,0:00:51.21,0:00:53.50,M,M,0,0,0,,{\kf93}<ruby>心<rt>こころ</rt></ruby>{\kf29}か{\kf23}ら{\kf48}<ruby>思<rt>おも</rt></ruby>{\kf26}っ{\kf10}て
+Dialogue: 0,0:00:53.50,0:00:54.30,M,M,0,0,0,,{\kf34}<ruby>欲<rt>ほ</rt></ruby>{\kf10}し{\kf24}い{\kf12}の
+Dialogue: 0,0:00:54.30,0:00:55.42,M,M,0,0,0,,{\kf29}か{\kf24}わ{\kf11}い{\kf11}い{\kf12}っ{\kf25}て
+Dialogue: 0,0:00:55.42,0:00:56.33,M,M,0,0,0,,{\kf18}（<ruby>欲<rt>ほ</rt></ruby>{\kf19}し{\kf19}い{\kf24}{\kf8}の）
+Dialogue: 0,0:00:56.33,0:00:57.52,M,M,0,0,0,,{\kf18}（か{\kf18}わ{\kf18}い{\kf18}い{\kf16}{\kf4}っ{\kf4}て）
+Dialogue: 0,0:00:57.52,0:00:58.47,M,M,0,0,0,,{\kf14}（か{\kf14}わ{\kf14}い{\kf14}い{\kf16}{\kf4}っ{\kf4}て）
+Dialogue: 0,0:00:58.47,0:00:59.44,M,M,0,0,0,,{\kf8}（か{\kf8}わ{\kf8}い{\kf8}い{\kf64}{\kf2}っ{\kf1}て）
+Dialogue: 0,0:00:59.44,0:01:00.46,M,M,0,0,0,,{\kf19}（<ruby>欲<rt>ほ</rt></ruby>{\kf18}し{\kf19}い{\kf8}{\kf38}の）
+Dialogue: 0,0:01:00.46,0:01:01.30,M,M,0,0,0,,{\kf18}（か{\kf18}わ{\kf18}い{\kf18}い{\kf2}っ{\kf1}て）
+Dialogue: 0,0:01:01.30,0:01:03.04,B,B,0,0,0,,{\kf21}{\kf25}<ruby>世<rt>せ</rt></ruby>{\kf97}<ruby>界<rt>かい</rt></ruby>{\kf31}で
+Dialogue: 0,0:01:03.04,0:01:05.15,B,B,0,0,0,,{\kf55}<ruby>一<rt>いち</rt></ruby>{\kf25}<ruby>番<rt>ばん</rt></ruby>{\kf23}お{\kf24}ひ{\kf22}め{\kf32}さ{\kf30}ま
+Dialogue: 0,0:01:05.15,0:01:07.61,B,B,0,0,0,,{\kf18}{\kf28}<ruby>気<rt>き</rt></ruby>{\kf27}が{\kf38}<ruby>付<rt>つ</rt></ruby>{\kf12}い{\kf26}て {\kf25}ね{\kf25}え{\kf26}ね{\kf21}え
+Dialogue: 0,0:01:07.61,0:01:09.43,B,B,0,0,0,,{\kf20}{\kf10}<ruby>待<rt>ま</rt></ruby>{\kf14}た{\kf12}せ{\kf18}る{\kf14}な{\kf7}ん{\kf12}て{\kf25}<ruby>論<rt>ろん</rt></ruby>{\kf50}<ruby>外<rt>がい</rt></ruby>{\kf1}よ
+Dialogue: 0,0:01:09.43,0:01:11.25,B,B,0,0,0,,{\kf50}わ{\kf75}た{\kf20}し{\kf37}を
+Dialogue: 0,0:01:11.25,0:01:13.38,B,B,0,0,0,,{\kf48}<ruby>誰<rt>だれ</rt></ruby>{\kf2}だ{\kf13}と{\kf35}<ruby>思<rt>おも</rt></ruby>{\kf26}っ{\kf25}て{\kf25}る{\kf39}の？
+Dialogue: 0,0:01:13.38,0:01:15.70,B,B,0,0,0,,{\kf11}{\kf27}も{\kf25}う{\kf77}<ruby>何<rt>なん</rt></ruby>{\kf14}だ{\kf70}か
+Dialogue: 0,0:01:15.70,0:01:16.85,B,B,0,0,0,,{\kf21}{\kf14}あ{\kf17}ま{\kf8}い{\kf15}も{\kf10}の{\kf30}が
+Dialogue: 0,0:01:16.85,0:01:20.16,B,B,0,0,0,,{\kf21}<ruby>食<rt>た</rt></ruby>{\kf37}べ{\kf14}た{\kf258}い！
+Dialogue: 0,0:01:21.35,0:01:22.88,M,M,0,0,0,,{\kf16}{\kf14}い{\kf16}ま{\kf10}す{\kf16}ぐ{\kf8}に{\kf50}よ
+Dialogue: 0,0:01:29.31,0:01:30.46,F,F,0,0,0,,{\kf11}{\kf12}H{\kf11}e{\kf12}y {\kf13}b{\kf12}a{\kf23}b{\kf21}y~?
+Dialogue: 0,0:01:37.98,0:01:38.70,F,F,0,0,0,,{\kf28}{\kf15}<ruby>欠<rt>けっ</rt></ruby>{\kf29}<ruby>点<rt>てん</rt></ruby>？
+Dialogue: 0,0:01:38.70,0:01:39.52,F,F,0,0,0,,{\kf24}か{\kf26}わ{\kf14}い{\kf18}い{\kf4}{\kf1}の
+Dialogue: 0,0:01:39.52,0:01:40.71,F,F,0,0,0,,{\kf42}<ruby>間<rt>ま</rt></ruby>{\kf32}<ruby>違<rt>ちが</rt></ruby>{\kf9}い{\kf11}で{\kf20}し{\kf5}ょ
+Dialogue: 0,0:01:40.71,0:01:42.72,M,M,0,0,0,,{\kf14}{\kf23}<ruby>文<rt>もん</rt></ruby>{\kf14}<ruby>句<rt>く</rt></ruby>{\kf23}は{\kf30}<ruby>許<rt>ゆる</rt></ruby>{\kf14}し{\kf24}ま{\kf26}せ{\kf13}ん{\kf20}の
+Dialogue: 0,0:01:42.72,0:01:43.29,M,M,0,0,0,,{\kf28}あ{\kf12}の{\kf17}ね、
+Dialogue: 0,0:01:43.29,0:01:44.38,M,M,0,0,0,,{\kf21}わ{\kf15}た{\kf26}し{\kf21}の{\kf26}<ruby>話<rt>はなし</rt></ruby>
+Dialogue: 0,0:01:44.38,0:01:45.76,M,M,0,0,0,,{\kf24}ち{\kf7}ゃ{\kf6}ん{\kf15}と{\kf27}き{\kf26}い{\kf29}て{\kf4}る？
+Dialogue: 0,0:01:45.76,0:01:46.64,M,M,0,0,0,,{\kf30}ち{\kf8}ょ{\kf7}っ{\kf42}と{\kf1}ぉ・・・
+Dialogue: 0,0:01:46.64,0:01:47.56,F,F,0,0,0,,{\kf10}{\kf30}あ、{\kf17}そ{\kf11}れ{\kf15}と{\kf9}ね
+Dialogue: 0,0:01:47.56,0:01:48.65,F,F,0,0,0,,{\kf44}<ruby>白<rt>しろ</rt></ruby>{\kf8}い{\kf16}お{\kf9}う{\kf15}ま{\kf11}さ{\kf6}ん
+Dialogue: 0,0:01:48.65,0:01:49.88,F,F,0,0,0,,{\kf36}<ruby>決<rt>き</rt></ruby>{\kf11}ま{\kf12}っ{\kf10}て{\kf16}る{\kf10}で{\kf17}し{\kf11}ょ？
+Dialogue: 0,0:01:49.88,0:01:50.97,F,F,0,0,0,,{\kf10}{\kf27}<ruby>迎<rt>むか</rt></ruby>{\kf11}え{\kf15}に{\kf9}<ruby>来<rt>き</rt></ruby>{\kf37}て
+Dialogue: 0,0:01:50.97,0:01:52.41,M,M,0,0,0,,{\kf15}{\kf25}わ{\kf26}か{\kf25}っ{\kf26}た{\kf27}ら
+Dialogue: 0,0:01:52.41,0:01:53.11,M,M,0,0,0,,{\kf23}か{\kf17}し{\kf15}ず{\kf8}い{\kf7}て
+Dialogue: 0,0:01:53.11,0:01:55.20,M,M,0,0,0,,{\kf15}<ruby>手<rt>て</rt></ruby>{\kf16}を{\kf15}<ruby>取<rt>と</rt></ruby>{\kf8}っ{\kf24}て{\kf20}「お{\kf9}ひ{\kf15}め{\kf10}さ{\kf24}ま」{\kf18}っ{\kf35}て
+Dialogue: 0,0:01:55.20,0:01:56.25,F,F,0,0,0,,{\kf20}{\kf28}べ{\kf27}つ{\kf29}に
+Dialogue: 0,0:01:56.25,0:01:57.49,F,F,0,0,0,,{\kf15}{\kf29}わ{\kf20}が{\kf9}ま{\kf16}ま{\kf17}な{\kf8}ん{\kf10}て
+Dialogue: 0,0:01:57.49,0:01:59.34,F,F,0,0,0,,{\kf33}<ruby>言<rt>い</rt></ruby>{\kf17}っ{\kf16}て{\kf9}な{\kf13}い{\kf12}ん{\kf15}だ{\kf11}か{\kf47}ら
+Dialogue: 0,0:01:59.34,0:02:00.31,M,M,0,0,0,,{\kf16}{\kf26}で{\kf25}も{\kf26}ね
+Dialogue: 0,0:02:00.31,0:02:01.90,M,M,0,0,0,,{\kf22}{\kf54}<ruby>少<rt>すこ</rt></ruby>{\kf23}し{\kf27}く{\kf27}ら{\kf6}い
+Dialogue: 0,0:02:01.90,0:02:03.46,M,M,0,0,0,,{\kf67}<ruby>叱<rt>しか</rt></ruby>{\kf24}っ{\kf17}て{\kf10}く{\kf25}れ{\kf13}た{\kf4}{\kf1}っ{\kf7}{\kf1}て
+Dialogue: 0,0:02:03.46,0:02:04.63,M,M,0,0,0,,{\kf51}い{\kf12}い{\kf22}の{\kf32}よ？
+Dialogue: 0,0:02:04.63,0:02:05.69,M,M,0,0,0,,{\kf4}（っ{\kf4}て{\kf12}く{\kf12}れ{\kf8}た{\kf2}っ{\kf1}て）
+Dialogue: 0,0:02:05.69,0:02:06.60,M,M,0,0,0,,{\kf2}（い{\kf1}い{\kf37}{\kf16}の{\kf8}よ？）
+Dialogue: 0,0:02:06.60,0:02:07.45,M,M,0,0,0,,{\kf21}（い{\kf21}い{\kf21}の{\kf21}よ？）
+Dialogue: 0,0:02:07.45,0:02:08.72,M,M,0,0,0,,{\kf32}（い{\kf31}い{\kf32}の{\kf31}よ？）
+Dialogue: 0,0:02:08.72,0:02:09.74,M,M,0,0,0,,{\kf4}（っ{\kf4}て{\kf12}く{\kf12}れ{\kf32}{\kf24}た{\kf4}っ{\kf4}て）
+Dialogue: 0,0:02:09.74,0:02:10.43,M,M,0,0,0,,{\kf17}（い{\kf17}い{\kf17}の{\kf17}よ？）
+Dialogue: 0,0:02:10.43,0:02:12.12,B,B,0,0,0,,{\kf22}{\kf26}<ruby>世<rt>せ</rt></ruby>{\kf97}<ruby>界<rt>かい</rt></ruby>{\kf24}で
+Dialogue: 0,0:02:12.12,0:02:14.35,B,B,0,0,0,,{\kf21}わ{\kf14}た{\kf18}し{\kf9}だ{\kf16}け{\kf10}の{\kf25}お{\kf20}う{\kf24}じ{\kf32}さ{\kf34}ま
+Dialogue: 0,0:02:14.35,0:02:16.89,B,B,0,0,0,,{\kf13}{\kf29}<ruby>気<rt>き</rt></ruby>{\kf25}が{\kf37}<ruby>付<rt>つ</rt></ruby>{\kf12}い{\kf23}て {\kf30}ほ{\kf26}ら{\kf25}ほ{\kf20}ら
+Dialogue: 0,0:02:16.89,0:02:18.64,B,B,0,0,0,,{\kf5}{\kf11}お{\kf39}て{\kf13}て{\kf25}が{\kf12}<ruby>空<rt>あ</rt></ruby>{\kf11}い{\kf37}て{\kf16}ま{\kf6}す
+Dialogue: 0,0:02:18.64,0:02:20.48,B,B,0,0,0,,{\kf44}<ruby>無<rt>む</rt></ruby>{\kf93}<ruby>口<rt>くち</rt></ruby>{\kf47}で
+Dialogue: 0,0:02:20.48,0:02:22.62,B,B,0,0,0,,{\kf24}<ruby>無<rt>ぶ</rt></ruby>{\kf15}<ruby>愛<rt>あい</rt></ruby>{\kf17}<ruby>想<rt>そう</rt></ruby>{\kf9}な{\kf25}お{\kf25}う{\kf25}じ{\kf27}さ{\kf42}ま
+Dialogue: 0,0:02:22.62,0:02:24.96,B,B,0,0,0,,{\kf29}も{\kf24}う {\kf50}ど{\kf25}う{\kf19}し{\kf67}て！
+Dialogue: 0,0:02:24.96,0:02:27.73,B,B,0,0,0,,{\kf15}{\kf8}<ruby>気<rt>き</rt></ruby>{\kf19}が{\kf22}<ruby>付<rt>つ</rt></ruby>{\kf23}い{\kf27}て{\kf23}よ{\kf39}<ruby>早<rt>はや</rt></ruby>{\kf66}く
+Dialogue: 0,0:02:27.73,0:02:29.81,B,B,0,0,0,,{\kf20}{\kf22}ぜ{\kf60}っ{\kf53}た{\kf53}い
+Dialogue: 0,0:02:29.81,0:02:31.06,B,B,0,0,0,,{\kf9}{\kf27}キ{\kf62}ミ{\kf27}は
+Dialogue: 0,0:02:31.06,0:02:32.88,B,B,0,0,0,,{\kf49}わ{\kf26}か{\kf24}っ{\kf25}て{\kf26}な{\kf32}い！
+Dialogue: 0,0:02:32.88,0:02:37.37,B,B,0,0,0,,{\kf10}{\kf54}わ{\kf32}か{\kf25}っ{\kf28}て{\kf48}な{\kf51}い{\kf201}わ・・・
+Dialogue: 0,0:02:43.06,0:02:45.34,M,M,0,0,0,,{\kf19}{\kf60}い{\kf16}ち{\kf31}ご{\kf16}の{\kf35}<ruby>乗<rt>の</rt></ruby>{\kf17}っ{\kf34}た
+Dialogue: 0,0:02:45.62,0:02:47.18,M,M,0,0,0,,{\kf22}シ{\kf22}ョ{\kf22}ー{\kf22}ト{\kf32}ケ{\kf32}ー{\kf32}キ
+Dialogue: 0,0:02:47.18,0:02:49.38,F,F,0,0,0,,{\kf16}{\kf56}こ{\kf14}だ{\kf39}わ{\kf12}り{\kf37}た{\kf15}ま{\kf31}ご{\kf5}{\kf1}の
+Dialogue: 0,0:02:49.38,0:02:51.47,F,F,0,0,0,,{\kf58}と{\kf11}ろ{\kf35}け{\kf20}る{\kf21}プ{\kf40}リ{\kf24}ン
+Dialogue: 0,0:02:51.47,0:02:51.98,B,B,0,0,0,,{\kf15}{\kf17}み{\kf9}ん{\kf10}な
+Dialogue: 0,0:02:51.98,0:02:52.50,B,B,0,0,0,,{\kf2}み{\kf1}ん{\kf49}な
+Dialogue: 0,0:02:52.50,0:02:53.56,B,B,0,0,0,,{\kf31}<ruby>我<rt>が</rt></ruby>{\kf25}<ruby>慢<rt>まん</rt></ruby>{\kf25}し{\kf20}ま{\kf5}す・・・
+Dialogue: 0,0:02:53.56,0:02:54.68,M,M,0,0,0,,{\kf11}{\kf13}わ{\kf13}が{\kf16}ま{\kf10}ま{\kf16}な{\kf9}<ruby>子<rt>こ</rt></ruby>{\kf14}だ{\kf10}と
+Dialogue: 0,0:02:54.68,0:02:55.61,M,M,0,0,0,,{\kf27}<ruby>思<rt>おも</rt></ruby>{\kf16}わ{\kf17}な{\kf9}い{\kf24}で
+Dialogue: 0,0:02:55.61,0:02:56.52,F,F,0,0,0,,{\kf24}わ{\kf11}た{\kf20}し{\kf19}だ{\kf9}っ{\kf8}て
+Dialogue: 0,0:02:56.52,0:02:57.55,F,F,0,0,0,,{\kf20}や{\kf17}れ{\kf10}ば{\kf11}で{\kf13}き{\kf14}る{\kf17}も{\kf1}ん
+Dialogue: 0,0:02:57.55,0:02:59.80,B,B,0,0,0,,{\kf18}あ{\kf17}と{\kf32}で{\kf24}<ruby>後<rt>こう</rt></ruby>{\kf29}<ruby>悔<rt>かい</rt></ruby>{\kf23}す{\kf15}る{\kf25}わ{\kf42}よ
+Dialogue: 0,0:03:05.69,0:03:06.47,B,B,0,0,0,,{\kf15}{\kf19}<ruby>当<rt>とう</rt></ruby>{\kf26}<ruby>然<rt>ぜん</rt></ruby>{\kf9}で{\kf9}す！
+Dialogue: 0,0:03:06.47,0:03:07.46,B,B,0,0,0,,{\kf23}だ{\kf8}っ{\kf11}て{\kf14}わ{\kf15}た{\kf22}し{\kf6}は
+Dialogue: 0,0:03:07.46,0:03:09.19,B,B,0,0,0,,{\kf39}<ruby>世<rt>せ</rt></ruby>{\kf99}<ruby>界<rt>かい</rt></ruby>{\kf35}で
+Dialogue: 0,0:03:09.19,0:03:11.28,B,B,0,0,0,,{\kf50}<ruby>一<rt>いち</rt></ruby>{\kf26}<ruby>番<rt>ばん</rt></ruby>{\kf21}お{\kf28}ひ{\kf24}め{\kf28}さ{\kf32}ま
+Dialogue: 0,0:03:11.28,0:03:12.48,B,B,0,0,0,,{\kf13}{\kf21}ち{\kf11}ゃ{\kf24}ん{\kf51}と
+Dialogue: 0,0:03:12.48,0:03:13.80,B,B,0,0,0,,{\kf49}<ruby>見<rt>み</rt></ruby>{\kf28}て{\kf13}て{\kf12}よ{\kf21}ね
+Dialogue: 0,0:03:13.80,0:03:14.56,B,B,0,0,0,,{\kf8}{\kf13}ど{\kf38}こ{\kf13}か{\kf4}に
+Dialogue: 0,0:03:14.56,0:03:15.58,B,B,0,0,0,,{\kf20}<ruby>行<rt>い</rt></ruby>{\kf24}っ{\kf28}ち{\kf14}ゃ{\kf11}う{\kf5}よ？
+Dialogue: 0,0:03:15.58,0:03:16.64,B,B,0,0,0,,{\kf47}ふ{\kf2}い{\kf57}に
+Dialogue: 0,0:03:16.64,0:03:17.67,B,B,0,0,0,,{\kf2}ふ{\kf1}い{\kf12}に{\kf17}<ruby>抱<rt>だ</rt></ruby>{\kf8}き{\kf19}し{\kf9}め{\kf17}ら{\kf8}れ{\kf10}た
+Dialogue: 0,0:03:17.67,0:03:19.59,B,B,0,0,0,,{\kf13}{\kf28}<ruby>急<rt>きゅう</rt></ruby>{\kf23}に {\kf27}そ{\kf26}ん{\kf25}な {\kf21}え{\kf29}っ？
+Dialogue: 0,0:03:19.59,0:03:21.92,B,B,0,0,0,,{\kf28}「<ruby>轢<rt>ひ</rt></ruby>{\kf23}か{\kf51}れ{\kf26}る {\kf26}<ruby>危<rt>あぶ</rt></ruby>{\kf26}な{\kf24}い{\kf29}よ」
+Dialogue: 0,0:03:21.92,0:03:26.30,B,B,0,0,0,,{\kf11}{\kf19}そ{\kf10}う{\kf11}<ruby>言<rt>い</rt></ruby>{\kf11}っ{\kf12}て{\kf16}そ{\kf8}っ{\kf14}ぽ{\kf12}<ruby>向<rt>む</rt></ruby>{\kf37}く{\kf14}キ{\kf263}ミ
+Dialogue: 0,0:03:26.30,0:03:29.24,B,B,0,0,0,,・・・{\kf16}{\kf26}こ{\kf24}っ{\kf28}ち{\kf15}の{\kf9}が{\kf26}<ruby>危<rt>あぶ</rt></ruby>{\kf18}な{\kf11}{\kf11}い{\kf11}わ{\kf43}よ
+Dialogue: 0,0:03:35.39,0:03:36.65,F,F,0,0,0,,{\kf45}{\kf7}H{\kf1}e{\kf6}y {\kf6}b{\kf7}a{\kf7}b{\kf7}y{\kf7}~?

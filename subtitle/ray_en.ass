@@ -1,0 +1,81 @@
+﻿[Script Info]
+Title: ray [EN]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: F,Arial,54,&H00C28AFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: M,Arial,54,&H00FFB86F,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:22.32,0:00:25.49,F,F,0,0,0,,{\kf9}{\kf40}Our {\kf133}parting {\kf77}feels {\kf43}like
+Dialogue: 0,0:00:25.49,0:00:28.94,F,F,0,0,0,,{\kf12}{\kf90}Something {\kf43}that {\kf69}happened {\kf30}much {\kf41}longer {\kf29}ago
+Dialogue: 0,0:00:28.94,0:00:32.56,F,F,0,0,0,,{\kf8}{\kf82}Locking {\kf47}away {\kf58}that {\kf99}sorrowful {\kf55}light
+Dialogue: 0,0:00:32.56,0:00:36.09,F,F,0,0,0,,{\kf9}{\kf12}I {\kf48}wore {\kf48}down {\kf52}the {\kf53}heels {\kf16}of {\kf39}my {\kf49}shoes
+Dialogue: 0,0:00:36.88,0:00:40.05,M,M,0,0,0,,{\kf14}{\kf33}When {\kf8}I {\kf34}was {\kf53}with {\kf54}you, {\kf14}I {\kf45}could {\kf34}see {\kf28}it
+Dialogue: 0,0:00:40.05,0:00:43.46,M,M,0,0,0,,{\kf55}Now {\kf32}it {\kf44}has {\kf60}faded {\kf67}from {\kf55}sight
+Dialogue: 0,0:00:43.46,0:00:47.03,M,M,0,0,0,,{\kf9}{\kf61}Gazing {\kf65}vaguely {\kf21}at {\kf38}that {\kf107}transparent {\kf48}comet
+Dialogue: 0,0:00:47.03,0:00:50.55,M,M,0,0,0,,{\kf16}{\kf22}Yet {\kf63}that's {\kf27}the {\kf48}only {\kf45}thing {\kf12}I {\kf43}keep {\kf37}searching {\kf33}for
+Dialogue: 0,0:00:50.55,0:00:54.10,F,F,0,0,0,,{\kf25}{\kf21}We {\kf22}sang {\kf39}songs {\kf20}all {\kf33}the {\kf84}time, {\kf73}didn't {\kf33}we?
+Dialogue: 0,0:00:54.10,0:00:57.90,M,M,0,0,0,,{\kf12}{\kf82}Melodies {\kf46}that {\kf83}existed {\kf44}only {\kf26}in {\kf25}that {\kf43}moment
+Dialogue: 0,0:00:57.90,0:01:01.35,B,B,0,0,0,,{\kf18}{\kf126}Laughing {\kf53}until {\kf45}tears {\kf59}rolled {\kf35}down
+Dialogue: 0,0:01:01.35,0:01:05.49,B,B,0,0,0,,{\kf13}{\kf35}Even {\kf28}when {\kf175}everything {\kf41}hurt {\kf23}so {\kf42}much
+Dialogue: 0,0:01:05.49,0:01:09.03,B,B,0,0,0,,{\kf24}I {\kf81}wonder {\kf25}if {\kf101}you're {\kf57}doing {\kf54}well
+Dialogue: 0,0:01:09.03,0:01:12.71,B,B,0,0,0,,{\kf19}{\kf100}Somewhere {\kf85}beneath {\kf28}this {\kf35}same {\kf44}vast {\kf43}sky
+Dialogue: 0,0:01:12.71,0:01:16.07,B,B,0,0,0,,{\kf16}{\kf29}I'm {\kf57}living {\kf48}each {\kf44}day {\kf36}as {\kf45}best {\kf21}as {\kf10}I {\kf29}can
+Dialogue: 0,0:01:16.07,0:01:20.00,B,B,0,0,0,,{\kf21}{\kf35}Just {\kf19}as {\kf28}you {\kf53}always {\kf55}taught {\kf44}me {\kf121}to
+Dialogue: 0,0:01:20.00,0:01:23.52,B,B,0,0,0,,{\kf14}{\kf68}Even {\kf90}without {\kf12}a {\kf45}map {\kf19}to {\kf58}guide {\kf38}me
+Dialogue: 0,0:01:23.52,0:01:27.30,B,B,0,0,0,,{\kf24}{\kf26}I {\kf46}can {\kf60}keep {\kf101}walking {\kf105}forward
+Dialogue: 0,0:01:27.30,0:01:28.88,B,B,0,0,0,,{\kf12}{\kf41}Because {\kf13}the {\kf35}memories {\kf11}we {\kf46}shared
+Dialogue: 0,0:01:28.88,0:01:30.70,B,B,0,0,0,,{\kf35}Still {\kf38}shine {\kf39}brightly {\kf28}inside {\kf10}my {\kf17}heart
+Dialogue: 0,0:01:30.70,0:01:35.08,B,B,0,0,0,,{\kf11}{\kf63}That {\kf171}sorrowful {\kf141}light
+Dialogue: 0,0:01:35.08,0:01:38.18,M,M,0,0,0,,{\kf6}{\kf32}Has {\kf38}now {\kf91}become {\kf10}a {\kf71}gentle {\kf52}beam
+Dialogue: 0,0:01:38.18,0:01:41.64,M,M,0,0,0,,{\kf15}{\kf153}Illuminating {\kf23}my {\kf76}trembling {\kf56}path
+Dialogue: 0,0:01:41.64,0:01:45.22,F,F,0,0,0,,{\kf12}{\kf25}So {\kf73}I'll {\kf62}never {\kf49}lose {\kf28}my {\kf38}way {\kf60}again
+Dialogue: 0,0:01:45.22,0:01:48.87,F,F,0,0,0,,{\kf17}{\kf60}When {\kf15}I {\kf41}was {\kf53}with {\kf42}you, {\kf14}I {\kf53}could {\kf16}see {\kf19}it
+Dialogue: 0,0:01:49.50,0:01:52.74,F,F,0,0,0,,{\kf23}{\kf31}Now {\kf22}it {\kf55}has {\kf81}faded {\kf46}from {\kf54}sight
+Dialogue: 0,0:01:52.74,0:01:56.13,F,F,0,0,0,,{\kf14}{\kf59}That {\kf187}transparent {\kf67}comet
+Dialogue: 0,0:01:56.13,0:01:59.75,F,F,0,0,0,,{\kf16}{\kf94}Travelling {\kf75}across {\kf31}the {\kf66}endless {\kf73}universe
+Dialogue: 0,0:01:59.75,0:02:03.38,F,F,0,0,0,,{\kf16}{\kf68}La {\kf84}la {\kf64}la {\kf67}la {\kf47}la
+Dialogue: 0,0:02:03.38,0:02:06.79,M,M,0,0,0,,{\kf16}{\kf112}Singing {\kf55}along {\kf58}with {\kf40}the {\kf52}melody
+Dialogue: 0,0:02:06.79,0:02:10.66,M,M,0,0,0,,{\kf15}{\kf58}La {\kf54}la {\kf67}la {\kf83}la {\kf88}la
+Dialogue: 0,0:02:10.66,0:02:14.09,B,B,0,0,0,,{\kf18}{\kf38}The {\kf58}ray {\kf67}that {\kf80}guides {\kf25}me {\kf45}home
+Dialogue: 0,0:02:14.09,0:02:18.08,B,B,0,0,0,,{\kf13}{\kf55}Even {\kf27}if {\kf27}we {\kf113}never {\kf54}meet {\kf63}again
+Dialogue: 0,0:02:18.08,0:02:21.75,B,B,0,0,0,,{\kf22}{\kf58}Even {\kf23}if {\kf27}our {\kf69}hands {\kf49}can {\kf50}never {\kf69}touch
+Dialogue: 0,0:02:21.75,0:02:25.40,B,B,0,0,0,,{\kf22}{\kf50}You {\kf38}gave {\kf20}me {\kf51}the {\kf90}courage {\kf21}to {\kf63}stand
+Dialogue: 0,0:02:25.40,0:02:28.81,B,B,0,0,0,,{\kf17}{\kf55}And {\kf39}the {\kf105}strength {\kf39}to {\kf59}carry {\kf24}on
+Dialogue: 0,0:02:28.81,0:02:31.88,B,B,0,0,0,,{\kf14}{\kf37}Our {\kf76}parting {\kf78}feels {\kf96}like
+Dialogue: 0,0:02:32.73,0:02:36.31,B,B,0,0,0,,{\kf15}{\kf71}Something {\kf31}that {\kf98}happened {\kf42}much {\kf51}longer {\kf38}ago
+Dialogue: 0,0:02:36.31,0:02:39.95,B,B,0,0,0,,{\kf17}{\kf85}Locking {\kf43}away {\kf45}that {\kf84}sorrowful {\kf78}light
+Dialogue: 0,0:02:39.95,0:02:41.50,B,B,0,0,0,,{\kf19}{\kf6}I {\kf24}wore {\kf22}down {\kf12}the {\kf21}heels {\kf10}of {\kf11}my {\kf30}shoes
+Dialogue: 0,0:02:41.50,0:02:43.41,B,B,0,0,0,,{\kf42}When {\kf10}I {\kf28}was {\kf25}with {\kf21}you, {\kf5}I {\kf25}could {\kf17}see {\kf11}it
+Dialogue: 0,0:02:43.41,0:02:47.24,B,B,0,0,0,,{\kf11}{\kf42}Now {\kf24}it {\kf38}has {\kf83}faded {\kf70}from {\kf100}sight
+Dialogue: 0,0:02:47.24,0:02:50.03,F,F,0,0,0,,{\kf14}{\kf40}Gazing {\kf49}vaguely {\kf15}at {\kf27}that {\kf109}transparent {\kf25}comet
+Dialogue: 0,0:02:50.03,0:02:53.86,F,F,0,0,0,,{\kf37}Yet {\kf49}that's {\kf34}the {\kf38}only {\kf45}thing {\kf5}I {\kf21}keep {\kf62}searching {\kf39}for
+Dialogue: 0,0:02:54.57,0:02:59.48,M,M,0,0,0,,{\kf13}{\kf15}I {\kf106}wonder {\kf59}if {\kf138}you're {\kf81}doing {\kf79}well
+Dialogue: 0,0:02:59.48,0:03:02.26,B,B,0,0,0,,{\kf54}Somewhere {\kf51}beneath {\kf34}this {\kf16}same {\kf65}vast {\kf58}sky
+Dialogue: 0,0:03:16.19,0:03:19.64,M,M,0,0,0,,{\kf12}{\kf42}I'm {\kf67}living {\kf34}each {\kf41}day {\kf12}as {\kf45}best {\kf24}as {\kf12}I {\kf36}can
+Dialogue: 0,0:03:19.64,0:03:23.48,M,M,0,0,0,,{\kf6}{\kf53}Just {\kf25}as {\kf37}you {\kf100}always {\kf82}taught {\kf20}me {\kf32}to
+Dialogue: 0,0:03:23.48,0:03:26.88,F,F,0,0,0,,{\kf6}{\kf92}Even {\kf82}without {\kf12}a {\kf28}map {\kf21}to {\kf64}guide {\kf19}me
+Dialogue: 0,0:03:26.88,0:03:30.84,B,B,0,0,0,,{\kf9}{\kf14}I {\kf42}can {\kf68}keep {\kf145}walking {\kf76}forward
+Dialogue: 0,0:03:30.84,0:03:32.61,B,B,0,0,0,,{\kf18}{\kf42}Because {\kf18}the {\kf48}memories {\kf12}we {\kf36}shared
+Dialogue: 0,0:03:32.61,0:03:34.59,B,B,0,0,0,,{\kf47}Still {\kf24}shine {\kf37}brightly {\kf26}inside {\kf8}my {\kf37}heart
+Dialogue: 0,0:03:34.59,0:03:38.24,B,B,0,0,0,,{\kf8}{\kf73}That {\kf160}sorrowful {\kf105}light
+Dialogue: 0,0:03:38.24,0:03:41.59,B,B,0,0,0,,{\kf9}{\kf49}Has {\kf39}now {\kf88}become {\kf17}a {\kf82}gentle {\kf42}beam
+Dialogue: 0,0:03:41.59,0:03:45.45,B,B,0,0,0,,{\kf14}{\kf100}Illuminating {\kf17}my {\kf77}trembling {\kf167}path
+Dialogue: 0,0:03:45.45,0:03:48.99,B,B,0,0,0,,{\kf14}{\kf44}So {\kf23}I'll {\kf60}never {\kf66}lose {\kf39}my {\kf31}way {\kf66}again
+Dialogue: 0,0:03:48.99,0:03:52.73,B,B,0,0,0,,{\kf24}{\kf63}When {\kf8}I {\kf29}was {\kf70}with {\kf44}you, {\kf6}I {\kf27}could {\kf54}see {\kf37}it
+Dialogue: 0,0:03:52.73,0:03:54.37,B,B,0,0,0,,{\kf13}{\kf21}Now {\kf15}it {\kf18}has {\kf24}faded {\kf23}from {\kf50}sight
+Dialogue: 0,0:03:54.37,0:03:56.10,B,B,0,0,0,,{\kf40}That {\kf93}transparent {\kf34}comet
+Dialogue: 0,0:03:56.10,0:03:59.93,B,B,0,0,0,,{\kf17}{\kf81}Travelling {\kf62}across {\kf32}the {\kf74}endless {\kf105}universe
+Dialogue: 0,0:03:59.93,0:04:01.60,B,B,0,0,0,,{\kf21}{\kf37}The {\kf28}ray {\kf16}of {\kf65}light
+Dialogue: 0,0:04:01.60,0:04:03.51,B,B,0,0,0,,{\kf44}That {\kf70}connects {\kf20}our {\kf40}worlds
+Dialogue: 0,0:04:03.51,0:04:06.84,B,B,0,0,0,,{\kf37}Thank {\kf21}you {\kf18}for {\kf168}everything
+Dialogue: 0,0:04:06.84,0:04:11.10,B,B,0,0,0,,{\kf10}{\kf43}Goodbye, {\kf13}my {\kf53}dearest {\kf289}friend

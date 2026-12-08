@@ -1,0 +1,89 @@
+﻿[Script Info]
+Title: Reply [EN]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: F,Arial,54,&H00C28AFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: M,Arial,54,&H00FFB86F,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:27.66,0:00:30.55,Default,,0,0,0,,{\kf19}{\kf140}Reflected {\kf25}in {\kf45}your {\kf60}eyes
+Dialogue: 0,0:00:30.55,0:00:33.75,Default,,0,0,0,,{\kf29}A {\kf130}quiet {\kf136}world
+Dialogue: 0,0:00:33.75,0:00:38.54,Default,,0,0,0,,{\kf16}{\kf54}What {\kf42}on {\kf68}earth {\kf23}were {\kf17}you {\kf82}seeing {\kf61}back {\kf92}then?
+Dialogue: 0,0:00:39.36,0:00:42.25,Default,,0,0,0,,{\kf17}{\kf102}Gentle {\kf170}memories
+Dialogue: 0,0:00:42.25,0:00:45.03,Default,,0,0,0,,{\kf26}A {\kf135}blocked {\kf97}keyhole
+Dialogue: 0,0:00:45.03,0:00:49.44,Default,,0,0,0,,{\kf13}{\kf107}Untouchable {\kf51}colors {\kf22}that {\kf36}belong {\kf91}only {\kf33}to {\kf51}you
+Dialogue: 0,0:00:49.44,0:00:51.93,Default,,0,0,0,,{\kf18}{\kf53}Becoming {\kf10}a {\kf59}little {\kf109}selfish
+Dialogue: 0,0:00:51.93,0:00:52.63,Default,,0,0,0,,{\kf28}(Is {\kf19}it {\kf23}okay?)
+Dialogue: 0,0:00:52.63,0:00:54.63,Default,,0,0,0,,{\kf36}Playing {\kf75}around {\kf19}too {\kf70}much
+Dialogue: 0,0:00:54.63,0:00:55.28,Default,,0,0,0,,{\kf45}(It's {\kf12}all {\kf25}right!)
+Dialogue: 0,0:00:55.28,0:00:58.50,Default,,0,0,0,,{\kf60}Walking {\kf84}under {\kf63}the {\kf44}blue {\kf71}sky
+Dialogue: 0,0:00:58.50,0:01:01.98,Default,,0,0,0,,{\kf25}{\kf25}I'm {\kf78}feeling {\kf87}good {\kf86}today
+Dialogue: 0,0:01:01.98,0:01:03.44,Default,,0,0,0,,{\kf19}{\kf16}The {\kf22}wind {\kf25}blows {\kf29}through {\kf8}my {\kf27}hair
+Dialogue: 0,0:01:03.44,0:01:07.60,Default,,0,0,0,,{\kf34}As {\kf22}I {\kf83}hum {\kf23}a {\kf95}little {\kf142}song
+Dialogue: 0,0:01:07.60,0:01:10.79,Default,,0,0,0,,{\kf17}{\kf23}No {\kf76}matter {\kf50}what {\kf98}awaits {\kf55}ahead
+Dialogue: 0,0:01:10.79,0:01:12.63,Default,,0,0,0,,{\kf8}I {\kf65}won't {\kf22}be {\kf66}afraid
+Dialogue: 0,0:01:12.63,0:01:15.47,Default,,0,0,0,,{\kf11}{\kf42}With {\kf37}you {\kf127}beside {\kf67}me
+Dialogue: 0,0:01:15.47,0:01:18.43,Default,,0,0,0,,{\kf9}{\kf17}I {\kf46}can {\kf37}go {\kf172}anywhere
+Dialogue: 0,0:01:18.43,0:01:19.80,Default,,0,0,0,,{\kf12}{\kf7}A {\kf33}secret {\kf41}between {\kf12}us {\kf32}two
+Dialogue: 0,0:01:19.80,0:01:21.00,Default,,0,0,0,,{\kf59}Whispered {\kf24}softly {\kf8}in {\kf12}the {\kf17}dark
+Dialogue: 0,0:01:21.00,0:01:24.58,Default,,0,0,0,,{\kf82}Let's {\kf51}make {\kf13}a {\kf85}promise {\kf105}now
+Dialogue: 0,0:01:24.58,0:01:27.40,Default,,0,0,0,,{\kf11}{\kf22}To {\kf86}never {\kf47}let {\kf53}this {\kf63}fade
+Dialogue: 0,0:01:27.40,0:01:30.24,Default,,0,0,0,,{\kf56}Shining {\kf59}stars {\kf14}in {\kf17}the {\kf114}night
+Dialogue: 0,0:01:30.24,0:01:32.77,Default,,0,0,0,,{\kf11}{\kf98}Guiding {\kf49}our {\kf54}every {\kf41}step
+Dialogue: 0,0:01:32.77,0:01:35.10,Default,,0,0,0,,{\kf8}{\kf37}Even {\kf37}when {\kf36}we {\kf48}lose {\kf31}our {\kf36}way
+Dialogue: 0,0:01:35.10,0:01:37.88,Default,,0,0,0,,{\kf21}{\kf38}We'll {\kf32}find {\kf60}each {\kf46}other {\kf81}again
+Dialogue: 0,0:01:37.88,0:01:40.92,Default,,0,0,0,,{\kf110}Because {\kf89}your {\kf102}smile
+Dialogue: 0,0:01:40.92,0:01:42.46,Default,,0,0,0,,{\kf22}{\kf41}Brightens {\kf9}up {\kf9}my {\kf25}entire {\kf37}world
+Dialogue: 0,0:01:42.46,0:01:44.39,Default,,0,0,0,,{\kf12}{\kf26}Every {\kf54}little {\kf75}moment
+Dialogue: 0,0:01:44.39,0:01:48.98,Default,,0,0,0,,{\kf8}{\kf108}Becomes {\kf16}a {\kf110}treasure {\kf29}in {\kf188}time
+Dialogue: 0,0:01:58.07,0:02:00.94,Default,,0,0,0,,{\kf19}{\kf141}Singing {\kf46}out {\kf81}loud
+Dialogue: 0,0:02:00.94,0:02:04.08,Default,,0,0,0,,{\kf102}Letting {\kf37}our {\kf46}voices {\kf88}ring
+Dialogue: 0,0:02:04.08,0:02:08.86,Default,,0,0,0,,{\kf18}{\kf142}Through {\kf19}the {\kf35}clouds {\kf42}and {\kf60}the {\kf123}sky
+Dialogue: 0,0:02:09.74,0:02:12.49,Default,,0,0,0,,{\kf14}{\kf35}To {\kf28}the {\kf107}farthest {\kf91}horizons
+Dialogue: 0,0:02:12.49,0:02:15.42,Default,,0,0,0,,{\kf187}Reply {\kf32}to {\kf46}me
+Dialogue: 0,0:02:15.42,0:02:19.78,Default,,0,0,0,,{\kf13}{\kf58}With {\kf81}words {\kf40}from {\kf53}your {\kf152}heart
+Dialogue: 0,0:02:19.78,0:02:22.19,Default,,0,0,0,,{\kf20}{\kf33}I'll {\kf67}listen {\kf121}closely
+Dialogue: 0,0:02:22.19,0:02:22.93,Default,,0,0,0,,{\kf10}{\kf14}To {\kf50}everything {\kf1}you {\kf1}say
+Dialogue: 0,0:02:22.93,0:02:25.09,Default,,0,0,0,,{\kf1}A {\kf84}quiet {\kf126}world
+Dialogue: 0,0:02:25.09,0:02:25.70,Default,,0,0,0,,{\kf56}Reflected {\kf3}in {\kf11}your {\kf1}eyes
+Dialogue: 0,0:02:25.70,0:02:27.01,Default,,0,0,0,,{\kf12}What {\kf13}were {\kf16}you {\kf29}seeing {\kf21}back {\kf40}then?
+Dialogue: 0,0:02:27.01,0:02:29.92,Default,,0,0,0,,{\kf117}Gentle {\kf150}memories
+Dialogue: 0,0:02:29.92,0:02:34.94,Default,,0,0,0,,{\kf6}{\kf24}A {\kf152}blocked {\kf302}keyhole
+Dialogue: 0,0:02:43.27,0:02:44.82,Default,,0,0,0,,{\kf12}{\kf43}Untouchable {\kf27}colors {\kf25}that {\kf21}belong {\kf13}only {\kf6}to {\kf8}you
+Dialogue: 0,0:02:44.82,0:02:46.28,Default,,0,0,0,,{\kf38}Becoming {\kf5}a {\kf57}little {\kf46}selfish
+Dialogue: 0,0:02:46.28,0:02:47.54,Default,,0,0,0,,{\kf32}(Is {\kf27}it {\kf67}okay?)
+Dialogue: 0,0:02:47.54,0:02:48.99,Default,,0,0,0,,{\kf49}Playing {\kf57}around {\kf21}too {\kf18}much
+Dialogue: 0,0:02:48.99,0:02:51.69,Default,,0,0,0,,{\kf63}(It's {\kf67}all {\kf122}right!)
+Dialogue: 0,0:02:51.69,0:02:54.59,Default,,0,0,0,,{\kf21}{\kf33}Walking {\kf64}under {\kf47}the {\kf47}blue {\kf54}sky
+Dialogue: 0,0:02:54.59,0:02:56.18,Default,,0,0,0,,{\kf11}{\kf22}I'm {\kf58}feeling {\kf33}good {\kf59}today
+Dialogue: 0,0:02:56.18,0:02:57.59,Default,,0,0,0,,{\kf15}The {\kf27}wind {\kf35}blows {\kf40}through {\kf15}my {\kf35}hair
+Dialogue: 0,0:02:57.59,0:02:58.93,Default,,0,0,0,,{\kf14}As {\kf7}I {\kf20}hum {\kf7}a {\kf60}little {\kf26}song
+Dialogue: 0,0:02:58.93,0:03:00.38,Default,,0,0,0,,{\kf17}No {\kf34}matter {\kf45}what {\kf36}awaits {\kf43}ahead
+Dialogue: 0,0:03:00.38,0:03:03.00,Default,,0,0,0,,{\kf10}I {\kf66}won't {\kf40}be {\kf124}afraid
+Dialogue: 0,0:03:03.00,0:03:09.52,Default,,0,0,0,,{\kf20}{\kf69}With {\kf63}you {\kf181}beside {\kf319}me
+Dialogue: 0,0:03:10.86,0:03:13.27,Default,,0,0,0,,{\kf8}{\kf42}I {\kf104}can {\kf16}go {\kf71}anywhere
+Dialogue: 0,0:03:13.27,0:03:17.46,Default,,0,0,0,,{\kf19}A {\kf143}secret {\kf104}between {\kf28}us {\kf82}two
+Dialogue: 0,0:03:17.46,0:03:18.96,Default,,0,0,0,,{\kf17}{\kf47}Whispered {\kf41}softly {\kf11}in {\kf10}the {\kf24}dark
+Dialogue: 0,0:03:18.96,0:03:22.40,Default,,0,0,0,,{\kf94}Let's {\kf61}make {\kf12}a {\kf125}promise {\kf37}now
+Dialogue: 0,0:03:22.40,0:03:25.31,Default,,0,0,0,,{\kf21}{\kf23}To {\kf47}never {\kf35}let {\kf67}this {\kf98}fade
+Dialogue: 0,0:03:25.31,0:03:28.31,Default,,0,0,0,,{\kf82}Shining {\kf80}stars {\kf16}in {\kf6}the {\kf88}night
+Dialogue: 0,0:03:28.31,0:03:29.72,Default,,0,0,0,,{\kf12}{\kf38}Guiding {\kf20}our {\kf27}every {\kf44}step
+Dialogue: 0,0:03:29.72,0:03:31.05,Default,,0,0,0,,{\kf34}Even {\kf22}when {\kf11}we {\kf21}lose {\kf17}our {\kf27}way
+Dialogue: 0,0:03:31.05,0:03:34.48,Default,,0,0,0,,{\kf57}We'll {\kf43}find {\kf43}each {\kf54}other {\kf122}again
+Dialogue: 0,0:03:34.48,0:03:37.33,Default,,0,0,0,,{\kf9}{\kf123}Because {\kf51}your {\kf102}smile
+Dialogue: 0,0:03:37.33,0:03:40.02,Default,,0,0,0,,{\kf67}Brightens {\kf22}up {\kf21}my {\kf35}entire {\kf104}world
+Dialogue: 0,0:03:40.02,0:03:42.60,Default,,0,0,0,,{\kf25}{\kf68}Every {\kf98}little {\kf67}moment
+Dialogue: 0,0:03:42.60,0:03:45.13,Default,,0,0,0,,{\kf74}Becomes {\kf10}a {\kf99}treasure {\kf7}in {\kf35}time
+Dialogue: 0,0:03:45.13,0:03:47.84,Default,,0,0,0,,{\kf8}{\kf104}Singing {\kf60}out {\kf99}loud
+Dialogue: 0,0:03:47.84,0:03:50.87,Default,,0,0,0,,{\kf31}To {\kf26}the {\kf85}farthest {\kf139}horizons
+Dialogue: 0,0:03:50.87,0:03:54.17,Default,,0,0,0,,{\kf16}{\kf129}Reply {\kf48}to {\kf112}me
+Dialogue: 0,0:03:54.17,0:03:59.10,Default,,0,0,0,,{\kf21}{\kf158}Forever {\kf62}and {\kf225}always

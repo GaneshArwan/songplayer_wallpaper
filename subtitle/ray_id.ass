@@ -1,0 +1,81 @@
+﻿[Script Info]
+Title: ray [ID]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: F,Arial,54,&H00C28AFF,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: M,Arial,54,&H00FFB86F,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:22.32,0:00:25.49,F,F,0,0,0,,{\kf9}{\kf37}Saat {\kf43}kita {\kf114}berpisah {\kf64}terasa {\kf35}bagai
+Dialogue: 0,0:00:25.49,0:00:28.94,F,F,0,0,0,,{\kf12}{\kf88}kejadian {\kf47}yang {\kf45}jauh {\kf36}lebih {\kf50}lampau {\kf36}lagi
+Dialogue: 0,0:00:28.94,0:00:32.56,F,F,0,0,0,,{\kf8}{\kf73}Cahaya {\kf41}duka {\kf107}kusimpan {\kf120}rapat-rapat
+Dialogue: 0,0:00:32.56,0:00:36.09,F,F,0,0,0,,{\kf9}{\kf60}hingga {\kf31}aus {\kf66}tumit {\kf67}sepatuku {\kf93}melangkah
+Dialogue: 0,0:00:36.88,0:00:40.05,M,M,0,0,0,,{\kf14}{\kf29}Kala {\kf96}bersamamu {\kf48}dulu {\kf73}terlihat {\kf57}jelas
+Dialogue: 0,0:00:40.05,0:00:43.46,M,M,0,0,0,,{\kf73}Kini {\kf39}tak {\kf59}lagi {\kf56}bisa {\kf86}kulihat
+Dialogue: 0,0:00:43.46,0:00:47.03,M,M,0,0,0,,{\kf9}{\kf67}Komet {\kf78}bening {\kf39}itu {\kf70}samar {\kf86}kuamati
+Dialogue: 0,0:00:47.03,0:00:50.55,M,M,0,0,0,,{\kf16}{\kf44}Namun {\kf70}hanya {\kf74}itulah {\kf58}yang {\kf37}terus {\kf47}kucari
+Dialogue: 0,0:00:50.55,0:00:54.10,F,F,0,0,0,,{\kf25}{\kf46}Sering {\kf48}sekali {\kf183}kudendangkan {\kf48}lagu
+Dialogue: 0,0:00:54.10,0:00:57.90,M,M,0,0,0,,{\kf12}{\kf79}Melodi {\kf57}yang {\kf79}hanya {\kf73}milik {\kf28}saat {\kf33}itu
+Dialogue: 0,0:00:57.90,0:01:01.35,B,B,0,0,0,,{\kf18}{\kf59}Aku {\kf60}sama {\kf63}sekali {\kf28}tak {\kf80}kesepian {\kf28}kok
+Dialogue: 0,0:01:01.35,0:01:05.49,B,B,0,0,0,,{\kf13}{\kf40}Karena {\kf16}aku {\kf66}mampu {\kf95}merasa {\kf33}sepi {\kf52}dengan {\kf42}jujur
+Dialogue: 0,0:01:05.49,0:01:09.03,B,B,0,0,0,,{\kf77}Entah {\kf55}sampai {\kf64}kapan {\kf46}dan {\kf53}sampai {\kf47}mana
+Dialogue: 0,0:01:09.03,0:01:12.71,B,B,0,0,0,,{\kf19}{\kf76}Entah {\kf25}ini {\kf75}wajar {\kf33}atau {\kf55}tidak {\kf71}wajar
+Dialogue: 0,0:01:12.71,0:01:16.07,B,B,0,0,0,,{\kf16}{\kf53}Bahkan {\kf25}tak {\kf64}sempat {\kf40}tuk {\kf137}memikirkannya
+Dialogue: 0,0:01:16.07,0:01:20.00,B,B,0,0,0,,{\kf21}{\kf68}Berjalan {\kf33}maju {\kf83}sungguhlah {\kf171}berat
+Dialogue: 0,0:01:20.00,0:01:23.52,B,B,0,0,0,,{\kf14}{\kf63}Lebih {\kf37}baik {\kf96}bergembira {\kf35}jauh {\kf46}lebih {\kf53}indah
+Dialogue: 0,0:01:23.52,0:01:27.30,B,B,0,0,0,,{\kf24}{\kf88}Tersenyum {\kf80}menutupi {\kf36}luka {\kf20}tuk {\kf22}terus {\kf92}melangkah
+Dialogue: 0,0:01:27.30,0:01:28.88,B,B,0,0,0,,{\kf12}{\kf45}Tak {\kf101}apa-apa
+Dialogue: 0,0:01:28.88,0:01:30.70,B,B,0,0,0,,{\kf76}Rasa {\kf61}sakit {\kf30}itu
+Dialogue: 0,0:01:30.70,0:01:35.08,B,B,0,0,0,,{\kf11}{\kf45}walau {\kf99}terlupakan {\kf59}takkan {\kf81}pernah {\kf91}sirna
+Dialogue: 0,0:01:35.08,0:01:38.18,M,M,0,0,0,,{\kf6}{\kf38}Jalan {\kf35}yang {\kf86}kubangun {\kf38}dengan {\kf53}mimpi {\kf44}ideal
+Dialogue: 0,0:01:38.18,0:01:41.64,M,M,0,0,0,,{\kf15}{\kf41}kini {\kf92}dilukis {\kf53}ulang {\kf40}oleh {\kf82}kenyataan
+Dialogue: 0,0:01:41.64,0:01:45.22,F,F,0,0,0,,{\kf12}{\kf98}Kenangan {\kf47}tetap {\kf56}berada {\kf21}di {\kf40}atas {\kf48}jejak {\kf25}itu
+Dialogue: 0,0:01:45.22,0:01:48.87,F,F,0,0,0,,{\kf17}{\kf103}Bertahan {\kf59}abadi {\kf69}menjadi {\kf45}kilau {\kf37}cahaya
+Dialogue: 0,0:01:49.50,0:01:52.74,F,F,0,0,0,,{\kf23}{\kf68}Mengapa {\kf61}kita {\kf73}harus {\kf87}berpisah?
+Dialogue: 0,0:01:52.74,0:01:56.13,F,F,0,0,0,,{\kf14}{\kf52}Entah {\kf68}untuk {\kf40}apa {\kf56}semua {\kf30}itu {\kf67}terjadi
+Dialogue: 0,0:01:56.13,0:01:59.75,F,F,0,0,0,,{\kf16}{\kf64}Cahaya {\kf37}duka {\kf140}memanjangkan {\kf98}bayanganku
+Dialogue: 0,0:01:59.75,0:02:03.38,F,F,0,0,0,,{\kf16}{\kf56}jauh {\kf166}terbentang {\kf41}ke {\kf67}hadapan
+Dialogue: 0,0:02:03.38,0:02:06.79,M,M,0,0,0,,{\kf16}{\kf81}Kadang {\kf33}kala {\kf36}demam {\kf29}pun {\kf66}datang {\kf72}menghampiri
+Dialogue: 0,0:02:06.79,0:02:10.66,M,M,0,0,0,,{\kf15}{\kf39}Saat {\kf26}ada {\kf43}waktu {\kf49}luang {\kf42}aku {\kf39}pun {\kf112}tertidur
+Dialogue: 0,0:02:10.66,0:02:14.09,B,B,0,0,0,,{\kf18}{\kf20}Di {\kf71}dalam {\kf61}mimpi {\kf47}yang {\kf80}kusadari {\kf34}fana
+Dialogue: 0,0:02:14.09,0:02:18.08,B,B,0,0,0,,{\kf13}{\kf32}mari {\kf57}bertemu {\kf38}dulu {\kf65}baru {\kf79}kubangkit {\kf68}melangkah
+Dialogue: 0,0:02:18.08,0:02:21.75,B,B,0,0,0,,{\kf22}{\kf71}Bahkan {\kf15}di {\kf59}tengah {\kf101}kegelapan {\kf38}tanpa {\kf61}akhir
+Dialogue: 0,0:02:21.75,0:02:25.40,B,B,0,0,0,,{\kf22}{\kf55}yang {\kf59}teramat {\kf59}jauh {\kf50}dari {\kf54}langit {\kf56}cerah
+Dialogue: 0,0:02:25.40,0:02:28.81,B,B,0,0,0,,{\kf17}{\kf51}Bila {\kf38}saja {\kf94}kubayangkan {\kf80}bintang {\kf15}di {\kf43}benak
+Dialogue: 0,0:02:28.81,0:02:31.88,B,B,0,0,0,,{\kf14}{\kf56}seketika {\kf14}ku {\kf40}berada {\kf19}di {\kf58}tengah {\kf100}galaksi
+Dialogue: 0,0:02:32.73,0:02:36.31,B,B,0,0,0,,{\kf15}{\kf46}Meski {\kf34}kini {\kf26}aku {\kf85}jarang {\kf90}menangis {\kf50}lagi
+Dialogue: 0,0:02:36.31,0:02:39.95,B,B,0,0,0,,{\kf17}{\kf64}Meski {\kf71}kuganti {\kf62}sepatu {\kf28}yang {\kf50}baru {\kf60}lagi
+Dialogue: 0,0:02:39.95,0:02:41.50,B,B,0,0,0,,{\kf19}{\kf47}Tak {\kf89}apa-apa
+Dialogue: 0,0:02:41.50,0:02:43.41,B,B,0,0,0,,{\kf89}Rasa {\kf58}sakit {\kf37}itu
+Dialogue: 0,0:02:43.41,0:02:47.24,B,B,0,0,0,,{\kf11}{\kf48}walau {\kf96}terlupakan {\kf61}takkan {\kf79}pernah {\kf73}sirna
+Dialogue: 0,0:02:47.24,0:02:50.03,F,F,0,0,0,,{\kf14}{\kf53}Hal-hal {\kf32}yang {\kf35}dulu {\kf41}ingin {\kf104}kusampaikan
+Dialogue: 0,0:02:50.03,0:02:53.86,F,F,0,0,0,,{\kf57}pasti {\kf99}sungguh {\kf58}pernah {\kf25}ada {\kf23}di {\kf68}hatiku
+Dialogue: 0,0:02:54.57,0:02:59.48,M,M,0,0,0,,{\kf13}{\kf82}Mungkin {\kf131}terasa {\kf135}sangatlah {\kf78}biasa {\kf52}saja
+Dialogue: 0,0:02:59.48,0:03:02.26,B,B,0,0,0,,{\kf42}Namun {\kf32}terasa {\kf89}sedemikian {\kf115}besar
+Dialogue: 0,0:03:16.19,0:03:19.64,M,M,0,0,0,,{\kf12}{\kf65}Fakta {\kf53}bahwa {\kf40}kita {\kf58}pernah {\kf97}berpisah
+Dialogue: 0,0:03:19.64,0:03:23.48,M,M,0,0,0,,{\kf6}{\kf90}terhubung {\kf40}erat {\kf82}dengan {\kf96}pertemuan {\kf41}kita
+Dialogue: 0,0:03:23.48,0:03:26.88,F,F,0,0,0,,{\kf6}{\kf106}Komet {\kf74}bening {\kf104}bercahaya {\kf34}itu
+Dialogue: 0,0:03:26.88,0:03:30.84,B,B,0,0,0,,{\kf9}{\kf61}takkan {\kf84}lenyap {\kf98}karena {\kf21}ia {\kf81}transparan
+Dialogue: 0,0:03:30.84,0:03:32.61,B,B,0,0,0,,{\kf18}{\kf156}◯×△
+Dialogue: 0,0:03:32.61,0:03:34.59,B,B,0,0,0,,{\kf54}Entah {\kf22}mana {\kf40}jawaban {\kf21}yang {\kf42}tepat
+Dialogue: 0,0:03:34.59,0:03:38.24,B,B,0,0,0,,{\kf8}{\kf44}Atau {\kf97}bagaimana {\kf95}dibanding {\kf50}yang {\kf52}lain
+Dialogue: 0,0:03:38.24,0:03:41.59,B,B,0,0,0,,{\kf9}{\kf36}Tak {\kf35}ada {\kf33}jeda {\kf61}waktu {\kf35}tuk {\kf117}memastikannya
+Dialogue: 0,0:03:41.59,0:03:45.45,B,B,0,0,0,,{\kf14}{\kf38}Hidup {\kf22}ini {\kf49}sungguh {\kf23}hal {\kf31}yang {\kf198}terhebat!
+Dialogue: 0,0:03:45.45,0:03:48.99,B,B,0,0,0,,{\kf14}{\kf48}Meski {\kf35}kini {\kf26}aku {\kf84}jarang {\kf90}menangis {\kf46}lagi
+Dialogue: 0,0:03:48.99,0:03:52.73,B,B,0,0,0,,{\kf24}{\kf81}Tersenyum {\kf90}menutupi {\kf32}luka {\kf18}tuk {\kf22}terus {\kf95}melangkah
+Dialogue: 0,0:03:52.73,0:03:54.37,B,B,0,0,0,,{\kf13}{\kf47}Tak {\kf104}apa-apa
+Dialogue: 0,0:03:54.37,0:03:56.10,B,B,0,0,0,,{\kf75}Rasa {\kf58}sakit {\kf34}itu
+Dialogue: 0,0:03:56.10,0:03:59.93,B,B,0,0,0,,{\kf17}{\kf43}walau {\kf99}terlupakan {\kf57}takkan {\kf83}pernah {\kf72}sirna
+Dialogue: 0,0:03:59.93,0:04:01.60,B,B,0,0,0,,{\kf21}{\kf48}Tak {\kf98}apa-apa
+Dialogue: 0,0:04:01.60,0:04:03.51,B,B,0,0,0,,{\kf47}Di {\kf71}awal {\kf56}mula
+Dialogue: 0,0:04:03.51,0:04:06.84,B,B,0,0,0,,{\kf73}cahaya {\kf171}ini...
+Dialogue: 0,0:04:06.84,0:04:11.10,B,B,0,0,0,,{\kf10}{\kf41}Ada {\kf357}dirimu

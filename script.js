@@ -371,9 +371,6 @@ const restoreAllBtn = document.getElementById('restore-all-btn');
 const emptyBinBtn = document.getElementById('empty-bin-btn');
 const restoreDoneBtn = document.getElementById('restore-done-btn');
 const plSelectAll = document.getElementById('pl-select-all');
-const plLangJaBtn = document.getElementById('pl-lang-ja');
-const plLangRoBtn = document.getElementById('pl-lang-ro');
-const plLangBtns = document.querySelectorAll('.pl-lang-controls .sub-btn[data-pl-lang]');
 
 const visCheckbox = document.getElementById('vis-toggle-checkbox');
 const visContainer = document.querySelector('.visualizer-container');
@@ -2637,52 +2634,19 @@ function applyUiLanguage(lang) {
 }
 
 function getSongAvailableSubLangs(song) {
-    const uiVisible = uiLanguage === 'ja' ? ['ja', 'romaji'] : ['ja', 'romaji', uiLanguage];
     if (!song) return [];
     const subMap = (song.subtitle && typeof song.subtitle === 'object') ? song.subtitle : null;
     const explicitLangs = subMap ? SUB_LANGS.filter((l) => Boolean(subMap[l])) : [];
-    if (explicitLangs.length > 0) {
-        if (song.isCustomMedia) return explicitLangs;
-        const filtered = explicitLangs.filter((l) => uiVisible.includes(l));
-        return filtered.length > 0 ? filtered : explicitLangs;
-    }
+    if (explicitLangs.length > 0) return explicitLangs;
     if (song.genericSubtitle) return [uiLanguage];
     return [];
 }
 
-function playlistHasMultiLangTitles() {
-    if (!Array.isArray(playlist) || playlist.length === 0) return false;
-    return playlist.some((s) => {
-        if (!s) return false;
-        if (typeof s.title === 'object' && s.title !== null) return true;
-        if (typeof s.title === 'string' && /[\u3040-\u30ff]/.test(s.title)) return true;
-        return false;
-    });
-}
-
-/* Dynamic language selector: adapts to current song's available subtitles & playlist title languages */
+/* Dynamic language selector: adapts to current song's available subtitles */
 function updateLangButtonVisibility({ skipReload = false } = {}) {
     const visibleLangs = uiLanguage === 'ja'
         ? ['ja', 'romaji']
         : ['ja', 'romaji', uiLanguage];
-
-    const plLangWrap = document.querySelector('.pl-lang-controls');
-    const showPlLangs = playlistHasMultiLangTitles();
-    if (plLangWrap) plLangWrap.style.display = showPlLangs ? '' : 'none';
-
-    plLangBtns.forEach((btn) => {
-        btn.style.display = (showPlLangs && visibleLangs.includes(btn.dataset.plLang)) ? '' : 'none';
-    });
-    if (!visibleLangs.includes(plTitleLang)) {
-        plTitleLang = 'ja';
-        if (typeof updatePlLangUI === 'function') updatePlLangUI();
-        if (typeof renderPlaylist === 'function') renderPlaylist();
-        if (Array.isArray(playlist) && playlist[currentIndex]) {
-            applyMarquee(trackTitle, getDisplayTitle(playlist[currentIndex]));
-            applyMarquee(trackArtist, getDisplayArtist(playlist[currentIndex]));
-        }
-        saveState();
-    }
 
     const activeSong = (Array.isArray(playlist) && playlist[currentIndex]) ? playlist[currentIndex] : null;
     const songAvailLangs = activeSong ? getSongAvailableSubLangs(activeSong) : visibleLangs;
@@ -2743,7 +2707,6 @@ const BG_SLIDESHOW_TRANSITIONS = [
 const DEFAULT_SETTINGS = Object.freeze({
     performanceMode: 'power',
     repeatMode: 1,
-    plTitleLang: 'ja',
     visEnabled: true,
     bgMode: 'song_mv_small',
     currentImageIndex: 1,
@@ -2858,6 +2821,7 @@ const FALLBACK_BUILTIN_PRESETS = [
    Application State
    ========================================================================== */
 let allMasterSongs = [];
+let rawBuiltinMasterSongs = [];
 let builtinMasterSongs = [];
 let localDiskApiAvailable = false;
 let diskCustomSongs = [];
@@ -2873,6 +2837,10 @@ const weDirBgPaths = new Set();
 const inlineSrtRegistry = new Map();
 const idbSongObjectUrls = new Map();
 const idbBgObjectUrls = new Map();
+
+function normBuiltinKey(p) {
+    return String(p || '').trim().replace(/\\/g, '/').toLowerCase();
+}
 let basePlaylistOrder = [];
 let deletedSongKeys = new Set();
 let deletedBgUrls = new Set();
@@ -3215,7 +3183,6 @@ let currentLoadId = 0;
 let bgGridOffset = 0;
 let plOffset = 0;
 let plSearchQuery = '';
-let plTitleLang = DEFAULT_SETTINGS.plTitleLang;
 let leftSubLang = DEFAULT_SETTINGS.leftSubLang;
 let rightSubLang = DEFAULT_SETTINGS.rightSubLang;
 let preferredLeftSubLang = DEFAULT_SETTINGS.leftSubLang;
@@ -3493,12 +3460,9 @@ function getDisplayTitle(song) {
     if (!song) return 'Unknown Title';
     if (song.isCustomAudioTrack) return song.customLabel || t('customTrackTitle', 'Custom Audio Track');
     if (typeof song.title === 'object' && song.title !== null) {
-        return song.title[plTitleLang] || song.title.ja || song.title.romaji || 'Unknown Title';
+        return song.title.ja || song.title.romaji || song.title.en || 'Unknown Title';
     }
     if (typeof song.title === 'string') {
-        if (plTitleLang === 'romaji' && /[\u3040-\u30ff]/.test(song.title)) {
-            return transliterateKanaToRomaji(song.title);
-        }
         return song.title || 'Unknown Title';
     }
     return 'Unknown Title';
@@ -3508,12 +3472,9 @@ function getDisplayArtist(song) {
     if (!song) return 'Unknown Artist';
     if (song.isCustomAudioTrack || (song.isCustomMedia && !song.artist)) return t('customTrackArtist', 'Local File');
     if (typeof song.artist === 'object' && song.artist !== null) {
-        return song.artist[plTitleLang] || song.artist.ja || song.artist.romaji || 'Unknown Artist';
+        return song.artist.ja || song.artist.romaji || song.artist.en || 'Unknown Artist';
     }
     if (typeof song.artist === 'string') {
-        if (plTitleLang === 'romaji' && /[\u3040-\u30ff]/.test(song.artist)) {
-            return transliterateKanaToRomaji(song.artist);
-        }
         return song.artist || 'Unknown Artist';
     }
     return 'Unknown Artist';
@@ -3741,7 +3702,6 @@ function captureStateSnapshot({ includePlaylists = true } = {}) {
         playlistOrder,
         currentIndex,
         repeatMode,
-        plTitleLang,
         visEnabled: visCheckbox ? visCheckbox.checked : false,
         bgMode,
         currentImageIndex,
@@ -3919,7 +3879,6 @@ function syncAllUiControls() {
     }
     updateVolumeUI(currentVolume);
     updateLangButtonVisibility();
-    updatePlLangUI();
     renderPlaylistDropdown();
     updateFilters();
     updateLayoutPosition();
@@ -4170,7 +4129,6 @@ function applyStateObject(rawState, { preserveUserPlaylists = false, playlistsAn
     if (s.layoutYOffset !== undefined) layoutYOffset = clampNum(s.layoutYOffset, -50, 50, layoutYOffset);
     else if (s.marginBottom !== undefined) layoutYOffset = clampNum(s.marginBottom, -50, 50, layoutYOffset);
     if (s.layoutXOffset !== undefined) layoutXOffset = clampNum(s.layoutXOffset, -50, 50, layoutXOffset);
-    if (SUB_LANGS.includes(s.plTitleLang)) plTitleLang = s.plTitleLang;
     if (s.globalYOffset !== undefined) globalYOffset = clampNum(s.globalYOffset, -100, 100, globalYOffset);
     if (s.globalXOffset !== undefined) globalXOffset = clampNum(s.globalXOffset, -100, 100, globalXOffset);
     if (s.smallMvSizeMult !== undefined) smallMvSizeMult = clampNum(s.smallMvSizeMult, 0.3, 2, smallMvSizeMult);
@@ -4957,6 +4915,7 @@ async function hydrateCustomMediaFromIdb({ deferRebuild = false } = {}) {
 
         idbCustomSongs = [];
         for (const rec of songRecs) {
+            if (rec && rec.isBuiltinOverride) continue;
             if (!rec || !rec.id || !(rec.audioBlob instanceof Blob)) continue;
             const urls = idbSongObjectUrls.get(rec.id) || [];
             urls.forEach((u) => { try { URL.revokeObjectURL(u); } catch {} });
@@ -5482,7 +5441,8 @@ async function bootApp() {
             }
         }
 
-        builtinMasterSongs = normalizeDataJsonSongs(rawSongs, false);
+        rawBuiltinMasterSongs = normalizeDataJsonSongs(rawSongs, false);
+        builtinMasterSongs = rawBuiltinMasterSongs.map((s) => (s ? { ...s, builtinOrigKey: s.musicFile } : s));
         allMasterSongs = [...builtinMasterSongs, ...diskCustomSongs, ...weDirMvSongs, ...idbCustomSongs];
         playlist = allMasterSongs.map((s) => ({ ...s }));
         basePlaylistOrder = playlist.map((s) => getSongKey(s));
@@ -7044,22 +7004,31 @@ function closePlaylistSearchOsk() {
 function getFilteredPlaylistEntries() {
     const q = plSearchQuery.trim().toLowerCase();
     if (!q) return playlist.map((song, idx) => ({ song, idx }));
+    const qNoSpace = q.replace(/\s+/g, '');
+    const rawByKey = new Map(rawBuiltinMasterSongs.map((m) => [normBuiltinKey(m && m.musicFile), m]));
     return playlist.reduce((acc, song, idx) => {
         const hay = [];
+        const pushMeta = (obj) => {
+            if (!obj) return;
+            if (typeof obj.title === 'object' && obj.title !== null) hay.push(...Object.values(obj.title));
+            else if (typeof obj.title === 'string') hay.push(obj.title);
+            if (typeof obj.artist === 'object' && obj.artist !== null) hay.push(...Object.values(obj.artist));
+            else if (typeof obj.artist === 'string') hay.push(obj.artist);
+        };
         hay.push(getDisplayTitle(song), getDisplayArtist(song));
-        if (typeof song.title === 'object' && song.title !== null) {
-            hay.push(...Object.values(song.title));
-        } else if (typeof song.title === 'string') {
-            hay.push(song.title);
+        pushMeta(song);
+        if (song.builtinOrigKey) pushMeta(rawByKey.get(normBuiltinKey(song.builtinOrigKey)));
+        for (const v of [...hay]) {
+            if (typeof v === 'string' && /[\u3040-\u30ff]/.test(v)) {
+                hay.push(transliterateKanaToRomaji(v));
+            }
         }
-        if (typeof song.artist === 'object' && song.artist !== null) {
-            hay.push(...Object.values(song.artist));
-        } else if (typeof song.artist === 'string') {
-            hay.push(song.artist);
-        }
-        if (hay.some((v) => typeof v === 'string' && v.toLowerCase().includes(q))) {
-            acc.push({ song, idx });
-        }
+        const matched = hay.some((v) => {
+            if (typeof v !== 'string' || !v) return false;
+            const low = v.toLowerCase();
+            return low.includes(q) || (qNoSpace && low.replace(/\s+/g, '').includes(qNoSpace));
+        });
+        if (matched) acc.push({ song, idx });
         return acc;
     }, []);
 }
@@ -7353,7 +7322,8 @@ function renderPlaylist() {
 
         const displayTitle = getDisplayTitle(song);
         const safeTitle = escapeHtml(displayTitle);
-        const editBtnHtml = (song.isIdbCustom || (song.isDiskCustom && localDiskApiAvailable))
+        const canEditSong = Boolean(song.isIdbCustom || (song.isDiskCustom && localDiskApiAvailable) || isBuiltinEditable(song));
+        const editBtnHtml = canEditSong
             ? `<button type="button" class="pl-edit-btn" data-index="${idx}" aria-label="${editLabel}: ${safeTitle}" title="${editLabel}"><i class="fas fa-pen" aria-hidden="true"></i></button>`
             : '';
         const deleteBtnHtml = canDeleteSongs
@@ -7455,7 +7425,7 @@ function renderPlaylist() {
             e.stopPropagation();
             const idx = parseInt(e.currentTarget.dataset.index, 10);
             const song = playlist[idx];
-            if (song && (song.isIdbCustom || (song.isDiskCustom && localDiskApiAvailable))) openEditSongModal(song);
+            if (song && (song.isIdbCustom || (song.isDiskCustom && localDiskApiAvailable) || isBuiltinEditable(song))) openEditSongModal(song);
         });
     });
 
@@ -7622,30 +7592,6 @@ plSelectAll?.addEventListener('change', (e) => {
     }
     saveState();
     renderPlaylist();
-});
-
-function updatePlLangUI() {
-    plLangBtns.forEach((btn) => {
-        const lang = btn.dataset.plLang;
-        const active = plTitleLang === lang;
-        btn.classList.toggle('active', active);
-        btn.setAttribute('aria-pressed', String(active));
-    });
-}
-
-plLangBtns.forEach((btn) => {
-    btn.addEventListener('click', () => {
-        const lang = btn.dataset.plLang;
-        if (!SUB_LANGS.includes(lang) || btn.style.display === 'none') return;
-        plTitleLang = lang;
-        updatePlLangUI();
-        renderPlaylist();
-        if (Array.isArray(playlist) && playlist[currentIndex]) {
-            applyMarquee(trackTitle, getDisplayTitle(playlist[currentIndex]));
-            applyMarquee(trackArtist, getDisplayArtist(playlist[currentIndex]));
-        }
-        saveState();
-    });
 });
 
 /* ==========================================================================
@@ -13813,7 +13759,7 @@ async function findDuplicateCustomSongByAudio(audioSha256, audioSize, excludeId 
     if (!isHttpOrigin()) {
         const rawIdbSongs = await idbGetAll('custom_songs').catch(() => []);
         for (const rec of (rawIdbSongs || [])) {
-            if (!rec || !rec.id || !(rec.audioBlob instanceof Blob)) continue;
+            if (!rec || !rec.id || rec.isBuiltinOverride || !(rec.audioBlob instanceof Blob)) continue;
             if (excludeId && rec.id === excludeId) continue;
             if (rec.audioBlob.size !== audioSize) continue;
             const rt = idbCustomSongs.find((x) => x && x.idbId === rec.id);
@@ -13960,7 +13906,8 @@ async function addIdbCustomSongImpl({ audioFile: audioFileArg, coverFile = null,
                 if (!srtMap[lang]) continue;
                 failStep = `upload subtitle (${lang})`;
                 const subBlob = new Blob([srtMap[lang]], { type: 'text/plain;charset=utf-8' });
-                const subMeta = await uploadFileToDiskServerMeta('subtitle', subBlob, `${cleanTitle}_${lang}.srt`);
+                const subExt = (pickedEntry && typeof pickedEntry.name === 'string' && /\.ass$/i.test(pickedEntry.name)) ? 'ass' : 'srt';
+                const subMeta = await uploadFileToDiskServerMeta('subtitle', subBlob, `${cleanTitle}_${lang}.${subExt}`);
                 if (!subMeta.deduplicated) uploadedPaths.push(subMeta.path);
                 subtitlePaths[lang] = subMeta.path;
             }
@@ -14510,7 +14457,8 @@ async function updateDiskCustomSong(diskId, { audioFile = null, coverFile = null
                 subtitlePaths[lang] = pickedEntry.existingPath;
             } else {
                 const subBlob = new Blob([srtMap[lang]], { type: 'text/plain;charset=utf-8' });
-                const subMeta = await uploadFileToDiskServerMeta('subtitle', subBlob, `${cleanTitle}_${lang}.srt`);
+                const subExt = (pickedEntry && typeof pickedEntry.name === 'string' && /\.ass$/i.test(pickedEntry.name)) ? 'ass' : 'srt';
+                const subMeta = await uploadFileToDiskServerMeta('subtitle', subBlob, `${cleanTitle}_${lang}.${subExt}`);
                 if (!subMeta.deduplicated) uploadedPaths.push(subMeta.path);
                 subtitlePaths[lang] = subMeta.path;
             }
@@ -14582,6 +14530,151 @@ async function updateDiskCustomSong(diskId, { audioFile = null, coverFile = null
         if (typeof onError === 'function') {
             onError(err?.userMessage || formatDiskSaveError(err, 'update song'));
         }
+        return null;
+    }
+}
+
+function isBuiltinEditable(song) {
+    return Boolean(localDiskApiAvailable && song && !song.isIdbCustom && !song.isDiskCustom && !song.isWeDir && !song.isCustomAudioTrack && (song.builtinOrigKey || song.musicFile));
+}
+
+function resolveBuiltinDefaultBgKey(song) {
+    if (!song) return '';
+    if (typeof song.defaultBgKey === 'string' && song.defaultBgKey) return song.defaultBgKey;
+    if (typeof song.default_bg === 'number' && song.default_bg >= 1 && Array.isArray(builtinBackgrounds)) {
+        const entry = builtinBackgrounds[song.default_bg - 1];
+        if (entry) return getBgBinKey(entry);
+    }
+    return '';
+}
+
+async function updateBuiltinSong(musicKey, payload) {
+    if (!musicKey || !localDiskApiAvailable) return null;
+    const { audioFile = null, coverFile = null, mvFile = null, removeCover = false, removeMv = false, srtFilesMap = null, title = '', artist = '', defaultBgKey = '', onError = null } = payload;
+    const normKey = normBuiltinKey(musicKey);
+    const existingIdx = builtinMasterSongs.findIndex((s) => s && normBuiltinKey(s.builtinOrigKey || s.musicFile) === normKey);
+    if (existingIdx < 0) return null;
+    const existing = builtinMasterSongs[existingIdx];
+
+    let nextAudioBlob = null;
+    let finalDuration = Number(existing.durationSec) || 0;
+    if (audioFile && audioFile instanceof Blob) {
+        const check = validatePickedMediaFile(audioFile, 'audio');
+        if (!check.ok) { if (typeof onError === 'function') onError(check.error); return null; }
+        const probed = await probeAudioBlobDuration(audioFile, null);
+        if (typeof Audio === 'function' && (!Number.isFinite(probed) || probed <= 0)) {
+            if (typeof onError === 'function') onError(t('errCorruptAudio', 'Could not decode audio file (corrupt or unsupported audio stream).'));
+            return null;
+        }
+        nextAudioBlob = audioFile;
+        finalDuration = probed;
+    }
+
+    let validCoverBlob = null;
+    if (coverFile) {
+        const coverCheck = validatePickedMediaFile(coverFile, 'cover');
+        if (!coverCheck.ok) { if (typeof onError === 'function') onError(coverCheck.error); return null; }
+        const picked = pickValidCoverBlob(coverFile);
+        if (!picked || !(await probeImageBlobValid(picked))) {
+            if (typeof onError === 'function') onError(t('errUnsupportedImage', '"$1" is not a supported image format.').replace('$1', () => coverFile.name || 'image'));
+            return null;
+        }
+        validCoverBlob = picked;
+    }
+
+    let validMvBlob = null;
+    if (mvFile) {
+        const mvCheck = validatePickedMediaFile(mvFile, 'mv');
+        if (!mvCheck.ok) { if (typeof onError === 'function') onError(mvCheck.error); return null; }
+        const pickedMv = pickValidMvBlob(mvFile);
+        if (!pickedMv || !(await probeVideoBlobValid(pickedMv))) {
+            if (typeof onError === 'function') onError(t('errCorruptVideo', 'Could not decode MV video "$1" (corrupt or unsupported WebM video stream).').replace('$1', () => mvFile.name || 'video'));
+            return null;
+        }
+        validMvBlob = pickedMv;
+    }
+
+    const srtMap = await buildSrtMapFromFilesMap(srtFilesMap, null);
+    const prevSubtitleMap = (existing.subtitle && typeof existing.subtitle === 'object') ? existing.subtitle : {};
+    const cleanTitle = (typeof title === 'string' && title.trim()) ? title.trim().slice(0, 80) : getDisplayTitle(existing);
+    const cleanArtist = typeof artist === 'string' ? artist.trim().slice(0, 80) : getDisplayArtist(existing);
+
+    const uploadedPaths = [];
+    try {
+        let musicPath = existing.musicFile;
+        if (nextAudioBlob) {
+            const musicMeta = await uploadFileToDiskServerMeta('audio', nextAudioBlob, ensureFileNameExt(nextAudioBlob.name || cleanTitle, nextAudioBlob.type, 'audio'));
+            musicPath = musicMeta.path;
+            if (!musicMeta.deduplicated) uploadedPaths.push(musicPath);
+        }
+
+        let coverPath = removeCover ? '' : (existing.coverImage || '');
+        if (validCoverBlob) {
+            const coverMeta = await uploadFileToDiskServerMeta('cover', validCoverBlob, ensureFileNameExt(validCoverBlob.name || `${cleanTitle}_cover`, validCoverBlob.type, 'cover'));
+            coverPath = coverMeta.path;
+            if (!coverMeta.deduplicated) uploadedPaths.push(coverPath);
+        }
+
+        let mvPath = removeMv ? '' : (existing.mv || '');
+        if (validMvBlob) {
+            const mvMeta = await uploadFileToDiskServerMeta('mv', validMvBlob, ensureFileNameExt(validMvBlob.name || `${cleanTitle}_mv`, validMvBlob.type, 'mv'));
+            mvPath = mvMeta.path;
+            if (!mvMeta.deduplicated) uploadedPaths.push(mvPath);
+        }
+
+        const subtitlePaths = Object.create(null);
+        for (const lang of SUB_LANGS) {
+            if (!srtMap[lang]) { subtitlePaths[lang] = ''; continue; }
+            const pickedEntry = srtFilesMap && srtFilesMap[lang];
+            if (pickedEntry && typeof pickedEntry.existingPath === 'string' && pickedEntry.existingPath === prevSubtitleMap[lang]) {
+                subtitlePaths[lang] = pickedEntry.existingPath;
+            } else {
+                const subBlob = new Blob([srtMap[lang]], { type: 'text/plain;charset=utf-8' });
+                const subExt = (pickedEntry && typeof pickedEntry.name === 'string' && /\.ass$/i.test(pickedEntry.name)) ? 'ass' : 'srt';
+                const subMeta = await uploadFileToDiskServerMeta('subtitle', subBlob, `${cleanTitle}_${lang}.${subExt}`);
+                if (!subMeta.deduplicated) uploadedPaths.push(subMeta.path);
+                subtitlePaths[lang] = subMeta.path;
+            }
+        }
+
+        const res = await fetch('/api/builtin/song', {
+            method: 'PUT',
+            headers: apiFetchHeaders({ 'Content-Type': 'application/json' }),
+            body: JSON.stringify({
+                key: existing.musicFile,
+                title: cleanTitle,
+                artist: cleanArtist,
+                musicFile: musicPath,
+                coverImage: coverPath,
+                mv: mvPath,
+                subtitle: subtitlePaths,
+                durationSec: finalDuration > 0 ? finalDuration : 0,
+                defaultBgKey: typeof defaultBgKey === 'string' ? defaultBgKey.trim().slice(0, 260) : ''
+            })
+        });
+        if (!res.ok) {
+            const reason = await readApiErrorReason(res);
+            throw new Error(`update builtin song: HTTP ${res.status}${reason ? ` (${reason})` : ''}`);
+        }
+        const resData = await res.json();
+        if (!resData || !resData.ok || !resData.entry) throw new Error('update builtin song: Invalid entry');
+        const updatedSong = { ...resData.entry };
+        const oldSongKey = getSongKey(existing);
+        const newSongKey = getSongKey(updatedSong);
+        const isNowActive = Boolean(playlist[currentIndex] && getSongKey(playlist[currentIndex]) === oldSongKey);
+        builtinMasterSongs[existingIdx] = { ...updatedSong, builtinOrigKey: updatedSong.musicFile };
+        if (oldSongKey !== newSongKey) {
+            const curPlIdx = playlist.findIndex((s) => s && getSongKey(s) === oldSongKey);
+            if (curPlIdx >= 0) playlist[curPlIdx] = { ...playlist[curPlIdx], ...updatedSong };
+        }
+        await rebuildAllMasterSongs();
+        const activeIdx = playlist.findIndex((s) => s && getSongKey(s) === newSongKey);
+        await refreshEditedActiveSongUi(activeIdx, isNowActive, Boolean(audioFile), Boolean(mvFile || removeMv));
+        return updatedSong;
+    } catch (err) {
+        console.error('[SongPlayer] Builtin update failed:', err);
+        await cleanupDiskServerPaths(uploadedPaths);
+        if (typeof onError === 'function') onError(err?.userMessage || formatDiskSaveError(err, 'update song'));
         return null;
     }
 }
@@ -14772,29 +14865,39 @@ function openAddSongModal() {
 
 async function openEditSongModal(song) {
     const isDiskEdit = Boolean(song && song.isDiskCustom && song.diskId && localDiskApiAvailable);
+    const isBuiltinEdit = Boolean(!isDiskEdit && isBuiltinEditable(song));
     const isIdbEdit = Boolean(song && song.isIdbCustom && song.idbId);
-    if (!addSongModal || (!isIdbEdit && !isDiskEdit)) return;
+    if (!addSongModal || (!isIdbEdit && !isDiskEdit && !isBuiltinEdit)) return;
     const seq = ++editSongOpenSeq;
     closeDeleteConfirm(false);
     closeRestoreModal();
     creditModal?.classList.remove('show');
     resetAddSongForm();
-    if (isDiskEdit) {
-        editingIdbSongId = song.diskId;
-        editingExistingRec = { ...song, isDiskCustom: true };
-        if (addSongTitleInput) addSongTitleInput.value = song.title || '';
-        if (addSongArtistInput) addSongArtistInput.value = song.artist || '';
-        const stem = song.title || 'subtitle';
+    if (isDiskEdit || isBuiltinEdit) {
+        editingIdbSongId = isDiskEdit ? song.diskId : (song.builtinOrigKey || song.musicFile);
+        editingExistingRec = isDiskEdit
+            ? { ...song, isDiskCustom: true }
+            : { ...song, isBuiltinEdit: true, defaultBgKey: resolveBuiltinDefaultBgKey(song) };
+        const dispTitle = getDisplayTitle(song);
+        const dispArtist = getDisplayArtist(song);
+        if (addSongTitleInput) addSongTitleInput.value = dispTitle || '';
+        if (addSongArtistInput) addSongArtistInput.value = dispArtist || '';
+        const stem = dispTitle || 'subtitle';
         if (song.subtitle && typeof song.subtitle === 'object') {
             await Promise.all(SUB_LANGS.map(async (lang) => {
                 const subUrl = song.subtitle[lang];
                 if (!subUrl) return;
                 try {
-                    const r = await fetch(subUrl, { cache: 'no-store' });
-                    if (!r.ok) return;
-                    const text = await r.text();
+                    const text = String(subUrl).startsWith('idb-srt:')
+                        ? (inlineSrtRegistry.get(subUrl) || '')
+                        : await (async () => {
+                            const r = await fetch(subUrl, { cache: 'no-store' });
+                            return r.ok ? await r.text() : '';
+                        })();
                     if (seq !== editSongOpenSeq || !text.trim()) return;
-                    pendingAddSongFiles.srts[lang] = { name: `${stem}_${lang}.srt`, text, existingPath: subUrl };
+                    const extMatch = String(subUrl).match(/\.(ass|srt|lrc)$/i);
+                    const ext = extMatch ? extMatch[1].toLowerCase() : 'srt';
+                    pendingAddSongFiles.srts[lang] = { name: `${stem}_${lang}.${ext}`, text, existingPath: subUrl };
                 } catch {}
             }));
         }
@@ -15198,15 +15301,18 @@ addSongSaveBtn?.addEventListener('click', async (e) => {
             removeCover: snapFiles.removeCover,
             removeMv: snapFiles.removeMv,
             defaultBgKey: resolvedDefaultBgKey,
+            removeDefaultBg: snapFiles.removeDefaultBg,
             srtFilesMap: snapFiles.srts,
             title: snapTitle,
             artist: snapArtist,
             onError: (msg) => { saveErr = msg; }
         };
         const saved = isEdit
-            ? (snapEditRec?.isDiskCustom
-                ? await updateDiskCustomSong(snapEditId, payload)
-                : await updateIdbCustomSong(snapEditId, payload))
+            ? (snapEditRec?.isBuiltinEdit
+                ? await updateBuiltinSong(snapEditId, payload)
+                : (snapEditRec?.isDiskCustom
+                    ? await updateDiskCustomSong(snapEditId, payload)
+                    : await updateIdbCustomSong(snapEditId, payload)))
             : await addIdbCustomSong(payload);
         if (!saved) {
             if (newlyAddedBgObj) {
@@ -15729,7 +15835,7 @@ async function exportCustomBackupBundle({ returnBlob = false } = {}) {
                 }
             }
             for (const s of (Array.isArray(rawSongs) ? rawSongs : [])) {
-                if (!s || !(s.audioBlob instanceof Blob)) continue;
+                if (!s || s.isBuiltinOverride || !(s.audioBlob instanceof Blob)) continue;
                 const srcKey = `idb-song:${s.id}`;
                 if (isSongExcluded(srcKey)) { excludedSongKeys.add(srcKey); continue; }
                 const legacyMvAsAudio = Boolean(s.mvAsAudio || (s.mvBlob && MV_EXTENSIONS.includes(getFileExtLower(s.audioName || ''))));
@@ -16125,7 +16231,7 @@ async function importCustomBackupBundle(file, { applySettings = true } = {}) {
         if (!isHttpOrigin()) {
             const rawIdbSongs = await idbGetAll('custom_songs').catch(() => []);
             for (const rec of (rawIdbSongs || [])) {
-                if (!rec || !rec.id || !(rec.audioBlob instanceof Blob)) continue;
+                if (!rec || !rec.id || rec.isBuiltinOverride || !(rec.audioBlob instanceof Blob)) continue;
                 const runtime = idbCustomSongs.find((x) => x.idbId === rec.id);
                 if (!runtime) continue;
                 const sha = rec.audioSha256 || runtime.audioSha256 || await computeBlobSha256(rec.audioBlob);

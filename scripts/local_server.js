@@ -1012,8 +1012,147 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
     }
 
     if (reqPath === '/api/builtin/song') {
+        if (req.method === 'PUT') {
+            readJsonBody(req, MAX_API_JSON_BYTES).then((body) => withManifestLock(() => {
+                const musicKey = String(body.key || params.get('key') || '').trim().replace(/\\/g, '/');
+                if (!musicKey) return failEmpty(400, 'missing_key');
+                const dataPath = path.join(realRoot, 'data.json');
+                if (!fs.existsSync(dataPath)) return failEmpty(404, 'not_found');
+                const songs = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
+                if (!Array.isArray(songs)) return failEmpty(500, 'manifest_error');
+                const idx = songs.findIndex((s) => s && typeof s.musicFile === 'string' && s.musicFile.replace(/\\/g, '/').toLowerCase() === musicKey.toLowerCase());
+                if (idx === -1) return failEmpty(404, 'not_found');
+                const prev = songs[idx];
+
+                const normRel = (p) => String(p || '').trim().replace(/\\/g, '/');
+                const isPrevPath = (p, prevVal) => Boolean(p && prevVal && normRel(p).toLowerCase() === normRel(prevVal).toLowerCase());
+
+                const musicFile = typeof body.musicFile === 'string' ? normRel(body.musicFile) : normRel(prev.musicFile);
+                if (!musicFile || (!isPrevPath(musicFile, prev.musicFile) && !verifyUploadedFileExists(musicFile, 'music'))) {
+                    return failEmpty(400, 'missing_music');
+                }
+                const coverImage = typeof body.coverImage === 'string' ? normRel(body.coverImage) : normRel(prev.coverImage);
+                if (coverImage && !isPrevPath(coverImage, prev.coverImage) && !verifyUploadedFileExists(coverImage, 'cover')) {
+                    return failEmpty(400, 'missing_cover');
+                }
+                const mv = typeof body.mv === 'string' ? normRel(body.mv) : normRel(prev.mv);
+                if (mv && !isPrevPath(mv, prev.mv) && !verifyUploadedFileExists(mv, 'mv')) {
+                    return failEmpty(400, 'missing_mv');
+                }
+
+                const prevSubs = (prev.subtitle && typeof prev.subtitle === 'object') ? prev.subtitle : {};
+                const subtitle = Object.create(null);
+                if (body.subtitle && typeof body.subtitle === 'object' && !Array.isArray(body.subtitle)) {
+                    for (const lang of SUB_LANGS_SET) {
+                        const subPath = typeof body.subtitle[lang] === 'string' ? normRel(body.subtitle[lang]) : '';
+                        if (!subPath) { subtitle[lang] = ''; continue; }
+                        if (!isPrevPath(subPath, prevSubs[lang]) && !verifyUploadedFileExists(subPath, 'subtitle')) {
+                            return failEmpty(400, 'missing_subtitle');
+                        }
+                        subtitle[lang] = subPath;
+                    }
+                } else {
+                    for (const lang of SUB_LANGS_SET) subtitle[lang] = prevSubs[lang] || '';
+                }
+
+                const newTitle = typeof body.title === 'string' ? body.title.trim().slice(0, 80) : '';
+                let nextTitle = prev.title;
+                if (newTitle) {
+                    if (prev.title && typeof prev.title === 'object') {
+                        const vals = Object.values(prev.title).map((v) => String(v || '').trim());
+                        if (!vals.includes(newTitle)) {
+                            nextTitle = { ja: newTitle, romaji: newTitle, ko: newTitle, zh: newTitle, id: newTitle, en: newTitle };
+                        }
+                    } else {
+                        nextTitle = newTitle;
+                    }
+                }
+                const hasArtist = typeof body.artist === 'string';
+                const newArtist = hasArtist ? body.artist.trim().slice(0, 80) : '';
+                let nextArtist = prev.artist;
+                if (hasArtist) {
+                    if (prev.artist && typeof prev.artist === 'object') {
+                        const vals = Object.values(prev.artist).map((v) => String(v || '').trim());
+                        if (!vals.includes(newArtist)) {
+                            nextArtist = { ja: newArtist, romaji: newArtist, ko: newArtist, zh: newArtist, id: newArtist, en: newArtist };
+                        }
+                    } else {
+                        nextArtist = newArtist;
+                    }
+                }
+
+                const durationSec = (typeof body.durationSec === 'number' && Number.isFinite(body.durationSec) && body.durationSec > 0)
+                    ? body.durationSec
+                    : (Number(prev.durationSec) || 0);
+                const defaultBgKey = typeof body.defaultBgKey === 'string' ? normRel(body.defaultBgKey).slice(0, 260) : normRel(prev.defaultBgKey || '');
+                let nextDefaultBg = Number(prev.default_bg) || 0;
+                let nextDefaultBgKey = defaultBgKey;
+                if (typeof body.defaultBgKey === 'string') {
+                    if (!defaultBgKey) {
+                        nextDefaultBg = 0;
+                        nextDefaultBgKey = '';
+                    } else {
+                        let matchedIdx = -1;
+                        const bgPath = path.join(realRoot, 'bg_manifest.json');
+                        if (fs.existsSync(bgPath)) {
+                            try {
+                                const bgs = JSON.parse(fs.readFileSync(bgPath, 'utf8'));
+                                if (Array.isArray(bgs)) {
+                                    matchedIdx = bgs.findIndex((b, i) => i >= 1 && b && normRel(b.bg).toLowerCase() === defaultBgKey.toLowerCase());
+                                }
+                            } catch {}
+                        }
+                        if (matchedIdx >= 1) {
+                            nextDefaultBg = matchedIdx;
+                            nextDefaultBgKey = '';
+                        } else if (!isSafeMediaRelPath(defaultBgKey, 'background')) {
+                            return failEmpty(400, 'invalid_bg');
+                        }
+                    }
+                }
+
+                const nextEntry = {
+                    ...prev,
+                    title: nextTitle,
+                    artist: nextArtist,
+                    musicFile,
+                    coverImage,
+                    mv,
+                    subtitle,
+                    durationSec,
+                    default_bg: nextDefaultBg
+                };
+                if (nextDefaultBgKey) nextEntry.defaultBgKey = nextDefaultBgKey;
+                else delete nextEntry.defaultBgKey;
+                songs[idx] = nextEntry;
+                writeJsonAtomicSync(dataPath, songs);
+                cachedBundledPaths = null;
+
+                const customManifest = readCustomManifestSync({ strict: true, allowOversized: true });
+                const stillUsedByBuiltin = new Set();
+                for (const s of songs) {
+                    if (!s) continue;
+                    if (s.musicFile) stillUsedByBuiltin.add(normRel(s.musicFile).toLowerCase());
+                    if (s.coverImage) stillUsedByBuiltin.add(normRel(s.coverImage).toLowerCase());
+                    if (s.mv) stillUsedByBuiltin.add(normRel(s.mv).toLowerCase());
+                    if (s.subtitle && typeof s.subtitle === 'object') {
+                        Object.values(s.subtitle).forEach((p) => { if (p) stillUsedByBuiltin.add(normRel(p).toLowerCase()); });
+                    }
+                }
+                const oldOwned = [prev.musicFile, prev.coverImage, prev.mv, ...Object.values(prevSubs)]
+                    .filter((p) => p && !stillUsedByBuiltin.has(normRel(p).toLowerCase()));
+                if (oldOwned.length > 0) safeUnlinkMediaPaths(oldOwned, customManifest);
+
+                sendJson(res, 200, { ok: true, entry: nextEntry });
+            })).catch((err) => {
+                const status = err && err.statusCode ? err.statusCode : 500;
+                if (status >= 500) logServerError('builtin.song.put', err);
+                failEmpty(status, status === 413 ? 'too_large' : 'manifest_error');
+            });
+            return;
+        }
         if (req.method !== 'DELETE') {
-            res.writeHead(405, { ...SECURITY_HEADERS, Allow: 'DELETE' });
+            res.writeHead(405, { ...SECURITY_HEADERS, Allow: 'PUT, DELETE' });
             return res.end();
         }
         const musicKey = String(params.get('key') || '').trim().replace(/\\/g, '/');

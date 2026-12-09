@@ -628,27 +628,6 @@ body.perf-efficient .clock-widget.clock-solo-transparent {
     transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
-.pl-lang-controls {
-    display: flex;
-    align-items: center;
-    gap: 0.45vh;
-    flex-shrink: 0;
-}
-
-.pl-lang-controls .sub-btn {
-    min-width: 3.35vh;
-    height: 2.75vh;
-    padding: 0 0.78vh;
-    font-size: 1.28vh;
-    font-weight: 600;
-    line-height: 1;
-    border-radius: 0.52vh;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    box-sizing: border-box;
-}
-
 .pl-dropdown-trigger:hover,
 .pl-dropdown-trigger[aria-expanded="true"] {
     background: rgba(var(--text-color-rgb), 0.08);

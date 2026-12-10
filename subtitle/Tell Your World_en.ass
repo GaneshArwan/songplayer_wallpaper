@@ -15,81 +15,81 @@ Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:25.61,0:00:28.20,Default,,0,0,0,,{\kf6}{\kf44}These {\kf89}formless {\kf120}feelings
-Dialogue: 0,0:00:28.20,0:00:31.84,Default,,0,0,0,,{\kf31}So {\kf59}that {\kf7}I {\kf37}won't {\kf63}forget {\kf88}them
-Dialogue: 0,0:00:31.84,0:00:34.18,Default,,0,0,0,,{\kf16}{\kf30}The {\kf188}predetermined
-Dialogue: 0,0:00:34.18,0:00:36.80,Default,,0,0,0,,{\kf262}Layout
-Dialogue: 0,0:00:36.80,0:00:38.25,Default,,0,0,0,,{\kf18}I {\kf77}erased {\kf13}it {\kf34}away
-Dialogue: 0,0:00:38.25,0:00:40.69,Default,,0,0,0,,{\kf18}{\kf12}A {\kf61}phrase {\kf10}I {\kf143}suddenly
-Dialogue: 0,0:00:40.96,0:00:41.96,Default,,0,0,0,,{\kf16}{\kf41}Hummed {\kf34}under {\kf14}my {\kf22}breath
-Dialogue: 0,0:00:41.96,0:00:44.66,Default,,0,0,0,,{\kf70}Catching {\kf36}hold {\kf29}of {\kf41}it
-Dialogue: 0,0:00:44.66,0:00:47.04,Default,,0,0,0,,{\kf20}{\kf80}Harboring {\kf27}in {\kf20}my {\kf91}chest
-Dialogue: 0,0:00:47.04,0:00:48.66,Default,,0,0,0,,{\kf21}{\kf58}Loading {\kf13}it {\kf34}with {\kf36}words
-Dialogue: 0,0:00:48.66,0:00:52.66,Default,,0,0,0,,{\kf211}Connecting {\kf62}the {\kf121}dots
-Dialogue: 0,0:00:52.66,0:00:55.98,Default,,0,0,0,,{\kf16}{\kf60}Into {\kf15}a {\kf132}single {\kf97}line
-Dialogue: 0,0:00:55.98,0:00:59.08,Default,,0,0,0,,{\kf7}{\kf67}Drawing {\kf9}a {\kf33}map {\kf95}across {\kf59}the {\kf39}sky
-Dialogue: 0,0:00:59.08,0:01:00.22,Default,,0,0,0,,{\kf19}{\kf25}Until {\kf11}it {\kf46}reaches {\kf13}you
-Dialogue: 0,0:01:00.22,0:01:02.20,Default,,0,0,0,,{\kf30}The {\kf45}words {\kf45}that {\kf44}you {\kf34}spoke
-Dialogue: 0,0:01:02.20,0:01:05.47,Default,,0,0,0,,{\kf25}{\kf31}The {\kf65}rhythm {\kf46}of {\kf72}your {\kf88}breath
-Dialogue: 0,0:01:05.47,0:01:08.69,Default,,0,0,0,,{\kf16}{\kf146}Everything {\kf155}overlaps
-Dialogue: 0,0:01:08.69,0:01:11.80,Default,,0,0,0,,{\kf15}{\kf26}In {\kf47}this {\kf127}vibrant {\kf96}space
-Dialogue: 0,0:01:11.80,0:01:12.99,Default,,0,0,0,,{\kf27}{\kf29}Tell {\kf32}your {\kf31}world
-Dialogue: 0,0:01:12.99,0:01:15.09,Default,,0,0,0,,{\kf27}The {\kf64}thoughts {\kf27}you {\kf51}hold {\kf36}inside
-Dialogue: 0,0:01:15.09,0:01:17.48,Default,,0,0,0,,{\kf15}{\kf34}Let {\kf46}them {\kf87}echo {\kf52}out
-Dialogue: 0,0:01:17.48,0:01:21.75,Default,,0,0,0,,{\kf18}{\kf19}Far {\kf54}into {\kf40}the {\kf271}distance
-Dialogue: 0,0:01:21.75,0:01:24.71,Default,,0,0,0,,{\kf8}{\kf17}Even {\kf8}if {\kf90}it's {\kf169}small
-Dialogue: 0,0:01:37.49,0:01:39.91,Default,,0,0,0,,{\kf17}{\kf40}Even {\kf23}if {\kf55}it's {\kf107}faint
-Dialogue: 0,0:01:39.91,0:01:41.17,Default,,0,0,0,,{\kf26}Your {\kf31}voice {\kf26}will {\kf34}surely {\kf9}reach
-Dialogue: 0,0:01:41.17,0:01:43.88,Default,,0,0,0,,{\kf41}Someone {\kf23}who {\kf36}needs {\kf12}to {\kf59}hear
-Dialogue: 0,0:01:43.88,0:01:46.18,Default,,0,0,0,,{\kf17}{\kf7}A {\kf60}melody {\kf40}born {\kf20}of {\kf86}light
-Dialogue: 0,0:01:46.18,0:01:50.29,Default,,0,0,0,,{\kf163}Spreading {\kf110}across {\kf46}the {\kf79}globe
-Dialogue: 0,0:01:50.29,0:01:51.91,Default,,0,0,0,,{\kf15}{\kf39}Crossing {\kf49}boundaries {\kf16}and {\kf43}seas
-Dialogue: 0,0:01:51.91,0:01:56.71,Default,,0,0,0,,{\kf174}Uniting {\kf37}all {\kf37}our {\kf128}hearts
-Dialogue: 0,0:01:56.71,0:01:59.14,Default,,0,0,0,,{\kf12}{\kf39}These {\kf71}formless {\kf121}feelings
-Dialogue: 0,0:01:59.14,0:02:00.75,Default,,0,0,0,,{\kf12}{\kf14}So {\kf27}that {\kf7}I {\kf27}won't {\kf47}forget {\kf27}them
-Dialogue: 0,0:02:00.75,0:02:04.69,Default,,0,0,0,,{\kf78}The {\kf315}predetermined
-Dialogue: 0,0:02:04.69,0:02:07.92,Default,,0,0,0,,{\kf15}{\kf302}Layout
-Dialogue: 0,0:02:07.92,0:02:11.10,Default,,0,0,0,,{\kf13}{\kf17}I {\kf121}erased {\kf47}it {\kf113}away
-Dialogue: 0,0:02:11.10,0:02:12.18,Default,,0,0,0,,{\kf16}{\kf6}A {\kf37}phrase {\kf6}I {\kf43}suddenly
-Dialogue: 0,0:02:12.18,0:02:14.27,Default,,0,0,0,,{\kf63}Hummed {\kf53}under {\kf36}my {\kf56}breath
-Dialogue: 0,0:02:14.27,0:02:17.51,Default,,0,0,0,,{\kf17}{\kf132}Catching {\kf96}hold {\kf42}of {\kf36}it
-Dialogue: 0,0:02:17.51,0:02:20.69,Default,,0,0,0,,{\kf12}{\kf123}Harboring {\kf35}in {\kf43}my {\kf102}chest
-Dialogue: 0,0:02:20.69,0:02:23.85,Default,,0,0,0,,{\kf16}{\kf86}Loading {\kf35}it {\kf78}with {\kf100}words
-Dialogue: 0,0:02:23.85,0:02:25.02,Default,,0,0,0,,{\kf23}{\kf57}Connecting {\kf17}the {\kf20}dots
-Dialogue: 0,0:02:25.02,0:02:27.11,Default,,0,0,0,,{\kf52}Into {\kf12}a {\kf97}single {\kf43}line
-Dialogue: 0,0:02:27.11,0:02:29.44,Default,,0,0,0,,{\kf16}{\kf46}Drawing {\kf6}a {\kf22}map {\kf80}across {\kf21}the {\kf42}sky
-Dialogue: 0,0:02:29.44,0:02:33.70,Default,,0,0,0,,{\kf22}{\kf51}Until {\kf28}it {\kf97}reaches {\kf205}you
-Dialogue: 0,0:02:33.70,0:02:36.92,Default,,0,0,0,,{\kf16}{\kf12}The {\kf20}words {\kf52}that {\kf66}you {\kf111}spoke
-Dialogue: 0,0:02:36.92,0:02:40.16,Default,,0,0,0,,{\kf11}{\kf12}The {\kf24}rhythm {\kf17}of {\kf91}your {\kf135}breath
-Dialogue: 0,0:02:40.16,0:02:43.15,Default,,0,0,0,,{\kf9}{\kf65}Everything {\kf208}overlaps
-Dialogue: 0,0:02:43.15,0:02:44.66,Default,,0,0,0,,{\kf7}{\kf14}In {\kf29}this {\kf49}vibrant {\kf52}space
-Dialogue: 0,0:02:44.66,0:02:46.25,Default,,0,0,0,,{\kf62}Tell {\kf40}your {\kf57}world
-Dialogue: 0,0:02:46.25,0:02:49.76,Default,,0,0,0,,{\kf20}{\kf27}The {\kf84}thoughts {\kf31}you {\kf47}hold {\kf112}inside
-Dialogue: 0,0:02:49.76,0:02:52.34,Default,,0,0,0,,{\kf10}{\kf60}Let {\kf75}them {\kf65}echo {\kf48}out
-Dialogue: 0,0:02:52.34,0:02:54.15,Default,,0,0,0,,{\kf39}Far {\kf47}into {\kf25}the {\kf69}distance
-Dialogue: 0,0:02:54.15,0:02:55.85,Default,,0,0,0,,{\kf23}Even {\kf12}if {\kf50}it's {\kf63}small
-Dialogue: 0,0:02:55.85,0:02:57.50,Default,,0,0,0,,{\kf21}{\kf35}Even {\kf14}if {\kf26}it's {\kf69}faint
-Dialogue: 0,0:02:57.50,0:02:59.08,Default,,0,0,0,,{\kf28}Your {\kf33}voice {\kf21}will {\kf37}surely {\kf39}reach
-Dialogue: 0,0:02:59.08,0:03:02.53,Default,,0,0,0,,{\kf77}Someone {\kf52}who {\kf66}needs {\kf33}to {\kf90}hear
-Dialogue: 0,0:03:02.53,0:03:05.45,Default,,0,0,0,,{\kf13}{\kf11}A {\kf67}melody {\kf43}born {\kf10}of {\kf124}light
-Dialogue: 0,0:03:05.45,0:03:08.06,Default,,0,0,0,,{\kf17}{\kf64}Spreading {\kf71}across {\kf77}the {\kf32}globe
-Dialogue: 0,0:03:08.06,0:03:11.95,Default,,0,0,0,,{\kf96}Crossing {\kf137}boundaries {\kf42}and {\kf55}seas
-Dialogue: 0,0:03:11.95,0:03:15.08,Default,,0,0,0,,{\kf7}{\kf85}Uniting {\kf51}all {\kf50}our {\kf118}hearts
-Dialogue: 0,0:03:15.08,0:03:18.27,Default,,0,0,0,,{\kf16}{\kf47}La {\kf41}la {\kf67}la {\kf78}la {\kf69}la
-Dialogue: 0,0:03:18.27,0:03:19.31,Default,,0,0,0,,{\kf20}{\kf34}Singing {\kf20}with {\kf15}all {\kf10}my {\kf5}soul
-Dialogue: 0,0:03:19.31,0:03:21.50,Default,,0,0,0,,{\kf49}La {\kf36}la {\kf47}la {\kf53}la {\kf29}la
-Dialogue: 0,0:03:21.50,0:03:24.64,Default,,0,0,0,,{\kf16}{\kf67}Letting {\kf29}the {\kf91}sound {\kf111}resonate
-Dialogue: 0,0:03:24.64,0:03:27.83,Default,,0,0,0,,{\kf19}{\kf47}La {\kf43}la {\kf65}la {\kf80}la {\kf65}la
-Dialogue: 0,0:03:27.83,0:03:31.05,Default,,0,0,0,,{\kf21}{\kf24}To {\kf35}the {\kf50}ends {\kf41}of {\kf56}the {\kf95}earth
-Dialogue: 0,0:03:31.05,0:03:32.08,Default,,0,0,0,,{\kf21}{\kf28}Tell {\kf33}your {\kf21}world
-Dialogue: 0,0:03:32.08,0:03:34.27,Default,,0,0,0,,{\kf74}Tell {\kf67}your {\kf75}world
-Dialogue: 0,0:03:34.27,0:03:36.71,Default,,0,0,0,,{\kf15}{\kf104}Right {\kf114}now
-Dialogue: 0,0:03:36.71,0:03:40.96,Default,,0,0,0,,{\kf15}{\kf60}Sing {\kf78}your {\kf236}song
-Dialogue: 0,0:03:40.96,0:03:41.86,Default,,0,0,0,,{\kf9}{\kf6}To {\kf8}the {\kf17}bright {\kf27}future {\kf23}ahead
-Dialogue: 0,0:03:41.86,0:03:44.82,Default,,0,0,0,,{\kf1}Tell {\kf61}your {\kf198}world
-Dialogue: 0,0:03:44.82,0:03:46.65,Default,,0,0,0,,{\kf22}{\kf65}Connect {\kf35}with {\kf61}everyone
-Dialogue: 0,0:03:46.65,0:03:47.46,Default,,0,0,0,,{\kf14}{\kf20}Tell {\kf21}your {\kf25}world
-Dialogue: 0,0:03:47.46,0:03:48.23,Default,,0,0,0,,{\kf77}Forevermore
-Dialogue: 0,0:03:48.23,0:03:50.56,Default,,0,0,0,,{\kf76}Tell {\kf72}your {\kf85}world
-Dialogue: 0,0:03:50.56,0:03:51.42,Default,,0,0,0,,{\kf9}{\kf44}With {\kf33}you
-Dialogue: 0,0:03:51.42,0:03:55.09,Default,,0,0,0,,{\kf365}Always
+Dialogue: 0,0:00:25.61,0:00:28.20,Default,,0,0,0,,{\kf6}{\kf60}These {\kf101}shapeless {\kf92}feelings
+Dialogue: 0,0:00:28.20,0:00:31.84,Default,,0,0,0,,{\kf31}{\kf38}so {\kf64}I'll {\kf76}never {\kf89}forget {\kf66}them
+Dialogue: 0,0:00:31.84,0:00:34.18,Default,,0,0,0,,{\kf16}{\kf45}the {\kf80}rigid, {\kf93}pre-set
+Dialogue: 0,0:00:34.18,0:00:36.80,Default,,0,0,0,,{\kf262}{\kf1}layout
+Dialogue: 0,0:00:36.80,0:00:38.25,Default,,0,0,0,,{\kf18}{\kf21}I {\kf74}erased {\kf32}it
+Dialogue: 0,0:00:38.25,0:00:40.69,Default,,0,0,0,,{\kf18}{\kf16}A {\kf58}phrase {\kf16}I {\kf75}happened {\kf25}to {\kf36}hum
+Dialogue: 0,0:00:40.96,0:00:41.96,Default,,0,0,0,,{\kf16}{\kf21}out {\kf15}of {\kf21}the {\kf27}blue
+Dialogue: 0,0:00:41.96,0:00:44.66,Default,,0,0,0,,{\kf70}{\kf20}I {\kf70}caught {\kf50}hold {\kf30}of {\kf30}it
+Dialogue: 0,0:00:44.66,0:00:47.04,Default,,0,0,0,,{\kf20}{\kf76}Riding {\kf32}on {\kf43}the {\kf67}words
+Dialogue: 0,0:00:47.04,0:00:48.66,Default,,0,0,0,,{\kf21}{\kf32}kept {\kf32}deep {\kf19}in {\kf19}my {\kf39}heart
+Dialogue: 0,0:00:48.66,0:00:52.66,Default,,0,0,0,,{\kf211}{\kf13}I {\kf26}set {\kf32}them {\kf32}free {\kf32}into {\kf26}the {\kf28}sky
+Dialogue: 0,0:00:52.66,0:00:55.98,Default,,0,0,0,,{\kf16}{\kf42}The {\kf73}things {\kf21}I {\kf52}want {\kf31}to {\kf52}tell {\kf45}you
+Dialogue: 0,0:00:55.98,0:00:59.08,Default,,0,0,0,,{\kf7}{\kf39}the {\kf68}things {\kf19}I {\kf48}want {\kf29}to {\kf58}reach {\kf42}you
+Dialogue: 0,0:00:59.08,0:01:00.22,Default,,0,0,0,,{\kf19}{\kf95}countless
+Dialogue: 0,0:01:00.22,0:01:02.20,Default,,0,0,0,,{\kf30}{\kf44}dots {\kf61}become {\kf17}a {\kf46}line
+Dialogue: 0,0:01:02.20,0:01:05.47,Default,,0,0,0,,{\kf25}{\kf77}echoing {\kf38}far {\kf68}beyond {\kf38}the {\kf81}horizon
+Dialogue: 0,0:01:05.47,0:01:08.69,Default,,0,0,0,,{\kf16}{\kf42}The {\kf63}words {\kf21}I {\kf52}want {\kf31}to {\kf52}tell {\kf45}you
+Dialogue: 0,0:01:08.69,0:01:11.80,Default,,0,0,0,,{\kf15}{\kf38}the {\kf66}sounds {\kf19}I {\kf47}want {\kf28}to {\kf57}reach {\kf41}you
+Dialogue: 0,0:01:11.80,0:01:12.99,Default,,0,0,0,,{\kf27}{\kf34}so {\kf58}many
+Dialogue: 0,0:01:12.99,0:01:15.09,Default,,0,0,0,,{\kf27}{\kf49}lines {\kf58}become {\kf16}a {\kf60}circle
+Dialogue: 0,0:01:15.09,0:01:17.48,Default,,0,0,0,,{\kf15}{\kf112}connecting {\kf112}everything
+Dialogue: 0,0:01:17.48,0:01:21.75,Default,,0,0,0,,{\kf18}{\kf230}anywhere {\kf76}at {\kf103}all
+Dialogue: 0,0:01:21.75,0:01:24.71,Default,,0,0,0,,{\kf8}{\kf288}Ah...
+Dialogue: 0,0:01:37.49,0:01:39.91,Default,,0,0,0,,{\kf17}{\kf75}Light {\kf62}that {\kf88}shines
+Dialogue: 0,0:01:39.91,0:01:41.17,Default,,0,0,0,,{\kf26}{\kf33}pure {\kf26}and {\kf41}white
+Dialogue: 0,0:01:41.17,0:01:43.88,Default,,0,0,0,,{\kf41}{\kf40}is {\kf67}just {\kf67}like {\kf56}you
+Dialogue: 0,0:01:43.88,0:01:46.18,Default,,0,0,0,,{\kf17}{\kf85}Through {\kf42}the {\kf53}gaps {\kf33}of
+Dialogue: 0,0:01:46.18,0:01:50.29,Default,,0,0,0,,{\kf163}{\kf20}my {\kf89}outstretched {\kf41}hand, {\kf13}a {\kf41}voice {\kf44}flows
+Dialogue: 0,0:01:50.29,0:01:51.91,Default,,0,0,0,,{\kf15}{\kf31}To {\kf42}the {\kf74}rhythm
+Dialogue: 0,0:01:51.91,0:01:56.71,Default,,0,0,0,,{\kf174}{\kf30}my {\kf71}moving {\kf112}fingertips {\kf51}beat {\kf42}out
+Dialogue: 0,0:01:56.71,0:01:59.14,Default,,0,0,0,,{\kf12}{\kf101}Riding {\kf43}on {\kf87}every
+Dialogue: 0,0:01:59.14,0:02:00.75,Default,,0,0,0,,{\kf12}{\kf62}word {\kf24}I {\kf63}have
+Dialogue: 0,0:02:00.75,0:02:04.69,Default,,0,0,0,,{\kf78}{\kf21}I {\kf43}set {\kf54}them {\kf54}free {\kf54}into {\kf43}the {\kf47}sky
+Dialogue: 0,0:02:04.69,0:02:07.92,Default,,0,0,0,,{\kf15}{\kf41}The {\kf71}things {\kf20}I {\kf51}want {\kf30}to {\kf51}tell {\kf44}you
+Dialogue: 0,0:02:07.92,0:02:11.10,Default,,0,0,0,,{\kf13}{\kf39}the {\kf68}things {\kf19}I {\kf49}want {\kf29}to {\kf59}reach {\kf42}you
+Dialogue: 0,0:02:11.10,0:02:12.18,Default,,0,0,0,,{\kf16}{\kf92}countless
+Dialogue: 0,0:02:12.18,0:02:14.27,Default,,0,0,0,,{\kf63}{\kf38}dots {\kf53}become {\kf15}a {\kf40}line
+Dialogue: 0,0:02:14.27,0:02:17.51,Default,,0,0,0,,{\kf17}{\kf86}piercing {\kf38}far {\kf67}beyond {\kf38}the {\kf78}horizon
+Dialogue: 0,0:02:17.51,0:02:20.69,Default,,0,0,0,,{\kf12}{\kf42}The {\kf63}words {\kf21}I {\kf52}want {\kf31}to {\kf52}tell {\kf45}you
+Dialogue: 0,0:02:20.69,0:02:23.85,Default,,0,0,0,,{\kf16}{\kf38}the {\kf67}sounds {\kf19}I {\kf48}want {\kf29}to {\kf58}reach {\kf41}you
+Dialogue: 0,0:02:23.85,0:02:25.02,Default,,0,0,0,,{\kf23}{\kf35}so {\kf59}many
+Dialogue: 0,0:02:25.02,0:02:27.11,Default,,0,0,0,,{\kf52}{\kf42}lines {\kf49}become {\kf14}a {\kf52}circle
+Dialogue: 0,0:02:27.11,0:02:29.44,Default,,0,0,0,,{\kf16}{\kf108}connecting {\kf109}everything
+Dialogue: 0,0:02:29.44,0:02:33.70,Default,,0,0,0,,{\kf22}{\kf227}anywhere {\kf75}at {\kf102}all
+Dialogue: 0,0:02:33.70,0:02:36.92,Default,,0,0,0,,{\kf16}{\kf306}Ah...
+Dialogue: 0,0:02:36.92,0:02:40.16,Default,,0,0,0,,{\kf11}{\kf313}Ah...
+Dialogue: 0,0:02:40.16,0:02:43.15,Default,,0,0,0,,{\kf9}{\kf290}Ah...
+Dialogue: 0,0:02:43.15,0:02:44.66,Default,,0,0,0,,{\kf7}{\kf57}Never {\kf87}doubting
+Dialogue: 0,0:02:44.66,0:02:46.25,Default,,0,0,0,,{\kf62}{\kf25}the {\kf72}unchanging
+Dialogue: 0,0:02:46.25,0:02:49.76,Default,,0,0,0,,{\kf20}{\kf82}days {\kf33}I {\kf82}used {\kf49}to {\kf85}play
+Dialogue: 0,0:02:49.76,0:02:52.34,Default,,0,0,0,,{\kf10}{\kf31}I {\kf77}used {\kf46}to {\kf94}think
+Dialogue: 0,0:02:52.34,0:02:54.15,Default,,0,0,0,,{\kf39}{\kf51}morning {\kf25}was {\kf66}something
+Dialogue: 0,0:02:54.15,0:02:55.85,Default,,0,0,0,,{\kf23}{\kf61}someone {\kf38}gave {\kf23}to {\kf25}me
+Dialogue: 0,0:02:55.85,0:02:57.50,Default,,0,0,0,,{\kf21}{\kf14}A {\kf43}sound {\kf64}believed {\kf23}in
+Dialogue: 0,0:02:57.50,0:02:59.08,Default,,0,0,0,,{\kf28}{\kf36}even {\kf28}for {\kf14}a {\kf52}moment
+Dialogue: 0,0:02:59.08,0:03:02.53,Default,,0,0,0,,{\kf77}{\kf40}will {\kf40}make {\kf32}the {\kf48}whole {\kf40}view {\kf68}tremble
+Dialogue: 0,0:03:02.53,0:03:05.45,Default,,0,0,0,,{\kf13}{\kf82}Tell {\kf49}me {\kf98}about {\kf50}it
+Dialogue: 0,0:03:05.45,0:03:08.06,Default,,0,0,0,,{\kf17}{\kf30}a {\kf91}world {\kf76}that {\kf47}is
+Dialogue: 0,0:03:08.06,0:03:11.95,Default,,0,0,0,,{\kf96}{\kf175}uniquely {\kf118}yours
+Dialogue: 0,0:03:11.95,0:03:15.08,Default,,0,0,0,,{\kf7}{\kf43}The {\kf76}things {\kf43}you {\kf54}want {\kf32}to {\kf58}tell
+Dialogue: 0,0:03:15.08,0:03:18.27,Default,,0,0,0,,{\kf16}{\kf41}the {\kf73}things {\kf41}you {\kf52}want {\kf31}to {\kf65}reach
+Dialogue: 0,0:03:18.27,0:03:19.31,Default,,0,0,0,,{\kf20}{\kf84}countless
+Dialogue: 0,0:03:19.31,0:03:21.50,Default,,0,0,0,,{\kf49}{\kf44}dots {\kf62}become {\kf17}a {\kf47}line
+Dialogue: 0,0:03:21.50,0:03:24.64,Default,,0,0,0,,{\kf16}{\kf76}echoing {\kf38}far {\kf67}beyond {\kf38}the {\kf79}horizon
+Dialogue: 0,0:03:24.64,0:03:27.83,Default,,0,0,0,,{\kf19}{\kf44}The {\kf66}words {\kf44}you {\kf55}want {\kf33}to {\kf58}tell
+Dialogue: 0,0:03:27.83,0:03:31.05,Default,,0,0,0,,{\kf21}{\kf41}the {\kf72}sounds {\kf41}you {\kf51}want {\kf31}to {\kf65}reach
+Dialogue: 0,0:03:31.05,0:03:32.08,Default,,0,0,0,,{\kf21}{\kf30}so {\kf52}many
+Dialogue: 0,0:03:32.08,0:03:34.27,Default,,0,0,0,,{\kf74}{\kf39}lines {\kf46}become {\kf13}a {\kf47}circle
+Dialogue: 0,0:03:34.27,0:03:36.71,Default,,0,0,0,,{\kf15}{\kf114}connecting {\kf115}everything
+Dialogue: 0,0:03:36.71,0:03:40.96,Default,,0,0,0,,{\kf15}{\kf230}anywhere {\kf76}at {\kf104}all
+Dialogue: 0,0:03:40.96,0:03:41.86,Default,,0,0,0,,{\kf9}{\kf81}Ah...
+Dialogue: 0,0:03:41.86,0:03:44.82,Default,,0,0,0,,{\kf1}{\kf295}Ah...
+Dialogue: 0,0:03:44.82,0:03:46.65,Default,,0,0,0,,{\kf22}{\kf161}Ah...
+Dialogue: 0,0:03:46.65,0:03:47.46,Default,,0,0,0,,{\kf14}{\kf67}Ah...
+Dialogue: 0,0:03:47.46,0:03:48.23,Default,,0,0,0,,{\kf77}{\kf1}Ah...
+Dialogue: 0,0:03:48.23,0:03:50.56,Default,,0,0,0,,{\kf76}{\kf157}Ah...
+Dialogue: 0,0:03:50.56,0:03:51.42,Default,,0,0,0,,{\kf9}{\kf77}Ah...
+Dialogue: 0,0:03:51.42,0:03:55.09,Default,,0,0,0,,{\kf365}{\kf2}Ah...

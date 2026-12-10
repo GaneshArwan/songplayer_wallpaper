@@ -15,78 +15,78 @@ Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:22.19,0:00:23.79,Default,,0,0,0,,{\kf13}{\kf63}Titik {\kf84}tempat
-Dialogue: 0,0:00:23.79,0:00:25.54,Default,,0,0,0,,{\kf13}0 {\kf37}dan {\kf11}1 {\kf114}bersilangan
-Dialogue: 0,0:00:25.54,0:00:27.74,Default,,0,0,0,,{\kf10}{\kf149}Komunikasi {\kf61}yang
-Dialogue: 0,0:00:28.03,0:00:29.11,Default,,0,0,0,,{\kf16}{\kf49}dipenuhi {\kf55}kesalahan
-Dialogue: 0,0:00:29.11,0:00:30.91,Default,,0,0,0,,{\kf180}Siapakah
-Dialogue: 0,0:00:30.91,0:00:32.62,Default,,0,0,0,,{\kf74}namamu {\kf74}itu?
-Dialogue: 0,0:00:32.62,0:00:34.45,Default,,0,0,0,,{\kf13}{\kf104}Jawablah {\kf66}dalam
-Dialogue: 0,0:00:34.45,0:00:36.38,Default,,0,0,0,,{\kf51}sepuluh {\kf104}karakter
-Dialogue: 0,0:00:36.38,0:00:37.97,Default,,0,0,0,,{\kf13}{\kf44}Titik {\kf51}tempat {\kf32}masa {\kf19}lalu
-Dialogue: 0,0:00:37.97,0:00:39.97,Default,,0,0,0,,{\kf32}dan {\kf39}masa {\kf43}depan {\kf72}bersilang
-Dialogue: 0,0:00:39.97,0:00:42.19,Default,,0,0,0,,{\kf146}Keberadaan {\kf56}saat {\kf20}ini
-Dialogue: 0,0:00:42.19,0:00:43.37,Default,,0,0,0,,{\kf24}yang {\kf53}kehilangan {\kf18}arah {\kf23}tujuan
-Dialogue: 0,0:00:43.37,0:00:45.14,Default,,0,0,0,,{\kf60}Untuk {\kf68}apakah {\kf49}dirimu
-Dialogue: 0,0:00:45.14,0:00:46.88,Default,,0,0,0,,{\kf42}tetap {\kf37}menjalani {\kf77}hidup?
-Dialogue: 0,0:00:46.88,0:00:48.67,Default,,0,0,0,,{\kf9}{\kf103}Jawablah {\kf67}dalam
-Dialogue: 0,0:00:48.67,0:00:50.72,Default,,0,0,0,,{\kf50}seratus {\kf116}karakter
-Dialogue: 0,0:00:50.72,0:00:52.26,Default,,0,0,0,,{\kf137}Masa {\kf17}lalu
-Dialogue: 0,0:00:52.26,0:00:53.69,Default,,0,0,0,,{\kf143}tercepat
-Dialogue: 0,0:00:53.69,0:00:54.91,Default,,0,0,0,,{\kf17}{\kf87}malam {\kf18}pun
-Dialogue: 0,0:00:54.91,0:00:56.47,Default,,0,0,0,,{\kf156}berganti
-Dialogue: 0,0:00:56.47,0:00:57.53,Default,,0,0,0,,{\kf6}{\kf86}fajar
-Dialogue: 0,0:00:57.53,0:00:59.38,Default,,0,0,0,,{\kf14}{\kf138}Bahkan {\kf33}tuk
-Dialogue: 0,0:00:59.38,0:01:02.36,Default,,0,0,0,,{\kf91}menjaga {\kf207}keseimbangan
-Dialogue: 0,0:01:02.36,0:01:04.67,Default,,0,0,0,,{\kf20}{\kf21}tak {\kf41}mampu {\kf113}kulakukan
-Dialogue: 0,0:01:04.67,0:01:06.44,Default,,0,0,0,,{\kf9}{\kf50}Hanya {\kf59}diriku {\kf59}seorang
-Dialogue: 0,0:01:06.44,0:01:08.22,Default,,0,0,0,,{\kf56}yang {\kf60}tertinggal {\kf20}entah {\kf6}di {\kf19}mana
-Dialogue: 0,0:01:08.22,0:01:09.93,Default,,0,0,0,,{\kf11}{\kf47}Dunia {\kf35}yang {\kf48}tanpa {\kf30}suara
-Dialogue: 0,0:01:09.93,0:01:11.91,Default,,0,0,0,,{\kf66}Dunia {\kf36}yang {\kf91}diciptakan
-Dialogue: 0,0:01:11.91,0:01:13.57,Default,,0,0,0,,{\kf36}Jika {\kf33}hanya {\kf41}untuk {\kf56}membuang
-Dialogue: 0,0:01:13.57,0:01:15.40,Default,,0,0,0,,{\kf61}buah {\kf30}yang {\kf33}telah {\kf36}membusuk
-Dialogue: 0,0:01:15.40,0:01:17.08,Default,,0,0,0,,{\kf35}Tak {\kf57}butuh {\kf36}dua {\kf40}orang
-Dialogue: 0,0:01:17.08,0:01:20.26,Default,,0,0,0,,{\kf74}Sendiri {\kf27}pun {\kf35}bisa {\kf182}kulakukan
-Dialogue: 0,0:01:33.22,0:01:34.92,Default,,0,0,0,,{\kf24}{\kf40}Titik {\kf64}tempat {\kf42}siang
-Dialogue: 0,0:01:34.92,0:01:36.55,Default,,0,0,0,,{\kf32}dan {\kf50}malam {\kf81}bersilangan
-Dialogue: 0,0:01:36.55,0:01:37.58,Default,,0,0,0,,{\kf54}Ingin {\kf49}bertemu
-Dialogue: 0,0:01:37.58,0:01:39.12,Default,,0,0,0,,{\kf154}seseorang
-Dialogue: 0,0:01:39.12,0:01:40.14,Default,,0,0,0,,{\kf39}namun {\kf18}tak {\kf32}bisa {\kf13}bertemu
+Dialogue: 0,0:00:22.19,0:00:23.79,Default,,0,0,0,,{\kf13}{\kf20}Di {\kf40}titik {\kf33}saat {\kf13}0 {\kf26}dan {\kf15}1
+Dialogue: 0,0:00:23.79,0:00:25.54,Default,,0,0,0,,{\kf13}{\kf59}Saling {\kf103}bersilangan
+Dialogue: 0,0:00:25.54,0:00:27.74,Default,,0,0,0,,{\kf10}{\kf50}Yang {\kf60}penuh {\kf100}kesalahan
+Dialogue: 0,0:00:28.03,0:00:29.11,Default,,0,0,0,,{\kf16}{\kf67}Komunikasi {\kf25}ini
+Dialogue: 0,0:00:29.11,0:00:30.91,Default,,0,0,0,,{\kf180}{\kf1}Siapakah
+Dialogue: 0,0:00:30.91,0:00:32.62,Default,,0,0,0,,{\kf74}{\kf97}Namamu?
+Dialogue: 0,0:00:32.62,0:00:34.45,Default,,0,0,0,,{\kf13}{\kf31}Dalam {\kf42}sepuluh {\kf31}huruf {\kf26}atau {\kf40}kurang
+Dialogue: 0,0:00:34.45,0:00:36.38,Default,,0,0,0,,{\kf51}{\kf142}Jawablah
+Dialogue: 0,0:00:36.38,0:00:37.97,Default,,0,0,0,,{\kf13}{\kf11}Di {\kf22}titik {\kf18}saat {\kf18}masa {\kf18}lalu {\kf14}dan {\kf18}masa {\kf27}depan
+Dialogue: 0,0:00:37.97,0:00:39.97,Default,,0,0,0,,{\kf32}{\kf61}Saling {\kf107}bersilangan
+Dialogue: 0,0:00:39.97,0:00:42.19,Default,,0,0,0,,{\kf146}{\kf36}Kehilangan {\kf16}arah {\kf24}tujuan
+Dialogue: 0,0:00:42.19,0:00:43.37,Default,,0,0,0,,{\kf24}{\kf41}Posisi {\kf29}saat {\kf24}ini
+Dialogue: 0,0:00:43.37,0:00:45.14,Default,,0,0,0,,{\kf60}{\kf72}Mengapa {\kf45}kamu
+Dialogue: 0,0:00:45.14,0:00:46.88,Default,,0,0,0,,{\kf42}{\kf60}Masih {\kf72}hidup?
+Dialogue: 0,0:00:46.88,0:00:48.67,Default,,0,0,0,,{\kf9}{\kf31}Dalam {\kf42}seratus {\kf31}huruf {\kf26}atau {\kf40}kurang
+Dialogue: 0,0:00:48.67,0:00:50.72,Default,,0,0,0,,{\kf50}{\kf155}Jawablah
+Dialogue: 0,0:00:50.72,0:00:52.26,Default,,0,0,0,,{\kf137}{\kf17}Tercepat
+Dialogue: 0,0:00:52.26,0:00:53.69,Default,,0,0,0,,{\kf143}{\kf1}Sepanjang
+Dialogue: 0,0:00:53.69,0:00:54.91,Default,,0,0,0,,{\kf17}{\kf105}Masa,
+Dialogue: 0,0:00:54.91,0:00:56.47,Default,,0,0,0,,{\kf156}{\kf1}Malam
+Dialogue: 0,0:00:56.47,0:00:57.53,Default,,0,0,0,,{\kf6}{\kf62}Menjelang {\kf38}fajar
+Dialogue: 0,0:00:57.53,0:00:59.38,Default,,0,0,0,,{\kf14}{\kf130}Keseimbangan {\kf41}pun
+Dialogue: 0,0:00:59.38,0:01:02.36,Default,,0,0,0,,{\kf91}{\kf82}Tak {\kf125}mampu
+Dialogue: 0,0:01:02.36,0:01:04.67,Default,,0,0,0,,{\kf20}{\kf123}Kujaga {\kf88}lagi
+Dialogue: 0,0:01:04.67,0:01:06.44,Default,,0,0,0,,{\kf9}{\kf42}Hanya {\kf28}aku {\kf42}entah {\kf21}di {\kf35}mana
+Dialogue: 0,0:01:06.44,0:01:08.22,Default,,0,0,0,,{\kf56}{\kf70}Tertinggal {\kf52}sendiri
+Dialogue: 0,0:01:08.22,0:01:09.93,Default,,0,0,0,,{\kf11}{\kf53}Dunia {\kf53}tanpa {\kf54}suara
+Dialogue: 0,0:01:09.93,0:01:11.91,Default,,0,0,0,,{\kf66}{\kf34}Dunia {\kf28}yang {\kf70}dibuat-buat
+Dialogue: 0,0:01:11.91,0:01:13.57,Default,,0,0,0,,{\kf36}{\kf25}Jika {\kf30}hanya {\kf30}untuk {\kf45}membuang
+Dialogue: 0,0:01:13.57,0:01:15.40,Default,,0,0,0,,{\kf61}{\kf27}Buah {\kf27}yang {\kf33}telah {\kf35}rusak
+Dialogue: 0,0:01:15.40,0:01:17.08,Default,,0,0,0,,{\kf35}{\kf31}Tak {\kf46}perlu {\kf56}berdua
+Dialogue: 0,0:01:17.08,0:01:20.26,Default,,0,0,0,,{\kf74}{\kf57}Aku {\kf71}bisa {\kf116}sendiri
+Dialogue: 0,0:01:33.22,0:01:34.92,Default,,0,0,0,,{\kf24}{\kf14}Di {\kf29}titik {\kf24}saat {\kf29}siang {\kf19}dan {\kf31}malam
+Dialogue: 0,0:01:34.92,0:01:36.55,Default,,0,0,0,,{\kf32}{\kf48}Saling {\kf83}bersilangan
+Dialogue: 0,0:01:36.55,0:01:37.58,Default,,0,0,0,,{\kf54}{\kf49}Seseorang
+Dialogue: 0,0:01:37.58,0:01:39.12,Default,,0,0,0,,{\kf154}{\kf1}Yang {\kf1}ingin {\kf1}kutemui
+Dialogue: 0,0:01:39.12,0:01:40.14,Default,,0,0,0,,{\kf39}{\kf16}Namun {\kf10}tak {\kf13}bisa {\kf24}kutemui
 Dialogue: 0,0:01:40.14,0:01:41.94,Default,,0,0,0,,{\kf19}{\kf161}Siapakah
-Dialogue: 0,0:01:41.94,0:01:43.70,Default,,0,0,0,,{\kf80}namaku {\kf86}ini?
-Dialogue: 0,0:01:43.70,0:01:45.55,Default,,0,0,0,,{\kf16}{\kf43}Beri {\kf58}tahu {\kf68}dalam
-Dialogue: 0,0:01:45.55,0:01:47.47,Default,,0,0,0,,{\kf50}sepuluh {\kf113}karakter
-Dialogue: 0,0:01:47.47,0:01:49.07,Default,,0,0,0,,{\kf17}{\kf58}Titik {\kf60}tempat {\kf25}dusta
-Dialogue: 0,0:01:49.07,0:01:50.85,Default,,0,0,0,,{\kf32}dan {\kf84}kebenaran {\kf62}bersilang
-Dialogue: 0,0:01:50.85,0:01:51.82,Default,,0,0,0,,{\kf13}{\kf30}Rasa {\kf54}terkurung
-Dialogue: 0,0:01:51.82,0:01:53.27,Default,,0,0,0,,{\kf80}yang {\kf65}seakan
-Dialogue: 0,0:01:53.27,0:01:54.45,Default,,0,0,0,,{\kf100}menghentikan {\kf18}nafasku
-Dialogue: 0,0:01:54.45,0:01:56.18,Default,,0,0,0,,{\kf10}{\kf54}Untuk {\kf66}apakah {\kf43}diriku
-Dialogue: 0,0:01:56.18,0:01:57.96,Default,,0,0,0,,{\kf48}tetap {\kf37}menjalani {\kf71}hidup?
-Dialogue: 0,0:01:57.96,0:01:59.86,Default,,0,0,0,,{\kf13}{\kf42}Beri {\kf60}tahu {\kf75}dalam
-Dialogue: 0,0:01:59.86,0:02:01.46,Default,,0,0,0,,{\kf42}seratus {\kf116}karakter
-Dialogue: 0,0:02:01.46,0:02:03.14,Default,,0,0,0,,{\kf17}{\kf150}Suka
+Dialogue: 0,0:01:41.94,0:01:43.70,Default,,0,0,0,,{\kf80}{\kf96}Namaku?
+Dialogue: 0,0:01:43.70,0:01:45.55,Default,,0,0,0,,{\kf16}{\kf31}Dalam {\kf42}sepuluh {\kf31}huruf {\kf26}atau {\kf39}kurang
+Dialogue: 0,0:01:45.55,0:01:47.47,Default,,0,0,0,,{\kf50}{\kf50}Beri {\kf50}tahu {\kf42}aku
+Dialogue: 0,0:01:47.47,0:01:49.07,Default,,0,0,0,,{\kf17}{\kf12}Di {\kf25}titik {\kf21}saat {\kf25}dusta {\kf16}dan {\kf44}kebenaran
+Dialogue: 0,0:01:49.07,0:01:50.85,Default,,0,0,0,,{\kf32}{\kf53}Saling {\kf93}bersilangan
+Dialogue: 0,0:01:50.85,0:01:51.82,Default,,0,0,0,,{\kf13}{\kf39}Seakan {\kf45}napasku
+Dialogue: 0,0:01:51.82,0:01:53.27,Default,,0,0,0,,{\kf80}{\kf28}Hampir {\kf37}terhenti
+Dialogue: 0,0:01:53.27,0:01:54.45,Default,,0,0,0,,{\kf100}{\kf3}Rasa {\kf4}sesak {\kf3}yang {\kf8}mengurung
+Dialogue: 0,0:01:54.45,0:01:56.18,Default,,0,0,0,,{\kf10}{\kf108}Mengapa {\kf55}aku
+Dialogue: 0,0:01:56.18,0:01:57.96,Default,,0,0,0,,{\kf48}{\kf60}Masih {\kf70}hidup?
+Dialogue: 0,0:01:57.96,0:01:59.86,Default,,0,0,0,,{\kf13}{\kf33}Dalam {\kf44}seratus {\kf33}huruf {\kf27}atau {\kf40}kurang
+Dialogue: 0,0:01:59.86,0:02:01.46,Default,,0,0,0,,{\kf42}{\kf42}Beri {\kf42}tahu {\kf34}aku
+Dialogue: 0,0:02:01.46,0:02:03.14,Default,,0,0,0,,{\kf17}{\kf151}Suka
 Dialogue: 0,0:02:03.14,0:02:04.05,Default,,0,0,0,,{\kf6}{\kf85}Benci
-Dialogue: 0,0:02:04.05,0:02:04.90,Default,,0,0,0,,{\kf85}Suka
-Dialogue: 0,0:02:04.90,0:02:05.66,Default,,0,0,0,,{\kf7}{\kf70}Benci
-Dialogue: 0,0:02:05.66,0:02:08.65,Default,,0,0,0,,{\kf79}Terus {\kf95}berulang {\kf67}tanpa {\kf45}henti
-Dialogue: 0,0:02:08.65,0:02:11.28,Default,,0,0,0,,{\kf11}{\kf191}Cinta {\kf61}yang
-Dialogue: 0,0:02:11.28,0:02:13.51,Default,,0,0,0,,{\kf47}sudah {\kf47}lelah {\kf129}kupikul
-Dialogue: 0,0:02:13.51,0:02:15.67,Default,,0,0,0,,{\kf16}{\kf29}tak {\kf94}kubutuhkan {\kf47}lagi
-Dialogue: 0,0:02:15.67,0:02:17.04,Default,,0,0,0,,{\kf18}{\kf42}Hanya {\kf38}waktu {\kf34}saja
-Dialogue: 0,0:02:17.04,0:02:17.57,Default,,0,0,0,,{\kf19}yang {\kf34}selalu
-Dialogue: 0,0:02:17.57,0:02:19.29,Default,,0,0,0,,{\kf87}berlalu {\kf36}pergi {\kf17}begitu {\kf21}saja
-Dialogue: 0,0:02:19.29,0:02:21.05,Default,,0,0,0,,{\kf15}{\kf54}Dunia {\kf32}yang {\kf75}hancur
-Dialogue: 0,0:02:21.05,0:02:22.95,Default,,0,0,0,,{\kf68}sedikit {\kf25}demi {\kf34}sedikit {\kf29}tiap {\kf34}detik
-Dialogue: 0,0:02:22.95,0:02:24.67,Default,,0,0,0,,{\kf88}Diwarnai {\kf53}penuh {\kf31}oleh
-Dialogue: 0,0:02:24.67,0:02:26.41,Default,,0,0,0,,{\kf97}pemandangan {\kf23}yang {\kf41}terdistorsi
-Dialogue: 0,0:02:26.41,0:02:28.15,Default,,0,0,0,,{\kf14}{\kf61}Kebenaran {\kf21}tak {\kf28}lagi {\kf50}kuperlukan
-Dialogue: 0,0:02:28.15,0:02:30.02,Default,,0,0,0,,{\kf72}Kepalsuan {\kf22}pun {\kf19}tak {\kf46}masalah {\kf28}bagiku
-Dialogue: 0,0:02:30.02,0:02:31.77,Default,,0,0,0,,{\kf57}Hanya {\kf59}diriku {\kf59}seorang
-Dialogue: 0,0:02:31.77,0:02:33.53,Default,,0,0,0,,{\kf58}yang {\kf58}tertinggal {\kf19}entah {\kf6}di {\kf21}mana
-Dialogue: 0,0:02:33.53,0:02:35.33,Default,,0,0,0,,{\kf12}{\kf45}Dunia {\kf36}yang {\kf26}tak {\kf61}berwarna
-Dialogue: 0,0:02:35.33,0:02:37.33,Default,,0,0,0,,{\kf43}Dunia {\kf29}yang {\kf47}kulihat {\kf34}dalam {\kf32}mimpi
-Dialogue: 0,0:02:37.33,0:02:38.88,Default,,0,0,0,,{\kf45}Bahkan {\kf55}sekadar {\kf55}membuang
-Dialogue: 0,0:02:38.88,0:02:40.66,Default,,0,0,0,,{\kf61}buah {\kf30}yang {\kf41}membusuk {\kf13}itu {\kf16}pun
-Dialogue: 0,0:02:40.66,0:02:42.37,Default,,0,0,0,,{\kf8}{\kf24}tak {\kf51}sanggup {\kf52}kulakukan {\kf37}sendiri
-Dialogue: 0,0:02:42.37,0:02:46.23,Default,,0,0,0,,{\kf63}Karena {\kf15}ku {\kf37}ingin {\kf21}kau {\kf22}ada {\kf16}di {\kf212}sisiku
+Dialogue: 0,0:02:04.05,0:02:04.90,Default,,0,0,0,,{\kf85}{\kf1}Suka
+Dialogue: 0,0:02:04.90,0:02:05.66,Default,,0,0,0,,{\kf7}{\kf69}Benci
+Dialogue: 0,0:02:05.66,0:02:08.65,Default,,0,0,0,,{\kf79}{\kf60}Terus {\kf90}terulang {\kf70}hingga
+Dialogue: 0,0:02:08.65,0:02:11.28,Default,,0,0,0,,{\kf11}{\kf48}Aku {\kf72}lelah {\kf132}sepenuhnya
+Dialogue: 0,0:02:11.28,0:02:13.51,Default,,0,0,0,,{\kf47}{\kf105}Cinta {\kf71}ini
+Dialogue: 0,0:02:13.51,0:02:15.67,Default,,0,0,0,,{\kf16}{\kf40}Tak {\kf110}kubutuhkan {\kf50}lagi
+Dialogue: 0,0:02:15.67,0:02:17.04,Default,,0,0,0,,{\kf18}{\kf59}Hanya {\kf60}waktu
+Dialogue: 0,0:02:17.04,0:02:17.57,Default,,0,0,0,,{\kf19}{\kf14}Yang {\kf20}selalu
+Dialogue: 0,0:02:17.57,0:02:19.29,Default,,0,0,0,,{\kf87}{\kf34}Berlalu {\kf29}begitu {\kf22}saja
+Dialogue: 0,0:02:19.29,0:02:21.05,Default,,0,0,0,,{\kf15}{\kf62}Setiap {\kf44}satu {\kf55}detik
+Dialogue: 0,0:02:21.05,0:02:22.95,Default,,0,0,0,,{\kf68}{\kf33}Dunia {\kf22}ini {\kf27}kian {\kf40}runtuh
+Dialogue: 0,0:02:22.95,0:02:24.67,Default,,0,0,0,,{\kf88}{\kf14}Dalam {\kf28}pemandangan {\kf12}yang {\kf30}terdistorsi
+Dialogue: 0,0:02:24.67,0:02:26.41,Default,,0,0,0,,{\kf97}{\kf16}Yang {\kf26}menimpa {\kf35}segalanya
+Dialogue: 0,0:02:26.41,0:02:28.15,Default,,0,0,0,,{\kf14}{\kf26}Aku {\kf26}tak {\kf40}butuh {\kf68}kebenaran
+Dialogue: 0,0:02:28.15,0:02:30.02,Default,,0,0,0,,{\kf72}{\kf55}Kebohongan {\kf20}pun {\kf20}tak {\kf20}apa
+Dialogue: 0,0:02:30.02,0:02:31.77,Default,,0,0,0,,{\kf57}{\kf29}Hanya {\kf19}aku {\kf29}entah {\kf14}di {\kf27}mana
+Dialogue: 0,0:02:31.77,0:02:33.53,Default,,0,0,0,,{\kf58}{\kf68}Tertinggal {\kf50}sendiri
+Dialogue: 0,0:02:33.53,0:02:35.33,Default,,0,0,0,,{\kf12}{\kf56}Dunia {\kf56}tanpa {\kf56}warna
+Dialogue: 0,0:02:35.33,0:02:37.33,Default,,0,0,0,,{\kf43}{\kf30}Dunia {\kf25}yang {\kf40}kulihat {\kf30}dalam {\kf32}mimpi
+Dialogue: 0,0:02:37.33,0:02:38.88,Default,,0,0,0,,{\kf45}{\kf35}Bahkan {\kf30}untuk {\kf45}membuang
+Dialogue: 0,0:02:38.88,0:02:40.66,Default,,0,0,0,,{\kf61}{\kf26}Buah {\kf26}yang {\kf31}telah {\kf34}rusak
+Dialogue: 0,0:02:40.66,0:02:42.37,Default,,0,0,0,,{\kf8}{\kf21}Tak {\kf43}sanggup {\kf54}kulakukan {\kf45}sendiri
+Dialogue: 0,0:02:42.37,0:02:46.23,Default,,0,0,0,,{\kf63}{\kf70}Karena {\kf40}aku {\kf60}ingin {\kf50}kamu {\kf30}di {\kf73}sisiku

@@ -15,135 +15,135 @@ Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:20.47,0:00:21.74,Default,,0,0,0,,{\kf21}{\kf50}Do {\kf56}not
-Dialogue: 0,0:00:21.74,0:00:23.30,Default,,0,0,0,,{\kf14}{\kf37}cry {\kf84}anymore,
-Dialogue: 0,0:00:23.30,0:00:24.12,Default,,0,0,0,,{\kf20}{\kf8}we {\kf24}will {\kf30}surely
-Dialogue: 0,0:00:24.12,0:00:25.62,Default,,0,0,0,,{\kf61}meet {\kf29}each {\kf28}other {\kf32}again.
-Dialogue: 0,0:00:25.62,0:00:26.26,Default,,0,0,0,,{\kf12}{\kf52}Gently,
-Dialogue: 0,0:00:26.26,0:00:28.17,Default,,0,0,0,,{\kf32}you {\kf69}smiled {\kf21}at {\kf46}me.
-Dialogue: 0,0:00:29.93,0:00:31.08,Default,,0,0,0,,{\kf34}{\kf39}My {\kf42}eyes
-Dialogue: 0,0:00:31.08,0:00:32.95,Default,,0,0,0,,{\kf54}have {\kf61}opened {\kf52}up,
-Dialogue: 0,0:00:32.95,0:00:33.72,Default,,0,0,0,,{\kf15}{\kf41}getting {\kf21}ready
-Dialogue: 0,0:00:33.72,0:00:35.19,Default,,0,0,0,,{\kf37}just {\kf38}like {\kf19}any {\kf30}other {\kf23}day.
-Dialogue: 0,0:00:35.19,0:00:37.26,Default,,0,0,0,,{\kf14}{\kf18}Let {\kf14}us {\kf39}head {\kf33}out {\kf43}right {\kf25}away.
-Dialogue: 0,0:00:39.05,0:00:39.62,Default,,0,0,0,,{\kf21}{\kf36}Twinkle,
-Dialogue: 0,0:00:39.62,0:00:40.10,Default,,0,0,0,,{\kf48}twinkle,
-Dialogue: 0,0:00:40.10,0:00:40.81,Default,,0,0,0,,{\kf11}twinkling {\kf35}light,
-Dialogue: 0,0:00:40.81,0:00:42.00,Default,,0,0,0,,{\kf13}{\kf30}under {\kf17}the {\kf33}starry {\kf26}sky.
-Dialogue: 0,0:00:42.00,0:00:42.48,Default,,0,0,0,,{\kf48}Flicker,
-Dialogue: 0,0:00:42.48,0:00:43.06,Default,,0,0,0,,{\kf41}flicker,
-Dialogue: 0,0:00:43.06,0:00:43.90,Default,,0,0,0,,{\kf13}{\kf19}will {\kf10}it {\kf25}reach {\kf17}you?
-Dialogue: 0,0:00:43.90,0:00:44.74,Default,,0,0,0,,{\kf28}Even {\kf25}now, {\kf15}all {\kf15}this {\kf10}time,
-Dialogue: 0,0:00:44.74,0:00:45.83,Default,,0,0,0,,{\kf18}I {\kf26}am {\kf65}waiting
-Dialogue: 0,0:00:45.83,0:00:46.67,Default,,0,0,0,,{\kf16}{\kf21}for {\kf47}your
-Dialogue: 0,0:00:46.67,0:00:48.70,Default,,0,0,0,,{\kf95}electronic {\kf78}signal.
-Dialogue: 0,0:00:48.70,0:00:49.21,Default,,0,0,0,,{\kf17}{\kf34}Fluffy,
-Dialogue: 0,0:00:49.21,0:00:50.14,Default,,0,0,0,,{\kf46}fluffy {\kf47}clouds,
-Dialogue: 0,0:00:50.14,0:00:51.16,Default,,0,0,0,,{\kf46}rising {\kf20}and {\kf36}sinking,
-Dialogue: 0,0:00:51.16,0:00:51.62,Default,,0,0,0,,{\kf12}{\kf34}floating,
-Dialogue: 0,0:00:51.62,0:00:52.10,Default,,0,0,0,,{\kf48}floating,
-Dialogue: 0,0:00:52.10,0:00:52.65,Default,,0,0,0,,{\kf8}floating {\kf36}along,
-Dialogue: 0,0:00:52.65,0:00:53.54,Default,,0,0,0,,{\kf55}drifting {\kf34}gently.
-Dialogue: 0,0:00:53.54,0:00:54.41,Default,,0,0,0,,{\kf8}I {\kf25}felt {\kf18}like {\kf4}I {\kf24}could {\kf7}go
-Dialogue: 0,0:00:54.41,0:00:57.01,Default,,0,0,0,,{\kf67}anywhere, {\kf46}without {\kf65}limits,
-Dialogue: 0,0:00:58.18,0:00:58.87,Default,,0,0,0,,{\kf28}{\kf27}all {\kf25}day.
-Dialogue: 0,0:00:58.87,0:01:00.49,Default,,0,0,0,,{\kf62}Mostly {\kf17}all {\kf79}alone,
-Dialogue: 0,0:01:00.49,0:01:01.90,Default,,0,0,0,,{\kf22}{\kf51}making {\kf19}up {\kf50}stories
-Dialogue: 0,0:01:02.25,0:01:03.13,Default,,0,0,0,,{\kf13}that {\kf12}seem {\kf31}impossible {\kf6}to {\kf12}come {\kf14}true.
-Dialogue: 0,0:01:03.13,0:01:03.48,Default,,0,0,0,,{\kf13}{\kf14}Give {\kf9}me,
-Dialogue: 0,0:01:03.48,0:01:03.75,Default,,0,0,0,,{\kf4}give {\kf23}me,
-Dialogue: 0,0:01:03.84,0:01:04.01,Default,,0,0,0,,{\kf16}give {\kf8}me
-Dialogue: 0,0:01:04.01,0:01:04.26,Default,,0,0,0,,{\kf26}more,
-Dialogue: 0,0:01:04.26,0:01:05.26,Default,,0,0,0,,{\kf20}let {\kf19}me {\kf27}hear {\kf29}it.
-Dialogue: 0,0:01:05.26,0:01:05.54,Default,,0,0,0,,{\kf11}{\kf17}Look,
-Dialogue: 0,0:01:05.82,0:01:06.59,Default,,0,0,0,,{\kf26}eeny, {\kf32}meeny, {\kf25}miny, {\kf21}moe,
-Dialogue: 0,0:01:06.59,0:01:07.79,Default,,0,0,0,,{\kf36}the {\kf41}chosen {\kf24}line.
-Dialogue: 0,0:01:07.79,0:01:08.42,Default,,0,0,0,,{\kf12}{\kf51}Relax
-Dialogue: 0,0:01:08.42,0:01:10.32,Default,,0,0,0,,{\kf47}your {\kf121}shoulders.
-Dialogue: 0,0:01:10.32,0:01:10.94,Default,,0,0,0,,{\kf8}{\kf32}Easy,
-Dialogue: 0,0:01:10.94,0:01:11.53,Default,,0,0,0,,{\kf56}breezy,
-Dialogue: 0,0:01:11.53,0:01:12.67,Default,,0,0,0,,{\kf114}holiday.
-Dialogue: 0,0:01:12.67,0:01:13.50,Default,,0,0,0,,{\kf17}{\kf9}I {\kf25}hum {\kf32}softly
-Dialogue: 0,0:01:13.50,0:01:15.01,Default,,0,0,0,,{\kf22}to {\kf42}your {\kf72}song.
-Dialogue: 0,0:01:15.01,0:01:15.75,Default,,0,0,0,,{\kf25}{\kf17}The {\kf19}road {\kf13}ahead
-Dialogue: 0,0:01:15.75,0:01:17.06,Default,,0,0,0,,{\kf21}is {\kf44}still {\kf31}very {\kf35}long.
-Dialogue: 0,0:01:17.06,0:01:18.01,Default,,0,0,0,,{\kf17}{\kf19}The {\kf21}sky {\kf14}we {\kf24}saw
-Dialogue: 0,0:01:18.01,0:01:18.46,Default,,0,0,0,,{\kf23}that {\kf22}day,
-Dialogue: 0,0:01:18.46,0:01:19.34,Default,,0,0,0,,{\kf19}that {\kf68}scenery,
-Dialogue: 0,0:01:19.34,0:01:19.95,Default,,0,0,0,,{\kf27}even {\kf16}now {\kf18}still
-Dialogue: 0,0:01:19.95,0:01:20.39,Default,,0,0,0,,{\kf44}sparkling,
-Dialogue: 0,0:01:20.39,0:01:20.73,Default,,0,0,0,,{\kf34}sparkling,
-Dialogue: 0,0:01:20.73,0:01:22.29,Default,,0,0,0,,{\kf59}shining {\kf11}so {\kf86}brightly.
-Dialogue: 0,0:01:22.29,0:01:23.57,Default,,0,0,0,,{\kf17}{\kf45}The {\kf66}island
-Dialogue: 0,0:01:23.57,0:01:24.58,Default,,0,0,0,,{\kf47}inside {\kf29}my {\kf18}dream,
-Dialogue: 0,0:01:24.58,0:01:25.86,Default,,0,0,0,,{\kf29}{\kf31}cast {\kf5}a {\kf30}magic {\kf34}spell,
-Dialogue: 0,0:01:26.07,0:01:26.82,Default,,0,0,0,,{\kf88}slowly.
-Dialogue: 0,0:01:26.82,0:01:27.84,Default,,0,0,0,,{\kf14}{\kf43}Thank {\kf27}you {\kf18}and
-Dialogue: 0,0:01:27.84,0:01:28.74,Default,,0,0,0,,{\kf90}goodbye,
-Dialogue: 0,0:01:28.74,0:01:30.22,Default,,0,0,0,,{\kf18}{\kf51}repeating {\kf24}over {\kf19}and {\kf36}over,
-Dialogue: 0,0:01:30.22,0:01:31.89,Default,,0,0,0,,{\kf21}{\kf62}turning {\kf13}the {\kf7}page {\kf23}once {\kf39}more.
-Dialogue: 0,0:01:31.89,0:01:32.94,Default,,0,0,0,,{\kf16}{\kf7}A {\kf43}future {\kf26}like {\kf13}that
-Dialogue: 0,0:01:32.94,0:01:34.69,Default,,0,0,0,,{\kf17}is {\kf26}not {\kf16}so {\kf19}bad {\kf40}after {\kf22}all, {\kf33}right?
-Dialogue: 0,0:01:34.69,0:01:36.59,Default,,0,0,0,,{\kf22}{\kf27}First {\kf32}train {\kf17}is {\kf19}here, {\kf12}see {\kf31}ya!
-Dialogue: 0,0:01:37.26,0:01:39.11,Default,,0,0,0,,{\kf21}{\kf85}Inside {\kf14}a {\kf65}dream,
-Dialogue: 0,0:01:39.11,0:01:40.78,Default,,0,0,0,,{\kf81}dreaming {\kf10}a {\kf48}dream,
-Dialogue: 0,0:01:40.78,0:01:42.09,Default,,0,0,0,,{\kf15}{\kf29}falling {\kf46}completely {\kf17}into {\kf24}it,
-Dialogue: 0,0:01:42.09,0:01:43.31,Default,,0,0,0,,{\kf38}dancing {\kf39}through {\kf13}the {\kf24}air,
-Dialogue: 0,0:01:43.31,0:01:45.01,Default,,0,0,0,,{\kf17}{\kf14}I {\kf41}was {\kf95}chasing
-Dialogue: 0,0:01:45.01,0:01:46.25,Default,,0,0,0,,{\kf68}after {\kf49}you.
-Dialogue: 0,0:01:46.25,0:01:46.88,Default,,0,0,0,,{\kf21}{\kf52}Gradually,
-Dialogue: 0,0:01:46.88,0:01:48.23,Default,,0,0,0,,{\kf18}the {\kf49}distance {\kf41}grows {\kf28}farther,
-Dialogue: 0,0:01:48.23,0:01:48.70,Default,,0,0,0,,{\kf17}{\kf30}but
-Dialogue: 0,0:01:48.70,0:01:49.84,Default,,0,0,0,,{\kf100}surprisingly {\kf14}now
-Dialogue: 0,0:01:49.84,0:01:50.66,Default,,0,0,0,,{\kf9}I {\kf19}do {\kf29}not {\kf19}mind {\kf6}it.
-Dialogue: 0,0:01:50.66,0:01:51.83,Default,,0,0,0,,{\kf14}{\kf15}In {\kf39}this {\kf49}universe,
-Dialogue: 0,0:01:51.83,0:01:53.16,Default,,0,0,0,,{\kf17}on {\kf36}this {\kf33}vast {\kf47}planet,
-Dialogue: 0,0:01:53.16,0:01:56.06,Default,,0,0,0,,{\kf18}{\kf49}because {\kf10}I {\kf34}was {\kf42}able {\kf26}to {\kf69}meet {\kf42}you.
-Dialogue: 0,0:01:57.51,0:01:59.96,Default,,0,0,0,,{\kf21}{\kf10}I {\kf28}can {\kf53}never {\kf34}be
-Dialogue: 0,0:01:59.96,0:02:01.87,Default,,0,0,0,,{\kf16}{\kf42}honest {\kf35}with {\kf46}myself,
-Dialogue: 0,0:02:01.87,0:02:03.08,Default,,0,0,0,,{\kf6}{\kf5}a {\kf40}fleeting {\kf70}moment
-Dialogue: 0,0:02:03.08,0:02:04.20,Default,,0,0,0,,{\kf15}of {\kf43}selfish {\kf51}pride.
-Dialogue: 0,0:02:04.20,0:02:07.08,Default,,0,0,0,,{\kf16}{\kf15}Let {\kf13}us {\kf13}say {\kf72}goodnight {\kf57}again.
-Dialogue: 0,0:02:07.08,0:02:09.26,Default,,0,0,0,,{\kf22}{\kf48}Like {\kf148}bubbles,
-Dialogue: 0,0:02:09.26,0:02:11.13,Default,,0,0,0,,{\kf23}{\kf22}if {\kf44}they {\kf93}disappear,
-Dialogue: 0,0:02:11.13,0:02:12.55,Default,,0,0,0,,{\kf18}{\kf124}surely
-Dialogue: 0,0:02:12.55,0:02:13.40,Default,,0,0,0,,{\kf17}{\kf11}it {\kf27}would {\kf7}be {\kf9}so {\kf14}sad,
-Dialogue: 0,0:02:13.40,0:02:14.99,Default,,0,0,0,,{\kf36}would {\kf17}the {\kf37}crying {\kf28}never {\kf41}stop?
-Dialogue: 0,0:02:14.99,0:02:16.09,Default,,0,0,0,,{\kf13}{\kf31}Days {\kf30}that {\kf33}pass {\kf3}by
-Dialogue: 0,0:02:16.09,0:02:17.36,Default,,0,0,0,,{\kf29}in {\kf24}the {\kf29}blink {\kf11}of {\kf12}an {\kf21}eye,
-Dialogue: 0,0:02:17.36,0:02:18.60,Default,,0,0,0,,{\kf15}{\kf84}breath-taking {\kf25}scenes,
-Dialogue: 0,0:02:18.60,0:02:19.80,Default,,0,0,0,,{\kf54}gathering {\kf15}the {\kf43}puzzle {\kf36}pieces.
-Dialogue: 0,0:02:19.80,0:02:20.67,Default,,0,0,0,,{\kf11}{\kf20}Deep {\kf30}inside {\kf10}the {\kf16}eyes,
-Dialogue: 0,0:02:20.67,0:02:22.16,Default,,0,0,0,,{\kf30}the {\kf33}monster {\kf41}dwelling {\kf45}there,
-Dialogue: 0,0:02:22.16,0:02:23.24,Default,,0,0,0,,{\kf16}{\kf34}feeding {\kf11}on {\kf13}the {\kf29}night,
-Dialogue: 0,0:02:23.24,0:02:24.51,Default,,0,0,0,,{\kf61}begins {\kf21}to {\kf45}stir.
-Dialogue: 0,0:02:24.51,0:02:25.73,Default,,0,0,0,,{\kf72}Hide {\kf4}and {\kf37}seek,
-Dialogue: 0,0:02:25.73,0:02:26.93,Default,,0,0,0,,{\kf86}remaining {\kf39}timid,
-Dialogue: 0,0:02:26.93,0:02:28.14,Default,,0,0,0,,{\kf121}ambiguously,
-Dialogue: 0,0:02:28.14,0:02:29.38,Default,,0,0,0,,{\kf84}remaining {\kf41}wounded.
-Dialogue: 0,0:02:29.38,0:02:30.82,Default,,0,0,0,,{\kf13}A {\kf47}hero {\kf17}in {\kf34}the {\kf55}dark,
-Dialogue: 0,0:02:30.82,0:02:32.17,Default,,0,0,0,,{\kf52}leaping {\kf11}into {\kf10}the {\kf16}high {\kf38}heavens,
-Dialogue: 0,0:02:32.17,0:02:34.58,Default,,0,0,0,,{\kf20}{\kf62}swimming {\kf14}in {\kf145}anti-gravity.
-Dialogue: 0,0:02:35.38,0:02:37.28,Default,,0,0,0,,{\kf15}{\kf38}(Swimming {\kf37}along)
-Dialogue: 0,0:02:37.28,0:02:39.08,Default,,0,0,0,,{\kf20}{\kf84}Inside {\kf14}a {\kf62}dream,
-Dialogue: 0,0:02:39.08,0:02:40.75,Default,,0,0,0,,{\kf84}dreaming {\kf10}a {\kf48}dream,
-Dialogue: 0,0:02:40.75,0:02:42.09,Default,,0,0,0,,{\kf19}{\kf29}falling {\kf45}completely {\kf17}into {\kf24}it,
-Dialogue: 0,0:02:42.09,0:02:43.29,Default,,0,0,0,,{\kf38}dancing {\kf39}through {\kf14}the {\kf22}air,
-Dialogue: 0,0:02:43.29,0:02:44.98,Default,,0,0,0,,{\kf19}{\kf14}I {\kf41}was {\kf95}chasing
-Dialogue: 0,0:02:44.98,0:02:46.22,Default,,0,0,0,,{\kf67}after {\kf53}you.
-Dialogue: 0,0:02:46.22,0:02:46.91,Default,,0,0,0,,{\kf25}{\kf51}Gradually,
-Dialogue: 0,0:02:46.91,0:02:48.27,Default,,0,0,0,,{\kf17}the {\kf46}distance {\kf43}grows {\kf30}farther,
-Dialogue: 0,0:02:48.27,0:02:48.72,Default,,0,0,0,,{\kf13}{\kf32}but
-Dialogue: 0,0:02:48.72,0:02:49.82,Default,,0,0,0,,{\kf96}surprisingly {\kf14}now
-Dialogue: 0,0:02:49.82,0:02:50.67,Default,,0,0,0,,{\kf10}I {\kf20}do {\kf26}not {\kf23}mind {\kf6}it.
-Dialogue: 0,0:02:50.67,0:02:51.86,Default,,0,0,0,,{\kf13}{\kf16}In {\kf39}this {\kf51}universe,
-Dialogue: 0,0:02:51.86,0:02:53.20,Default,,0,0,0,,{\kf17}on {\kf33}this {\kf31}vast {\kf53}planet,
-Dialogue: 0,0:02:53.20,0:02:53.76,Default,,0,0,0,,{\kf14}{\kf25}with {\kf17}you,
-Dialogue: 0,0:02:53.76,0:02:56.10,Default,,0,0,0,,{\kf72}because {\kf8}I {\kf21}was {\kf47}able {\kf26}to {\kf29}meet {\kf31}you.
-Dialogue: 0,0:03:04.61,0:03:06.72,Default,,0,0,0,,{\kf18}I {\kf55}was {\kf95}chasing
-Dialogue: 0,0:03:06.72,0:03:07.89,Default,,0,0,0,,{\kf23}after {\kf81}you.
-Dialogue: 0,0:03:07.89,0:03:09.90,Default,,0,0,0,,{\kf16}{\kf64}Gradually,
-Dialogue: 0,0:03:09.90,0:03:10.39,Default,,0,0,0,,{\kf8}{\kf40}but
-Dialogue: 0,0:03:10.39,0:03:12.09,Default,,0,0,0,,{\kf32}surprisingly,
-Dialogue: 0,0:03:12.09,0:03:14.37,Default,,0,0,0,,{\kf63}swimming {\kf15}in {\kf122}anti-gravity.
-Dialogue: 0,0:03:14.37,0:03:16.14,Default,,0,0,0,,{\kf107}(Swimming {\kf70}along)
+Dialogue: 0,0:00:20.47,0:00:21.74,Default,,0,0,0,,{\kf21}{\kf106}Now
+Dialogue: 0,0:00:21.74,0:00:23.30,Default,,0,0,0,,{\kf14}{\kf47}Don't {\kf31}cry {\kf64}anymore
+Dialogue: 0,0:00:23.30,0:00:24.12,Default,,0,0,0,,{\kf20}{\kf62}Surely
+Dialogue: 0,0:00:24.12,0:00:25.62,Default,,0,0,0,,{\kf61}{\kf31}We'll {\kf26}meet {\kf32}again
+Dialogue: 0,0:00:25.62,0:00:26.26,Default,,0,0,0,,{\kf12}{\kf52}Softly
+Dialogue: 0,0:00:26.26,0:00:28.17,Default,,0,0,0,,{\kf32}{\kf57}You {\kf102}smiled
+Dialogue: 0,0:00:29.93,0:00:31.08,Default,,0,0,0,,{\kf34}{\kf30}My {\kf51}eyes
+Dialogue: 0,0:00:31.08,0:00:32.95,Default,,0,0,0,,{\kf54}{\kf35}Woke {\kf21}up {\kf35}from {\kf42}sleep
+Dialogue: 0,0:00:32.95,0:00:33.72,Default,,0,0,0,,{\kf15}{\kf20}As {\kf42}usual
+Dialogue: 0,0:00:33.72,0:00:35.19,Default,,0,0,0,,{\kf37}{\kf18}I {\kf36}get {\kf56}ready
+Dialogue: 0,0:00:35.19,0:00:37.26,Default,,0,0,0,,{\kf14}{\kf44}Let's {\kf37}head {\kf29}out {\kf44}right {\kf39}away
+Dialogue: 0,0:00:39.05,0:00:39.62,Default,,0,0,0,,{\kf21}{\kf36}Twinkle
+Dialogue: 0,0:00:39.62,0:00:40.10,Default,,0,0,0,,{\kf48}{\kf1}Twinkle
+Dialogue: 0,0:00:40.10,0:00:40.81,Default,,0,0,0,,{\kf11}{\kf60}Twinkle
+Dialogue: 0,0:00:40.81,0:00:42.00,Default,,0,0,0,,{\kf13}{\kf36}Beneath {\kf18}the {\kf32}starry {\kf20}sky
+Dialogue: 0,0:00:42.00,0:00:42.48,Default,,0,0,0,,{\kf48}{\kf1}Flicker
+Dialogue: 0,0:00:42.48,0:00:43.06,Default,,0,0,0,,{\kf41}{\kf17}Flicker
+Dialogue: 0,0:00:43.06,0:00:43.90,Default,,0,0,0,,{\kf13}{\kf18}Will {\kf11}it {\kf22}reach {\kf20}you?
+Dialogue: 0,0:00:43.90,0:00:44.74,Default,,0,0,0,,{\kf28}{\kf16}Even {\kf16}now, {\kf24}always
+Dialogue: 0,0:00:44.74,0:00:45.83,Default,,0,0,0,,{\kf18}{\kf30}I'm {\kf61}waiting
+Dialogue: 0,0:00:45.83,0:00:46.67,Default,,0,0,0,,{\kf16}{\kf30}For {\kf38}your
+Dialogue: 0,0:00:46.67,0:00:48.70,Default,,0,0,0,,{\kf95}{\kf66}Electronic {\kf42}signal
+Dialogue: 0,0:00:48.70,0:00:49.21,Default,,0,0,0,,{\kf17}{\kf34}Fluffy
+Dialogue: 0,0:00:49.21,0:00:50.14,Default,,0,0,0,,{\kf46}{\kf23}Fluffy {\kf24}clouds
+Dialogue: 0,0:00:50.14,0:00:51.16,Default,,0,0,0,,{\kf46}{\kf24}Floating {\kf10}and {\kf22}sinking
+Dialogue: 0,0:00:51.16,0:00:51.62,Default,,0,0,0,,{\kf12}{\kf34}Bobbing
+Dialogue: 0,0:00:51.62,0:00:52.10,Default,,0,0,0,,{\kf48}{\kf1}Bobbing
+Dialogue: 0,0:00:52.10,0:00:52.65,Default,,0,0,0,,{\kf8}{\kf47}Bobbing
+Dialogue: 0,0:00:52.65,0:00:53.54,Default,,0,0,0,,{\kf55}{\kf20}Drifting {\kf14}along
+Dialogue: 0,0:00:53.54,0:00:54.41,Default,,0,0,0,,{\kf8}{\kf44}Anywhere {\kf14}at {\kf21}all
+Dialogue: 0,0:00:54.41,0:00:57.01,Default,,0,0,0,,{\kf67}{\kf23}It {\kf38}felt {\kf38}like {\kf23}we {\kf46}could {\kf25}go
+Dialogue: 0,0:00:58.18,0:00:58.87,Default,,0,0,0,,{\kf28}{\kf20}all {\kf21}day
+Dialogue: 0,0:00:58.87,0:01:00.49,Default,,0,0,0,,{\kf62}{\kf41}Mostly {\kf23}all {\kf36}alone
+Dialogue: 0,0:01:00.49,0:01:01.90,Default,,0,0,0,,{\kf22}{\kf48}Unlikely {\kf16}to {\kf27}come {\kf28}true
+Dialogue: 0,0:01:02.25,0:01:03.13,Default,,0,0,0,,{\kf13}{\kf40}Story {\kf35}make
+Dialogue: 0,0:01:03.13,0:01:03.48,Default,,0,0,0,,{\kf13}{\kf13}give {\kf9}me
+Dialogue: 0,0:01:03.48,0:01:03.75,Default,,0,0,0,,{\kf4}{\kf14}give {\kf9}me
+Dialogue: 0,0:01:03.84,0:01:04.01,Default,,0,0,0,,{\kf16}{\kf1}give {\kf1}me
+Dialogue: 0,0:01:04.01,0:01:04.26,Default,,0,0,0,,{\kf26}{\kf1}more
+Dialogue: 0,0:01:04.26,0:01:05.26,Default,,0,0,0,,{\kf20}{\kf21}Let {\kf16}me {\kf26}hear {\kf17}it
+Dialogue: 0,0:01:05.26,0:01:05.54,Default,,0,0,0,,{\kf11}{\kf17}Look
+Dialogue: 0,0:01:05.82,0:01:06.59,Default,,0,0,0,,{\kf26}{\kf13}Eeny, {\kf15}meeny, {\kf13}miny, {\kf10}moe
+Dialogue: 0,0:01:06.59,0:01:07.79,Default,,0,0,0,,{\kf36}{\kf19}The {\kf24}line {\kf9}I {\kf32}chose
+Dialogue: 0,0:01:07.79,0:01:08.42,Default,,0,0,0,,{\kf12}{\kf12}From {\kf12}your {\kf27}shoulders
+Dialogue: 0,0:01:08.42,0:01:10.32,Default,,0,0,0,,{\kf47}{\kf26}Let {\kf19}go {\kf19}of {\kf26}the {\kf53}tension
+Dialogue: 0,0:01:10.32,0:01:10.94,Default,,0,0,0,,{\kf8}{\kf54}Easy
+Dialogue: 0,0:01:10.94,0:01:11.53,Default,,0,0,0,,{\kf56}{\kf3}Breezy
+Dialogue: 0,0:01:11.53,0:01:12.67,Default,,0,0,0,,{\kf114}{\kf1}Holiday
+Dialogue: 0,0:01:12.67,0:01:13.50,Default,,0,0,0,,{\kf17}{\kf33}Your {\kf33}song
+Dialogue: 0,0:01:13.50,0:01:15.01,Default,,0,0,0,,{\kf22}{\kf21}I {\kf43}hum {\kf65}along
+Dialogue: 0,0:01:15.01,0:01:15.75,Default,,0,0,0,,{\kf25}{\kf22}Still {\kf11}so {\kf16}far
+Dialogue: 0,0:01:15.75,0:01:17.06,Default,,0,0,0,,{\kf21}{\kf19}The {\kf23}road {\kf28}ahead {\kf14}is {\kf26}long
+Dialogue: 0,0:01:17.06,0:01:18.01,Default,,0,0,0,,{\kf17}{\kf27}Seen {\kf27}that {\kf24}day
+Dialogue: 0,0:01:18.01,0:01:18.46,Default,,0,0,0,,{\kf23}{\kf11}The {\kf11}sky
+Dialogue: 0,0:01:18.46,0:01:19.34,Default,,0,0,0,,{\kf19}{\kf23}The {\kf46}scenery
+Dialogue: 0,0:01:19.34,0:01:19.95,Default,,0,0,0,,{\kf27}{\kf10}Even {\kf10}now, {\kf14}still
+Dialogue: 0,0:01:19.95,0:01:20.39,Default,,0,0,0,,{\kf44}{\kf1}Sparkle
+Dialogue: 0,0:01:20.39,0:01:20.73,Default,,0,0,0,,{\kf34}{\kf1}Sparkle
+Dialogue: 0,0:01:20.73,0:01:22.29,Default,,0,0,0,,{\kf59}{\kf24}It's {\kf38}shining {\kf35}bright
+Dialogue: 0,0:01:22.29,0:01:23.57,Default,,0,0,0,,{\kf17}{\kf51}Inside {\kf14}a {\kf46}dream
+Dialogue: 0,0:01:23.57,0:01:24.58,Default,,0,0,0,,{\kf47}{\kf16}An {\kf38}island
+Dialogue: 0,0:01:24.58,0:01:25.86,Default,,0,0,0,,{\kf29}{\kf38}Cast {\kf15}a {\kf46}spell
+Dialogue: 0,0:01:26.07,0:01:26.82,Default,,0,0,0,,{\kf88}{\kf1}Slowly
+Dialogue: 0,0:01:26.82,0:01:27.84,Default,,0,0,0,,{\kf14}{\kf38}"Thank {\kf27}you" {\kf23}and
+Dialogue: 0,0:01:27.84,0:01:28.74,Default,,0,0,0,,{\kf90}{\kf1}"Goodbye"
+Dialogue: 0,0:01:28.74,0:01:30.22,Default,,0,0,0,,{\kf18}{\kf65}Repeating {\kf19}on {\kf26}and {\kf20}on
+Dialogue: 0,0:01:30.22,0:01:31.89,Default,,0,0,0,,{\kf21}{\kf50}Turning {\kf25}the {\kf31}page {\kf40}again
+Dialogue: 0,0:01:31.89,0:01:32.94,Default,,0,0,0,,{\kf16}{\kf17}Even {\kf17}that {\kf17}kind {\kf10}of {\kf28}future
+Dialogue: 0,0:01:32.94,0:01:34.69,Default,,0,0,0,,{\kf17}{\kf37}Isn't {\kf25}bad {\kf18}at {\kf31}all, {\kf47}right?
+Dialogue: 0,0:01:34.69,0:01:36.59,Default,,0,0,0,,{\kf22}{\kf24}See {\kf24}you {\kf18}on {\kf24}the {\kf37}first {\kf41}train
+Dialogue: 0,0:01:37.26,0:01:39.11,Default,,0,0,0,,{\kf21}{\kf76}Inside {\kf21}a {\kf67}dream
+Dialogue: 0,0:01:39.11,0:01:40.78,Default,,0,0,0,,{\kf81}{\kf45}Dreaming {\kf10}a {\kf31}dream
+Dialogue: 0,0:01:40.78,0:01:42.09,Default,,0,0,0,,{\kf15}{\kf30}Lost {\kf18}in {\kf24}the {\kf44}moment
+Dialogue: 0,0:01:42.09,0:01:43.31,Default,,0,0,0,,{\kf38}{\kf28}Dancing {\kf28}through {\kf14}the {\kf14}air
+Dialogue: 0,0:01:43.31,0:01:45.01,Default,,0,0,0,,{\kf17}{\kf87}Chasing {\kf66}after
+Dialogue: 0,0:01:45.01,0:01:46.25,Default,,0,0,0,,{\kf68}{\kf18}I {\kf38}was
+Dialogue: 0,0:01:46.25,0:01:46.88,Default,,0,0,0,,{\kf21}{\kf17}Little {\kf7}by {\kf18}little
+Dialogue: 0,0:01:46.88,0:01:48.23,Default,,0,0,0,,{\kf18}{\kf20}The {\kf45}distance {\kf30}grows {\kf22}far
+Dialogue: 0,0:01:48.23,0:01:48.70,Default,,0,0,0,,{\kf17}{\kf30}Yet
+Dialogue: 0,0:01:48.70,0:01:49.84,Default,,0,0,0,,{\kf100}{\kf8}Surprisingly, {\kf3}right {\kf3}now
+Dialogue: 0,0:01:49.84,0:01:50.66,Default,,0,0,0,,{\kf9}{\kf11}I {\kf33}don't {\kf29}mind
+Dialogue: 0,0:01:50.66,0:01:51.83,Default,,0,0,0,,{\kf14}{\kf18}In {\kf30}this {\kf55}universe
+Dialogue: 0,0:01:51.83,0:01:53.16,Default,,0,0,0,,{\kf17}{\kf17}On {\kf29}this {\kf29}vast {\kf41}planet
+Dialogue: 0,0:01:53.16,0:01:56.06,Default,,0,0,0,,{\kf18}{\kf87}Because {\kf21}I {\kf65}could {\kf54}meet {\kf45}you
+Dialogue: 0,0:01:57.51,0:01:59.96,Default,,0,0,0,,{\kf21}{\kf82}Honest {\kf58}with {\kf84}myself
+Dialogue: 0,0:01:59.96,0:02:01.87,Default,,0,0,0,,{\kf16}{\kf20}I {\kf61}could {\kf61}never {\kf33}be
+Dialogue: 0,0:02:01.87,0:02:03.08,Default,,0,0,0,,{\kf6}{\kf20}A {\kf95}fleeting
+Dialogue: 0,0:02:03.08,0:02:04.20,Default,,0,0,0,,{\kf15}{\kf72}Self-indulgent {\kf25}wish
+Dialogue: 0,0:02:04.20,0:02:07.08,Default,,0,0,0,,{\kf16}{\kf62}Let's {\kf41}say {\kf104}goodnight {\kf65}again
+Dialogue: 0,0:02:07.08,0:02:09.26,Default,,0,0,0,,{\kf22}{\kf70}Like {\kf28}a {\kf98}bubble
+Dialogue: 0,0:02:09.26,0:02:11.13,Default,,0,0,0,,{\kf23}{\kf23}If {\kf23}it {\kf39}were {\kf23}to {\kf56}vanish
+Dialogue: 0,0:02:11.13,0:02:12.55,Default,,0,0,0,,{\kf18}{\kf124}Surely
+Dialogue: 0,0:02:12.55,0:02:13.40,Default,,0,0,0,,{\kf17}{\kf19}I'd {\kf14}be {\kf14}so {\kf21}sad
+Dialogue: 0,0:02:13.40,0:02:14.99,Default,,0,0,0,,{\kf36}{\kf27}Would {\kf9}I {\kf27}never {\kf22}stop {\kf38}crying?
+Dialogue: 0,0:02:14.99,0:02:16.09,Default,,0,0,0,,{\kf13}{\kf12}In {\kf16}the {\kf25}blink {\kf12}of {\kf12}an {\kf20}eye
+Dialogue: 0,0:02:16.09,0:02:17.36,Default,,0,0,0,,{\kf29}{\kf18}The {\kf23}days {\kf42}slipping {\kf15}by
+Dialogue: 0,0:02:17.36,0:02:18.60,Default,,0,0,0,,{\kf15}{\kf70}Breathtaking {\kf39}scenes
+Dialogue: 0,0:02:18.60,0:02:19.80,Default,,0,0,0,,{\kf54}{\kf33}Collecting {\kf12}the {\kf21}pieces
+Dialogue: 0,0:02:19.80,0:02:20.67,Default,,0,0,0,,{\kf11}{\kf23}Deep {\kf14}in {\kf14}my {\kf25}eyes
+Dialogue: 0,0:02:20.67,0:02:22.16,Default,,0,0,0,,{\kf30}{\kf17}The {\kf35}monster {\kf39}dwelling {\kf28}there
+Dialogue: 0,0:02:22.16,0:02:23.24,Default,,0,0,0,,{\kf16}{\kf35}Feeding {\kf13}on {\kf17}the {\kf27}night
+Dialogue: 0,0:02:23.24,0:02:24.51,Default,,0,0,0,,{\kf61}{\kf30}Starts {\kf13}to {\kf23}stir
+Dialogue: 0,0:02:24.51,0:02:25.73,Default,,0,0,0,,{\kf72}{\kf17}Hide {\kf14}and {\kf19}seek
+Dialogue: 0,0:02:25.73,0:02:26.93,Default,,0,0,0,,{\kf86}{\kf13}Still {\kf21}cowardly
+Dialogue: 0,0:02:26.93,0:02:28.14,Default,,0,0,0,,{\kf121}{\kf1}Vaguely
+Dialogue: 0,0:02:28.14,0:02:29.38,Default,,0,0,0,,{\kf84}{\kf17}Still {\kf23}wounded
+Dialogue: 0,0:02:29.38,0:02:30.82,Default,,0,0,0,,{\kf13}{\kf13}A {\kf34}hero {\kf20}in {\kf27}the {\kf37}dark
+Dialogue: 0,0:02:30.82,0:02:32.17,Default,,0,0,0,,{\kf52}{\kf24}Soaring {\kf21}across {\kf12}the {\kf26}heavens
+Dialogue: 0,0:02:32.17,0:02:34.58,Default,,0,0,0,,{\kf20}{\kf79}Swimming {\kf26}in {\kf116}anti-gravity
+Dialogue: 0,0:02:35.38,0:02:37.28,Default,,0,0,0,,{\kf15}{\kf125}(Swimming {\kf50}on)
+Dialogue: 0,0:02:37.28,0:02:39.08,Default,,0,0,0,,{\kf20}{\kf74}Inside {\kf21}a {\kf65}dream
+Dialogue: 0,0:02:39.08,0:02:40.75,Default,,0,0,0,,{\kf84}{\kf43}Dreaming {\kf9}a {\kf31}dream
+Dialogue: 0,0:02:40.75,0:02:42.09,Default,,0,0,0,,{\kf19}{\kf30}Lost {\kf18}in {\kf24}the {\kf43}moment
+Dialogue: 0,0:02:42.09,0:02:43.29,Default,,0,0,0,,{\kf38}{\kf27}Dancing {\kf27}through {\kf13}the {\kf15}air
+Dialogue: 0,0:02:43.29,0:02:44.98,Default,,0,0,0,,{\kf19}{\kf85}Chasing {\kf65}after
+Dialogue: 0,0:02:44.98,0:02:46.22,Default,,0,0,0,,{\kf67}{\kf19}I {\kf38}was
+Dialogue: 0,0:02:46.22,0:02:46.91,Default,,0,0,0,,{\kf25}{\kf18}Little {\kf7}by {\kf19}little
+Dialogue: 0,0:02:46.91,0:02:48.27,Default,,0,0,0,,{\kf17}{\kf20}The {\kf46}distance {\kf31}grows {\kf22}far
+Dialogue: 0,0:02:48.27,0:02:48.72,Default,,0,0,0,,{\kf13}{\kf32}Yet
+Dialogue: 0,0:02:48.72,0:02:49.82,Default,,0,0,0,,{\kf96}{\kf8}Surprisingly, {\kf3}right {\kf3}now
+Dialogue: 0,0:02:49.82,0:02:50.67,Default,,0,0,0,,{\kf10}{\kf11}I {\kf34}don't {\kf30}mind
+Dialogue: 0,0:02:50.67,0:02:51.86,Default,,0,0,0,,{\kf13}{\kf18}In {\kf31}this {\kf57}universe
+Dialogue: 0,0:02:51.86,0:02:53.20,Default,,0,0,0,,{\kf17}{\kf17}On {\kf29}this {\kf29}vast {\kf42}planet
+Dialogue: 0,0:02:53.20,0:02:53.76,Default,,0,0,0,,{\kf14}{\kf23}With {\kf19}you
+Dialogue: 0,0:02:53.76,0:02:56.10,Default,,0,0,0,,{\kf72}{\kf61}Because {\kf15}I {\kf46}could {\kf40}meet
+Dialogue: 0,0:03:04.61,0:03:06.72,Default,,0,0,0,,{\kf18}{\kf110}Chasing {\kf83}after
+Dialogue: 0,0:03:06.72,0:03:07.89,Default,,0,0,0,,{\kf23}{\kf31}I {\kf63}was
+Dialogue: 0,0:03:07.89,0:03:09.90,Default,,0,0,0,,{\kf16}{\kf76}Little {\kf32}by {\kf77}little
+Dialogue: 0,0:03:09.90,0:03:10.39,Default,,0,0,0,,{\kf8}{\kf41}Yet
+Dialogue: 0,0:03:10.39,0:03:12.09,Default,,0,0,0,,{\kf32}{\kf138}Surprisingly
+Dialogue: 0,0:03:12.09,0:03:14.37,Default,,0,0,0,,{\kf63}{\kf59}Swimming {\kf19}in {\kf87}anti-gravity
+Dialogue: 0,0:03:14.37,0:03:16.14,Default,,0,0,0,,{\kf107}{\kf50}(Swimming {\kf20}on)

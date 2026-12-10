@@ -15,95 +15,95 @@ Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:10.39,0:00:12.48,Default,,0,0,0,,{\kf16}{\kf40}The {\kf64}inner {\kf89}side
-Dialogue: 0,0:00:12.48,0:00:15.32,Default,,0,0,0,,{\kf16}{\kf42}of {\kf43}my {\kf175}feelings
-Dialogue: 0,0:00:15.32,0:00:17.50,Default,,0,0,0,,{\kf23}{\kf58}looks {\kf22}so {\kf115}gloomy,
-Dialogue: 0,0:00:17.50,0:00:20.27,Default,,0,0,0,,{\kf14}{\kf106}drenched {\kf29}in {\kf58}heavy {\kf49}rain.
-Dialogue: 0,0:00:20.27,0:00:22.89,Default,,0,0,0,,{\kf27}{\kf36}While {\kf54}letting {\kf16}my {\kf40}white {\kf89}clothes
-Dialogue: 0,0:00:22.89,0:00:25.36,Default,,0,0,0,,{\kf14}{\kf32}get {\kf91}completely {\kf77}soaked,
-Dialogue: 0,0:00:25.36,0:00:27.25,Default,,0,0,0,,{\kf15}{\kf19}I {\kf104}return {\kf51}home
-Dialogue: 0,0:00:27.25,0:00:30.31,Default,,0,0,0,,{\kf28}as {\kf20}if {\kf102}running {\kf138}away.
-Dialogue: 0,0:00:30.31,0:00:32.47,Default,,0,0,0,,{\kf20}{\kf57}My {\kf139}eyes
-Dialogue: 0,0:00:32.47,0:00:35.37,Default,,0,0,0,,{\kf15}{\kf38}are {\kf155}freezing {\kf67}cold,
-Dialogue: 0,0:00:35.37,0:00:37.46,Default,,0,0,0,,{\kf17}{\kf56}because {\kf7}I {\kf51}have {\kf78}seen
-Dialogue: 0,0:00:37.46,0:00:40.37,Default,,0,0,0,,{\kf15}{\kf35}too {\kf64}many {\kf74}horrible {\kf72}things.
-Dialogue: 0,0:00:40.37,0:00:42.88,Default,,0,0,0,,{\kf17}{\kf35}Do {\kf53}not {\kf146}worry,
-Dialogue: 0,0:00:42.88,0:00:45.41,Default,,0,0,0,,{\kf16}{\kf14}I {\kf29}am {\kf56}just {\kf104}tired.
-Dialogue: 0,0:00:45.41,0:00:47.57,Default,,0,0,0,,{\kf14}{\kf18}I {\kf53}was {\kf72}only {\kf59}having
-Dialogue: 0,0:00:47.57,0:00:50.37,Default,,0,0,0,,{\kf9}a {\kf26}bad {\kf230}nightmare.
-Dialogue: 0,0:00:50.37,0:00:51.62,Default,,0,0,0,,{\kf17}{\kf108}Ah,
-Dialogue: 0,0:00:51.62,0:00:55.74,Default,,0,0,0,,{\kf18}{\kf91}inside {\kf60}the {\kf221}room,
-Dialogue: 0,0:00:55.74,0:00:57.85,Default,,0,0,0,,{\kf20}{\kf73}the {\kf118}candle
-Dialogue: 0,0:00:57.85,0:01:00.35,Default,,0,0,0,,{\kf250}fairy
-Dialogue: 0,0:01:00.35,0:01:02.82,Default,,0,0,0,,{\kf176}{\kf9}on {\kf14}the {\kf33}tabletop
-Dialogue: 0,0:01:02.82,0:01:05.75,Default,,0,0,0,,{\kf106}just {\kf158}above,
-Dialogue: 0,0:01:05.75,0:01:07.80,Default,,0,0,0,,{\kf19}{\kf71}only {\kf73}its {\kf42}scent
-Dialogue: 0,0:01:07.80,0:01:10.30,Default,,0,0,0,,{\kf45}was {\kf59}left {\kf146}behind.
+Dialogue: 0,0:00:10.39,0:00:12.48,Default,,0,0,0,,{\kf16}{\kf80}Deep {\kf113}inside
+Dialogue: 0,0:00:12.48,0:00:15.32,Default,,0,0,0,,{\kf16}{\kf80}my {\kf188}senses
+Dialogue: 0,0:00:15.32,0:00:17.50,Default,,0,0,0,,{\kf23}{\kf57}it's {\kf22}a {\kf116}miserable
+Dialogue: 0,0:00:17.50,0:00:20.27,Default,,0,0,0,,{\kf14}{\kf157}rainy {\kf106}sky
+Dialogue: 0,0:00:20.27,0:00:22.89,Default,,0,0,0,,{\kf27}{\kf41}My {\kf82}white {\kf112}clothes
+Dialogue: 0,0:00:22.89,0:00:25.36,Default,,0,0,0,,{\kf14}{\kf81}getting {\kf70}soaked {\kf82}through
+Dialogue: 0,0:00:25.36,0:00:27.25,Default,,0,0,0,,{\kf15}{\kf37}as {\kf37}if {\kf100}fleeing
+Dialogue: 0,0:00:27.25,0:00:30.31,Default,,0,0,0,,{\kf28}{\kf32}I {\kf81}head {\kf81}back {\kf84}home
+Dialogue: 0,0:00:30.31,0:00:32.47,Default,,0,0,0,,{\kf20}{\kf73}My {\kf123}eyes
+Dialogue: 0,0:00:32.47,0:00:35.37,Default,,0,0,0,,{\kf15}{\kf137}grow {\kf138}cold
+Dialogue: 0,0:00:35.37,0:00:37.46,Default,,0,0,0,,{\kf17}{\kf45}from {\kf64}seeing {\kf36}too {\kf47}many
+Dialogue: 0,0:00:37.46,0:00:40.37,Default,,0,0,0,,{\kf15}{\kf127}awful {\kf149}things
+Dialogue: 0,0:00:40.37,0:00:42.88,Default,,0,0,0,,{\kf17}{\kf63}Don't {\kf63}worry {\kf63}about {\kf45}me,
+Dialogue: 0,0:00:42.88,0:00:45.41,Default,,0,0,0,,{\kf16}{\kf63}I'm {\kf79}just {\kf95}tired
+Dialogue: 0,0:00:45.41,0:00:47.57,Default,,0,0,0,,{\kf14}{\kf50}it {\kf67}was {\kf85}only
+Dialogue: 0,0:00:47.57,0:00:50.37,Default,,0,0,0,,{\kf9}{\kf45}a {\kf90}bad {\kf136}dream
+Dialogue: 0,0:00:50.37,0:00:51.62,Default,,0,0,0,,{\kf17}{\kf108}Ah
+Dialogue: 0,0:00:51.62,0:00:55.74,Default,,0,0,0,,{\kf18}{\kf172}inside {\kf98}the {\kf124}room
+Dialogue: 0,0:00:55.74,0:00:57.85,Default,,0,0,0,,{\kf20}{\kf69}the {\kf122}candle
+Dialogue: 0,0:00:57.85,0:01:00.35,Default,,0,0,0,,{\kf250}{\kf1}fairy
+Dialogue: 0,0:01:00.35,0:01:02.82,Default,,0,0,0,,{\kf176}{\kf21}on {\kf28}top {\kf22}of
+Dialogue: 0,0:01:02.82,0:01:05.75,Default,,0,0,0,,{\kf106}{\kf74}the {\kf113}table
+Dialogue: 0,0:01:05.75,0:01:07.80,Default,,0,0,0,,{\kf19}{\kf93}left {\kf93}only
+Dialogue: 0,0:01:07.80,0:01:10.30,Default,,0,0,0,,{\kf45}{\kf51}its {\kf76}faint {\kf78}scent
 Dialogue: 0,0:01:10.30,0:01:11.63,Default,,0,0,0,,{\kf23}{\kf110}Surely
-Dialogue: 0,0:01:11.63,0:01:12.63,Default,,0,0,0,,{\kf100}tomorrow,
-Dialogue: 0,0:01:12.63,0:01:15.35,Default,,0,0,0,,{\kf32}I {\kf127}will {\kf88}be
-Dialogue: 0,0:01:15.35,0:01:16.59,Default,,0,0,0,,{\kf18}{\kf73}much {\kf33}more
-Dialogue: 0,0:01:16.59,0:01:17.86,Default,,0,0,0,,{\kf127}free
-Dialogue: 0,0:01:17.86,0:01:20.18,Default,,0,0,0,,{\kf116}than {\kf15}I {\kf31}am {\kf70}today,
-Dialogue: 0,0:01:20.18,0:01:22.36,Default,,0,0,0,,{\kf35}{\kf98}and {\kf85}behind
-Dialogue: 0,0:01:22.36,0:01:24.90,Default,,0,0,0,,{\kf36}the {\kf108}closed {\kf110}door,
-Dialogue: 0,0:01:24.90,0:01:26.08,Default,,0,0,0,,{\kf22}{\kf12}I {\kf44}keep {\kf40}wishing
-Dialogue: 0,0:01:26.08,0:01:29.26,Default,,0,0,0,,{\kf318}forever.
-Dialogue: 0,0:01:40.32,0:01:42.43,Default,,0,0,0,,{\kf16}{\kf47}On {\kf54}this {\kf94}lonely
-Dialogue: 0,0:01:42.43,0:01:45.38,Default,,0,0,0,,{\kf277}island,
-Dialogue: 0,0:01:45.38,0:01:47.48,Default,,0,0,0,,{\kf16}{\kf21}I {\kf32}am {\kf141}talking
-Dialogue: 0,0:01:47.48,0:01:50.38,Default,,0,0,0,,{\kf15}{\kf72}with {\kf75}that {\kf95}person.
-Dialogue: 0,0:01:50.38,0:01:52.86,Default,,0,0,0,,{\kf16}{\kf44}Once {\kf82}tomorrow {\kf106}comes,
-Dialogue: 0,0:01:52.86,0:01:55.39,Default,,0,0,0,,{\kf14}{\kf12}I {\kf48}will {\kf64}forget {\kf30}it {\kf51}all,
-Dialogue: 0,0:01:55.39,0:01:56.05,Default,,0,0,0,,{\kf15}{\kf11}so {\kf15}you {\kf11}do {\kf7}not {\kf5}have {\kf2}to
-Dialogue: 0,0:01:56.05,0:01:57.92,Default,,0,0,0,,{\kf127}worry {\kf52}about {\kf8}me
-Dialogue: 0,0:01:57.92,0:02:00.30,Default,,0,0,0,,{\kf221}anymore.
-Dialogue: 0,0:02:00.30,0:02:02.40,Default,,0,0,0,,{\kf24}{\kf94}Those {\kf92}gentle
+Dialogue: 0,0:01:11.63,0:01:12.63,Default,,0,0,0,,{\kf100}{\kf1}tomorrow's
+Dialogue: 0,0:01:12.63,0:01:15.35,Default,,0,0,0,,{\kf32}{\kf137}version {\kf51}of {\kf52}me
+Dialogue: 0,0:01:15.35,0:01:16.59,Default,,0,0,0,,{\kf18}{\kf40}will {\kf24}be {\kf42}even
+Dialogue: 0,0:01:16.59,0:01:17.86,Default,,0,0,0,,{\kf127}{\kf1}freer {\kf1}than
+Dialogue: 0,0:01:17.86,0:01:20.18,Default,,0,0,0,,{\kf116}{\kf19}I {\kf29}am {\kf68}today—
+Dialogue: 0,0:01:20.18,0:01:22.36,Default,,0,0,0,,{\kf35}{\kf76}from {\kf107}inside
+Dialogue: 0,0:01:22.36,0:01:24.90,Default,,0,0,0,,{\kf36}{\kf96}the {\kf122}door
+Dialogue: 0,0:01:24.90,0:01:26.08,Default,,0,0,0,,{\kf22}{\kf27}I {\kf69}keep
+Dialogue: 0,0:01:26.08,0:01:29.26,Default,,0,0,0,,{\kf318}{\kf1}wishing {\kf1}for {\kf1}it
+Dialogue: 0,0:01:40.32,0:01:42.43,Default,,0,0,0,,{\kf16}{\kf39}On {\kf65}this {\kf91}island
+Dialogue: 0,0:01:42.43,0:01:45.38,Default,,0,0,0,,{\kf277}{\kf4}of {\kf14}solitude
+Dialogue: 0,0:01:45.38,0:01:47.48,Default,,0,0,0,,{\kf16}{\kf57}with {\kf57}that {\kf80}person
+Dialogue: 0,0:01:47.48,0:01:50.38,Default,,0,0,0,,{\kf15}{\kf91}I'm {\kf184}talking
+Dialogue: 0,0:01:50.38,0:01:52.86,Default,,0,0,0,,{\kf16}{\kf82}Come {\kf150}tomorrow
+Dialogue: 0,0:01:52.86,0:01:55.39,Default,,0,0,0,,{\kf14}{\kf62}I'll {\kf88}forget {\kf37}it {\kf52}all
+Dialogue: 0,0:01:55.39,0:01:56.05,Default,,0,0,0,,{\kf15}{\kf11}so {\kf15}you {\kf25}don't
+Dialogue: 0,0:01:56.05,0:01:57.92,Default,,0,0,0,,{\kf127}{\kf21}need {\kf12}to {\kf27}worry
+Dialogue: 0,0:01:57.92,0:02:00.30,Default,,0,0,0,,{\kf221}{\kf17}anymore
+Dialogue: 0,0:02:00.30,0:02:02.40,Default,,0,0,0,,{\kf24}{\kf186}Gentle
 Dialogue: 0,0:02:02.40,0:02:05.37,Default,,0,0,0,,{\kf20}{\kf277}voices
-Dialogue: 0,0:02:05.37,0:02:07.44,Default,,0,0,0,,{\kf207}cannot
-Dialogue: 0,0:02:07.44,0:02:10.23,Default,,0,0,0,,{\kf179}save {\kf89}me.
-Dialogue: 0,0:02:10.23,0:02:11.59,Default,,0,0,0,,{\kf30}{\kf12}I {\kf94}understand
-Dialogue: 0,0:02:11.59,0:02:14.80,Default,,0,0,0,,{\kf107}all {\kf60}of {\kf135}that,
-Dialogue: 0,0:02:14.80,0:02:17.27,Default,,0,0,0,,{\kf29}{\kf58}but {\kf101}even {\kf59}so,
-Dialogue: 0,0:02:17.27,0:02:20.33,Default,,0,0,0,,{\kf19}it {\kf18}is {\kf248}alright.
-Dialogue: 0,0:02:20.33,0:02:21.94,Default,,0,0,0,,{\kf20}{\kf95}Slowly
-Dialogue: 0,0:02:21.94,0:02:24.06,Default,,0,0,0,,{\kf26}{\kf186}peeling
-Dialogue: 0,0:02:24.06,0:02:25.76,Default,,0,0,0,,{\kf152}away,
-Dialogue: 0,0:02:25.76,0:02:27.24,Default,,0,0,0,,{\kf20}{\kf28}the {\kf100}superficial
-Dialogue: 0,0:02:27.24,0:02:27.90,Default,,0,0,0,,{\kf66}outer
-Dialogue: 0,0:02:27.90,0:02:30.33,Default,,0,0,0,,{\kf176}{\kf16}texture.
-Dialogue: 0,0:02:30.33,0:02:32.47,Default,,0,0,0,,{\kf21}{\kf55}If {\kf83}you {\kf55}peek
-Dialogue: 0,0:02:32.47,0:02:35.70,Default,,0,0,0,,{\kf301}inside,
-Dialogue: 0,0:02:35.70,0:02:37.25,Default,,0,0,0,,{\kf24}{\kf53}someone {\kf30}will {\kf48}surely
-Dialogue: 0,0:02:37.25,0:02:40.23,Default,,0,0,0,,{\kf37}be {\kf94}waiting {\kf57}for {\kf108}you.
-Dialogue: 0,0:02:40.23,0:02:41.57,Default,,0,0,0,,{\kf33}{\kf101}Gently,
-Dialogue: 0,0:02:41.57,0:02:42.58,Default,,0,0,0,,{\kf37}if {\kf18}I {\kf46}wish
-Dialogue: 0,0:02:42.58,0:02:45.40,Default,,0,0,0,,{\kf89}alone {\kf35}in {\kf131}silence,
-Dialogue: 0,0:02:45.40,0:02:46.67,Default,,0,0,0,,{\kf15}{\kf41}from {\kf10}a {\kf61}faraway
-Dialogue: 0,0:02:46.67,0:02:47.85,Default,,0,0,0,,{\kf15}{\kf103}place,
-Dialogue: 0,0:02:47.85,0:02:49.11,Default,,0,0,0,,{\kf56}winds {\kf28}that {\kf17}have {\kf25}arrived
-Dialogue: 0,0:02:49.11,0:02:50.36,Default,,0,0,0,,{\kf105}here,
-Dialogue: 0,0:02:50.36,0:02:52.43,Default,,0,0,0,,{\kf18}{\kf118}the {\kf71}winds
-Dialogue: 0,0:02:52.43,0:02:55.35,Default,,0,0,0,,{\kf79}are {\kf190}singing.
-Dialogue: 0,0:02:55.35,0:02:55.78,Default,,0,0,0,,{\kf42}La
-Dialogue: 0,0:02:55.78,0:02:56.02,Default,,0,0,0,,{\kf24}lu
-Dialogue: 0,0:02:56.02,0:02:56.26,Default,,0,0,0,,{\kf24}la
-Dialogue: 0,0:02:56.26,0:02:56.66,Default,,0,0,0,,{\kf38}la
-Dialogue: 0,0:02:56.66,0:02:57.02,Default,,0,0,0,,{\kf36}la
-Dialogue: 0,0:02:57.02,0:02:57.30,Default,,0,0,0,,{\kf26}lu
-Dialogue: 0,0:02:57.30,0:02:57.55,Default,,0,0,0,,{\kf24}la
-Dialogue: 0,0:02:57.55,0:02:57.94,Default,,0,0,0,,{\kf38}la
-Dialogue: 0,0:02:57.94,0:02:58.26,Default,,0,0,0,,{\kf6}{\kf26}la
-Dialogue: 0,0:02:58.26,0:02:58.49,Default,,0,0,0,,{\kf22}lu
-Dialogue: 0,0:02:58.49,0:02:58.78,Default,,0,0,0,,{\kf28}la
-Dialogue: 0,0:02:58.78,0:03:00.39,Default,,0,0,0,,{\kf160}la
+Dialogue: 0,0:02:05.37,0:02:07.44,Default,,0,0,0,,{\kf207}{\kf1}cannot
+Dialogue: 0,0:02:07.44,0:02:10.23,Default,,0,0,0,,{\kf179}{\kf62}save {\kf38}me
+Dialogue: 0,0:02:10.23,0:02:11.59,Default,,0,0,0,,{\kf30}{\kf21}I {\kf85}already
+Dialogue: 0,0:02:11.59,0:02:14.80,Default,,0,0,0,,{\kf107}{\kf71}know {\kf57}all {\kf42}of {\kf44}it
+Dialogue: 0,0:02:14.80,0:02:17.27,Default,,0,0,0,,{\kf29}{\kf72}and {\kf90}even {\kf56}so
+Dialogue: 0,0:02:17.27,0:02:20.33,Default,,0,0,0,,{\kf19}{\kf143}it's {\kf144}okay
+Dialogue: 0,0:02:20.33,0:02:21.94,Default,,0,0,0,,{\kf20}{\kf141}Peeling
+Dialogue: 0,0:02:21.94,0:02:24.06,Default,,0,0,0,,{\kf26}{\kf186}away
+Dialogue: 0,0:02:24.06,0:02:25.76,Default,,0,0,0,,{\kf152}{\kf6}bit {\kf4}by {\kf8}bit
+Dialogue: 0,0:02:25.76,0:02:27.24,Default,,0,0,0,,{\kf20}{\kf19}a {\kf109}painted-on
+Dialogue: 0,0:02:27.24,0:02:27.90,Default,,0,0,0,,{\kf66}{\kf1}fake
+Dialogue: 0,0:02:27.90,0:02:30.33,Default,,0,0,0,,{\kf176}{\kf67}texture
+Dialogue: 0,0:02:30.33,0:02:32.47,Default,,0,0,0,,{\kf21}{\kf48}if {\kf64}you {\kf81}peek
+Dialogue: 0,0:02:32.47,0:02:35.70,Default,,0,0,0,,{\kf301}{\kf22}inside
+Dialogue: 0,0:02:35.70,0:02:37.25,Default,,0,0,0,,{\kf24}{\kf131}someone
+Dialogue: 0,0:02:37.25,0:02:40.23,Default,,0,0,0,,{\kf37}{\kf46}is {\kf122}waiting {\kf93}there
+Dialogue: 0,0:02:40.23,0:02:41.57,Default,,0,0,0,,{\kf33}{\kf101}Softly
+Dialogue: 0,0:02:41.57,0:02:42.58,Default,,0,0,0,,{\kf37}{\kf25}all {\kf39}alone
+Dialogue: 0,0:02:42.58,0:02:45.40,Default,,0,0,0,,{\kf89}{\kf34}if {\kf22}I {\kf56}make {\kf22}a {\kf59}wish
+Dialogue: 0,0:02:45.40,0:02:46.67,Default,,0,0,0,,{\kf15}{\kf37}from {\kf14}a {\kf61}faraway
+Dialogue: 0,0:02:46.67,0:02:47.85,Default,,0,0,0,,{\kf15}{\kf103}place
+Dialogue: 0,0:02:47.85,0:02:49.11,Default,,0,0,0,,{\kf56}{\kf70}blowing
+Dialogue: 0,0:02:49.11,0:02:50.36,Default,,0,0,0,,{\kf105}{\kf20}in
+Dialogue: 0,0:02:50.36,0:02:52.43,Default,,0,0,0,,{\kf18}{\kf75}the {\kf114}winds
+Dialogue: 0,0:02:52.43,0:02:55.35,Default,,0,0,0,,{\kf79}{\kf91}begin {\kf45}to {\kf77}sing
+Dialogue: 0,0:02:55.35,0:02:55.78,Default,,0,0,0,,{\kf42}{\kf1}La
+Dialogue: 0,0:02:55.78,0:02:56.02,Default,,0,0,0,,{\kf24}{\kf1}Lu
+Dialogue: 0,0:02:56.02,0:02:56.26,Default,,0,0,0,,{\kf24}{\kf1}La
+Dialogue: 0,0:02:56.26,0:02:56.66,Default,,0,0,0,,{\kf38}{\kf2}La
+Dialogue: 0,0:02:56.66,0:02:57.02,Default,,0,0,0,,{\kf36}{\kf1}La
+Dialogue: 0,0:02:57.02,0:02:57.30,Default,,0,0,0,,{\kf26}{\kf2}Lu
+Dialogue: 0,0:02:57.30,0:02:57.55,Default,,0,0,0,,{\kf24}{\kf1}La
+Dialogue: 0,0:02:57.55,0:02:57.94,Default,,0,0,0,,{\kf38}{\kf1}La
+Dialogue: 0,0:02:57.94,0:02:58.26,Default,,0,0,0,,{\kf6}{\kf26}La
+Dialogue: 0,0:02:58.26,0:02:58.49,Default,,0,0,0,,{\kf22}{\kf1}Lu
+Dialogue: 0,0:02:58.49,0:02:58.78,Default,,0,0,0,,{\kf28}{\kf1}La
+Dialogue: 0,0:02:58.78,0:03:00.39,Default,,0,0,0,,{\kf160}{\kf1}La
 Dialogue: 0,0:03:00.39,0:03:01.62,Default,,0,0,0,,{\kf15}{\kf108}Surely
-Dialogue: 0,0:03:01.62,0:03:02.62,Default,,0,0,0,,{\kf100}tomorrow,
-Dialogue: 0,0:03:02.62,0:03:05.28,Default,,0,0,0,,{\kf70}you {\kf107}will {\kf69}be
-Dialogue: 0,0:03:05.28,0:03:06.63,Default,,0,0,0,,{\kf26}{\kf64}far {\kf45}more
-Dialogue: 0,0:03:06.63,0:03:07.85,Default,,0,0,0,,{\kf122}free
-Dialogue: 0,0:03:07.85,0:03:10.34,Default,,0,0,0,,{\kf129}than {\kf103}today,
-Dialogue: 0,0:03:10.34,0:03:12.27,Default,,0,0,0,,{\kf18}{\kf91}and {\kf84}outside
-Dialogue: 0,0:03:12.27,0:03:14.98,Default,,0,0,0,,{\kf73}the {\kf176}door,
-Dialogue: 0,0:03:14.98,0:03:16.21,Default,,0,0,0,,{\kf16}{\kf107}quietly
-Dialogue: 0,0:03:16.21,0:03:19.57,Default,,0,0,0,,{\kf16}I {\kf32}am {\kf88}praying {\kf34}for {\kf166}you.
+Dialogue: 0,0:03:01.62,0:03:02.62,Default,,0,0,0,,{\kf100}{\kf1}tomorrow's
+Dialogue: 0,0:03:02.62,0:03:05.28,Default,,0,0,0,,{\kf70}{\kf104}version {\kf39}of {\kf53}you
+Dialogue: 0,0:03:05.28,0:03:06.63,Default,,0,0,0,,{\kf26}{\kf45}will {\kf27}be {\kf37}far
+Dialogue: 0,0:03:06.63,0:03:07.85,Default,,0,0,0,,{\kf122}{\kf1}freer {\kf1}than
+Dialogue: 0,0:03:07.85,0:03:10.34,Default,,0,0,0,,{\kf129}{\kf32}you {\kf32}are {\kf56}today—
+Dialogue: 0,0:03:10.34,0:03:12.27,Default,,0,0,0,,{\kf18}{\kf67}from {\kf108}outside
+Dialogue: 0,0:03:12.27,0:03:14.98,Default,,0,0,0,,{\kf73}{\kf88}the {\kf110}door
+Dialogue: 0,0:03:14.98,0:03:16.21,Default,,0,0,0,,{\kf16}{\kf23}I {\kf84}softly
+Dialogue: 0,0:03:16.21,0:03:19.57,Default,,0,0,0,,{\kf16}{\kf133}wish {\kf106}for {\kf81}it

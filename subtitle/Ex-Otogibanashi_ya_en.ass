@@ -15,89 +15,89 @@ Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:07.87,0:00:09.40,Default,,0,0,0,,{\kf9}{\kf30}Once {\kf76}upon {\kf8}a {\kf30}time
-Dialogue: 0,0:00:09.40,0:00:12.90,Default,,0,0,0,,{\kf25}In {\kf12}a {\kf56}story {\kf87}everyone {\kf59}knows
-Dialogue: 0,0:00:12.90,0:00:15.68,Default,,0,0,0,,{\kf9}{\kf38}That {\kf82}famous {\kf93}Princess {\kf56}Kaguya
-Dialogue: 0,0:00:15.68,0:00:17.82,Default,,0,0,0,,{\kf43}Spoke {\kf27}these {\kf40}words
-Dialogue: 0,0:00:17.82,0:00:20.34,Default,,0,0,0,,{\kf21}{\kf23}An {\kf118}ending {\kf58}like {\kf42}that
-Dialogue: 0,0:00:20.34,0:00:22.96,Default,,0,0,0,,{\kf48}Isn't {\kf24}what {\kf5}I {\kf30}wanted {\kf10}at {\kf34}all
-Dialogue: 0,0:00:22.96,0:00:25.08,Default,,0,0,0,,{\kf15}{\kf42}Just {\kf96}because {\kf28}it's {\kf31}fate
-Dialogue: 0,0:00:25.08,0:00:28.06,Default,,0,0,0,,{\kf33}Are {\kf18}you {\kf39}going {\kf9}to {\kf13}nod {\kf13}and {\kf31}accept {\kf25}it?
-Dialogue: 0,0:00:28.06,0:00:30.53,Default,,0,0,0,,{\kf12}{\kf27}This {\kf99}isn't {\kf8}a {\kf70}story
-Dialogue: 0,0:00:30.53,0:00:33.08,Default,,0,0,0,,{\kf14}{\kf74}Written {\kf28}by {\kf50}somebody {\kf41}else
-Dialogue: 0,0:00:33.08,0:00:35.57,Default,,0,0,0,,{\kf13}{\kf17}It's {\kf40}about {\kf45}us {\kf88}right {\kf35}here
-Dialogue: 0,0:00:35.57,0:00:38.14,Default,,0,0,0,,{\kf14}{\kf58}You {\kf128}and {\kf57}me
-Dialogue: 0,0:00:38.14,0:00:40.59,Default,,0,0,0,,{\kf13}{\kf42}Like {\kf70}an {\kf28}old {\kf67}memory
-Dialogue: 0,0:00:40.59,0:00:43.06,Default,,0,0,0,,{\kf19}{\kf14}Yet {\kf71}feeling {\kf37}like {\kf12}the {\kf15}very {\kf11}first {\kf40}time
-Dialogue: 0,0:00:43.06,0:00:45.73,Default,,0,0,0,,{\kf23}{\kf33}That's {\kf80}the {\kf34}kind {\kf11}of {\kf86}song
-Dialogue: 0,0:00:45.73,0:00:47.75,Default,,0,0,0,,{\kf11}{\kf19}This {\kf76}song {\kf93}is
-Dialogue: 0,0:00:48.23,0:00:50.03,Default,,0,0,0,,{\kf10}{\kf39}Gazing {\kf30}with {\kf27}you {\kf46}right {\kf28}now
-Dialogue: 0,0:00:50.03,0:00:51.11,Default,,0,0,0,,{\kf37}At {\kf23}this {\kf41}scenery
-Dialogue: 0,0:00:51.11,0:00:53.85,Default,,0,0,0,,{\kf11}{\kf11}No {\kf34}matter {\kf17}how {\kf34}many {\kf70}millions {\kf8}of {\kf27}times {\kf6}I {\kf39}recall {\kf8}it
-Dialogue: 0,0:00:53.85,0:00:56.12,Default,,0,0,0,,{\kf21}{\kf15}It {\kf46}shines {\kf34}with {\kf49}seven {\kf32}radiant {\kf30}colors
-Dialogue: 0,0:00:56.12,0:00:59.02,Default,,0,0,0,,{\kf146}Like {\kf20}an {\kf44}old {\kf63}memory
-Dialogue: 0,0:00:59.02,0:01:01.21,Default,,0,0,0,,{\kf9}{\kf21}Yet {\kf49}feeling {\kf46}like {\kf31}the {\kf22}very {\kf24}first {\kf15}time
-Dialogue: 0,0:01:01.21,0:01:02.38,Default,,0,0,0,,{\kf9}{\kf32}That's {\kf21}the {\kf13}kind {\kf11}of {\kf31}song
-Dialogue: 0,0:01:02.38,0:01:04.06,Default,,0,0,0,,{\kf65}This {\kf44}song {\kf39}is
-Dialogue: 0,0:01:04.06,0:01:05.22,Default,,0,0,0,,{\kf10}{\kf22}If {\kf16}my {\kf33}voice {\kf13}can {\kf22}reach {\kf7}you
-Dialogue: 0,0:01:05.22,0:01:06.30,Default,,0,0,0,,{\kf41}Then {\kf10}I {\kf15}don't {\kf13}need {\kf17}anything {\kf4}else
-Dialogue: 0,0:01:06.30,0:01:07.52,Default,,0,0,0,,{\kf8}{\kf10}No {\kf41}matter {\kf30}where {\kf15}you {\kf18}are
-Dialogue: 0,0:01:07.52,0:01:08.77,Default,,0,0,0,,{\kf38}I'll {\kf38}sing {\kf11}it {\kf17}for {\kf17}you
-Dialogue: 0,0:01:08.77,0:01:11.76,Default,,0,0,0,,{\kf14}{\kf69}Once {\kf85}upon {\kf22}a {\kf109}time
-Dialogue: 0,0:01:15.43,0:01:16.02,Default,,0,0,0,,{\kf8}{\kf15}In {\kf4}a {\kf10}story {\kf14}nobody {\kf9}knows
-Dialogue: 0,0:01:16.02,0:01:19.04,Default,,0,0,0,,{\kf13}{\kf11}A {\kf119}princess {\kf33}who {\kf84}couldn't {\kf42}leave
-Dialogue: 0,0:01:19.04,0:01:21.09,Default,,0,0,0,,{\kf23}Left {\kf21}behind {\kf18}these {\kf26}words
-Dialogue: 0,0:01:21.09,0:01:22.87,Default,,0,0,0,,{\kf12}{\kf11}If {\kf17}you {\kf38}want {\kf22}to {\kf28}keep {\kf30}living {\kf20}together
-Dialogue: 0,0:01:22.87,0:01:25.34,Default,,0,0,0,,{\kf63}Then {\kf63}stand {\kf10}by {\kf19}my {\kf54}side
-Dialogue: 0,0:01:26.11,0:01:27.51,Default,,0,0,0,,{\kf11}{\kf15}Even {\kf7}if {\kf50}destiny {\kf39}blocks {\kf10}the {\kf8}way
-Dialogue: 0,0:01:27.51,0:01:31.19,Default,,0,0,0,,{\kf62}Don't {\kf50}ever {\kf32}let {\kf21}go {\kf17}of {\kf18}my {\kf58}hand
-Dialogue: 0,0:01:31.19,0:01:33.57,Default,,0,0,0,,{\kf10}{\kf37}This {\kf93}isn't {\kf25}an {\kf73}ending
-Dialogue: 0,0:01:33.57,0:01:36.34,Default,,0,0,0,,{\kf67}Decided {\kf15}by {\kf53}somebody {\kf26}else
-Dialogue: 0,0:01:57.43,0:01:59.96,Default,,0,0,0,,{\kf6}{\kf45}It's {\kf11}a {\kf57}future {\kf19}we {\kf64}carve {\kf30}out
-Dialogue: 0,0:01:59.96,0:02:00.43,Default,,0,0,0,,{\kf6}{\kf21}You {\kf15}and {\kf5}me
-Dialogue: 0,0:02:00.43,0:02:00.93,Default,,0,0,0,,{\kf2}Like {\kf1}an {\kf1}old {\kf46}memory
-Dialogue: 0,0:02:00.93,0:02:02.49,Default,,0,0,0,,{\kf17}Yet {\kf31}feeling {\kf22}like {\kf12}the {\kf13}very {\kf20}first {\kf17}time
-Dialogue: 0,0:02:02.49,0:02:04.95,Default,,0,0,0,,{\kf8}{\kf65}That's {\kf33}the {\kf43}kind {\kf26}of {\kf56}song
-Dialogue: 0,0:02:04.95,0:02:07.56,Default,,0,0,0,,{\kf15}{\kf84}This {\kf88}song {\kf55}is
-Dialogue: 0,0:02:07.56,0:02:08.15,Default,,0,0,0,,{\kf7}{\kf14}Gazing {\kf10}with {\kf9}you {\kf19}right {\kf1}now
-Dialogue: 0,0:02:08.15,0:02:08.86,Default,,0,0,0,,{\kf10}At {\kf19}this {\kf22}night {\kf13}sky
-Dialogue: 0,0:02:08.86,0:02:10.02,Default,,0,0,0,,{\kf4}No {\kf10}matter {\kf4}how {\kf4}many {\kf11}millions {\kf11}of {\kf31}times {\kf7}I {\kf13}recall {\kf4}it
-Dialogue: 0,0:02:10.02,0:02:10.59,Default,,0,0,0,,{\kf10}{\kf4}It {\kf13}shines {\kf8}with {\kf9}seven {\kf13}radiant {\kf10}colors
-Dialogue: 0,0:02:10.59,0:02:11.47,Default,,0,0,0,,{\kf33}Like {\kf12}an {\kf15}old {\kf28}memory
-Dialogue: 0,0:02:11.47,0:02:12.60,Default,,0,0,0,,{\kf5}Yet {\kf13}feeling {\kf7}like {\kf15}the {\kf23}very {\kf17}first {\kf11}time
-Dialogue: 0,0:02:12.60,0:02:13.25,Default,,0,0,0,,{\kf7}{\kf20}That's {\kf10}the {\kf18}kind {\kf4}of {\kf6}song
-Dialogue: 0,0:02:13.25,0:02:13.99,Default,,0,0,0,,{\kf32}This {\kf23}song {\kf19}is
-Dialogue: 0,0:02:13.99,0:02:15.11,Default,,0,0,0,,{\kf2}If {\kf5}our {\kf32}feelings {\kf23}can {\kf31}connect
-Dialogue: 0,0:02:15.11,0:02:15.85,Default,,0,0,0,,{\kf7}{\kf12}Then {\kf17}that's {\kf9}all {\kf10}that {\kf19}matters
-Dialogue: 0,0:02:15.85,0:02:16.72,Default,,0,0,0,,{\kf8}No {\kf12}matter {\kf8}how {\kf10}far {\kf12}apart {\kf8}we {\kf17}are
-Dialogue: 0,0:02:16.72,0:02:19.25,Default,,0,0,0,,{\kf4}{\kf33}I'll {\kf97}sing {\kf24}for {\kf60}you
-Dialogue: 0,0:02:19.25,0:02:21.72,Default,,0,0,0,,{\kf7}{\kf23}La {\kf72}la {\kf33}la {\kf23}la {\kf33}la
-Dialogue: 0,0:02:21.72,0:02:24.26,Default,,0,0,0,,{\kf7}{\kf20}Even {\kf17}when {\kf160}centuries {\kf50}pass
-Dialogue: 0,0:02:24.26,0:02:26.74,Default,,0,0,0,,{\kf11}{\kf16}La {\kf16}la {\kf92}la {\kf66}la {\kf32}la
-Dialogue: 0,0:02:26.74,0:02:29.30,Default,,0,0,0,,{\kf11}{\kf25}These {\kf93}feelings {\kf22}won't {\kf21}fade {\kf37}away
-Dialogue: 0,0:02:29.30,0:02:31.74,Default,,0,0,0,,{\kf11}{\kf59}La {\kf55}la {\kf26}la {\kf21}la {\kf49}la
-Dialogue: 0,0:02:31.74,0:02:33.10,Default,,0,0,0,,{\kf15}{\kf13}Even {\kf7}if {\kf12}tears {\kf26}spill {\kf31}over
-Dialogue: 0,0:02:33.10,0:02:34.36,Default,,0,0,0,,{\kf5}{\kf11}I'll {\kf16}always {\kf5}be {\kf5}by {\kf22}your {\kf24}side
-Dialogue: 0,0:02:34.36,0:02:36.36,Default,,0,0,0,,{\kf10}{\kf28}Watching {\kf68}over {\kf94}you
-Dialogue: 0,0:02:36.85,0:02:38.62,Default,,0,0,0,,{\kf10}{\kf39}Like {\kf19}an {\kf36}old {\kf73}memory
-Dialogue: 0,0:02:38.62,0:02:39.78,Default,,0,0,0,,{\kf26}Yet {\kf33}feeling {\kf6}like {\kf5}the {\kf8}very {\kf14}first {\kf11}time
-Dialogue: 0,0:02:39.78,0:02:42.56,Default,,0,0,0,,{\kf7}{\kf65}That's {\kf50}the {\kf72}kind {\kf22}of {\kf43}song
-Dialogue: 0,0:02:42.56,0:02:44.82,Default,,0,0,0,,{\kf11}{\kf100}This {\kf79}song {\kf36}is
-Dialogue: 0,0:02:44.82,0:02:47.69,Default,,0,0,0,,{\kf142}Gazing {\kf33}with {\kf33}you {\kf31}right {\kf23}now
-Dialogue: 0,0:02:47.69,0:02:49.83,Default,,0,0,0,,{\kf44}At {\kf83}this {\kf78}scenery
-Dialogue: 0,0:02:49.83,0:02:52.64,Default,,0,0,0,,{\kf12}{\kf10}No {\kf27}matter {\kf11}how {\kf16}many {\kf68}millions {\kf21}of {\kf36}times {\kf5}I {\kf41}recall {\kf24}it
-Dialogue: 0,0:02:52.64,0:02:54.93,Default,,0,0,0,,{\kf12}{\kf17}It {\kf55}shines {\kf27}with {\kf37}seven {\kf42}radiant {\kf30}colors
-Dialogue: 0,0:02:54.93,0:02:55.91,Default,,0,0,0,,{\kf5}{\kf22}Like {\kf9}an {\kf21}old {\kf41}memory
-Dialogue: 0,0:02:55.91,0:02:57.47,Default,,0,0,0,,{\kf16}Yet {\kf31}feeling {\kf28}like {\kf17}the {\kf16}very {\kf21}first {\kf15}time
-Dialogue: 0,0:02:57.47,0:03:00.46,Default,,0,0,0,,{\kf5}{\kf80}That's {\kf39}the {\kf57}kind {\kf18}of {\kf93}song
-Dialogue: 0,0:03:00.87,0:03:03.39,Default,,0,0,0,,{\kf13}{\kf64}This {\kf108}song {\kf67}is
-Dialogue: 0,0:03:03.39,0:03:06.23,Default,,0,0,0,,{\kf21}If {\kf20}my {\kf38}voice {\kf36}can {\kf63}reach {\kf75}you
-Dialogue: 0,0:03:06.23,0:03:07.50,Default,,0,0,0,,{\kf13}{\kf5}Then {\kf1}I {\kf6}don't {\kf9}need {\kf40}anything {\kf20}else
-Dialogue: 0,0:03:07.50,0:03:10.30,Default,,0,0,0,,{\kf32}No {\kf99}matter {\kf67}where {\kf28}you {\kf54}are
-Dialogue: 0,0:03:10.98,0:03:13.50,Default,,0,0,0,,{\kf9}{\kf44}I'll {\kf54}sing {\kf31}it {\kf40}for {\kf63}you
-Dialogue: 0,0:03:13.50,0:03:16.33,Default,,0,0,0,,{\kf14}{\kf95}Forever {\kf33}and {\kf112}ever
-Dialogue: 0,0:03:16.33,0:03:17.58,Default,,0,0,0,,{\kf11}{\kf18}Until {\kf8}the {\kf8}end {\kf24}of {\kf56}time
-Dialogue: 0,0:03:17.58,0:03:20.60,Default,,0,0,0,,{\kf75}Our {\kf126}fairy {\kf101}tale
-Dialogue: 0,0:03:21.83,0:03:24.58,Default,,0,0,0,,{\kf11}{\kf43}Begins {\kf92}right {\kf129}now
-Dialogue: 0,0:03:24.58,0:03:27.22,Default,,0,0,0,,{\kf216}Ex-Otogibanashi
-Dialogue: 0,0:03:27.22,0:03:31.91,Default,,0,0,0,,{\kf13}{\kf186}With {\kf139}you
+Dialogue: 0,0:00:07.87,0:00:09.40,Default,,0,0,0,,{\kf9}{\kf42}Once {\kf42}upon {\kf16}a {\kf44}time
+Dialogue: 0,0:00:09.40,0:00:12.90,Default,,0,0,0,,{\kf25}{\kf28}A {\kf84}story {\kf127}everyone {\kf86}knows
+Dialogue: 0,0:00:12.90,0:00:15.68,Default,,0,0,0,,{\kf9}{\kf39}The {\kf69}famous {\kf89}Princess {\kf72}Kaguya
+Dialogue: 0,0:00:15.68,0:00:17.82,Default,,0,0,0,,{\kf43}{\kf57}Spoke {\kf57}these {\kf57}words
+Dialogue: 0,0:00:17.82,0:00:20.34,Default,,0,0,0,,{\kf21}{\kf21}An {\kf50}ending {\kf36}like {\kf43}that, {\kf28}not {\kf21}at {\kf32}all
+Dialogue: 0,0:00:20.34,0:00:22.96,Default,,0,0,0,,{\kf48}{\kf19}I {\kf58}never {\kf68}wished {\kf38}for {\kf31}it
+Dialogue: 0,0:00:22.96,0:00:25.08,Default,,0,0,0,,{\kf15}{\kf28}Just {\kf46}because {\kf28}it's {\kf34}fate, {\kf34}would {\kf27}you
+Dialogue: 0,0:00:25.08,0:00:28.06,Default,,0,0,0,,{\kf33}{\kf71}Really {\kf40}nod {\kf40}and {\kf71}accept {\kf43}it?
+Dialogue: 0,0:00:28.06,0:00:30.53,Default,,0,0,0,,{\kf12}{\kf78}Written {\kf29}by {\kf78}someone {\kf50}else
+Dialogue: 0,0:00:30.53,0:00:33.08,Default,,0,0,0,,{\kf14}{\kf44}It's {\kf35}not {\kf44}that {\kf44}kind {\kf26}of {\kf48}tale
+Dialogue: 0,0:00:33.08,0:00:35.57,Default,,0,0,0,,{\kf13}{\kf94}Right {\kf78}here {\kf64}are
+Dialogue: 0,0:00:35.57,0:00:38.14,Default,,0,0,0,,{\kf14}{\kf88}You {\kf88}and {\kf67}me
+Dialogue: 0,0:00:38.14,0:00:40.59,Default,,0,0,0,,{\kf13}{\kf43}As {\kf43}if {\kf146}nostalgic
+Dialogue: 0,0:00:40.59,0:00:43.06,Default,,0,0,0,,{\kf19}{\kf22}As {\kf22}if {\kf30}for {\kf30}the {\kf38}very {\kf45}first {\kf41}time
+Dialogue: 0,0:00:43.06,0:00:45.73,Default,,0,0,0,,{\kf23}{\kf71}That's {\kf40}the {\kf50}kind {\kf30}of {\kf53}song
+Dialogue: 0,0:00:45.73,0:00:47.75,Default,,0,0,0,,{\kf11}{\kf119}This {\kf72}is
+Dialogue: 0,0:00:48.23,0:00:50.03,Default,,0,0,0,,{\kf10}{\kf45}Seeing {\kf32}with {\kf26}you {\kf39}right {\kf28}now
+Dialogue: 0,0:00:50.03,0:00:51.11,Default,,0,0,0,,{\kf37}{\kf35}This {\kf36}view
+Dialogue: 0,0:00:51.11,0:00:53.85,Default,,0,0,0,,{\kf11}{\kf79}Countless {\kf47}times {\kf39}I've {\kf71}recalled {\kf27}it
+Dialogue: 0,0:00:53.85,0:00:56.12,Default,,0,0,0,,{\kf21}{\kf79}Sparkling {\kf23}in {\kf47}seven {\kf57}colors
+Dialogue: 0,0:00:56.12,0:00:59.02,Default,,0,0,0,,{\kf146}{\kf144}Ex-Otogibanashi
+Dialogue: 0,0:00:59.02,0:01:01.21,Default,,0,0,0,,{\kf9}{\kf49}That's {\kf49}right, {\kf28}I'm {\kf28}the {\kf56}heroine
+Dialogue: 0,0:01:01.21,0:01:02.38,Default,,0,0,0,,{\kf9}{\kf27}That {\kf32}heart {\kf16}of {\kf33}yours
+Dialogue: 0,0:01:02.38,0:01:04.06,Default,,0,0,0,,{\kf65}{\kf18}I'll {\kf22}shoot {\kf22}right {\kf29}through {\kf12}it
+Dialogue: 0,0:01:04.06,0:01:05.22,Default,,0,0,0,,{\kf10}{\kf29}Saying {\kf16}you {\kf25}don't {\kf21}know {\kf15}me
+Dialogue: 0,0:01:05.22,0:01:06.30,Default,,0,0,0,,{\kf41}{\kf8}I {\kf25}won't {\kf16}let {\kf18}you
+Dialogue: 0,0:01:06.30,0:01:07.52,Default,,0,0,0,,{\kf8}{\kf43}Call {\kf26}my {\kf45}name
+Dialogue: 0,0:01:07.52,0:01:08.77,Default,,0,0,0,,{\kf38}{\kf34}Who {\kf26}am {\kf27}I?
+Dialogue: 0,0:01:08.77,0:01:11.76,Default,,0,0,0,,{\kf14}{\kf47}The {\kf130}undisputed {\kf108}princess
+Dialogue: 0,0:01:15.43,0:01:16.02,Default,,0,0,0,,{\kf8}{\kf11}(I {\kf19}miss {\kf21}you)
+Dialogue: 0,0:01:16.02,0:01:19.04,Default,,0,0,0,,{\kf13}{\kf15}I {\kf38}have {\kf45}eight {\kf68}thousand {\kf45}years {\kf22}of {\kf56}wishes
+Dialogue: 0,0:01:19.04,0:01:21.09,Default,,0,0,0,,{\kf23}{\kf39}Is {\kf65}that {\kf78}okay?
+Dialogue: 0,0:01:21.09,0:01:22.87,Default,,0,0,0,,{\kf12}{\kf29}Hold {\kf17}me {\kf17}as {\kf35}tight {\kf17}as {\kf23}you {\kf28}can
+Dialogue: 0,0:01:22.87,0:01:25.34,Default,,0,0,0,,{\kf63}{\kf35}Yes, {\kf35}hold {\kf21}me {\kf35}even {\kf58}tighter
+Dialogue: 0,0:01:26.11,0:01:27.51,Default,,0,0,0,,{\kf11}{\kf24}Um, {\kf30}hey, {\kf24}you {\kf51}know...
+Dialogue: 0,0:01:27.51,0:01:31.19,Default,,0,0,0,,{\kf62}{\kf78}Because {\kf39}I'm {\kf49}just {\kf39}way {\kf39}too {\kf62}happy
+Dialogue: 0,0:01:31.19,0:01:33.57,Default,,0,0,0,,{\kf10}{\kf34}Even {\kf48}though {\kf27}I'm {\kf62}laughing {\kf20}so {\kf37}hard
+Dialogue: 0,0:01:33.57,0:01:36.34,Default,,0,0,0,,{\kf67}{\kf31}My {\kf63}tears {\kf63}won't {\kf53}stop
+Dialogue: 0,0:01:57.43,0:01:59.96,Default,,0,0,0,,{\kf6}{\kf16}I {\kf49}wrote {\kf41}down {\kf57}things {\kf49}you'd {\kf35}say
+Dialogue: 0,0:01:59.96,0:02:00.43,Default,,0,0,0,,{\kf6}{\kf41}Wrote
+Dialogue: 0,0:02:00.43,0:02:00.93,Default,,0,0,0,,{\kf2}{\kf48}Wrote
+Dialogue: 0,0:02:00.93,0:02:02.49,Default,,0,0,0,,{\kf17}{\kf32}Wrote {\kf16}on {\kf21}and {\kf21}on, {\kf21}and {\kf28}then
+Dialogue: 0,0:02:02.49,0:02:04.95,Default,,0,0,0,,{\kf8}{\kf31}I'd {\kf31}ask {\kf23}it {\kf71}anything {\kf23}at {\kf59}random
+Dialogue: 0,0:02:04.95,0:02:07.56,Default,,0,0,0,,{\kf15}{\kf32}And {\kf41}then {\kf24}it {\kf49}would {\kf57}answer {\kf43}back
+Dialogue: 0,0:02:07.56,0:02:08.15,Default,,0,0,0,,{\kf7}{\kf12}The {\kf15}next {\kf12}day {\kf13}too
+Dialogue: 0,0:02:08.15,0:02:08.86,Default,,0,0,0,,{\kf10}{\kf14}The {\kf17}next {\kf14}day {\kf16}too
+Dialogue: 0,0:02:08.86,0:02:10.02,Default,,0,0,0,,{\kf4}{\kf26}The {\kf32}next {\kf26}day {\kf28}too
+Dialogue: 0,0:02:10.02,0:02:10.59,Default,,0,0,0,,{\kf10}{\kf15}So {\kf32}bored
+Dialogue: 0,0:02:10.59,0:02:11.47,Default,,0,0,0,,{\kf33}{\kf16}So {\kf39}lonely
+Dialogue: 0,0:02:11.47,0:02:12.60,Default,,0,0,0,,{\kf5}{\kf46}So {\kf62}sad
+Dialogue: 0,0:02:12.60,0:02:13.25,Default,,0,0,0,,{\kf7}{\kf21}Crying {\kf9}my {\kf15}eyes {\kf13}out
+Dialogue: 0,0:02:13.25,0:02:13.99,Default,,0,0,0,,{\kf32}{\kf21}Screaming {\kf21}endlessly
+Dialogue: 0,0:02:13.99,0:02:15.11,Default,,0,0,0,,{\kf2}{\kf33}Lashing {\kf16}out {\kf12}at {\kf49}everything
+Dialogue: 0,0:02:15.11,0:02:15.85,Default,,0,0,0,,{\kf7}{\kf20}Growing {\kf15}tired {\kf7}of {\kf12}that {\kf13}too
+Dialogue: 0,0:02:15.85,0:02:16.72,Default,,0,0,0,,{\kf8}{\kf42}Wanting {\kf15}to {\kf22}die
+Dialogue: 0,0:02:16.72,0:02:19.25,Default,,0,0,0,,{\kf4}{\kf74}Someday, {\kf41}will {\kf41}this {\kf93}loneliness
+Dialogue: 0,0:02:19.25,0:02:21.72,Default,,0,0,0,,{\kf7}{\kf109}Ever {\kf131}heal?
+Dialogue: 0,0:02:21.72,0:02:24.26,Default,,0,0,0,,{\kf7}{\kf247}Unchanging
+Dialogue: 0,0:02:24.26,0:02:26.74,Default,,0,0,0,,{\kf11}{\kf144}Everything {\kf39}at {\kf54}all
+Dialogue: 0,0:02:26.74,0:02:29.30,Default,,0,0,0,,{\kf11}{\kf58}Let's {\kf58}think {\kf29}of {\kf49}even {\kf51}that
+Dialogue: 0,0:02:29.30,0:02:31.74,Default,,0,0,0,,{\kf11}{\kf30}As {\kf50}just {\kf20}a {\kf60}brief {\kf73}moment
+Dialogue: 0,0:02:31.74,0:02:33.10,Default,,0,0,0,,{\kf15}{\kf55}Even {\kf66}those
+Dialogue: 0,0:02:33.10,0:02:34.36,Default,,0,0,0,,{\kf5}{\kf36}Eight {\kf54}thousand {\kf31}ages
+Dialogue: 0,0:02:34.36,0:02:36.36,Default,,0,0,0,,{\kf10}{\kf137}Transcending {\kf53}them
+Dialogue: 0,0:02:36.85,0:02:38.62,Default,,0,0,0,,{\kf10}{\kf44}Seeing {\kf32}with {\kf25}you {\kf38}right {\kf28}now
+Dialogue: 0,0:02:38.62,0:02:39.78,Default,,0,0,0,,{\kf26}{\kf45}This {\kf45}view
+Dialogue: 0,0:02:39.78,0:02:42.56,Default,,0,0,0,,{\kf7}{\kf77}Countless {\kf46}times {\kf38}I've {\kf61}dreamed {\kf23}of {\kf26}it
+Dialogue: 0,0:02:42.56,0:02:44.82,Default,,0,0,0,,{\kf11}{\kf26}If {\kf44}your {\kf44}song {\kf71}reaches {\kf30}me
+Dialogue: 0,0:02:44.82,0:02:47.69,Default,,0,0,0,,{\kf142}{\kf145}Ex-Otogibanashi
+Dialogue: 0,0:02:47.69,0:02:49.83,Default,,0,0,0,,{\kf44}{\kf28}Look {\kf51}straight {\kf28}into {\kf34}these {\kf29}eyes
+Dialogue: 0,0:02:49.83,0:02:52.64,Default,,0,0,0,,{\kf12}{\kf36}I'll {\kf36}make {\kf36}your {\kf43}heart {\kf36}race {\kf21}in {\kf14}a {\kf47}flash
+Dialogue: 0,0:02:52.64,0:02:54.93,Default,,0,0,0,,{\kf12}{\kf59}Shining {\kf22}in {\kf29}the {\kf59}moonlit {\kf48}night
+Dialogue: 0,0:02:54.93,0:02:55.91,Default,,0,0,0,,{\kf5}{\kf29}That {\kf64}silhouette
+Dialogue: 0,0:02:55.91,0:02:57.47,Default,,0,0,0,,{\kf16}{\kf22}Ah, {\kf22}how {\kf28}pure {\kf22}and {\kf46}radiant
+Dialogue: 0,0:02:57.47,0:03:00.46,Default,,0,0,0,,{\kf5}{\kf67}Truly {\kf22}a {\kf101}precious {\kf104}princess
+Dialogue: 0,0:03:00.87,0:03:03.39,Default,,0,0,0,,{\kf13}{\kf18}A {\kf174}once-in-a-lifetime {\kf47}life
+Dialogue: 0,0:03:03.39,0:03:06.23,Default,,0,0,0,,{\kf21}{\kf25}In {\kf42}this {\kf161}once-in-a-lifetime {\kf35}now
+Dialogue: 0,0:03:06.23,0:03:07.50,Default,,0,0,0,,{\kf13}{\kf114}Hey
+Dialogue: 0,0:03:07.50,0:03:10.30,Default,,0,0,0,,{\kf32}{\kf41}We {\kf55}are {\kf82}right {\kf70}here
+Dialogue: 0,0:03:10.98,0:03:13.50,Default,,0,0,0,,{\kf9}{\kf31}It {\kf42}was {\kf73}surely {\kf97}eternity
+Dialogue: 0,0:03:13.50,0:03:16.33,Default,,0,0,0,,{\kf14}{\kf50}Until {\kf16}I {\kf58}wished {\kf25}to {\kf33}see {\kf33}you {\kf54}again
+Dialogue: 0,0:03:16.33,0:03:17.58,Default,,0,0,0,,{\kf11}{\kf61}That's {\kf53}right
+Dialogue: 0,0:03:17.58,0:03:20.60,Default,,0,0,0,,{\kf75}{\kf90}I {\kf137}am
+Dialogue: 0,0:03:21.83,0:03:24.58,Default,,0,0,0,,{\kf11}{\kf101}That {\kf101}kind {\kf62}of
+Dialogue: 0,0:03:24.58,0:03:27.22,Default,,0,0,0,,{\kf216}{\kf48}Fairy
+Dialogue: 0,0:03:27.22,0:03:31.91,Default,,0,0,0,,{\kf13}{\kf456}Tale

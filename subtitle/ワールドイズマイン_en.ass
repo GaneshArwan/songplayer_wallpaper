@@ -15,114 +15,114 @@ Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.24,0:00:02.06,B,B,0,0,0,,{\kf27}{\kf13}In {\kf26}the {\kf58}whole {\kf58}world,
-Dialogue: 0,0:00:02.06,0:00:04.03,B,B,0,0,0,,{\kf10}I {\kf19}am {\kf25}the {\kf32}number {\kf31}one {\kf80}princess.
-Dialogue: 0,0:00:04.03,0:00:06.52,B,B,0,0,0,,{\kf28}{\kf47}How {\kf46}to {\kf93}treat {\kf35}me,
-Dialogue: 0,0:00:06.52,0:00:12.52,B,B,0,0,0,,{\kf49}please {\kf194}understand {\kf201}it,
-Dialogue: 0,0:00:12.52,0:00:13.80,F,F,0,0,0,,{\kf17}{\kf53}alright?
-Dialogue: 0,0:00:28.70,0:00:29.54,F,F,0,0,0,,{\kf28}{\kf31}Number {\kf25}one:
-Dialogue: 0,0:00:29.54,0:00:30.88,F,F,0,0,0,,{\kf93}Notice {\kf41}when
-Dialogue: 0,0:00:30.88,0:00:31.94,F,F,0,0,0,,{\kf25}my {\kf81}hairstyle
-Dialogue: 0,0:00:31.94,0:00:33.45,F,F,0,0,0,,{\kf21}is {\kf60}different {\kf33}from {\kf37}usual.
-Dialogue: 0,0:00:33.45,0:00:34.08,M,M,0,0,0,,{\kf26}{\kf27}Number {\kf10}two:
-Dialogue: 0,0:00:34.08,0:00:34.84,M,M,0,0,0,,{\kf76}Properly
-Dialogue: 0,0:00:34.84,0:00:36.64,M,M,0,0,0,,{\kf50}look {\kf37}down {\kf20}at {\kf22}my {\kf51}shoes.
-Dialogue: 0,0:00:36.64,0:00:37.26,M,M,0,0,0,,{\kf15}{\kf20}Got {\kf27}it?
-Dialogue: 0,0:00:37.26,0:00:37.89,F,F,0,0,0,,{\kf11}{\kf31}Number {\kf21}three:
-Dialogue: 0,0:00:37.89,0:00:39.52,F,F,0,0,0,,{\kf32}For {\kf29}every {\kf33}single {\kf23}word {\kf5}I {\kf35}say,
-Dialogue: 0,0:00:39.52,0:00:40.56,F,F,0,0,0,,{\kf8}{\kf49}answer {\kf18}me {\kf29}with
-Dialogue: 0,0:00:40.56,0:00:41.84,F,F,0,0,0,,{\kf37}three {\kf26}lines {\kf10}of {\kf52}praise.
-Dialogue: 0,0:00:41.84,0:00:43.26,M,M,0,0,0,,{\kf12}{\kf12}If {\kf27}you {\kf91}understand,
-Dialogue: 0,0:00:43.26,0:00:44.56,M,M,0,0,0,,{\kf37}your {\kf32}right {\kf25}hand {\kf8}is {\kf28}empty,
-Dialogue: 0,0:00:44.56,0:00:46.08,M,M,0,0,0,,{\kf21}so {\kf17}do {\kf29}something {\kf38}about {\kf47}it!
-Dialogue: 0,0:00:46.08,0:00:47.10,F,F,0,0,0,,{\kf21}{\kf17}It {\kf16}is {\kf19}not {\kf29}like
-Dialogue: 0,0:00:47.10,0:00:48.28,F,F,0,0,0,,{\kf16}{\kf24}I {\kf28}am {\kf50}being
-Dialogue: 0,0:00:48.28,0:00:50.21,F,F,0,0,0,,{\kf76}selfish {\kf11}or {\kf98}anything.
-Dialogue: 0,0:00:50.21,0:00:51.21,M,M,0,0,0,,{\kf14}{\kf7}I {\kf29}just {\kf28}want {\kf22}you
-Dialogue: 0,0:00:51.21,0:00:53.50,M,M,0,0,0,,{\kf28}to {\kf69}think {\kf47}from {\kf43}your {\kf42}heart
-Dialogue: 0,0:00:53.50,0:00:54.30,M,M,0,0,0,,{\kf51}that {\kf14}I {\kf15}am
-Dialogue: 0,0:00:54.30,0:00:55.42,M,M,0,0,0,,{\kf46}so {\kf66}cute.
-Dialogue: 0,0:00:55.42,0:00:56.33,M,M,0,0,0,,{\kf16}(I {\kf34}want {\kf38}it)
-Dialogue: 0,0:00:56.33,0:00:57.52,M,M,0,0,0,,{\kf41}(So {\kf55}cute)
-Dialogue: 0,0:00:57.52,0:00:58.47,M,M,0,0,0,,{\kf32}(So {\kf48}cute)
-Dialogue: 0,0:00:58.47,0:00:59.44,M,M,0,0,0,,{\kf18}(So {\kf81}cute)
-Dialogue: 0,0:00:59.44,0:01:00.46,M,M,0,0,0,,{\kf17}(I {\kf33}want {\kf52}it)
-Dialogue: 0,0:01:00.46,0:01:01.30,M,M,0,0,0,,{\kf40}(So {\kf35}cute)
-Dialogue: 0,0:01:01.30,0:01:03.04,B,B,0,0,0,,{\kf21}{\kf13}In {\kf24}the {\kf61}whole {\kf55}world,
-Dialogue: 0,0:01:03.04,0:01:05.15,B,B,0,0,0,,{\kf10}I {\kf21}am {\kf27}the {\kf34}number {\kf26}one {\kf93}princess.
-Dialogue: 0,0:01:05.15,0:01:07.61,B,B,0,0,0,,{\kf18}{\kf98}Notice {\kf35}me, {\kf42}hey {\kf53}hey!
-Dialogue: 0,0:01:07.61,0:01:09.43,B,B,0,0,0,,{\kf20}{\kf28}Making {\kf10}me {\kf25}wait {\kf8}is {\kf11}out {\kf9}of {\kf15}the {\kf57}question!
-Dialogue: 0,0:01:09.43,0:01:11.25,B,B,0,0,0,,{\kf131}Just {\kf51}who
-Dialogue: 0,0:01:11.25,0:01:13.38,B,B,0,0,0,,{\kf34}do {\kf23}you {\kf71}think {\kf17}I {\kf68}am?
-Dialogue: 0,0:01:13.38,0:01:15.70,B,B,0,0,0,,{\kf11}{\kf83}Somehow {\kf57}right {\kf73}now
-Dialogue: 0,0:01:15.70,0:01:16.85,B,B,0,0,0,,{\kf21}{\kf8}I {\kf31}want {\kf17}to {\kf38}eat
-Dialogue: 0,0:01:16.85,0:01:20.16,B,B,0,0,0,,{\kf64}something {\kf266}sweet!
-Dialogue: 0,0:01:21.35,0:01:22.88,M,M,0,0,0,,{\kf16}{\kf26}Right {\kf17}this {\kf71}instant!
-Dialogue: 0,0:01:29.31,0:01:30.46,F,F,0,0,0,,{\kf11}{\kf31}Hey {\kf73}baby~?
-Dialogue: 0,0:01:37.98,0:01:38.70,F,F,0,0,0,,{\kf28}{\kf44}Flaws?
-Dialogue: 0,0:01:38.70,0:01:39.52,F,F,0,0,0,,{\kf20}You {\kf29}must {\kf8}be {\kf30}mistaken,
-Dialogue: 0,0:01:39.52,0:01:40.71,F,F,0,0,0,,{\kf39}it {\kf17}is {\kf15}my {\kf48}cuteness.
-Dialogue: 0,0:01:40.71,0:01:42.72,M,M,0,0,0,,{\kf14}{\kf10}No {\kf69}complaints {\kf70}allowed, {\kf38}okay?
-Dialogue: 0,0:01:42.72,0:01:43.29,M,M,0,0,0,,{\kf25}Hey {\kf32}listen,
-Dialogue: 0,0:01:43.29,0:01:44.38,M,M,0,0,0,,{\kf40}were {\kf38}you {\kf31}really
-Dialogue: 0,0:01:44.38,0:01:45.76,M,M,0,0,0,,{\kf83}listening {\kf30}to {\kf25}me?
-Dialogue: 0,0:01:45.76,0:01:46.64,M,M,0,0,0,,{\kf33}Wait {\kf3}a {\kf52}minute...
-Dialogue: 0,0:01:46.64,0:01:47.56,F,F,0,0,0,,{\kf10}{\kf36}Ah, {\kf19}and {\kf27}also,
-Dialogue: 0,0:01:47.56,0:01:48.65,F,F,0,0,0,,{\kf15}a {\kf53}white {\kf41}horse,
-Dialogue: 0,0:01:48.65,0:01:49.88,F,F,0,0,0,,{\kf32}it {\kf13}is {\kf43}obvious, {\kf35}right?
-Dialogue: 0,0:01:49.88,0:01:50.97,F,F,0,0,0,,{\kf10}{\kf19}Come {\kf17}pick {\kf10}me {\kf9}up {\kf6}on {\kf38}it.
-Dialogue: 0,0:01:50.97,0:01:52.41,M,M,0,0,0,,{\kf15}{\kf16}If {\kf24}you {\kf89}understand,
-Dialogue: 0,0:01:52.41,0:01:53.11,M,M,0,0,0,,{\kf36}kneel {\kf26}before {\kf8}me,
-Dialogue: 0,0:01:53.11,0:01:55.20,M,M,0,0,0,,{\kf30}take {\kf14}my {\kf29}hand {\kf27}and {\kf17}say {\kf92}Princess.
-Dialogue: 0,0:01:55.20,0:01:56.25,F,F,0,0,0,,{\kf20}{\kf15}It {\kf15}is {\kf23}not {\kf31}like
-Dialogue: 0,0:01:56.25,0:01:57.49,F,F,0,0,0,,{\kf15}{\kf25}I {\kf30}am {\kf54}being
-Dialogue: 0,0:01:57.49,0:01:59.34,F,F,0,0,0,,{\kf71}selfish {\kf10}or {\kf92}anything.
-Dialogue: 0,0:01:59.34,0:02:00.31,M,M,0,0,0,,{\kf16}{\kf44}Even {\kf33}so,
-Dialogue: 0,0:02:00.31,0:02:01.90,M,M,0,0,0,,{\kf22}{\kf23}if {\kf34}you {\kf75}scolded {\kf5}me
-Dialogue: 0,0:02:01.90,0:02:03.46,M,M,0,0,0,,{\kf77}just {\kf14}a {\kf60}little {\kf18}bit,
-Dialogue: 0,0:02:03.46,0:02:04.63,M,M,0,0,0,,{\kf34}that {\kf23}would {\kf4}be {\kf17}okay, {\kf12}you {\kf27}know?
-Dialogue: 0,0:02:04.63,0:02:05.69,M,M,0,0,0,,{\kf40}(Scolded {\kf3}me)
-Dialogue: 0,0:02:05.69,0:02:06.60,M,M,0,0,0,,{\kf3}(Okay, {\kf43}you {\kf18}know?)
-Dialogue: 0,0:02:06.60,0:02:07.45,M,M,0,0,0,,{\kf34}(Okay, {\kf16}you {\kf34}know?)
-Dialogue: 0,0:02:07.45,0:02:08.72,M,M,0,0,0,,{\kf51}(Okay, {\kf25}you {\kf50}know?)
-Dialogue: 0,0:02:08.72,0:02:09.74,M,M,0,0,0,,{\kf88}(Scolded {\kf8}me)
-Dialogue: 0,0:02:09.74,0:02:10.43,M,M,0,0,0,,{\kf27}(Okay, {\kf14}you {\kf27}know?)
-Dialogue: 0,0:02:10.43,0:02:12.12,B,B,0,0,0,,{\kf22}{\kf19}In {\kf47}the {\kf81}world,
-Dialogue: 0,0:02:12.12,0:02:14.35,B,B,0,0,0,,{\kf24}the {\kf34}prince {\kf15}who {\kf49}belongs {\kf36}only {\kf25}to {\kf40}me,
-Dialogue: 0,0:02:14.35,0:02:16.89,B,B,0,0,0,,{\kf13}{\kf91}notice {\kf23}me, {\kf55}look {\kf58}look!
-Dialogue: 0,0:02:16.89,0:02:18.64,B,B,0,0,0,,{\kf5}{\kf22}My {\kf62}hand {\kf18}is {\kf68}empty!
-Dialogue: 0,0:02:18.64,0:02:20.48,B,B,0,0,0,,{\kf29}A {\kf155}quiet
-Dialogue: 0,0:02:20.48,0:02:22.62,B,B,0,0,0,,{\kf32}and {\kf38}sullen {\kf139}prince,
-Dialogue: 0,0:02:22.62,0:02:24.96,B,B,0,0,0,,{\kf27}why {\kf23}are {\kf45}you {\kf35}like {\kf84}this?!
-Dialogue: 0,0:02:24.96,0:02:27.73,B,B,0,0,0,,{\kf15}{\kf58}Notice {\kf28}me {\kf141}quickly!
-Dialogue: 0,0:02:27.73,0:02:29.81,B,B,0,0,0,,{\kf20}{\kf20}You {\kf168}definitely
-Dialogue: 0,0:02:29.81,0:02:31.06,B,B,0,0,0,,{\kf9}{\kf39}do {\kf77}not
-Dialogue: 0,0:02:31.06,0:02:32.88,B,B,0,0,0,,{\kf118}understand {\kf19}at {\kf45}all!
-Dialogue: 0,0:02:32.88,0:02:37.37,B,B,0,0,0,,{\kf10}{\kf42}You {\kf52}really {\kf13}do {\kf22}not {\kf310}understand...
-Dialogue: 0,0:02:43.06,0:02:45.34,M,M,0,0,0,,{\kf19}{\kf209}Shortcake
-Dialogue: 0,0:02:45.62,0:02:47.18,M,M,0,0,0,,{\kf28}with {\kf95}strawberries {\kf20}on {\kf41}top,
-Dialogue: 0,0:02:47.18,0:02:49.38,F,F,0,0,0,,{\kf16}{\kf121}melting {\kf89}pudding
-Dialogue: 0,0:02:49.38,0:02:51.47,F,F,0,0,0,,{\kf62}made {\kf35}with {\kf58}special {\kf54}eggs,
-Dialogue: 0,0:02:51.47,0:02:51.98,B,B,0,0,0,,{\kf15}{\kf18}all {\kf7}of {\kf11}it,
-Dialogue: 0,0:02:51.98,0:02:52.50,B,B,0,0,0,,{\kf2}all {\kf1}of {\kf49}it,
-Dialogue: 0,0:02:52.50,0:02:53.56,B,B,0,0,0,,{\kf8}I {\kf28}will {\kf13}hold {\kf21}back {\kf18}for {\kf18}now...
-Dialogue: 0,0:02:53.56,0:02:54.68,M,M,0,0,0,,{\kf11}{\kf15}Do {\kf25}not {\kf34}think {\kf15}of {\kf12}me
-Dialogue: 0,0:02:54.68,0:02:55.61,M,M,0,0,0,,{\kf11}as {\kf5}a {\kf44}selfish {\kf33}girl.
-Dialogue: 0,0:02:55.61,0:02:56.52,F,F,0,0,0,,{\kf81}Even {\kf10}I
-Dialogue: 0,0:02:56.52,0:02:57.55,F,F,0,0,0,,{\kf32}can {\kf14}do {\kf12}it {\kf15}if {\kf8}I {\kf22}try!
-Dialogue: 0,0:02:57.55,0:02:59.80,B,B,0,0,0,,{\kf28}You {\kf47}will {\kf42}regret {\kf23}it {\kf85}later!
-Dialogue: 0,0:03:05.69,0:03:06.47,B,B,0,0,0,,{\kf15}{\kf13}Of {\kf50}course!
-Dialogue: 0,0:03:06.47,0:03:07.46,B,B,0,0,0,,{\kf69}Because {\kf15}I {\kf15}am
-Dialogue: 0,0:03:07.46,0:03:09.19,B,B,0,0,0,,{\kf39}the {\kf99}number {\kf35}one
-Dialogue: 0,0:03:09.19,0:03:11.28,B,B,0,0,0,,{\kf73}princess {\kf18}in {\kf38}the {\kf80}world.
-Dialogue: 0,0:03:11.28,0:03:12.48,B,B,0,0,0,,{\kf13}{\kf25}Keep {\kf23}your {\kf59}eyes
-Dialogue: 0,0:03:12.48,0:03:13.80,B,B,0,0,0,,{\kf38}on {\kf26}me {\kf59}properly,
-Dialogue: 0,0:03:13.80,0:03:14.56,B,B,0,0,0,,{\kf8}{\kf10}or {\kf11}I {\kf44}might {\kf3}go
-Dialogue: 0,0:03:14.56,0:03:15.58,B,B,0,0,0,,{\kf74}somewhere {\kf15}far {\kf13}away!
-Dialogue: 0,0:03:15.58,0:03:16.64,B,B,0,0,0,,{\kf106}Suddenly,
-Dialogue: 0,0:03:16.64,0:03:17.67,B,B,0,0,0,,{\kf13}suddenly {\kf18}you {\kf29}pulled {\kf6}me {\kf21}into {\kf3}a {\kf13}hug.
-Dialogue: 0,0:03:17.67,0:03:19.59,B,B,0,0,0,,{\kf13}{\kf10}So {\kf99}suddenly, {\kf70}huh?!
-Dialogue: 0,0:03:19.59,0:03:21.92,B,B,0,0,0,,{\kf22}You {\kf26}will {\kf36}get {\kf29}hit {\kf14}by {\kf4}a {\kf14}car, {\kf7}it {\kf11}is {\kf70}dangerous!
-Dialogue: 0,0:03:21.92,0:03:26.30,B,B,0,0,0,,{\kf11}{\kf23}You {\kf16}say {\kf28}while {\kf42}looking {\kf318}away...
-Dialogue: 0,0:03:26.30,0:03:29.24,B,B,0,0,0,,{\kf16}{\kf56}...You {\kf27}are {\kf14}the {\kf11}one {\kf15}who {\kf11}is {\kf88}dangerous!
-Dialogue: 0,0:03:35.39,0:03:36.65,F,F,0,0,0,,{\kf45}{\kf12}Hey {\kf36}baby~?
+Dialogue: 0,0:00:00.24,0:00:02.06,B,B,0,0,0,,{\kf27}{\kf24}In {\kf32}the {\kf48}whole {\kf51}world
+Dialogue: 0,0:00:02.06,0:00:04.03,B,B,0,0,0,,{\kf10}{\kf26}I'm {\kf26}the {\kf46}number {\kf26}one {\kf63}princess
+Dialogue: 0,0:00:04.03,0:00:06.52,B,B,0,0,0,,{\kf28}{\kf69}Treat {\kf34}me {\kf58}like {\kf60}one,
+Dialogue: 0,0:00:06.52,0:00:12.52,B,B,0,0,0,,{\kf49}{\kf196}make {\kf196}sure {\kf159}you
+Dialogue: 0,0:00:12.52,0:00:13.80,F,F,0,0,0,,{\kf17}{\kf71}remember {\kf40}that
+Dialogue: 0,0:00:28.70,0:00:29.54,F,F,0,0,0,,{\kf28}{\kf16}Rule {\kf23}number {\kf17}one:
+Dialogue: 0,0:00:29.54,0:00:30.88,F,F,0,0,0,,{\kf93}{\kf16}whenever {\kf5}my {\kf20}hairstyle
+Dialogue: 0,0:00:30.88,0:00:31.94,F,F,0,0,0,,{\kf25}{\kf10}is {\kf33}different {\kf16}from {\kf22}usual
+Dialogue: 0,0:00:31.94,0:00:33.45,F,F,0,0,0,,{\kf21}{\kf27}you {\kf34}must {\kf47}notice {\kf22}it
+Dialogue: 0,0:00:33.45,0:00:34.08,M,M,0,0,0,,{\kf26}{\kf10}Rule {\kf15}number {\kf12}two:
+Dialogue: 0,0:00:34.08,0:00:34.84,M,M,0,0,0,,{\kf76}{\kf1}look {\kf1}closely
+Dialogue: 0,0:00:34.84,0:00:36.64,M,M,0,0,0,,{\kf50}{\kf21}all {\kf21}the {\kf21}way {\kf16}to {\kf16}my {\kf35}shoes
+Dialogue: 0,0:00:36.64,0:00:37.26,M,M,0,0,0,,{\kf15}{\kf23}Got {\kf24}it?
+Dialogue: 0,0:00:37.26,0:00:37.89,F,F,0,0,0,,{\kf11}{\kf13}Rule {\kf19}number {\kf20}three:
+Dialogue: 0,0:00:37.89,0:00:39.52,F,F,0,0,0,,{\kf32}{\kf20}for {\kf31}every {\kf20}one {\kf26}word {\kf10}I {\kf24}say
+Dialogue: 0,0:00:39.52,0:00:40.56,F,F,0,0,0,,{\kf8}{\kf25}you {\kf32}must {\kf39}reply
+Dialogue: 0,0:00:40.56,0:00:41.84,F,F,0,0,0,,{\kf37}{\kf20}with {\kf24}three {\kf24}words {\kf23}back
+Dialogue: 0,0:00:41.84,0:00:43.26,M,M,0,0,0,,{\kf12}{\kf21}If {\kf28}you {\kf81}understand
+Dialogue: 0,0:00:43.26,0:00:44.56,M,M,0,0,0,,{\kf37}{\kf8}my {\kf17}right {\kf14}hand {\kf8}is {\kf23}feeling {\kf23}lonely
+Dialogue: 0,0:00:44.56,0:00:46.08,M,M,0,0,0,,{\kf21}{\kf17}do {\kf56}something {\kf34}about {\kf24}it!
+Dialogue: 0,0:00:46.08,0:00:47.10,F,F,0,0,0,,{\kf21}{\kf28}It's {\kf23}not {\kf30}like
+Dialogue: 0,0:00:47.10,0:00:48.28,F,F,0,0,0,,{\kf16}{\kf27}I'm {\kf34}even {\kf41}being
+Dialogue: 0,0:00:48.28,0:00:50.21,F,F,0,0,0,,{\kf76}{\kf46}selfish {\kf17}or {\kf54}anything
+Dialogue: 0,0:00:50.21,0:00:51.21,M,M,0,0,0,,{\kf14}{\kf10}I {\kf26}just {\kf26}want {\kf24}you
+Dialogue: 0,0:00:51.21,0:00:53.50,M,M,0,0,0,,{\kf28}{\kf35}to {\kf70}truly {\kf96}believe
+Dialogue: 0,0:00:53.50,0:00:54.30,M,M,0,0,0,,{\kf51}{\kf9}from {\kf9}your {\kf11}heart
+Dialogue: 0,0:00:54.30,0:00:55.42,M,M,0,0,0,,{\kf46}{\kf23}that {\kf18}I'm {\kf25}cute
+Dialogue: 0,0:00:55.42,0:00:56.33,M,M,0,0,0,,{\kf16}{\kf14}(I {\kf23}want {\kf18}you {\kf20}to)
+Dialogue: 0,0:00:56.33,0:00:57.52,M,M,0,0,0,,{\kf41}{\kf29}(that {\kf19}I'm {\kf30}cute)
+Dialogue: 0,0:00:57.52,0:00:58.47,M,M,0,0,0,,{\kf32}{\kf23}(that {\kf15}I'm {\kf25}cute)
+Dialogue: 0,0:00:58.47,0:00:59.44,M,M,0,0,0,,{\kf18}{\kf29}(that {\kf19}I'm {\kf31}cute)
+Dialogue: 0,0:00:59.44,0:01:00.46,M,M,0,0,0,,{\kf17}{\kf15}(I {\kf26}want {\kf21}you {\kf23}to)
+Dialogue: 0,0:01:00.46,0:01:01.30,M,M,0,0,0,,{\kf40}{\kf16}(that {\kf11}I'm {\kf17}cute)
+Dialogue: 0,0:01:01.30,0:01:03.04,B,B,0,0,0,,{\kf21}{\kf24}In {\kf32}the {\kf48}whole {\kf49}world
+Dialogue: 0,0:01:03.04,0:01:05.15,B,B,0,0,0,,{\kf10}{\kf28}I'm {\kf28}the {\kf50}number {\kf28}one {\kf67}princess
+Dialogue: 0,0:01:05.15,0:01:07.61,B,B,0,0,0,,{\kf18}{\kf76}Notice {\kf43}me, {\kf54}hey, {\kf55}hey!
+Dialogue: 0,0:01:07.61,0:01:09.43,B,B,0,0,0,,{\kf20}{\kf29}Making {\kf12}me {\kf21}wait {\kf12}is {\kf17}out {\kf12}of {\kf17}the {\kf42}question
+Dialogue: 0,0:01:09.43,0:01:11.25,B,B,0,0,0,,{\kf131}{\kf28}Just {\kf23}who
+Dialogue: 0,0:01:11.25,0:01:13.38,B,B,0,0,0,,{\kf34}{\kf28}do {\kf37}you {\kf56}think {\kf18}I {\kf40}am?
+Dialogue: 0,0:01:13.38,0:01:15.70,B,B,0,0,0,,{\kf11}{\kf73}Oh, {\kf148}somehow
+Dialogue: 0,0:01:15.70,0:01:16.85,B,B,0,0,0,,{\kf21}{\kf58}something {\kf36}sweet
+Dialogue: 0,0:01:16.85,0:01:20.16,B,B,0,0,0,,{\kf64}{\kf38}is {\kf63}what {\kf50}I'm {\kf116}craving!
+Dialogue: 0,0:01:21.35,0:01:22.88,M,M,0,0,0,,{\kf16}{\kf43}Right {\kf36}this {\kf58}instant
+Dialogue: 0,0:01:29.31,0:01:30.46,F,F,0,0,0,,{\kf11}{\kf37}Hey {\kf67}baby~?
+Dialogue: 0,0:01:37.98,0:01:38.70,F,F,0,0,0,,{\kf28}{\kf11}A {\kf33}flaw?
+Dialogue: 0,0:01:38.70,0:01:39.52,F,F,0,0,0,,{\kf20}{\kf17}You {\kf22}must {\kf23}mean
+Dialogue: 0,0:01:39.52,0:01:40.71,F,F,0,0,0,,{\kf39}{\kf7}a {\kf19}cute {\kf22}quirk {\kf32}instead
+Dialogue: 0,0:01:40.71,0:01:42.72,M,M,0,0,0,,{\kf14}{\kf24}No {\kf89}complaints {\kf74}allowed!
+Dialogue: 0,0:01:42.72,0:01:43.29,M,M,0,0,0,,{\kf25}{\kf12}Hey, {\kf20}listen,
+Dialogue: 0,0:01:43.29,0:01:44.38,M,M,0,0,0,,{\kf40}{\kf21}are {\kf21}you {\kf27}even
+Dialogue: 0,0:01:44.38,0:01:45.76,M,M,0,0,0,,{\kf83}{\kf32}listening {\kf9}to {\kf14}me?
+Dialogue: 0,0:01:45.76,0:01:46.64,M,M,0,0,0,,{\kf33}{\kf18}Come {\kf11}on {\kf26}now...
+Dialogue: 0,0:01:46.64,0:01:47.56,F,F,0,0,0,,{\kf10}{\kf14}Oh, {\kf14}and {\kf14}one {\kf17}more {\kf23}thing
+Dialogue: 0,0:01:47.56,0:01:48.65,F,F,0,0,0,,{\kf15}{\kf13}a {\kf40}white {\kf41}horse
+Dialogue: 0,0:01:48.65,0:01:49.88,F,F,0,0,0,,{\kf32}{\kf55}obviously, {\kf36}right?
+Dialogue: 0,0:01:49.88,0:01:50.97,F,F,0,0,0,,{\kf10}{\kf22}Come {\kf22}pick {\kf13}me {\kf13}up {\kf13}on {\kf16}it
+Dialogue: 0,0:01:50.97,0:01:52.41,M,M,0,0,0,,{\kf15}{\kf21}If {\kf28}you {\kf80}understand
+Dialogue: 0,0:01:52.41,0:01:53.11,M,M,0,0,0,,{\kf36}{\kf9}kneel {\kf8}down {\kf11}before {\kf6}me
+Dialogue: 0,0:01:53.11,0:01:55.20,M,M,0,0,0,,{\kf30}{\kf25}take {\kf15}my {\kf25}hand {\kf20}and {\kf20}say {\kf20}"My {\kf54}Princess"
+Dialogue: 0,0:01:55.20,0:01:56.25,F,F,0,0,0,,{\kf20}{\kf30}It's {\kf24}not {\kf31}like
+Dialogue: 0,0:01:56.25,0:01:57.49,F,F,0,0,0,,{\kf15}{\kf29}I'm {\kf36}even {\kf44}being
+Dialogue: 0,0:01:57.49,0:01:59.34,F,F,0,0,0,,{\kf71}{\kf45}selfish {\kf17}or {\kf52}anything
+Dialogue: 0,0:01:59.34,0:02:00.31,M,M,0,0,0,,{\kf16}{\kf35}Still, {\kf20}you {\kf26}know
+Dialogue: 0,0:02:00.31,0:02:01.90,M,M,0,0,0,,{\kf22}{\kf37}every {\kf31}once {\kf18}in {\kf12}a {\kf39}while
+Dialogue: 0,0:02:01.90,0:02:03.46,M,M,0,0,0,,{\kf77}{\kf18}even {\kf11}if {\kf15}you {\kf22}scold {\kf13}me
+Dialogue: 0,0:02:03.46,0:02:04.63,M,M,0,0,0,,{\kf34}{\kf7}I {\kf32}wouldn't {\kf21}mind, {\kf23}okay?
+Dialogue: 0,0:02:04.63,0:02:05.69,M,M,0,0,0,,{\kf40}{\kf23}(even {\kf11}if {\kf15}you {\kf17}do)
+Dialogue: 0,0:02:05.69,0:02:06.60,M,M,0,0,0,,{\kf3}{\kf13}(I {\kf41}wouldn't {\kf34}mind?)
+Dialogue: 0,0:02:06.60,0:02:07.45,M,M,0,0,0,,{\kf34}{\kf8}(I {\kf24}wouldn't {\kf19}mind?)
+Dialogue: 0,0:02:07.45,0:02:08.72,M,M,0,0,0,,{\kf51}{\kf12}(I {\kf36}wouldn't {\kf28}mind?)
+Dialogue: 0,0:02:08.72,0:02:09.74,M,M,0,0,0,,{\kf88}{\kf4}(even {\kf2}if {\kf3}you {\kf5}do)
+Dialogue: 0,0:02:09.74,0:02:10.43,M,M,0,0,0,,{\kf27}{\kf6}(I {\kf19}wouldn't {\kf17}mind?)
+Dialogue: 0,0:02:10.43,0:02:12.12,B,B,0,0,0,,{\kf22}{\kf23}In {\kf30}the {\kf46}whole {\kf48}world
+Dialogue: 0,0:02:12.12,0:02:14.35,B,B,0,0,0,,{\kf24}{\kf25}my {\kf34}one {\kf34}and {\kf43}only {\kf63}prince
+Dialogue: 0,0:02:14.35,0:02:16.89,B,B,0,0,0,,{\kf13}{\kf64}Notice {\kf37}me, {\kf46}come {\kf37}on, {\kf57}look!
+Dialogue: 0,0:02:16.89,0:02:18.64,B,B,0,0,0,,{\kf5}{\kf21}My {\kf49}little {\kf35}hand {\kf21}is {\kf44}empty
+Dialogue: 0,0:02:18.64,0:02:20.48,B,B,0,0,0,,{\kf29}{\kf51}So {\kf104}quiet
+Dialogue: 0,0:02:20.48,0:02:22.62,B,B,0,0,0,,{\kf32}{\kf30}and {\kf22}so {\kf53}aloof, {\kf22}my {\kf55}prince
+Dialogue: 0,0:02:22.62,0:02:24.96,B,B,0,0,0,,{\kf27}{\kf43}Oh, {\kf43}why {\kf65}won't {\kf56}you!
+Dialogue: 0,0:02:24.96,0:02:27.73,B,B,0,0,0,,{\kf15}{\kf56}Hurry {\kf28}up {\kf37}and {\kf65}notice {\kf76}already
+Dialogue: 0,0:02:27.73,0:02:29.81,B,B,0,0,0,,{\kf20}{\kf31}I {\kf78}just {\kf79}know
+Dialogue: 0,0:02:29.81,0:02:31.06,B,B,0,0,0,,{\kf9}{\kf42}you {\kf74}really
+Dialogue: 0,0:02:31.06,0:02:32.88,B,B,0,0,0,,{\kf118}{\kf18}don't {\kf12}get {\kf9}it {\kf9}at {\kf16}all!
+Dialogue: 0,0:02:32.88,0:02:37.37,B,B,0,0,0,,{\kf10}{\kf65}You {\kf97}don't {\kf65}get {\kf48}it {\kf48}at {\kf116}all...
+Dialogue: 0,0:02:43.06,0:02:45.34,M,M,0,0,0,,{\kf19}{\kf20}A {\kf189}strawberry-topped
+Dialogue: 0,0:02:45.62,0:02:47.18,M,M,0,0,0,,{\kf28}{\kf128}shortcake
+Dialogue: 0,0:02:47.18,0:02:49.38,F,F,0,0,0,,{\kf16}{\kf72}rich {\kf132}farm-egg
+Dialogue: 0,0:02:49.38,0:02:51.47,F,F,0,0,0,,{\kf62}{\kf103}melt-in-your-mouth {\kf44}pudding
+Dialogue: 0,0:02:51.47,0:02:51.98,B,B,0,0,0,,{\kf15}{\kf12}Every {\kf14}single {\kf10}one
+Dialogue: 0,0:02:51.98,0:02:52.50,B,B,0,0,0,,{\kf2}{\kf20}every {\kf16}last {\kf14}one
+Dialogue: 0,0:02:52.50,0:02:53.56,B,B,0,0,0,,{\kf8}{\kf18}I'll {\kf18}hold {\kf18}back {\kf11}on {\kf33}them...
+Dialogue: 0,0:02:53.56,0:02:54.68,M,M,0,0,0,,{\kf11}{\kf28}Don't {\kf28}think {\kf19}I'm {\kf26}just
+Dialogue: 0,0:02:54.68,0:02:55.61,M,M,0,0,0,,{\kf11}{\kf22}some {\kf36}spoiled {\kf24}brat
+Dialogue: 0,0:02:55.61,0:02:56.52,F,F,0,0,0,,{\kf81}{\kf2}Even {\kf1}I {\kf2}can {\kf1}do {\kf4}it
+Dialogue: 0,0:02:56.52,0:02:57.55,F,F,0,0,0,,{\kf32}{\kf19}when {\kf7}I {\kf27}really {\kf18}try
+Dialogue: 0,0:02:57.55,0:02:59.80,B,B,0,0,0,,{\kf28}{\kf41}You'll {\kf41}regret {\kf17}it {\kf41}later, {\kf23}you {\kf34}know
+Dialogue: 0,0:03:05.69,0:03:06.47,B,B,0,0,0,,{\kf15}{\kf11}Of {\kf25}course {\kf7}I {\kf20}can!
+Dialogue: 0,0:03:06.47,0:03:07.46,B,B,0,0,0,,{\kf69}{\kf10}Because {\kf7}after {\kf6}all, {\kf2}I {\kf5}am
+Dialogue: 0,0:03:07.46,0:03:09.19,B,B,0,0,0,,{\kf39}{\kf21}In {\kf28}the {\kf42}whole {\kf43}world
+Dialogue: 0,0:03:09.19,0:03:11.28,B,B,0,0,0,,{\kf73}{\kf22}the {\kf39}number {\kf22}one {\kf53}princess
+Dialogue: 0,0:03:11.28,0:03:12.48,B,B,0,0,0,,{\kf13}{\kf38}Make {\kf38}sure {\kf31}you
+Dialogue: 0,0:03:12.48,0:03:13.80,B,B,0,0,0,,{\kf38}{\kf22}keep {\kf22}your {\kf22}eyes {\kf13}on {\kf15}me
+Dialogue: 0,0:03:13.80,0:03:14.56,B,B,0,0,0,,{\kf8}{\kf12}Or {\kf8}I {\kf25}might {\kf23}just
+Dialogue: 0,0:03:14.56,0:03:15.58,B,B,0,0,0,,{\kf74}{\kf8}wander {\kf5}off {\kf15}somewhere?
+Dialogue: 0,0:03:15.58,0:03:16.64,B,B,0,0,0,,{\kf106}{\kf1}Suddenly
+Dialogue: 0,0:03:16.64,0:03:17.67,B,B,0,0,0,,{\kf13}{\kf27}suddenly {\kf12}you {\kf21}pulled {\kf9}me {\kf21}close
+Dialogue: 0,0:03:17.67,0:03:19.59,B,B,0,0,0,,{\kf13}{\kf39}Wait, {\kf19}so {\kf53}sudden, {\kf68}what—huh?
+Dialogue: 0,0:03:19.59,0:03:21.92,B,B,0,0,0,,{\kf22}{\kf52}"Watch {\kf37}out, {\kf52}you'll {\kf30}get {\kf40}hit"
+Dialogue: 0,0:03:21.92,0:03:26.30,B,B,0,0,0,,{\kf11}{\kf56}You {\kf71}look {\kf71}away {\kf42}as {\kf56}you {\kf56}say {\kf75}that
+Dialogue: 0,0:03:26.30,0:03:29.24,B,B,0,0,0,,{\kf16}{\kf55}...This {\kf20}is {\kf27}way {\kf34}more {\kf76}dangerous, {\kf27}you {\kf39}know
+Dialogue: 0,0:03:35.39,0:03:36.65,F,F,0,0,0,,{\kf45}{\kf29}Hey {\kf52}baby~?

@@ -17,147 +17,147 @@ Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:29.44,0:00:31.82,Default,,0,0,0,,{\kf9}{\kf38}Be {\kf63}that {\kf38}as {\kf38}it {\kf52}may
 Dialogue: 0,0:00:31.82,0:00:33.01,Default,,0,0,0,,{\kf9}{\kf27}I've {\kf38}fallen {\kf16}in {\kf29}love
-Dialogue: 0,0:00:33.01,0:00:34.25,Default,,0,0,0,,{\kf28}{\kf18}and {\kf32}that's {\kf18}the {\kf28}truth
-Dialogue: 0,0:00:34.25,0:00:36.57,Default,,0,0,0,,{\kf28}{\kf74}Unawakening {\kf24}for {\kf12}a {\kf55}thousand {\kf39}years
+Dialogue: 0,0:00:33.01,0:00:34.25,Default,,0,0,0,,{\kf23}and {\kf41}that's {\kf23}the {\kf37}truth
+Dialogue: 0,0:00:34.25,0:00:36.57,Default,,0,0,0,,{\kf84}Unawakening {\kf28}for {\kf14}a {\kf63}thousand {\kf43}years
 Dialogue: 0,0:00:36.57,0:00:37.76,Default,,0,0,0,,{\kf14}{\kf25}Sing {\kf20}and {\kf30}dance {\kf30}along
-Dialogue: 0,0:00:37.76,0:00:38.34,Default,,0,0,0,,{\kf10}{\kf8}the {\kf14}colors {\kf6}of {\kf6}my {\kf14}heart
-Dialogue: 0,0:00:38.34,0:00:39.11,Default,,0,0,0,,{\kf20}{\kf15}Oh {\kf25}dear {\kf17}me
-Dialogue: 0,0:00:39.11,0:00:39.82,Default,,0,0,0,,{\kf39}{\kf12}so {\kf20}many
-Dialogue: 0,0:00:39.82,0:00:40.63,Default,,0,0,0,,{\kf13}{\kf34}mortal {\kf34}hearts
-Dialogue: 0,0:00:40.63,0:00:41.70,Default,,0,0,0,,{\kf21}{\kf40}playfully {\kf24}toyed {\kf22}with
+Dialogue: 0,0:00:37.76,0:00:38.34,Default,,0,0,0,,{\kf10}the {\kf17}colors {\kf7}of {\kf7}my {\kf17}heart
+Dialogue: 0,0:00:38.34,0:00:39.11,Default,,0,0,0,,{\kf21}Oh {\kf35}dear {\kf21}me
+Dialogue: 0,0:00:39.11,0:00:39.82,Default,,0,0,0,,{\kf26}so {\kf45}many
+Dialogue: 0,0:00:39.82,0:00:40.63,Default,,0,0,0,,{\kf40}mortal {\kf41}hearts
+Dialogue: 0,0:00:40.63,0:00:41.70,Default,,0,0,0,,{\kf50}playfully {\kf30}toyed {\kf27}with
 Dialogue: 0,0:00:41.70,0:00:43.72,Default,,0,0,0,,{\kf12}{\kf66}Someone {\kf41}like {\kf57}humble {\kf26}me
 Dialogue: 0,0:00:43.72,0:00:45.52,Default,,0,0,0,,{\kf20}{\kf40}serving {\kf20}and {\kf40}meeting {\kf20}the {\kf40}Emperor
-Dialogue: 0,0:00:45.52,0:00:46.37,Default,,0,0,0,,{\kf11}{\kf25}keeping {\kf9}up {\kf40}appearances
-Dialogue: 0,0:00:46.37,0:00:48.82,Default,,0,0,0,,{\kf14}{\kf31}is {\kf73}simply {\kf21}a {\kf106}necessity
+Dialogue: 0,0:00:45.52,0:00:46.37,Default,,0,0,0,,{\kf29}keeping {\kf11}up {\kf45}appearances
+Dialogue: 0,0:00:46.37,0:00:48.82,Default,,0,0,0,,{\kf33}is {\kf77}simply {\kf22}a {\kf113}necessity
 Dialogue: 0,0:00:48.82,0:00:50.99,Default,,0,0,0,,{\kf18}{\kf49}And {\kf150}furthermore
-Dialogue: 0,0:00:50.99,0:00:53.59,Default,,0,0,0,,{\kf51}{\kf52}all {\kf52}the {\kf65}more {\kf40}so
+Dialogue: 0,0:00:50.99,0:00:53.59,Default,,0,0,0,,{\kf65}all {\kf65}the {\kf81}more {\kf49}so
 Dialogue: 0,0:00:53.59,0:00:55.82,Default,,0,0,0,,{\kf21}{\kf77}Following {\kf31}the {\kf54}moon's {\kf40}whim
-Dialogue: 0,0:00:55.82,0:00:57.62,Default,,0,0,0,,{\kf49}{\kf21}may {\kf10}I {\kf38}borrow {\kf27}your {\kf35}hand?
+Dialogue: 0,0:00:55.82,0:00:57.62,Default,,0,0,0,,{\kf30}may {\kf15}I {\kf52}borrow {\kf37}your {\kf46}hand?
 Dialogue: 0,0:00:57.62,0:00:58.29,Default,,0,0,0,,{\kf10}{\kf17}Just {\kf17}like {\kf23}that,
-Dialogue: 0,0:00:58.29,0:00:59.60,Default,,0,0,0,,{\kf21}{\kf18}the {\kf41}meridian {\kf13}of {\kf38}destiny
-Dialogue: 0,0:00:59.60,0:00:59.92,Default,,0,0,0,,{\kf32}{\kf1}Break
-Dialogue: 0,0:00:59.92,0:01:00.26,Default,,0,0,0,,{\kf34}{\kf1}through!
-Dialogue: 0,0:01:00.26,0:01:00.56,Default,,0,0,0,,{\kf30}{\kf1}through!
-Dialogue: 0,0:01:00.56,0:01:00.90,Default,,0,0,0,,{\kf24}{\kf10}through!
+Dialogue: 0,0:00:58.29,0:00:59.60,Default,,0,0,0,,{\kf21}the {\kf49}meridian {\kf16}of {\kf45}destiny
+Dialogue: 0,0:00:59.60,0:00:59.92,Default,,0,0,0,,{\kf32}Break
+Dialogue: 0,0:00:59.92,0:01:00.26,Default,,0,0,0,,{\kf34}through!
+Dialogue: 0,0:01:00.26,0:01:00.56,Default,,0,0,0,,{\kf30}through!
+Dialogue: 0,0:01:00.56,0:01:00.90,Default,,0,0,0,,{\kf34}through!
 Dialogue: 0,0:01:00.90,0:01:02.54,Default,,0,0,0,,{\kf13}{\kf21}I {\kf64}can't {\kf66}sleep
-Dialogue: 0,0:01:02.54,0:01:03.36,Default,,0,0,0,,{\kf38}{\kf13}Just {\kf13}like {\kf18}this,
-Dialogue: 0,0:01:03.36,0:01:04.95,Default,,0,0,0,,{\kf29}{\kf24}the {\kf43}border {\kf18}of {\kf45}Hourai
-Dialogue: 0,0:01:04.95,0:01:07.82,Default,,0,0,0,,{\kf35}{\kf52}slice {\kf34}it, {\kf26}no {\kf86}questions {\kf54}asked
+Dialogue: 0,0:01:02.54,0:01:03.36,Default,,0,0,0,,{\kf25}Just {\kf25}like {\kf32}this,
+Dialogue: 0,0:01:03.36,0:01:04.95,Default,,0,0,0,,{\kf30}the {\kf53}border {\kf22}of {\kf54}Hourai
+Dialogue: 0,0:01:04.95,0:01:07.82,Default,,0,0,0,,{\kf59}slice {\kf39}it, {\kf29}no {\kf98}questions {\kf62}asked
 Dialogue: 0,0:01:07.82,0:01:09.09,Default,,0,0,0,,{\kf11}{\kf54}Turning {\kf27}her {\kf35}back
-Dialogue: 0,0:01:09.09,0:01:12.66,Default,,0,0,0,,{\kf27}{\kf29}on {\kf38}the {\kf58}moon, {\kf38}the {\kf77}slender {\kf90}bamboo's
+Dialogue: 0,0:01:09.09,0:01:12.66,Default,,0,0,0,,{\kf31}on {\kf42}the {\kf63}moon, {\kf42}the {\kf84}slender {\kf95}bamboo's
 Dialogue: 0,0:01:12.66,0:01:13.85,Default,,0,0,0,,{\kf7}{\kf112}willful
-Dialogue: 0,0:01:13.85,0:01:15.04,Default,,0,0,0,,{\kf119}{\kf1}princess
-Dialogue: 0,0:01:15.04,0:01:15.69,Default,,0,0,0,,{\kf65}{\kf1}Ah
-Dialogue: 0,0:01:15.69,0:01:16.18,Default,,0,0,0,,{\kf49}{\kf1}So
-Dialogue: 0,0:01:16.18,0:01:16.57,Default,,0,0,0,,{\kf39}{\kf1}dear!
-Dialogue: 0,0:01:16.57,0:01:16.93,Default,,0,0,0,,{\kf36}{\kf1}dear!
-Dialogue: 0,0:01:16.93,0:01:17.23,Default,,0,0,0,,{\kf22}{\kf8}dear!
-Dialogue: 0,0:01:17.23,0:01:17.61,Default,,0,0,0,,{\kf36}{\kf2}(Yes!)
+Dialogue: 0,0:01:13.85,0:01:15.04,Default,,0,0,0,,{\kf119}princess
+Dialogue: 0,0:01:15.04,0:01:15.69,Default,,0,0,0,,{\kf65}Ah
+Dialogue: 0,0:01:15.69,0:01:16.18,Default,,0,0,0,,{\kf49}So
+Dialogue: 0,0:01:16.18,0:01:16.57,Default,,0,0,0,,{\kf39}dear!
+Dialogue: 0,0:01:16.57,0:01:16.93,Default,,0,0,0,,{\kf36}dear!
+Dialogue: 0,0:01:16.93,0:01:17.23,Default,,0,0,0,,{\kf30}dear!
+Dialogue: 0,0:01:17.23,0:01:17.61,Default,,0,0,0,,{\kf38}(Yes!)
 Dialogue: 0,0:01:36.65,0:01:38.94,Default,,0,0,0,,{\kf7}{\kf37}Be {\kf61}that {\kf37}as {\kf37}it {\kf50}may
 Dialogue: 0,0:01:38.94,0:01:40.03,Default,,0,0,0,,{\kf14}{\kf23}I've {\kf33}fallen {\kf14}in {\kf25}love
-Dialogue: 0,0:01:40.03,0:01:41.53,Default,,0,0,0,,{\kf48}{\kf19}and {\kf34}that's {\kf19}the {\kf30}truth
-Dialogue: 0,0:01:41.53,0:01:42.74,Default,,0,0,0,,{\kf44}{\kf43}Peerless {\kf34}beauty
-Dialogue: 0,0:01:42.74,0:01:43.87,Default,,0,0,0,,{\kf23}{\kf25}gifted {\kf10}in {\kf14}wit {\kf14}and {\kf27}virtue
+Dialogue: 0,0:01:40.03,0:01:41.53,Default,,0,0,0,,{\kf28}and {\kf50}that's {\kf28}the {\kf44}truth
+Dialogue: 0,0:01:41.53,0:01:42.74,Default,,0,0,0,,{\kf68}Peerless {\kf53}beauty
+Dialogue: 0,0:01:42.74,0:01:43.87,Default,,0,0,0,,{\kf31}gifted {\kf13}in {\kf18}wit {\kf18}and {\kf33}virtue
 Dialogue: 0,0:01:43.87,0:01:45.55,Default,,0,0,0,,{\kf7}{\kf10}a {\kf31}grand {\kf31}feast {\kf15}of {\kf25}four {\kf49}elements
-Dialogue: 0,0:01:45.55,0:01:46.19,Default,,0,0,0,,{\kf25}{\kf9}Now {\kf6}of {\kf9}all {\kf15}times
-Dialogue: 0,0:01:46.19,0:01:47.56,Default,,0,0,0,,{\kf28}{\kf14}the {\kf25}elixir {\kf10}of {\kf43}immortality {\kf17}and
-Dialogue: 0,0:01:47.56,0:01:48.96,Default,,0,0,0,,{\kf26}{\kf25}the {\kf38}smoke {\kf19}of {\kf32}Fuji
-Dialogue: 0,0:01:48.96,0:01:50.96,Default,,0,0,0,,{\kf115}{\kf49}smoldering {\kf13}as {\kf8}I {\kf15}am
+Dialogue: 0,0:01:45.55,0:01:46.19,Default,,0,0,0,,{\kf15}Now {\kf11}of {\kf15}all {\kf23}times
+Dialogue: 0,0:01:46.19,0:01:47.56,Default,,0,0,0,,{\kf18}the {\kf31}elixir {\kf13}of {\kf54}immortality {\kf21}and
+Dialogue: 0,0:01:47.56,0:01:48.96,Default,,0,0,0,,{\kf31}the {\kf46}smoke {\kf23}of {\kf40}Fuji
+Dialogue: 0,0:01:48.96,0:01:50.96,Default,,0,0,0,,{\kf115}smoldering {\kf31}as {\kf21}I {\kf33}am
 Dialogue: 0,0:01:50.96,0:01:52.34,Default,,0,0,0,,{\kf16}{\kf13}in {\kf21}this {\kf30}moment {\kf21}just {\kf17}for {\kf20}you
-Dialogue: 0,0:01:52.34,0:01:53.52,Default,,0,0,0,,{\kf44}{\kf22}Loving {\kf12}and {\kf19}being {\kf21}loved
-Dialogue: 0,0:01:53.52,0:01:56.14,Default,,0,0,0,,{\kf27}{\kf53}what {\kf64}shall {\kf21}I {\kf97}whisper?
+Dialogue: 0,0:01:52.34,0:01:53.52,Default,,0,0,0,,{\kf35}Loving {\kf20}and {\kf30}being {\kf33}loved
+Dialogue: 0,0:01:53.52,0:01:56.14,Default,,0,0,0,,{\kf59}what {\kf71}shall {\kf23}I {\kf109}whisper?
 Dialogue: 0,0:01:56.14,0:01:57.39,Default,,0,0,0,,{\kf6}{\kf119}Straightforwardly
-Dialogue: 0,0:01:57.39,0:01:58.28,Default,,0,0,0,,{\kf89}{\kf1}directly {\kf1}to {\kf1}you
-Dialogue: 0,0:01:58.28,0:02:00.90,Default,,0,0,0,,{\kf12}{\kf31}I {\kf93}shall {\kf126}declare
+Dialogue: 0,0:01:57.39,0:01:58.28,Default,,0,0,0,,{\kf50}directly {\kf16}to {\kf23}you
+Dialogue: 0,0:01:58.28,0:02:00.90,Default,,0,0,0,,{\kf32}I {\kf98}shall {\kf132}declare
 Dialogue: 0,0:02:00.90,0:02:02.18,Default,,0,0,0,,{\kf12}{\kf24}As {\kf41}your {\kf51}bride
-Dialogue: 0,0:02:02.18,0:02:03.07,Default,,0,0,0,,{\kf19}{\kf28}how {\kf42}about
-Dialogue: 0,0:02:03.07,0:02:04.73,Default,,0,0,0,,{\kf40}{\kf63}taking {\kf27}me {\kf36}in?
+Dialogue: 0,0:02:02.18,0:02:03.07,Default,,0,0,0,,{\kf35}how {\kf54}about
+Dialogue: 0,0:02:03.07,0:02:04.73,Default,,0,0,0,,{\kf83}taking {\kf35}me {\kf48}in?
 Dialogue: 0,0:02:04.73,0:02:05.47,Default,,0,0,0,,{\kf18}{\kf17}Just {\kf17}like {\kf22}that,
-Dialogue: 0,0:02:05.47,0:02:06.83,Default,,0,0,0,,{\kf19}{\kf13}the {\kf17}loop {\kf17}line {\kf10}of {\kf24}heaven {\kf13}and {\kf23}earth
-Dialogue: 0,0:02:06.83,0:02:07.19,Default,,0,0,0,,{\kf36}{\kf1}Break
-Dialogue: 0,0:02:07.19,0:02:07.45,Default,,0,0,0,,{\kf26}{\kf1}through!
-Dialogue: 0,0:02:07.45,0:02:07.76,Default,,0,0,0,,{\kf31}{\kf1}through!
-Dialogue: 0,0:02:07.76,0:02:08.16,Default,,0,0,0,,{\kf25}{\kf15}through!
+Dialogue: 0,0:02:05.47,0:02:06.83,Default,,0,0,0,,{\kf16}the {\kf20}loop {\kf20}line {\kf12}of {\kf28}heaven {\kf16}and {\kf24}earth
+Dialogue: 0,0:02:06.83,0:02:07.19,Default,,0,0,0,,{\kf36}Break
+Dialogue: 0,0:02:07.19,0:02:07.45,Default,,0,0,0,,{\kf26}through!
+Dialogue: 0,0:02:07.45,0:02:07.76,Default,,0,0,0,,{\kf31}through!
+Dialogue: 0,0:02:07.76,0:02:08.16,Default,,0,0,0,,{\kf40}through!
 Dialogue: 0,0:02:08.16,0:02:09.78,Default,,0,0,0,,{\kf8}{\kf22}I {\kf66}can't {\kf66}sleep
-Dialogue: 0,0:02:09.78,0:02:10.53,Default,,0,0,0,,{\kf29}{\kf14}Just {\kf14}like {\kf18}this,
-Dialogue: 0,0:02:10.53,0:02:12.95,Default,,0,0,0,,{\kf45}{\kf47}rather {\kf33}than {\kf13}a {\kf47}boring {\kf57}freedom
+Dialogue: 0,0:02:09.78,0:02:10.53,Default,,0,0,0,,{\kf23}Just {\kf23}like {\kf29}this,
+Dialogue: 0,0:02:10.53,0:02:12.95,Default,,0,0,0,,{\kf58}rather {\kf41}than {\kf16}a {\kf58}boring {\kf69}freedom
 Dialogue: 0,0:02:12.95,0:02:15.03,Default,,0,0,0,,{\kf7}{\kf35}come {\kf57}rushing {\kf35}into {\kf28}the {\kf46}chaos
 Dialogue: 0,0:02:15.03,0:02:16.35,Default,,0,0,0,,{\kf9}{\kf57}Turning {\kf28}her {\kf38}back
-Dialogue: 0,0:02:16.35,0:02:19.74,Default,,0,0,0,,{\kf22}{\kf27}on {\kf37}the {\kf55}moon, {\kf37}the {\kf74}slender {\kf87}bamboo's
+Dialogue: 0,0:02:16.35,0:02:19.74,Default,,0,0,0,,{\kf29}on {\kf39}the {\kf59}moon, {\kf39}the {\kf79}slender {\kf94}bamboo's
 Dialogue: 0,0:02:19.74,0:02:21.32,Default,,0,0,0,,{\kf21}{\kf137}willful
-Dialogue: 0,0:02:21.32,0:02:22.21,Default,,0,0,0,,{\kf89}{\kf1}me
-Dialogue: 0,0:02:22.21,0:02:23.44,Default,,0,0,0,,{\kf123}{\kf1}Forgive {\kf1}me
-Dialogue: 0,0:02:23.44,0:02:23.81,Default,,0,0,0,,{\kf37}{\kf1}okay!
-Dialogue: 0,0:02:23.81,0:02:24.12,Default,,0,0,0,,{\kf31}{\kf1}okay!
-Dialogue: 0,0:02:24.12,0:02:24.39,Default,,0,0,0,,{\kf24}{\kf3}okay!
-Dialogue: 0,0:02:24.39,0:02:24.82,Default,,0,0,0,,{\kf41}{\kf2}(Yes!)
+Dialogue: 0,0:02:21.32,0:02:22.21,Default,,0,0,0,,{\kf89}me
+Dialogue: 0,0:02:22.21,0:02:23.44,Default,,0,0,0,,{\kf89}Forgive {\kf34}me
+Dialogue: 0,0:02:23.44,0:02:23.81,Default,,0,0,0,,{\kf37}okay!
+Dialogue: 0,0:02:23.81,0:02:24.12,Default,,0,0,0,,{\kf31}okay!
+Dialogue: 0,0:02:24.12,0:02:24.39,Default,,0,0,0,,{\kf27}okay!
+Dialogue: 0,0:02:24.39,0:02:24.82,Default,,0,0,0,,{\kf43}(Yes!)
 Dialogue: 0,0:02:34.25,0:02:35.48,Default,,0,0,0,,{\kf6}{\kf41}Toss {\kf41}that {\kf35}one
-Dialogue: 0,0:02:35.48,0:02:36.61,Default,,0,0,0,,{\kf40}{\kf39}right {\kf34}away
-Dialogue: 0,0:02:36.61,0:02:37.84,Default,,0,0,0,,{\kf40}{\kf25}and {\kf31}this {\kf27}one
-Dialogue: 0,0:02:37.84,0:02:39.02,Default,,0,0,0,,{\kf20}{\kf19}I {\kf49}want {\kf30}it
+Dialogue: 0,0:02:35.48,0:02:36.61,Default,,0,0,0,,{\kf61}right {\kf52}away
+Dialogue: 0,0:02:36.61,0:02:37.84,Default,,0,0,0,,{\kf37}and {\kf47}this {\kf39}one
+Dialogue: 0,0:02:37.84,0:02:39.02,Default,,0,0,0,,{\kf23}I {\kf59}want {\kf36}it
 Dialogue: 0,0:02:39.02,0:02:40.28,Default,,0,0,0,,{\kf12}{\kf40}Toss {\kf40}that {\kf34}one
-Dialogue: 0,0:02:40.28,0:02:41.47,Default,,0,0,0,,{\kf40}{\kf43}right {\kf36}away
-Dialogue: 0,0:02:41.47,0:02:42.66,Default,,0,0,0,,{\kf12}{\kf32}and {\kf41}this {\kf34}one
-Dialogue: 0,0:02:42.66,0:02:43.37,Default,,0,0,0,,{\kf39}{\kf17}"Knock, {\kf15}knock"
-Dialogue: 0,0:02:43.37,0:02:43.87,Default,,0,0,0,,{\kf2}{\kf48}"Hm?"
+Dialogue: 0,0:02:40.28,0:02:41.47,Default,,0,0,0,,{\kf64}right {\kf55}away
+Dialogue: 0,0:02:41.47,0:02:42.66,Default,,0,0,0,,{\kf36}and {\kf45}this {\kf38}one
+Dialogue: 0,0:02:42.66,0:02:43.37,Default,,0,0,0,,{\kf37}"Knock, {\kf34}knock"
+Dialogue: 0,0:02:43.37,0:02:43.87,Default,,0,0,0,,{\kf50}"Hm?"
 Dialogue: 0,0:02:43.87,0:02:45.09,Default,,0,0,0,,{\kf4}{\kf14}I {\kf36}want {\kf36}that {\kf32}one
-Dialogue: 0,0:02:45.09,0:02:46.20,Default,,0,0,0,,{\kf17}{\kf35}as {\kf59}well
-Dialogue: 0,0:02:46.20,0:02:47.46,Default,,0,0,0,,{\kf56}{\kf16}and {\kf20}this {\kf16}one {\kf18}too
-Dialogue: 0,0:02:47.46,0:02:47.82,Default,,0,0,0,,{\kf36}{\kf1}I!
-Dialogue: 0,0:02:47.82,0:02:48.12,Default,,0,0,0,,{\kf30}{\kf1}want!
-Dialogue: 0,0:02:48.12,0:02:48.40,Default,,0,0,0,,{\kf28}{\kf1}it!
+Dialogue: 0,0:02:45.09,0:02:46.20,Default,,0,0,0,,{\kf41}as {\kf70}well
+Dialogue: 0,0:02:46.20,0:02:47.46,Default,,0,0,0,,{\kf29}and {\kf37}this {\kf29}one {\kf31}too
+Dialogue: 0,0:02:47.46,0:02:47.82,Default,,0,0,0,,{\kf36}I!
+Dialogue: 0,0:02:47.82,0:02:48.12,Default,,0,0,0,,{\kf30}want!
+Dialogue: 0,0:02:48.12,0:02:48.40,Default,,0,0,0,,{\kf28}it!
 Dialogue: 0,0:02:48.40,0:02:48.72,Default,,0,0,0,,{\kf5}{\kf27}all!
-Dialogue: 0,0:02:48.72,0:02:49.81,Default,,0,0,0,,{\kf46}{\kf7}I {\kf19}want {\kf19}that {\kf18}one
-Dialogue: 0,0:02:49.81,0:02:51.04,Default,,0,0,0,,{\kf13}{\kf41}as {\kf69}well
-Dialogue: 0,0:02:51.04,0:02:51.37,Default,,0,0,0,,{\kf33}{\kf1}h
-Dialogue: 0,0:02:51.37,0:02:51.72,Default,,0,0,0,,{\kf35}{\kf1}r
-Dialogue: 0,0:02:51.72,0:02:52.02,Default,,0,0,0,,{\kf30}{\kf1}h
-Dialogue: 0,0:02:52.02,0:02:52.28,Default,,0,0,0,,{\kf26}{\kf1}r
-Dialogue: 0,0:02:52.28,0:02:52.55,Default,,0,0,0,,{\kf26}{\kf1}h
-Dialogue: 0,0:02:52.55,0:02:52.91,Default,,0,0,0,,{\kf36}{\kf1}r
-Dialogue: 0,0:02:52.91,0:02:53.21,Default,,0,0,0,,{\kf30}{\kf1}h
-Dialogue: 0,0:02:53.21,0:02:53.54,Default,,0,0,0,,{\kf33}{\kf1}r
-Dialogue: 0,0:02:53.54,0:02:55.11,Default,,0,0,0,,{\kf128}{\kf29}r...
+Dialogue: 0,0:02:48.72,0:02:49.81,Default,,0,0,0,,{\kf13}I {\kf34}want {\kf34}that {\kf28}one
+Dialogue: 0,0:02:49.81,0:02:51.04,Default,,0,0,0,,{\kf46}as {\kf77}well
+Dialogue: 0,0:02:51.04,0:02:51.37,Default,,0,0,0,,{\kf33}h
+Dialogue: 0,0:02:51.37,0:02:51.72,Default,,0,0,0,,{\kf35}r
+Dialogue: 0,0:02:51.72,0:02:52.02,Default,,0,0,0,,{\kf30}h
+Dialogue: 0,0:02:52.02,0:02:52.28,Default,,0,0,0,,{\kf26}r
+Dialogue: 0,0:02:52.28,0:02:52.55,Default,,0,0,0,,{\kf27}h
+Dialogue: 0,0:02:52.55,0:02:52.91,Default,,0,0,0,,{\kf36}r
+Dialogue: 0,0:02:52.91,0:02:53.21,Default,,0,0,0,,{\kf30}h
+Dialogue: 0,0:02:53.21,0:02:53.54,Default,,0,0,0,,{\kf33}r
+Dialogue: 0,0:02:53.54,0:02:55.11,Default,,0,0,0,,{\kf157}r...
 Dialogue: 0,0:02:55.11,0:02:55.88,Default,,0,0,0,,{\kf23}{\kf15}I {\kf39}know
-Dialogue: 0,0:02:55.88,0:02:56.94,Default,,0,0,0,,{\kf85}{\kf9}searching {\kf3}for {\kf9}freedom
+Dialogue: 0,0:02:55.88,0:02:56.94,Default,,0,0,0,,{\kf48}searching {\kf19}for {\kf39}freedom
 Dialogue: 0,0:02:56.94,0:02:57.72,Default,,0,0,0,,{\kf5}{\kf36}something {\kf18}like {\kf19}that
-Dialogue: 0,0:02:57.72,0:02:58.55,Default,,0,0,0,,{\kf12}{\kf15}at {\kf25}this {\kf31}point
-Dialogue: 0,0:02:58.55,0:03:00.19,Default,,0,0,0,,{\kf20}{\kf30}is {\kf114}ridiculous
+Dialogue: 0,0:02:57.72,0:02:58.55,Default,,0,0,0,,{\kf17}at {\kf29}this {\kf37}point
+Dialogue: 0,0:02:58.55,0:03:00.19,Default,,0,0,0,,{\kf35}is {\kf129}ridiculous
 Dialogue: 0,0:03:00.19,0:03:01.73,Default,,0,0,0,,{\kf9}{\kf30}Into {\kf24}the {\kf30}next {\kf30}cage {\kf31}over
-Dialogue: 0,0:03:01.73,0:03:03.20,Default,,0,0,0,,{\kf47}{\kf25}having {\kf25}hopped {\kf22}right {\kf28}across
+Dialogue: 0,0:03:01.73,0:03:03.20,Default,,0,0,0,,{\kf38}having {\kf38}hopped {\kf32}right {\kf39}across
 Dialogue: 0,0:03:03.20,0:03:04.73,Default,,0,0,0,,{\kf8}{\kf36}aren't {\kf15}we {\kf25}just {\kf25}like {\kf10}a {\kf34}bird?
 Dialogue: 0,0:03:04.73,0:03:05.46,Default,,0,0,0,,{\kf21}{\kf14}I {\kf38}know
-Dialogue: 0,0:03:05.46,0:03:06.38,Default,,0,0,0,,{\kf23}{\kf10}no {\kf24}matter {\kf17}what {\kf6}I {\kf12}do
-Dialogue: 0,0:03:06.38,0:03:08.05,Default,,0,0,0,,{\kf33}{\kf18}the {\kf23}kind {\kf18}you {\kf23}find {\kf52}everywhere
-Dialogue: 0,0:03:08.05,0:03:09.78,Default,,0,0,0,,{\kf117}{\kf14}an {\kf42}antinomy
-Dialogue: 0,0:03:09.78,0:03:10.27,Default,,0,0,0,,{\kf20}{\kf5}In {\kf11}other {\kf13}words
-Dialogue: 0,0:03:10.27,0:03:11.93,Default,,0,0,0,,{\kf32}{\kf24}with {\kf19}all {\kf14}my {\kf29}heart {\kf19}and {\kf29}soul
-Dialogue: 0,0:03:11.93,0:03:12.80,Default,,0,0,0,,{\kf40}{\kf11}this {\kf18}present {\kf18}moment
+Dialogue: 0,0:03:05.46,0:03:06.38,Default,,0,0,0,,{\kf13}no {\kf32}matter {\kf23}what {\kf9}I {\kf15}do
+Dialogue: 0,0:03:06.38,0:03:08.05,Default,,0,0,0,,{\kf23}the {\kf28}kind {\kf23}you {\kf28}find {\kf65}everywhere
+Dialogue: 0,0:03:08.05,0:03:09.78,Default,,0,0,0,,{\kf43}an {\kf130}antinomy
+Dialogue: 0,0:03:09.78,0:03:10.27,Default,,0,0,0,,{\kf9}In {\kf19}other {\kf21}words
+Dialogue: 0,0:03:10.27,0:03:11.93,Default,,0,0,0,,{\kf30}with {\kf24}all {\kf18}my {\kf36}heart {\kf24}and {\kf34}soul
+Dialogue: 0,0:03:11.93,0:03:12.80,Default,,0,0,0,,{\kf21}this {\kf34}present {\kf32}moment
 Dialogue: 0,0:03:12.80,0:03:15.06,Default,,0,0,0,,{\kf9}{\kf72}is {\kf145}never
 Dialogue: 0,0:03:15.06,0:03:15.73,Default,,0,0,0,,{\kf11}{\kf56}a
-Dialogue: 0,0:03:15.73,0:03:16.33,Default,,0,0,0,,{\kf59}{\kf1}lie
-Dialogue: 0,0:03:16.33,0:03:16.90,Default,,0,0,0,,{\kf57}{\kf1}at
+Dialogue: 0,0:03:15.73,0:03:16.33,Default,,0,0,0,,{\kf60}lie
+Dialogue: 0,0:03:16.33,0:03:16.90,Default,,0,0,0,,{\kf57}at
 Dialogue: 0,0:03:16.90,0:03:17.45,Default,,0,0,0,,{\kf4}{\kf51}all
 Dialogue: 0,0:03:17.45,0:03:18.81,Default,,0,0,0,,{\kf5}{\kf21}The {\kf49}meridian {\kf16}of {\kf45}destiny
-Dialogue: 0,0:03:18.81,0:03:19.16,Default,,0,0,0,,{\kf35}{\kf1}Break
-Dialogue: 0,0:03:19.16,0:03:19.43,Default,,0,0,0,,{\kf27}{\kf1}through!
-Dialogue: 0,0:03:19.43,0:03:19.74,Default,,0,0,0,,{\kf31}{\kf1}through!
-Dialogue: 0,0:03:19.74,0:03:20.14,Default,,0,0,0,,{\kf22}{\kf18}through!
+Dialogue: 0,0:03:18.81,0:03:19.16,Default,,0,0,0,,{\kf35}Break
+Dialogue: 0,0:03:19.16,0:03:19.43,Default,,0,0,0,,{\kf27}through!
+Dialogue: 0,0:03:19.43,0:03:19.74,Default,,0,0,0,,{\kf31}through!
+Dialogue: 0,0:03:19.74,0:03:20.14,Default,,0,0,0,,{\kf40}through!
 Dialogue: 0,0:03:20.14,0:03:21.81,Default,,0,0,0,,{\kf10}{\kf22}I {\kf67}can't {\kf68}sleep
 Dialogue: 0,0:03:21.81,0:03:22.55,Default,,0,0,0,,{\kf7}{\kf20}Just {\kf20}like {\kf27}this,
-Dialogue: 0,0:03:22.55,0:03:24.22,Default,,0,0,0,,{\kf31}{\kf25}the {\kf45}border {\kf19}of {\kf47}Hourai
-Dialogue: 0,0:03:24.22,0:03:26.90,Default,,0,0,0,,{\kf27}{\kf49}slice {\kf33}it, {\kf24}no {\kf83}questions {\kf52}asked
+Dialogue: 0,0:03:22.55,0:03:24.22,Default,,0,0,0,,{\kf31}the {\kf55}border {\kf23}of {\kf58}Hourai
+Dialogue: 0,0:03:24.22,0:03:26.90,Default,,0,0,0,,{\kf55}slice {\kf36}it, {\kf27}no {\kf92}questions {\kf58}asked
 Dialogue: 0,0:03:26.90,0:03:28.22,Default,,0,0,0,,{\kf22}{\kf51}Turning {\kf25}her {\kf34}back
-Dialogue: 0,0:03:28.22,0:03:31.80,Default,,0,0,0,,{\kf31}{\kf28}on {\kf38}the {\kf57}moon, {\kf38}the {\kf76}slender {\kf90}bamboo's
+Dialogue: 0,0:03:28.22,0:03:31.80,Default,,0,0,0,,{\kf31}on {\kf42}the {\kf63}moon, {\kf42}the {\kf84}slender {\kf96}bamboo's
 Dialogue: 0,0:03:31.80,0:03:33.09,Default,,0,0,0,,{\kf13}{\kf116}Majestic
-Dialogue: 0,0:03:33.09,0:03:34.30,Default,,0,0,0,,{\kf23}{\kf39}and {\kf59}proud
-Dialogue: 0,0:03:34.30,0:03:35.77,Default,,0,0,0,,{\kf147}{\kf1}in {\kf1}the {\kf1}East
-Dialogue: 0,0:03:35.77,0:03:36.65,Default,,0,0,0,,{\kf22}{\kf66}undefeated
-Dialogue: 0,0:03:36.65,0:03:37.81,Default,,0,0,0,,{\kf116}{\kf1}willful
-Dialogue: 0,0:03:37.81,0:03:39.10,Default,,0,0,0,,{\kf129}{\kf1}princess
-Dialogue: 0,0:03:39.10,0:03:39.64,Default,,0,0,0,,{\kf54}{\kf1}Ah
-Dialogue: 0,0:03:39.64,0:03:40.36,Default,,0,0,0,,{\kf72}{\kf1}So
-Dialogue: 0,0:03:40.36,0:03:40.64,Default,,0,0,0,,{\kf28}{\kf1}dear!
-Dialogue: 0,0:03:40.64,0:03:40.94,Default,,0,0,0,,{\kf30}{\kf1}dear!
-Dialogue: 0,0:03:40.94,0:03:41.24,Default,,0,0,0,,{\kf23}{\kf7}dear!
-Dialogue: 0,0:03:41.24,0:03:41.62,Default,,0,0,0,,{\kf38}{\kf1}(Yes!)
+Dialogue: 0,0:03:33.09,0:03:34.30,Default,,0,0,0,,{\kf48}and {\kf73}proud
+Dialogue: 0,0:03:34.30,0:03:35.77,Default,,0,0,0,,{\kf36}in {\kf49}the {\kf62}East
+Dialogue: 0,0:03:35.77,0:03:36.65,Default,,0,0,0,,{\kf88}undefeated
+Dialogue: 0,0:03:36.65,0:03:37.81,Default,,0,0,0,,{\kf116}willful
+Dialogue: 0,0:03:37.81,0:03:39.10,Default,,0,0,0,,{\kf129}princess
+Dialogue: 0,0:03:39.10,0:03:39.64,Default,,0,0,0,,{\kf54}Ah
+Dialogue: 0,0:03:39.64,0:03:40.36,Default,,0,0,0,,{\kf72}So
+Dialogue: 0,0:03:40.36,0:03:40.64,Default,,0,0,0,,{\kf28}dear!
+Dialogue: 0,0:03:40.64,0:03:40.94,Default,,0,0,0,,{\kf30}dear!
+Dialogue: 0,0:03:40.94,0:03:41.24,Default,,0,0,0,,{\kf30}dear!
+Dialogue: 0,0:03:41.24,0:03:41.62,Default,,0,0,0,,{\kf38}(Yes!)

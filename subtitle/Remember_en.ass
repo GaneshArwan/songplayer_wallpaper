@@ -17,62 +17,62 @@ Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:06.70,0:00:10.29,Default,,0,0,0,,{\kf26}{\kf25}A {\kf115}notebook {\kf128}gathering {\kf65}dust
 Dialogue: 0,0:00:10.29,0:00:12.40,Default,,0,0,0,,{\kf8}{\kf29}As {\kf38}for {\kf67}what's {\kf69}inside
-Dialogue: 0,0:00:12.40,0:00:15.45,Default,,0,0,0,,{\kf9}{\kf20}I {\kf61}don't {\kf71}really {\kf102}remember, {\kf42}yet
+Dialogue: 0,0:00:12.40,0:00:15.45,Default,,0,0,0,,{\kf21}I {\kf63}don't {\kf73}really {\kf105}remember, {\kf43}yet
 Dialogue: 0,0:00:15.45,0:00:18.83,Default,,0,0,0,,{\kf10}{\kf38}A {\kf173}hesitant {\kf117}piano
 Dialogue: 0,0:00:18.83,0:00:21.70,Default,,0,0,0,,{\kf7}{\kf97}Lightly {\kf73}sweet {\kf110}pancakes
 Dialogue: 0,0:00:21.70,0:00:25.54,Default,,0,0,0,,{\kf9}{\kf142}Somehow {\kf53}so {\kf180}nostalgic
 Dialogue: 0,0:00:26.70,0:00:29.58,Default,,0,0,0,,{\kf9}{\kf44}An {\kf146}uncertain {\kf89}story
-Dialogue: 0,0:00:29.58,0:00:32.32,Default,,0,0,0,,{\kf26}{\kf66}Trying {\kf28}to {\kf47}walk {\kf76}through {\kf31}it
+Dialogue: 0,0:00:29.58,0:00:32.32,Default,,0,0,0,,{\kf73}Trying {\kf31}to {\kf52}walk {\kf84}through {\kf34}it
 Dialogue: 0,0:00:32.32,0:00:35.23,Default,,0,0,0,,{\kf19}{\kf45}Not {\kf22}a {\kf79}single {\kf68}thing {\kf58}well
-Dialogue: 0,0:00:35.23,0:00:37.68,Default,,0,0,0,,{\kf70}{\kf58}Could {\kf19}I {\kf48}ever {\kf50}draw
+Dialogue: 0,0:00:35.23,0:00:37.68,Default,,0,0,0,,{\kf81}Could {\kf27}I {\kf68}ever {\kf69}draw
 Dialogue: 0,0:00:37.68,0:00:40.93,Default,,0,0,0,,{\kf18}{\kf70}Tears {\kf70}begin {\kf35}to {\kf70}spill {\kf62}over
-Dialogue: 0,0:00:40.93,0:00:43.29,Default,,0,0,0,,{\kf73}{\kf28}And {\kf14}I {\kf42}start {\kf21}to {\kf58}realize
+Dialogue: 0,0:00:40.93,0:00:43.29,Default,,0,0,0,,{\kf41}And {\kf20}I {\kf61}start {\kf30}to {\kf84}realize
 Dialogue: 0,0:00:43.29,0:00:46.65,Default,,0,0,0,,{\kf12}{\kf70}Into {\kf98}today, {\kf112}growing {\kf44}up
-Dialogue: 0,0:00:46.65,0:00:50.04,Default,,0,0,0,,{\kf30}{\kf46}Is {\kf92}right {\kf92}where {\kf30}I {\kf49}am
+Dialogue: 0,0:00:46.65,0:00:50.04,Default,,0,0,0,,{\kf50}Is {\kf101}right {\kf101}where {\kf33}I {\kf54}am
 Dialogue: 0,0:00:51.01,0:00:53.96,Default,,0,0,0,,{\kf22}{\kf43}Of {\kf57}the {\kf114}setting {\kf59}sun
-Dialogue: 0,0:00:53.96,0:00:56.85,Default,,0,0,0,,{\kf60}{\kf66}Beyond {\kf28}it {\kf47}lies {\kf38}the {\kf50}dawn
+Dialogue: 0,0:00:53.96,0:00:56.85,Default,,0,0,0,,{\kf84}Beyond {\kf36}it {\kf60}lies {\kf48}the {\kf61}dawn
 Dialogue: 0,0:00:56.85,0:00:59.49,Default,,0,0,0,,{\kf12}{\kf100}Shining {\kf63}down {\kf37}on {\kf52}you
-Dialogue: 0,0:00:59.49,0:01:02.54,Default,,0,0,0,,{\kf31}{\kf32}The {\kf48}stars {\kf40}keep {\kf64}turning {\kf40}once {\kf50}again
+Dialogue: 0,0:00:59.49,0:01:02.54,Default,,0,0,0,,{\kf35}The {\kf53}stars {\kf44}keep {\kf71}turning {\kf44}once {\kf58}again
 Dialogue: 0,0:01:02.54,0:01:05.29,Default,,0,0,0,,{\kf14}{\kf59}Your {\kf71}small {\kf83}wishes {\kf48}are
-Dialogue: 0,0:01:05.29,0:01:08.28,Default,,0,0,0,,{\kf35}{\kf33}A {\kf82}sure {\kf149}signpost
+Dialogue: 0,0:01:05.29,0:01:08.28,Default,,0,0,0,,{\kf37}A {\kf93}sure {\kf169}signpost
 Dialogue: 0,0:01:08.28,0:01:10.93,Default,,0,0,0,,{\kf14}{\kf26}A {\kf105}smiling {\kf120}tomorrow
-Dialogue: 0,0:01:10.93,0:01:15.57,Default,,0,0,0,,{\kf40}{\kf47}Is {\kf109}surely {\kf94}right {\kf109}beside {\kf65}you
+Dialogue: 0,0:01:10.93,0:01:15.57,Default,,0,0,0,,{\kf51}Is {\kf120}surely {\kf103}right {\kf120}beside {\kf70}you
 Dialogue: 0,0:01:18.14,0:01:21.66,Default,,0,0,0,,{\kf25}{\kf109}Yearned {\kf54}for {\kf109}without {\kf55}end
-Dialogue: 0,0:01:21.66,0:01:23.83,Default,,0,0,0,,{\kf13}{\kf136}Someone's {\kf68}back
+Dialogue: 0,0:01:21.66,0:01:23.83,Default,,0,0,0,,{\kf144}Someone's {\kf73}back
 Dialogue: 0,0:01:23.83,0:01:26.91,Default,,0,0,0,,{\kf11}{\kf55}Even {\kf33}if {\kf33}it {\kf77}drifts {\kf44}far {\kf55}away
 Dialogue: 0,0:01:26.91,0:01:30.25,Default,,0,0,0,,{\kf7}{\kf43}A {\kf130}muddy {\kf154}puddle
-Dialogue: 0,0:01:30.25,0:01:33.08,Default,,0,0,0,,{\kf84}{\kf39}Will {\kf31}dry {\kf23}up {\kf71}someday, {\kf35}and
+Dialogue: 0,0:01:30.25,0:01:33.08,Default,,0,0,0,,{\kf56}Will {\kf45}dry {\kf33}up {\kf101}someday, {\kf48}and
 Dialogue: 0,0:01:33.08,0:01:36.52,Default,,0,0,0,,{\kf11}{\kf22}A {\kf91}rainbow {\kf57}will {\kf57}arch {\kf106}overhead
 Dialogue: 0,0:01:38.25,0:01:41.15,Default,,0,0,0,,{\kf15}{\kf45}If {\kf45}it {\kf76}ever {\kf109}breaks
-Dialogue: 0,0:01:41.15,0:01:44.00,Default,,0,0,0,,{\kf78}{\kf56}Let's {\kf37}fix {\kf37}the {\kf77}bicycle
+Dialogue: 0,0:01:41.15,0:01:44.00,Default,,0,0,0,,{\kf77}Let's {\kf51}fix {\kf51}the {\kf106}bicycle
 Dialogue: 0,0:01:44.00,0:01:46.65,Default,,0,0,0,,{\kf9}{\kf42}If {\kf71}they {\kf71}ever {\kf72}wilt
-Dialogue: 0,0:01:46.65,0:01:49.69,Default,,0,0,0,,{\kf44}{\kf67}Let's {\kf67}water {\kf45}the {\kf81}petals
+Dialogue: 0,0:01:46.65,0:01:49.69,Default,,0,0,0,,{\kf79}Let's {\kf79}water {\kf52}the {\kf94}petals
 Dialogue: 0,0:01:49.69,0:01:52.46,Default,,0,0,0,,{\kf14}{\kf119}Your {\kf144}world
-Dialogue: 0,0:01:52.46,0:01:55.31,Default,,0,0,0,,{\kf100}{\kf37}Does {\kf29}not {\kf29}end {\kf44}right {\kf46}there
+Dialogue: 0,0:01:52.46,0:01:55.31,Default,,0,0,0,,{\kf57}Does {\kf45}not {\kf45}end {\kf68}right {\kf70}there
 Dialogue: 0,0:01:55.31,0:01:58.11,Default,,0,0,0,,{\kf23}{\kf158}Radiant {\kf99}days
 Dialogue: 0,0:01:58.11,0:02:02.70,Default,,0,0,0,,{\kf10}{\kf59}Are {\kf119}waiting {\kf59}for {\kf59}you {\kf153}somewhere
 Dialogue: 0,0:02:12.41,0:02:15.24,Default,,0,0,0,,{\kf9}{\kf65}That {\kf117}precious {\kf92}melody
-Dialogue: 0,0:02:15.24,0:02:18.52,Default,,0,0,0,,{\kf27}{\kf45}Is {\kf90}still {\kf120}flowing {\kf46}on
+Dialogue: 0,0:02:15.24,0:02:18.52,Default,,0,0,0,,{\kf49}Is {\kf98}still {\kf131}flowing {\kf50}on
 Dialogue: 0,0:02:18.52,0:02:23.88,Default,,0,0,0,,{\kf6}{\kf206}Inside {\kf147}your {\kf177}heart
 Dialogue: 0,0:02:23.88,0:02:26.72,Default,,0,0,0,,{\kf6}{\kf102}Unbroken, {\kf51}like {\kf20}a {\kf105}heartbeat
-Dialogue: 0,0:02:26.72,0:02:29.10,Default,,0,0,0,,{\kf119}{\kf119}Overflowing
-Dialogue: 0,0:02:29.10,0:02:35.28,Default,,0,0,0,,{\kf25}{\kf98}La {\kf98}la {\kf98}la {\kf98}la {\kf201}la...
+Dialogue: 0,0:02:26.72,0:02:29.10,Default,,0,0,0,,{\kf238}Overflowing
+Dialogue: 0,0:02:29.10,0:02:35.28,Default,,0,0,0,,{\kf103}La {\kf103}la {\kf103}la {\kf103}la {\kf206}la...
 Dialogue: 0,0:02:35.28,0:02:38.15,Default,,0,0,0,,{\kf9}{\kf48}The {\kf72}story {\kf24}I {\kf84}longed {\kf50}for
-Dialogue: 0,0:02:38.15,0:02:40.97,Default,,0,0,0,,{\kf26}{\kf68}Trying {\kf29}to {\kf49}walk {\kf78}through {\kf32}it
+Dialogue: 0,0:02:38.15,0:02:40.97,Default,,0,0,0,,{\kf75}Trying {\kf32}to {\kf54}walk {\kf86}through {\kf35}it
 Dialogue: 0,0:02:40.97,0:02:43.81,Default,,0,0,0,,{\kf12}{\kf45}Not {\kf22}a {\kf79}single {\kf68}thing {\kf58}well
-Dialogue: 0,0:02:43.81,0:02:46.25,Default,,0,0,0,,{\kf69}{\kf58}Could {\kf19}I {\kf48}ever {\kf50}draw
+Dialogue: 0,0:02:43.81,0:02:46.25,Default,,0,0,0,,{\kf81}Could {\kf27}I {\kf67}ever {\kf69}draw
 Dialogue: 0,0:02:46.25,0:02:48.31,Default,,0,0,0,,{\kf17}{\kf110}That's {\kf79}okay
-Dialogue: 0,0:02:48.31,0:02:51.84,Default,,0,0,0,,{\kf71}{\kf98}Believe {\kf61}that {\kf61}it's {\kf62}okay
+Dialogue: 0,0:02:48.31,0:02:51.84,Default,,0,0,0,,{\kf122}Believe {\kf76}that {\kf76}it's {\kf79}okay
 Dialogue: 0,0:02:51.84,0:02:53.26,Default,,0,0,0,,{\kf13}{\kf51}All {\kf78}alone
-Dialogue: 0,0:02:53.26,0:02:58.61,Default,,0,0,0,,{\kf107}{\kf61}Even {\kf36}if {\kf48}you {\kf61}look {\kf36}up {\kf36}at {\kf48}the {\kf48}sky {\kf54}now
+Dialogue: 0,0:02:53.26,0:02:58.61,Default,,0,0,0,,{\kf76}Even {\kf45}if {\kf61}you {\kf76}look {\kf45}up {\kf45}at {\kf61}the {\kf61}sky {\kf65}now
 Dialogue: 0,0:02:59.74,0:03:02.59,Default,,0,0,0,,{\kf6}{\kf44}Of {\kf58}the {\kf117}setting {\kf60}sun
-Dialogue: 0,0:03:02.59,0:03:05.46,Default,,0,0,0,,{\kf55}{\kf67}Beyond {\kf29}it {\kf48}lies {\kf38}the {\kf50}dawn
+Dialogue: 0,0:03:02.59,0:03:05.46,Default,,0,0,0,,{\kf83}Beyond {\kf35}it {\kf59}lies {\kf47}the {\kf63}dawn
 Dialogue: 0,0:03:05.46,0:03:08.11,Default,,0,0,0,,{\kf8}{\kf102}Shining {\kf64}down {\kf38}on {\kf53}you
-Dialogue: 0,0:03:08.11,0:03:11.27,Default,,0,0,0,,{\kf27}{\kf34}The {\kf51}stars {\kf42}keep {\kf68}turning {\kf42}once {\kf52}again
-Dialogue: 0,0:03:11.27,0:03:14.03,Default,,0,0,0,,{\kf23}{\kf57}Your {\kf69}small {\kf80}wishes {\kf47}are
+Dialogue: 0,0:03:08.11,0:03:11.27,Default,,0,0,0,,{\kf37}The {\kf55}stars {\kf46}keep {\kf74}turning {\kf46}once {\kf58}again
+Dialogue: 0,0:03:11.27,0:03:14.03,Default,,0,0,0,,{\kf62}Your {\kf75}small {\kf87}wishes {\kf52}are
 Dialogue: 0,0:03:14.03,0:03:16.87,Default,,0,0,0,,{\kf8}{\kf34}A {\kf86}sure {\kf156}signpost
 Dialogue: 0,0:03:16.87,0:03:19.55,Default,,0,0,0,,{\kf10}{\kf27}A {\kf108}smiling {\kf123}tomorrow
 Dialogue: 0,0:03:19.55,0:03:22.42,Default,,0,0,0,,{\kf8}{\kf66}Will {\kf79}never {\kf66}fade {\kf68}away
 Dialogue: 0,0:03:22.42,0:03:27.14,Default,,0,0,0,,{\kf8}{\kf80}It's {\kf112}surely {\kf96}right {\kf112}beside {\kf64}you
 Dialogue: 0,0:03:38.16,0:03:41.01,Default,,0,0,0,,{\kf6}{\kf66}That {\kf119}precious {\kf94}melody
-Dialogue: 0,0:03:41.01,0:03:44.22,Default,,0,0,0,,{\kf25}{\kf44}Is {\kf88}still {\kf118}flowing {\kf46}on
+Dialogue: 0,0:03:41.01,0:03:44.22,Default,,0,0,0,,{\kf48}Is {\kf96}still {\kf128}flowing {\kf49}on

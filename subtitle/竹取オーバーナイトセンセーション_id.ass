@@ -17,147 +17,147 @@ Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:29.44,0:00:31.82,Default,,0,0,0,,{\kf9}{\kf165}Bagaimanapun {\kf64}juga
 Dialogue: 0,0:00:31.82,0:00:33.01,Default,,0,0,0,,{\kf9}{\kf20}aku {\kf30}telah {\kf30}jatuh {\kf30}cinta
-Dialogue: 0,0:00:33.01,0:00:34.25,Default,,0,0,0,,{\kf56}{\kf40}begitulah {\kf28}adanya
-Dialogue: 0,0:00:34.25,0:00:36.57,Default,,0,0,0,,{\kf23}{\kf44}Takkan {\kf50}terjaga {\kf44}seribu {\kf38}tahun {\kf33}lagi
+Dialogue: 0,0:00:33.01,0:00:34.25,Default,,0,0,0,,{\kf72}begitulah {\kf52}adanya
+Dialogue: 0,0:00:34.25,0:00:36.57,Default,,0,0,0,,{\kf49}Takkan {\kf56}terjaga {\kf49}seribu {\kf42}tahun {\kf36}lagi
 Dialogue: 0,0:00:36.57,0:00:37.76,Default,,0,0,0,,{\kf14}{\kf43}Bernyanyi {\kf17}dan {\kf45}menarilah
-Dialogue: 0,0:00:37.76,0:00:38.34,Default,,0,0,0,,{\kf55}{\kf1}corak {\kf1}isi {\kf1}hatiku
-Dialogue: 0,0:00:38.34,0:00:39.11,Default,,0,0,0,,{\kf51}{\kf12}Aduhai {\kf14}sungguh
-Dialogue: 0,0:00:39.11,0:00:39.82,Default,,0,0,0,,{\kf50}{\kf10}begitu {\kf11}banyak
-Dialogue: 0,0:00:39.82,0:00:40.63,Default,,0,0,0,,{\kf38}{\kf16}hati {\kf27}manusia
-Dialogue: 0,0:00:40.63,0:00:41.70,Default,,0,0,0,,{\kf27}{\kf45}kupermainkan {\kf35}seenaknya
+Dialogue: 0,0:00:37.76,0:00:38.34,Default,,0,0,0,,{\kf20}corak {\kf13}isi {\kf25}hatiku
+Dialogue: 0,0:00:38.34,0:00:39.11,Default,,0,0,0,,{\kf35}Aduhai {\kf42}sungguh
+Dialogue: 0,0:00:39.11,0:00:39.82,Default,,0,0,0,,{\kf35}begitu {\kf36}banyak
+Dialogue: 0,0:00:39.82,0:00:40.63,Default,,0,0,0,,{\kf31}hati {\kf50}manusia
+Dialogue: 0,0:00:40.63,0:00:41.70,Default,,0,0,0,,{\kf60}kupermainkan {\kf47}seenaknya
 Dialogue: 0,0:00:41.70,0:00:43.72,Default,,0,0,0,,{\kf12}{\kf43}Gadis {\kf43}biasa {\kf73}sepertiku {\kf31}ini
 Dialogue: 0,0:00:43.72,0:00:45.52,Default,,0,0,0,,{\kf20}{\kf43}mengabdi {\kf19}dan {\kf38}menemui {\kf24}sang {\kf36}Kaisar
-Dialogue: 0,0:00:45.52,0:00:46.37,Default,,0,0,0,,{\kf14}{\kf21}alasan {\kf15}yang {\kf21}pantas {\kf14}itu
-Dialogue: 0,0:00:46.37,0:00:48.82,Default,,0,0,0,,{\kf39}{\kf58}sungguh {\kf51}barang {\kf44}wajib {\kf53}adanya
+Dialogue: 0,0:00:45.52,0:00:46.37,Default,,0,0,0,,{\kf25}alasan {\kf18}yang {\kf25}pantas {\kf17}itu
+Dialogue: 0,0:00:46.37,0:00:48.82,Default,,0,0,0,,{\kf70}sungguh {\kf61}barang {\kf52}wajib {\kf62}adanya
 Dialogue: 0,0:00:48.82,0:00:50.99,Default,,0,0,0,,{\kf18}{\kf127}Terlebih {\kf72}lagi
-Dialogue: 0,0:00:50.99,0:00:53.59,Default,,0,0,0,,{\kf75}{\kf64}semakin {\kf48}pasti {\kf73}demikian
+Dialogue: 0,0:00:50.99,0:00:53.59,Default,,0,0,0,,{\kf90}semakin {\kf67}pasti {\kf103}demikian
 Dialogue: 0,0:00:53.59,0:00:55.82,Default,,0,0,0,,{\kf21}{\kf72}Mengikuti {\kf64}kehendak {\kf66}rembulan
-Dialogue: 0,0:00:55.82,0:00:57.62,Default,,0,0,0,,{\kf55}{\kf40}bolehkah {\kf40}kupinjam {\kf45}tanganmu?
+Dialogue: 0,0:00:55.82,0:00:57.62,Default,,0,0,0,,{\kf57}bolehkah {\kf57}kupinjam {\kf66}tanganmu?
 Dialogue: 0,0:00:57.62,0:00:58.29,Default,,0,0,0,,{\kf10}{\kf25}Seperti {\kf12}itu {\kf20}saja,
-Dialogue: 0,0:00:58.29,0:00:59.60,Default,,0,0,0,,{\kf83}{\kf13}garis {\kf19}meridian {\kf16}takdir
-Dialogue: 0,0:00:59.60,0:00:59.92,Default,,0,0,0,,{\kf32}{\kf1}Te-
-Dialogue: 0,0:00:59.92,0:01:00.26,Default,,0,0,0,,{\kf34}{\kf1}robos!
-Dialogue: 0,0:01:00.26,0:01:00.56,Default,,0,0,0,,{\kf30}{\kf1}robos!
-Dialogue: 0,0:01:00.56,0:01:00.90,Default,,0,0,0,,{\kf24}{\kf10}robos!
+Dialogue: 0,0:00:58.29,0:00:59.60,Default,,0,0,0,,{\kf35}garis {\kf53}meridian {\kf43}takdir
+Dialogue: 0,0:00:59.60,0:00:59.92,Default,,0,0,0,,{\kf32}Te-
+Dialogue: 0,0:00:59.92,0:01:00.26,Default,,0,0,0,,{\kf34}robos!
+Dialogue: 0,0:01:00.26,0:01:00.56,Default,,0,0,0,,{\kf30}robos!
+Dialogue: 0,0:01:00.56,0:01:00.90,Default,,0,0,0,,{\kf34}robos!
 Dialogue: 0,0:01:00.90,0:01:02.54,Default,,0,0,0,,{\kf13}{\kf31}Aku {\kf31}tak {\kf39}bisa {\kf50}tidur
-Dialogue: 0,0:01:02.54,0:01:03.36,Default,,0,0,0,,{\kf53}{\kf12}Seperti {\kf6}ini {\kf11}saja,
-Dialogue: 0,0:01:03.36,0:01:04.95,Default,,0,0,0,,{\kf64}{\kf30}garis {\kf30}batas {\kf35}Hourai
-Dialogue: 0,0:01:04.95,0:01:07.82,Default,,0,0,0,,{\kf56}{\kf55}tebas {\kf55}tanpa {\kf64}banyak {\kf57}tanya
+Dialogue: 0,0:01:02.54,0:01:03.36,Default,,0,0,0,,{\kf36}Seperti {\kf18}ini {\kf28}saja,
+Dialogue: 0,0:01:03.36,0:01:04.95,Default,,0,0,0,,{\kf50}garis {\kf50}batas {\kf59}Hourai
+Dialogue: 0,0:01:04.95,0:01:07.82,Default,,0,0,0,,{\kf68}tebas {\kf68}tanpa {\kf80}banyak {\kf71}tanya
 Dialogue: 0,0:01:07.82,0:01:09.09,Default,,0,0,0,,{\kf11}{\kf66}Memalingkan {\kf50}punggung
-Dialogue: 0,0:01:09.09,0:01:12.66,Default,,0,0,0,,{\kf179}{\kf29}pada {\kf41}bulan, {\kf29}sang {\kf35}bambu {\kf44}lentur
+Dialogue: 0,0:01:09.09,0:01:12.66,Default,,0,0,0,,{\kf59}pada {\kf83}bulan, {\kf59}sang {\kf71}bambu {\kf85}lentur
 Dialogue: 0,0:01:12.66,0:01:13.85,Default,,0,0,0,,{\kf7}{\kf50}yang {\kf62}manja
-Dialogue: 0,0:01:13.85,0:01:15.04,Default,,0,0,0,,{\kf67}{\kf23}tuan {\kf29}putri
-Dialogue: 0,0:01:15.04,0:01:15.69,Default,,0,0,0,,{\kf65}{\kf1}Aduh
-Dialogue: 0,0:01:15.69,0:01:16.18,Default,,0,0,0,,{\kf49}{\kf1}Ter-
-Dialogue: 0,0:01:16.18,0:01:16.57,Default,,0,0,0,,{\kf39}{\kf1}cinta!
-Dialogue: 0,0:01:16.57,0:01:16.93,Default,,0,0,0,,{\kf36}{\kf1}cinta!
-Dialogue: 0,0:01:16.93,0:01:17.23,Default,,0,0,0,,{\kf22}{\kf8}cinta!
-Dialogue: 0,0:01:17.23,0:01:17.61,Default,,0,0,0,,{\kf36}{\kf2}(Ya!)
+Dialogue: 0,0:01:13.85,0:01:15.04,Default,,0,0,0,,{\kf54}tuan {\kf65}putri
+Dialogue: 0,0:01:15.04,0:01:15.69,Default,,0,0,0,,{\kf65}Aduh
+Dialogue: 0,0:01:15.69,0:01:16.18,Default,,0,0,0,,{\kf49}Ter-
+Dialogue: 0,0:01:16.18,0:01:16.57,Default,,0,0,0,,{\kf39}cinta!
+Dialogue: 0,0:01:16.57,0:01:16.93,Default,,0,0,0,,{\kf36}cinta!
+Dialogue: 0,0:01:16.93,0:01:17.23,Default,,0,0,0,,{\kf30}cinta!
+Dialogue: 0,0:01:17.23,0:01:17.61,Default,,0,0,0,,{\kf38}(Ya!)
 Dialogue: 0,0:01:36.65,0:01:38.94,Default,,0,0,0,,{\kf7}{\kf160}Bagaimanapun {\kf62}juga
 Dialogue: 0,0:01:38.94,0:01:40.03,Default,,0,0,0,,{\kf14}{\kf17}aku {\kf25}telah {\kf25}jatuh {\kf28}cinta
-Dialogue: 0,0:01:40.03,0:01:41.53,Default,,0,0,0,,{\kf74}{\kf44}begitulah {\kf32}adanya
-Dialogue: 0,0:01:41.53,0:01:42.74,Default,,0,0,0,,{\kf43}{\kf39}Kecantikan {\kf21}tiada {\kf18}tara
-Dialogue: 0,0:01:42.74,0:01:43.87,Default,,0,0,0,,{\kf25}{\kf20}penuh {\kf16}budi {\kf13}dan {\kf39}kepandaian
+Dialogue: 0,0:01:40.03,0:01:41.53,Default,,0,0,0,,{\kf88}begitulah {\kf62}adanya
+Dialogue: 0,0:01:41.53,0:01:42.74,Default,,0,0,0,,{\kf60}Kecantikan {\kf33}tiada {\kf28}tara
+Dialogue: 0,0:01:42.74,0:01:43.87,Default,,0,0,0,,{\kf26}penuh {\kf21}budi {\kf17}dan {\kf49}kepandaian
 Dialogue: 0,0:01:43.87,0:01:45.55,Default,,0,0,0,,{\kf7}{\kf45}jamuan {\kf38}megah {\kf38}empat {\kf40}unsur
-Dialogue: 0,0:01:45.55,0:01:46.19,Default,,0,0,0,,{\kf25}{\kf13}Baru {\kf26}sekarang
-Dialogue: 0,0:01:46.19,0:01:47.56,Default,,0,0,0,,{\kf47}{\kf30}ramuan {\kf42}keabadian {\kf18}dan
-Dialogue: 0,0:01:47.56,0:01:48.96,Default,,0,0,0,,{\kf38}{\kf30}asap {\kf42}Gunung {\kf30}Fuji
-Dialogue: 0,0:01:48.96,0:01:50.96,Default,,0,0,0,,{\kf80}{\kf28}diriku {\kf20}yang {\kf33}membara {\kf39}perlahan
+Dialogue: 0,0:01:45.55,0:01:46.19,Default,,0,0,0,,{\kf22}Baru {\kf42}sekarang
+Dialogue: 0,0:01:46.19,0:01:47.56,Default,,0,0,0,,{\kf45}ramuan {\kf65}keabadian {\kf27}dan
+Dialogue: 0,0:01:47.56,0:01:48.96,Default,,0,0,0,,{\kf41}asap {\kf57}Gunung {\kf42}Fuji
+Dialogue: 0,0:01:48.96,0:01:50.96,Default,,0,0,0,,{\kf48}diriku {\kf34}yang {\kf55}membara {\kf63}perlahan
 Dialogue: 0,0:01:50.96,0:01:52.34,Default,,0,0,0,,{\kf16}{\kf15}di {\kf30}waktu {\kf35}khusus {\kf42}untukmu
-Dialogue: 0,0:01:52.34,0:01:53.52,Default,,0,0,0,,{\kf40}{\kf19}Saling {\kf25}mencinta {\kf11}dan {\kf23}dicinta
-Dialogue: 0,0:01:53.52,0:01:56.14,Default,,0,0,0,,{\kf33}{\kf32}apa {\kf40}yang {\kf57}hendak {\kf100}kubisikkan?
+Dialogue: 0,0:01:52.34,0:01:53.52,Default,,0,0,0,,{\kf29}Saling {\kf37}mencinta {\kf16}dan {\kf36}dicinta
+Dialogue: 0,0:01:53.52,0:01:56.14,Default,,0,0,0,,{\kf37}apa {\kf46}yang {\kf65}hendak {\kf114}kubisikkan?
 Dialogue: 0,0:01:56.14,0:01:57.39,Default,,0,0,0,,{\kf6}{\kf41}Dengan {\kf35}terus {\kf43}terang
-Dialogue: 0,0:01:57.39,0:01:58.28,Default,,0,0,0,,{\kf89}{\kf1}secara {\kf1}langsung
-Dialogue: 0,0:01:58.28,0:02:00.90,Default,,0,0,0,,{\kf94}{\kf49}akan {\kf119}kusampaikan
+Dialogue: 0,0:01:57.39,0:01:58.28,Default,,0,0,0,,{\kf38}secara {\kf51}langsung
+Dialogue: 0,0:01:58.28,0:02:00.90,Default,,0,0,0,,{\kf77}akan {\kf185}kusampaikan
 Dialogue: 0,0:02:00.90,0:02:02.18,Default,,0,0,0,,{\kf12}{\kf46}Menjadi {\kf70}pengantinmu
-Dialogue: 0,0:02:02.18,0:02:03.07,Default,,0,0,0,,{\kf38}{\kf51}bagaimana
-Dialogue: 0,0:02:03.07,0:02:04.73,Default,,0,0,0,,{\kf81}{\kf62}menurutmu, {\kf23}ya?
+Dialogue: 0,0:02:02.18,0:02:03.07,Default,,0,0,0,,{\kf89}bagaimana
+Dialogue: 0,0:02:03.07,0:02:04.73,Default,,0,0,0,,{\kf121}menurutmu, {\kf45}ya?
 Dialogue: 0,0:02:04.73,0:02:05.47,Default,,0,0,0,,{\kf18}{\kf24}Seperti {\kf12}itu {\kf20}saja,
-Dialogue: 0,0:02:05.47,0:02:06.83,Default,,0,0,0,,{\kf39}{\kf19}garis {\kf25}lingkar {\kf22}langit {\kf12}dan {\kf19}bumi
-Dialogue: 0,0:02:06.83,0:02:07.19,Default,,0,0,0,,{\kf36}{\kf1}Te-
-Dialogue: 0,0:02:07.19,0:02:07.45,Default,,0,0,0,,{\kf26}{\kf1}robos!
-Dialogue: 0,0:02:07.45,0:02:07.76,Default,,0,0,0,,{\kf31}{\kf1}robos!
-Dialogue: 0,0:02:07.76,0:02:08.16,Default,,0,0,0,,{\kf25}{\kf15}robos!
+Dialogue: 0,0:02:05.47,0:02:06.83,Default,,0,0,0,,{\kf27}garis {\kf36}lingkar {\kf31}langit {\kf18}dan {\kf24}bumi
+Dialogue: 0,0:02:06.83,0:02:07.19,Default,,0,0,0,,{\kf36}Te-
+Dialogue: 0,0:02:07.19,0:02:07.45,Default,,0,0,0,,{\kf26}robos!
+Dialogue: 0,0:02:07.45,0:02:07.76,Default,,0,0,0,,{\kf31}robos!
+Dialogue: 0,0:02:07.76,0:02:08.16,Default,,0,0,0,,{\kf40}robos!
 Dialogue: 0,0:02:08.16,0:02:09.78,Default,,0,0,0,,{\kf8}{\kf32}Aku {\kf32}tak {\kf40}bisa {\kf50}tidur
-Dialogue: 0,0:02:09.78,0:02:10.53,Default,,0,0,0,,{\kf40}{\kf15}Seperti {\kf7}ini {\kf13}saja,
-Dialogue: 0,0:02:10.53,0:02:12.95,Default,,0,0,0,,{\kf59}{\kf53}daripada {\kf59}kebebasan {\kf29}yang {\kf42}hambar
+Dialogue: 0,0:02:09.78,0:02:10.53,Default,,0,0,0,,{\kf33}Seperti {\kf16}ini {\kf26}saja,
+Dialogue: 0,0:02:10.53,0:02:12.95,Default,,0,0,0,,{\kf70}daripada {\kf78}kebebasan {\kf39}yang {\kf55}hambar
 Dialogue: 0,0:02:12.95,0:02:15.03,Default,,0,0,0,,{\kf7}{\kf64}melesat {\kf56}menuju {\kf81}keributan
 Dialogue: 0,0:02:15.03,0:02:16.35,Default,,0,0,0,,{\kf9}{\kf70}Memalingkan {\kf53}punggung
-Dialogue: 0,0:02:16.35,0:02:19.74,Default,,0,0,0,,{\kf172}{\kf27}pada {\kf38}bulan, {\kf27}sang {\kf33}bambu {\kf42}lentur
+Dialogue: 0,0:02:16.35,0:02:19.74,Default,,0,0,0,,{\kf56}pada {\kf79}bulan, {\kf56}sang {\kf67}bambu {\kf81}lentur
 Dialogue: 0,0:02:19.74,0:02:21.32,Default,,0,0,0,,{\kf21}{\kf62}yang {\kf75}manja
-Dialogue: 0,0:02:21.32,0:02:22.21,Default,,0,0,0,,{\kf40}{\kf31}diriku {\kf18}ini
-Dialogue: 0,0:02:22.21,0:02:23.44,Default,,0,0,0,,{\kf123}{\kf1}Maafkan
-Dialogue: 0,0:02:23.44,0:02:23.81,Default,,0,0,0,,{\kf37}{\kf1}ya!
-Dialogue: 0,0:02:23.81,0:02:24.12,Default,,0,0,0,,{\kf31}{\kf1}ya!
-Dialogue: 0,0:02:24.12,0:02:24.39,Default,,0,0,0,,{\kf24}{\kf3}ya!
-Dialogue: 0,0:02:24.39,0:02:24.82,Default,,0,0,0,,{\kf41}{\kf2}(Ya!)
+Dialogue: 0,0:02:21.32,0:02:22.21,Default,,0,0,0,,{\kf56}diriku {\kf33}ini
+Dialogue: 0,0:02:22.21,0:02:23.44,Default,,0,0,0,,{\kf123}Maafkan
+Dialogue: 0,0:02:23.44,0:02:23.81,Default,,0,0,0,,{\kf37}ya!
+Dialogue: 0,0:02:23.81,0:02:24.12,Default,,0,0,0,,{\kf31}ya!
+Dialogue: 0,0:02:24.12,0:02:24.39,Default,,0,0,0,,{\kf27}ya!
+Dialogue: 0,0:02:24.39,0:02:24.82,Default,,0,0,0,,{\kf43}(Ya!)
 Dialogue: 0,0:02:34.25,0:02:35.48,Default,,0,0,0,,{\kf6}{\kf45}Yang {\kf27}di {\kf45}sana
-Dialogue: 0,0:02:35.48,0:02:36.61,Default,,0,0,0,,{\kf52}{\kf33}buang {\kf28}saja
-Dialogue: 0,0:02:36.61,0:02:37.84,Default,,0,0,0,,{\kf60}{\kf24}yang {\kf14}di {\kf25}sini
-Dialogue: 0,0:02:37.84,0:02:39.02,Default,,0,0,0,,{\kf57}{\kf30}aku {\kf31}mau
+Dialogue: 0,0:02:35.48,0:02:36.61,Default,,0,0,0,,{\kf61}buang {\kf52}saja
+Dialogue: 0,0:02:36.61,0:02:37.84,Default,,0,0,0,,{\kf47}yang {\kf28}di {\kf48}sini
+Dialogue: 0,0:02:37.84,0:02:39.02,Default,,0,0,0,,{\kf59}aku {\kf59}mau
 Dialogue: 0,0:02:39.02,0:02:40.28,Default,,0,0,0,,{\kf12}{\kf43}Yang {\kf26}di {\kf45}sana
-Dialogue: 0,0:02:40.28,0:02:41.47,Default,,0,0,0,,{\kf52}{\kf36}buang {\kf31}saja
-Dialogue: 0,0:02:41.47,0:02:42.66,Default,,0,0,0,,{\kf35}{\kf32}yang {\kf19}di {\kf33}sini
-Dialogue: 0,0:02:42.66,0:02:43.37,Default,,0,0,0,,{\kf39}{\kf17}"Tok, {\kf15}tok"
-Dialogue: 0,0:02:43.37,0:02:43.87,Default,,0,0,0,,{\kf2}{\kf48}"Hm?"
+Dialogue: 0,0:02:40.28,0:02:41.47,Default,,0,0,0,,{\kf64}buang {\kf55}saja
+Dialogue: 0,0:02:41.47,0:02:42.66,Default,,0,0,0,,{\kf45}yang {\kf27}di {\kf47}sini
+Dialogue: 0,0:02:42.66,0:02:43.37,Default,,0,0,0,,{\kf38}"Tok, {\kf33}tok"
+Dialogue: 0,0:02:43.37,0:02:43.87,Default,,0,0,0,,{\kf50}"Hm?"
 Dialogue: 0,0:02:43.87,0:02:45.09,Default,,0,0,0,,{\kf4}{\kf34}Yang {\kf20}di {\kf34}sana {\kf30}pun
-Dialogue: 0,0:02:45.09,0:02:46.20,Default,,0,0,0,,{\kf111}{\kf1}aku {\kf1}mau
-Dialogue: 0,0:02:46.20,0:02:47.46,Default,,0,0,0,,{\kf48}{\kf22}yang {\kf13}di {\kf22}sini {\kf21}pun
-Dialogue: 0,0:02:47.46,0:02:47.82,Default,,0,0,0,,{\kf36}{\kf1}A!
-Dialogue: 0,0:02:47.82,0:02:48.12,Default,,0,0,0,,{\kf30}{\kf1}ku!
-Dialogue: 0,0:02:48.12,0:02:48.40,Default,,0,0,0,,{\kf28}{\kf1}ma!
+Dialogue: 0,0:02:45.09,0:02:46.20,Default,,0,0,0,,{\kf55}aku {\kf56}mau
+Dialogue: 0,0:02:46.20,0:02:47.46,Default,,0,0,0,,{\kf37}yang {\kf22}di {\kf37}sini {\kf30}pun
+Dialogue: 0,0:02:47.46,0:02:47.82,Default,,0,0,0,,{\kf36}A!
+Dialogue: 0,0:02:47.82,0:02:48.12,Default,,0,0,0,,{\kf30}ku!
+Dialogue: 0,0:02:48.12,0:02:48.40,Default,,0,0,0,,{\kf28}ma!
 Dialogue: 0,0:02:48.40,0:02:48.72,Default,,0,0,0,,{\kf5}{\kf27}u!
-Dialogue: 0,0:02:48.72,0:02:49.81,Default,,0,0,0,,{\kf39}{\kf20}Yang {\kf12}di {\kf20}sana {\kf18}pun
-Dialogue: 0,0:02:49.81,0:02:51.04,Default,,0,0,0,,{\kf58}{\kf32}aku {\kf33}mau
-Dialogue: 0,0:02:51.04,0:02:51.37,Default,,0,0,0,,{\kf33}{\kf1}h
-Dialogue: 0,0:02:51.37,0:02:51.72,Default,,0,0,0,,{\kf35}{\kf1}r
-Dialogue: 0,0:02:51.72,0:02:52.02,Default,,0,0,0,,{\kf30}{\kf1}h
-Dialogue: 0,0:02:52.02,0:02:52.28,Default,,0,0,0,,{\kf26}{\kf1}r
-Dialogue: 0,0:02:52.28,0:02:52.55,Default,,0,0,0,,{\kf26}{\kf1}h
-Dialogue: 0,0:02:52.55,0:02:52.91,Default,,0,0,0,,{\kf36}{\kf1}r
-Dialogue: 0,0:02:52.91,0:02:53.21,Default,,0,0,0,,{\kf30}{\kf1}h
-Dialogue: 0,0:02:53.21,0:02:53.54,Default,,0,0,0,,{\kf33}{\kf1}r
-Dialogue: 0,0:02:53.54,0:02:55.11,Default,,0,0,0,,{\kf128}{\kf29}r...
+Dialogue: 0,0:02:48.72,0:02:49.81,Default,,0,0,0,,{\kf32}Yang {\kf19}di {\kf32}sana {\kf26}pun
+Dialogue: 0,0:02:49.81,0:02:51.04,Default,,0,0,0,,{\kf61}aku {\kf62}mau
+Dialogue: 0,0:02:51.04,0:02:51.37,Default,,0,0,0,,{\kf33}h
+Dialogue: 0,0:02:51.37,0:02:51.72,Default,,0,0,0,,{\kf35}r
+Dialogue: 0,0:02:51.72,0:02:52.02,Default,,0,0,0,,{\kf30}h
+Dialogue: 0,0:02:52.02,0:02:52.28,Default,,0,0,0,,{\kf26}r
+Dialogue: 0,0:02:52.28,0:02:52.55,Default,,0,0,0,,{\kf27}h
+Dialogue: 0,0:02:52.55,0:02:52.91,Default,,0,0,0,,{\kf36}r
+Dialogue: 0,0:02:52.91,0:02:53.21,Default,,0,0,0,,{\kf30}h
+Dialogue: 0,0:02:53.21,0:02:53.54,Default,,0,0,0,,{\kf33}r
+Dialogue: 0,0:02:53.54,0:02:55.11,Default,,0,0,0,,{\kf157}r...
 Dialogue: 0,0:02:55.11,0:02:55.88,Default,,0,0,0,,{\kf23}{\kf24}Aku {\kf30}tahu
-Dialogue: 0,0:02:55.88,0:02:56.94,Default,,0,0,0,,{\kf85}{\kf9}mencari {\kf12}kebebasan
+Dialogue: 0,0:02:55.88,0:02:56.94,Default,,0,0,0,,{\kf47}mencari {\kf59}kebebasan
 Dialogue: 0,0:02:56.94,0:02:57.72,Default,,0,0,0,,{\kf5}{\kf18}hal {\kf36}semacam {\kf19}itu
-Dialogue: 0,0:02:57.72,0:02:58.55,Default,,0,0,0,,{\kf26}{\kf39}sekarang {\kf18}ini
-Dialogue: 0,0:02:58.55,0:03:00.19,Default,,0,0,0,,{\kf63}{\kf53}sungguh {\kf48}konyol
+Dialogue: 0,0:02:57.72,0:02:58.55,Default,,0,0,0,,{\kf57}sekarang {\kf26}ini
+Dialogue: 0,0:02:58.55,0:03:00.19,Default,,0,0,0,,{\kf87}sungguh {\kf77}konyol
 Dialogue: 0,0:03:00.19,0:03:01.73,Default,,0,0,0,,{\kf9}{\kf22}Ke {\kf61}sangkar {\kf62}sebelah
-Dialogue: 0,0:03:01.73,0:03:03.20,Default,,0,0,0,,{\kf45}{\kf24}yang {\kf43}melompat {\kf35}pindah
+Dialogue: 0,0:03:01.73,0:03:03.20,Default,,0,0,0,,{\kf35}yang {\kf63}melompat {\kf49}pindah
 Dialogue: 0,0:03:03.20,0:03:04.73,Default,,0,0,0,,{\kf8}{\kf43}bukankah {\kf38}seperti {\kf33}burung {\kf31}saja?
 Dialogue: 0,0:03:04.73,0:03:05.46,Default,,0,0,0,,{\kf21}{\kf23}Aku {\kf29}tahu
-Dialogue: 0,0:03:05.46,0:03:06.38,Default,,0,0,0,,{\kf64}{\kf14}bagaimana {\kf5}pun {\kf9}juga
-Dialogue: 0,0:03:06.38,0:03:08.05,Default,,0,0,0,,{\kf33}{\kf30}yang {\kf24}ada {\kf18}di {\kf62}mana-mana
-Dialogue: 0,0:03:08.05,0:03:09.78,Default,,0,0,0,,{\kf95}{\kf34}sebuah {\kf44}paradoks
-Dialogue: 0,0:03:09.78,0:03:10.27,Default,,0,0,0,,{\kf49}{\kf1}Artinya
-Dialogue: 0,0:03:10.27,0:03:11.93,Default,,0,0,0,,{\kf39}{\kf35}dengan {\kf40}segenap {\kf25}jiwa {\kf27}raga
-Dialogue: 0,0:03:11.93,0:03:12.80,Default,,0,0,0,,{\kf30}{\kf31}saat {\kf26}ini
+Dialogue: 0,0:03:05.46,0:03:06.38,Default,,0,0,0,,{\kf48}bagaimana {\kf19}pun {\kf25}juga
+Dialogue: 0,0:03:06.38,0:03:08.05,Default,,0,0,0,,{\kf37}yang {\kf30}ada {\kf22}di {\kf78}mana-mana
+Dialogue: 0,0:03:08.05,0:03:09.78,Default,,0,0,0,,{\kf75}sebuah {\kf98}paradoks
+Dialogue: 0,0:03:09.78,0:03:10.27,Default,,0,0,0,,{\kf49}Artinya
+Dialogue: 0,0:03:10.27,0:03:11.93,Default,,0,0,0,,{\kf46}dengan {\kf53}segenap {\kf33}jiwa {\kf34}raga
+Dialogue: 0,0:03:11.93,0:03:12.80,Default,,0,0,0,,{\kf48}saat {\kf39}ini
 Dialogue: 0,0:03:12.80,0:03:15.06,Default,,0,0,0,,{\kf9}{\kf217}bukanlah
 Dialogue: 0,0:03:15.06,0:03:15.73,Default,,0,0,0,,{\kf11}{\kf56}se-
-Dialogue: 0,0:03:15.73,0:03:16.33,Default,,0,0,0,,{\kf59}{\kf1}buah
-Dialogue: 0,0:03:16.33,0:03:16.90,Default,,0,0,0,,{\kf57}{\kf1}dus-
+Dialogue: 0,0:03:15.73,0:03:16.33,Default,,0,0,0,,{\kf60}buah
+Dialogue: 0,0:03:16.33,0:03:16.90,Default,,0,0,0,,{\kf57}dus-
 Dialogue: 0,0:03:16.90,0:03:17.45,Default,,0,0,0,,{\kf4}{\kf51}ta
 Dialogue: 0,0:03:17.45,0:03:18.81,Default,,0,0,0,,{\kf5}{\kf35}Garis {\kf53}meridian {\kf43}takdir
-Dialogue: 0,0:03:18.81,0:03:19.16,Default,,0,0,0,,{\kf35}{\kf1}Te-
-Dialogue: 0,0:03:19.16,0:03:19.43,Default,,0,0,0,,{\kf27}{\kf1}robos!
-Dialogue: 0,0:03:19.43,0:03:19.74,Default,,0,0,0,,{\kf31}{\kf1}robos!
-Dialogue: 0,0:03:19.74,0:03:20.14,Default,,0,0,0,,{\kf22}{\kf18}robos!
+Dialogue: 0,0:03:18.81,0:03:19.16,Default,,0,0,0,,{\kf35}Te-
+Dialogue: 0,0:03:19.16,0:03:19.43,Default,,0,0,0,,{\kf27}robos!
+Dialogue: 0,0:03:19.43,0:03:19.74,Default,,0,0,0,,{\kf31}robos!
+Dialogue: 0,0:03:19.74,0:03:20.14,Default,,0,0,0,,{\kf40}robos!
 Dialogue: 0,0:03:20.14,0:03:21.81,Default,,0,0,0,,{\kf10}{\kf33}Aku {\kf33}tak {\kf41}bisa {\kf50}tidur
 Dialogue: 0,0:03:21.81,0:03:22.55,Default,,0,0,0,,{\kf7}{\kf29}Seperti {\kf14}ini {\kf24}saja,
-Dialogue: 0,0:03:22.55,0:03:24.22,Default,,0,0,0,,{\kf64}{\kf32}garis {\kf32}batas {\kf39}Hourai
-Dialogue: 0,0:03:24.22,0:03:26.90,Default,,0,0,0,,{\kf49}{\kf52}tebas {\kf52}tanpa {\kf61}banyak {\kf54}tanya
+Dialogue: 0,0:03:22.55,0:03:24.22,Default,,0,0,0,,{\kf52}garis {\kf52}batas {\kf63}Hourai
+Dialogue: 0,0:03:24.22,0:03:26.90,Default,,0,0,0,,{\kf64}tebas {\kf64}tanpa {\kf75}banyak {\kf65}tanya
 Dialogue: 0,0:03:26.90,0:03:28.22,Default,,0,0,0,,{\kf22}{\kf62}Memalingkan {\kf48}punggung
-Dialogue: 0,0:03:28.22,0:03:31.80,Default,,0,0,0,,{\kf183}{\kf29}pada {\kf40}bulan, {\kf29}sang {\kf35}bambu {\kf42}lentur
+Dialogue: 0,0:03:28.22,0:03:31.80,Default,,0,0,0,,{\kf59}pada {\kf83}bulan, {\kf59}sang {\kf71}bambu {\kf86}lentur
 Dialogue: 0,0:03:31.80,0:03:33.09,Default,,0,0,0,,{\kf13}{\kf58}Dengan {\kf58}wibawa
-Dialogue: 0,0:03:33.09,0:03:34.30,Default,,0,0,0,,{\kf80}{\kf16}nan {\kf25}megah
-Dialogue: 0,0:03:34.30,0:03:35.77,Default,,0,0,0,,{\kf34}{\kf24}di {\kf40}arah {\kf49}Timur
-Dialogue: 0,0:03:35.77,0:03:36.65,Default,,0,0,0,,{\kf20}{\kf17}tak {\kf51}terkalahkan
-Dialogue: 0,0:03:36.65,0:03:37.81,Default,,0,0,0,,{\kf61}{\kf25}yang {\kf30}manja
-Dialogue: 0,0:03:37.81,0:03:39.10,Default,,0,0,0,,{\kf69}{\kf27}tuan {\kf33}putri
-Dialogue: 0,0:03:39.10,0:03:39.64,Default,,0,0,0,,{\kf54}{\kf1}Aduh
-Dialogue: 0,0:03:39.64,0:03:40.36,Default,,0,0,0,,{\kf72}{\kf1}Ter-
-Dialogue: 0,0:03:40.36,0:03:40.64,Default,,0,0,0,,{\kf28}{\kf1}cinta!
-Dialogue: 0,0:03:40.64,0:03:40.94,Default,,0,0,0,,{\kf30}{\kf1}cinta!
-Dialogue: 0,0:03:40.94,0:03:41.24,Default,,0,0,0,,{\kf23}{\kf7}cinta!
-Dialogue: 0,0:03:41.24,0:03:41.62,Default,,0,0,0,,{\kf38}{\kf1}(Ya!)
+Dialogue: 0,0:03:33.09,0:03:34.30,Default,,0,0,0,,{\kf48}nan {\kf73}megah
+Dialogue: 0,0:03:34.30,0:03:35.77,Default,,0,0,0,,{\kf31}di {\kf52}arah {\kf64}Timur
+Dialogue: 0,0:03:35.77,0:03:36.65,Default,,0,0,0,,{\kf22}tak {\kf66}terkalahkan
+Dialogue: 0,0:03:36.65,0:03:37.81,Default,,0,0,0,,{\kf52}yang {\kf64}manja
+Dialogue: 0,0:03:37.81,0:03:39.10,Default,,0,0,0,,{\kf58}tuan {\kf71}putri
+Dialogue: 0,0:03:39.10,0:03:39.64,Default,,0,0,0,,{\kf54}Aduh
+Dialogue: 0,0:03:39.64,0:03:40.36,Default,,0,0,0,,{\kf72}Ter-
+Dialogue: 0,0:03:40.36,0:03:40.64,Default,,0,0,0,,{\kf28}cinta!
+Dialogue: 0,0:03:40.64,0:03:40.94,Default,,0,0,0,,{\kf30}cinta!
+Dialogue: 0,0:03:40.94,0:03:41.24,Default,,0,0,0,,{\kf30}cinta!
+Dialogue: 0,0:03:41.24,0:03:41.62,Default,,0,0,0,,{\kf38}(Ya!)

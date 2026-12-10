@@ -16,36 +16,36 @@ Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:21.41,0:00:22.37,Default,,0,0,0,,{\kf11}{\kf33}Waking {\kf14}up {\kf14}at {\kf24}dawn
-Dialogue: 0,0:00:22.37,0:00:23.92,Default,,0,0,0,,{\kf26}{\kf26}what {\kf37}should {\kf10}I {\kf16}do {\kf40}today?
+Dialogue: 0,0:00:22.37,0:00:23.92,Default,,0,0,0,,{\kf32}what {\kf45}should {\kf12}I {\kf19}do {\kf47}today?
 Dialogue: 0,0:00:23.92,0:00:26.35,Default,,0,0,0,,{\kf10}{\kf48}Can't {\kf40}hold {\kf24}my {\kf80}curiosity {\kf41}back
 Dialogue: 0,0:00:26.35,0:00:29.34,Default,,0,0,0,,{\kf14}{\kf42}My {\kf114}dancing {\kf85}heart {\kf44}is
-Dialogue: 0,0:00:29.34,0:00:31.33,Default,,0,0,0,,{\kf21}{\kf61}totally {\kf30}out {\kf23}of {\kf64}control
-Dialogue: 0,0:00:31.33,0:00:32.38,Default,,0,0,0,,{\kf15}{\kf33}Those {\kf57}templates
-Dialogue: 0,0:00:32.38,0:00:33.68,Default,,0,0,0,,{\kf22}{\kf39}crumple {\kf19}and {\kf24}toss {\kf26}them
+Dialogue: 0,0:00:29.34,0:00:31.33,Default,,0,0,0,,{\kf69}totally {\kf34}out {\kf25}of {\kf71}control
+Dialogue: 0,0:00:31.33,0:00:32.38,Default,,0,0,0,,{\kf39}Those {\kf66}templates
+Dialogue: 0,0:00:32.38,0:00:33.68,Default,,0,0,0,,{\kf47}crumple {\kf23}and {\kf29}toss {\kf31}them
 Dialogue: 0,0:00:33.68,0:00:34.96,Default,,0,0,0,,{\kf27}{\kf42}With {\kf16}a {\kf43}skip
-Dialogue: 0,0:00:34.96,0:00:36.29,Default,,0,0,0,,{\kf26}{\kf24}let's {\kf24}stomp {\kf24}right {\kf12}on {\kf23}them
+Dialogue: 0,0:00:34.96,0:00:36.29,Default,,0,0,0,,{\kf30}let's {\kf30}stomp {\kf30}right {\kf15}on {\kf28}them
 Dialogue: 0,0:00:36.29,0:00:37.54,Default,,0,0,0,,{\kf16}{\kf20}The {\kf31}whole {\kf25}wide {\kf33}world
-Dialogue: 0,0:00:37.54,0:00:39.94,Default,,0,0,0,,{\kf34}{\kf61}let's {\kf61}paint {\kf30}it {\kf54}over
+Dialogue: 0,0:00:37.54,0:00:39.94,Default,,0,0,0,,{\kf72}let's {\kf72}paint {\kf36}it {\kf60}over
 Dialogue: 0,0:00:41.27,0:00:43.38,Default,,0,0,0,,{\kf11}{\kf75}Being {\kf50}all {\kf75}stiff
 Dialogue: 0,0:00:43.38,0:00:46.23,Default,,0,0,0,,{\kf21}{\kf41}is {\kf111}tiring, {\kf41}no {\kf71}way!
 Dialogue: 0,0:00:46.23,0:00:48.50,Default,,0,0,0,,{\kf16}{\kf36}From {\kf29}all {\kf21}of {\kf43}that, {\kf43}right {\kf39}away
 Dialogue: 0,0:00:48.50,0:00:49.39,Default,,0,0,0,,{\kf5}{\kf22}I'm {\kf22}out {\kf40}first!
-Dialogue: 0,0:00:49.39,0:00:52.46,Default,,0,0,0,,{\kf67}{\kf93}Sticking {\kf31}my {\kf73}tongue {\kf43}out
+Dialogue: 0,0:00:49.39,0:00:52.46,Default,,0,0,0,,{\kf120}Sticking {\kf40}my {\kf93}tongue {\kf54}out
 Dialogue: 0,0:00:52.46,0:00:53.58,Default,,0,0,0,,{\kf13}{\kf45}Bring {\kf22}it {\kf32}on!
 Dialogue: 0,0:00:54.29,0:00:55.83,Default,,0,0,0,,{\kf18}{\kf34}Crank {\kf17}up {\kf28}your {\kf57}heartbeat
-Dialogue: 0,0:00:55.83,0:00:57.47,Default,,0,0,0,,{\kf22}{\kf50}let's {\kf41}live {\kf25}it {\kf26}up
-Dialogue: 0,0:00:57.47,0:00:59.96,Default,,0,0,0,,{\kf34}{\kf44}Let's {\kf44}steal {\kf29}the {\kf59}boredom {\kf39}away
-Dialogue: 0,0:00:59.96,0:01:02.98,Default,,0,0,0,,{\kf78}{\kf37}Even {\kf67}annoying {\kf52}things {\kf37}hook {\kf31}you
+Dialogue: 0,0:00:55.83,0:00:57.47,Default,,0,0,0,,{\kf57}let's {\kf48}live {\kf28}it {\kf31}up
+Dialogue: 0,0:00:57.47,0:00:59.96,Default,,0,0,0,,{\kf51}Let's {\kf51}steal {\kf34}the {\kf68}boredom {\kf45}away
+Dialogue: 0,0:00:59.96,0:01:02.98,Default,,0,0,0,,{\kf50}Even {\kf90}annoying {\kf70}things {\kf50}hook {\kf42}you
 Dialogue: 0,0:01:02.98,0:01:04.67,Default,,0,0,0,,{\kf18}{\kf40}you'll {\kf23}end {\kf17}up {\kf40}loving {\kf31}them
 Dialogue: 0,0:01:04.67,0:01:05.72,Default,,0,0,0,,{\kf7}{\kf17}The {\kf35}perfect {\kf46}character
-Dialogue: 0,0:01:05.72,0:01:07.50,Default,,0,0,0,,{\kf47}{\kf53}impossible {\kf29}game, {\kf24}play {\kf25}dumb
-Dialogue: 0,0:01:07.50,0:01:08.99,Default,,0,0,0,,{\kf31}{\kf27}Way {\kf27}too {\kf64}adorable
-Dialogue: 0,0:01:08.99,0:01:09.97,Default,,0,0,0,,{\kf33}{\kf21}Grand {\kf18}Prix {\kf26}winner
+Dialogue: 0,0:01:05.72,0:01:07.50,Default,,0,0,0,,{\kf72}impossible {\kf39}game, {\kf32}play {\kf35}dumb
+Dialogue: 0,0:01:07.50,0:01:08.99,Default,,0,0,0,,{\kf35}Way {\kf35}too {\kf79}adorable
+Dialogue: 0,0:01:08.99,0:01:09.97,Default,,0,0,0,,{\kf32}Grand {\kf27}Prix {\kf39}winner
 Dialogue: 0,0:01:09.97,0:01:11.69,Default,,0,0,0,,{\kf6}{\kf44}Ah, {\kf122}everything
-Dialogue: 0,0:01:11.69,0:01:13.04,Default,,0,0,0,,{\kf11}{\kf16}I {\kf41}want {\kf24}to {\kf43}know
+Dialogue: 0,0:01:11.69,0:01:13.04,Default,,0,0,0,,{\kf18}I {\kf45}want {\kf27}to {\kf45}know
 Dialogue: 0,0:01:13.04,0:01:14.58,Default,,0,0,0,,{\kf10}{\kf18}I {\kf45}want {\kf27}to {\kf54}taste
 Dialogue: 0,0:01:14.58,0:01:17.10,Default,,0,0,0,,{\kf11}{\kf73}Nobody {\kf41}can {\kf52}stop {\kf31}me {\kf44}now
-Dialogue: 0,0:01:17.10,0:01:20.15,Default,,0,0,0,,{\kf8}{\kf22}I {\kf55}just {\kf66}can't {\kf55}help {\kf44}but {\kf55}sing
+Dialogue: 0,0:01:17.10,0:01:20.15,Default,,0,0,0,,{\kf22}I {\kf56}just {\kf67}can't {\kf56}help {\kf45}but {\kf59}sing
 Dialogue: 0,0:01:29.82,0:01:32.29,Default,,0,0,0,,{\kf6}{\kf48}Rather {\kf34}than {\kf48}giving {\kf20}up {\kf20}on {\kf41}"what {\kf30}if"
 Dialogue: 0,0:01:32.29,0:01:34.81,Default,,0,0,0,,{\kf9}{\kf27}I'd {\kf48}rather {\kf27}BET {\kf20}it {\kf27}all {\kf20}on {\kf41}"what {\kf33}if"
 Dialogue: 0,0:01:34.81,0:01:36.51,Default,,0,0,0,,{\kf6}{\kf48}This {\kf57}whole {\kf59}world
@@ -55,56 +55,56 @@ Dialogue: 0,0:01:39.61,0:01:42.27,Default,,0,0,0,,{\kf20}{\kf43}When {\kf61}tire
 Dialogue: 0,0:01:42.27,0:01:44.67,Default,,0,0,0,,{\kf6}{\kf70}recharge {\kf39}with {\kf78}something {\kf47}sweet
 Dialogue: 0,0:01:44.67,0:01:48.12,Default,,0,0,0,,{\kf13}{\kf57}keep {\kf103}yourself {\kf34}in {\kf22}a {\kf57}good {\kf59}mood
 Dialogue: 0,0:01:49.64,0:01:51.85,Default,,0,0,0,,{\kf14}{\kf46}The {\kf69}honor {\kf92}student
-Dialogue: 0,0:01:51.85,0:01:54.57,Default,,0,0,0,,{\kf16}{\kf75}playing {\kf47}that {\kf56}role, {\kf28}no {\kf50}way!
+Dialogue: 0,0:01:51.85,0:01:54.57,Default,,0,0,0,,{\kf80}playing {\kf50}that {\kf60}role, {\kf30}no {\kf52}way!
 Dialogue: 0,0:01:54.57,0:01:56.66,Default,,0,0,0,,{\kf19}{\kf47}All {\kf95}natural {\kf48}and
-Dialogue: 0,0:01:56.66,0:02:00.86,Default,,0,0,0,,{\kf121}{\kf37}an {\kf112}adorable {\kf99}maiden, {\kf51}yet
+Dialogue: 0,0:01:56.66,0:02:00.86,Default,,0,0,0,,{\kf52}an {\kf157}adorable {\kf140}maiden, {\kf71}yet
 Dialogue: 0,0:02:00.86,0:02:01.99,Default,,0,0,0,,{\kf9}{\kf104}unbeatable!
 Dialogue: 0,0:02:02.72,0:02:04.26,Default,,0,0,0,,{\kf10}{\kf58}Surrounded {\kf16}by {\kf26}what {\kf16}we {\kf28}love
-Dialogue: 0,0:02:04.26,0:02:05.90,Default,,0,0,0,,{\kf24}{\kf49}let's {\kf41}live {\kf24}it {\kf26}up
+Dialogue: 0,0:02:04.26,0:02:05.90,Default,,0,0,0,,{\kf57}let's {\kf48}live {\kf28}it {\kf31}up
 Dialogue: 0,0:02:05.90,0:02:08.37,Default,,0,0,0,,{\kf6}{\kf13}I {\kf33}want {\kf20}to {\kf33}keep {\kf53}smiling {\kf60}tomorrow {\kf29}too
 Dialogue: 0,0:02:08.37,0:02:10.15,Default,,0,0,0,,{\kf5}{\kf36}Once {\kf28}you {\kf28}get {\kf21}to {\kf36}know {\kf24}me
 Dialogue: 0,0:02:10.15,0:02:11.43,Default,,0,0,0,,{\kf12}{\kf38}just {\kf38}like {\kf40}that
 Dialogue: 0,0:02:11.43,0:02:13.06,Default,,0,0,0,,{\kf10}{\kf46}you'll {\kf33}fall {\kf26}for {\kf19}me {\kf29}too
-Dialogue: 0,0:02:13.06,0:02:13.81,Default,,0,0,0,,{\kf54}{\kf10}Daydream {\kf11}capacity
-Dialogue: 0,0:02:13.81,0:02:15.86,Default,,0,0,0,,{\kf125}{\kf30}endless, {\kf30}cranking {\kf10}it {\kf10}up
+Dialogue: 0,0:02:13.06,0:02:13.81,Default,,0,0,0,,{\kf37}Daydream {\kf38}capacity
+Dialogue: 0,0:02:13.81,0:02:15.86,Default,,0,0,0,,{\kf76}endless, {\kf76}cranking {\kf25}it {\kf28}up
 Dialogue: 0,0:02:15.86,0:02:17.37,Default,,0,0,0,,{\kf4}{\kf35}Even {\kf21}to {\kf28}the {\kf35}very {\kf28}top
-Dialogue: 0,0:02:17.37,0:02:18.35,Default,,0,0,0,,{\kf6}{\kf17}I'll {\kf17}take {\kf14}you {\kf21}right {\kf23}along
-Dialogue: 0,0:02:18.35,0:02:20.23,Default,,0,0,0,,{\kf53}{\kf45}Ah, {\kf90}anytime
-Dialogue: 0,0:02:20.23,0:02:21.37,Default,,0,0,0,,{\kf18}{\kf36}wild {\kf60}demands
+Dialogue: 0,0:02:17.37,0:02:18.35,Default,,0,0,0,,{\kf18}I'll {\kf18}take {\kf15}you {\kf22}right {\kf25}along
+Dialogue: 0,0:02:18.35,0:02:20.23,Default,,0,0,0,,{\kf62}Ah, {\kf126}anytime
+Dialogue: 0,0:02:20.23,0:02:21.37,Default,,0,0,0,,{\kf43}wild {\kf71}demands
 Dialogue: 0,0:02:21.37,0:02:22.97,Default,,0,0,0,,{\kf8}{\kf48}always {\kf20}on {\kf27}the {\kf57}offense
 Dialogue: 0,0:02:22.97,0:02:25.49,Default,,0,0,0,,{\kf8}{\kf74}Nobody {\kf42}can {\kf53}stop {\kf31}me {\kf44}now
 Dialogue: 0,0:02:25.49,0:02:28.46,Default,,0,0,0,,{\kf5}{\kf20}I {\kf52}just {\kf62}can't {\kf52}help {\kf41}but {\kf65}dance
 Dialogue: 0,0:02:28.46,0:02:30.89,Default,,0,0,0,,{\kf15}{\kf27}Hey {\kf27}you {\kf34}over {\kf48}there, {\kf55}looking {\kf37}down
 Dialogue: 0,0:02:30.89,0:02:32.60,Default,,0,0,0,,{\kf8}{\kf45}spilling {\kf40}nothing {\kf20}but {\kf58}complaints
-Dialogue: 0,0:02:32.60,0:02:34.31,Default,,0,0,0,,{\kf14}{\kf48}there's {\kf18}no {\kf36}point {\kf18}in {\kf37}that!
-Dialogue: 0,0:02:34.31,0:02:35.50,Default,,0,0,0,,{\kf81}{\kf38}Silly!
+Dialogue: 0,0:02:32.60,0:02:34.31,Default,,0,0,0,,{\kf52}there's {\kf19}no {\kf39}point {\kf19}in {\kf42}that!
+Dialogue: 0,0:02:34.31,0:02:35.50,Default,,0,0,0,,{\kf119}Silly!
 Dialogue: 0,0:02:35.96,0:02:38.35,Default,,0,0,0,,{\kf15}{\kf20}No {\kf54}resets, {\kf27}you {\kf33}only {\kf27}get {\kf27}one {\kf36}shot
 Dialogue: 0,0:02:38.35,0:02:40.57,Default,,0,0,0,,{\kf10}{\kf40}always {\kf45}playing {\kf22}for {\kf34}keeps {\kf17}on {\kf22}the {\kf32}edge
 Dialogue: 0,0:02:40.57,0:02:41.16,Default,,0,0,0,,{\kf20}{\kf39}More
-Dialogue: 0,0:02:41.16,0:02:41.67,Default,,0,0,0,,{\kf51}{\kf1}More
-Dialogue: 0,0:02:41.67,0:02:42.13,Default,,0,0,0,,{\kf46}{\kf1}More
-Dialogue: 0,0:02:42.13,0:02:42.61,Default,,0,0,0,,{\kf48}{\kf1}More
+Dialogue: 0,0:02:41.16,0:02:41.67,Default,,0,0,0,,{\kf51}More
+Dialogue: 0,0:02:41.67,0:02:42.13,Default,,0,0,0,,{\kf46}More
+Dialogue: 0,0:02:42.13,0:02:42.61,Default,,0,0,0,,{\kf48}More
 Dialogue: 0,0:02:42.61,0:02:43.27,Default,,0,0,0,,{\kf56}{\kf10}More
-Dialogue: 0,0:02:43.27,0:02:44.69,Default,,0,0,0,,{\kf13}{\kf27}Let's {\kf18}get {\kf9}a {\kf32}little {\kf43}selfish!
-Dialogue: 0,0:02:44.69,0:02:45.84,Default,,0,0,0,,{\kf17}{\kf25}It's {\kf25}your {\kf20}own {\kf28}life
+Dialogue: 0,0:02:43.27,0:02:44.69,Default,,0,0,0,,{\kf30}Let's {\kf20}get {\kf10}a {\kf35}little {\kf47}selfish!
+Dialogue: 0,0:02:44.69,0:02:45.84,Default,,0,0,0,,{\kf30}It's {\kf30}your {\kf24}own {\kf31}life
 Dialogue: 0,0:03:05.54,0:03:07.72,Default,,0,0,0,,{\kf9}{\kf128}holding {\kf81}back
 Dialogue: 0,0:03:07.72,0:03:10.46,Default,,0,0,0,,{\kf9}{\kf40}you {\kf61}don't {\kf50}have {\kf30}to {\kf30}do {\kf54}that
 Dialogue: 0,0:03:10.46,0:03:12.67,Default,,0,0,0,,{\kf11}{\kf36}I'm {\kf54}right {\kf27}by {\kf45}your {\kf48}side
 Dialogue: 0,0:03:12.67,0:03:13.48,Default,,0,0,0,,{\kf13}{\kf40}right {\kf28}now
-Dialogue: 0,0:03:13.48,0:03:14.86,Default,,0,0,0,,{\kf55}{\kf15}and {\kf19}from {\kf19}here {\kf11}on {\kf19}out
-Dialogue: 0,0:03:14.86,0:03:16.76,Default,,0,0,0,,{\kf44}{\kf146}forever
+Dialogue: 0,0:03:13.48,0:03:14.86,Default,,0,0,0,,{\kf26}and {\kf32}from {\kf32}here {\kf19}on {\kf29}out
+Dialogue: 0,0:03:14.86,0:03:16.76,Default,,0,0,0,,{\kf190}forever
 Dialogue: 0,0:03:16.76,0:03:17.86,Default,,0,0,0,,{\kf7}{\kf18}I {\kf85}promise!
 Dialogue: 0,0:03:18.54,0:03:20.04,Default,,0,0,0,,{\kf14}{\kf34}Crank {\kf17}up {\kf28}your {\kf57}heartbeat
-Dialogue: 0,0:03:20.04,0:03:21.73,Default,,0,0,0,,{\kf22}{\kf51}let's {\kf43}live {\kf25}it {\kf28}up
+Dialogue: 0,0:03:20.04,0:03:21.73,Default,,0,0,0,,{\kf59}let's {\kf49}live {\kf29}it {\kf32}up
 Dialogue: 0,0:03:21.73,0:03:24.27,Default,,0,0,0,,{\kf8}{\kf50}Let's {\kf50}steal {\kf33}the {\kf67}boredom {\kf46}away
-Dialogue: 0,0:03:24.27,0:03:27.36,Default,,0,0,0,,{\kf69}{\kf40}Even {\kf72}annoying {\kf56}things {\kf40}hook {\kf32}you
-Dialogue: 0,0:03:27.36,0:03:28.92,Default,,0,0,0,,{\kf9}{\kf39}you'll {\kf22}end {\kf16}up {\kf39}loving {\kf31}them
-Dialogue: 0,0:03:28.92,0:03:29.99,Default,,0,0,0,,{\kf7}{\kf18}The {\kf36}perfect {\kf46}character
-Dialogue: 0,0:03:29.99,0:03:31.71,Default,,0,0,0,,{\kf42}{\kf52}impossible {\kf28}game, {\kf24}play {\kf26}dumb
-Dialogue: 0,0:03:31.71,0:03:33.23,Default,,0,0,0,,{\kf32}{\kf28}Way {\kf28}too {\kf64}adorable
-Dialogue: 0,0:03:33.23,0:03:34.22,Default,,0,0,0,,{\kf31}{\kf22}Grand {\kf18}Prix {\kf28}winner
-Dialogue: 0,0:03:34.22,0:03:35.91,Default,,0,0,0,,{\kf24}{\kf38}Ah, {\kf107}everything
-Dialogue: 0,0:03:35.91,0:03:37.26,Default,,0,0,0,,{\kf10}{\kf16}I {\kf41}want {\kf25}to {\kf43}know
+Dialogue: 0,0:03:24.27,0:03:27.36,Default,,0,0,0,,{\kf51}Even {\kf92}annoying {\kf72}things {\kf51}hook {\kf43}you
+Dialogue: 0,0:03:27.36,0:03:28.92,Default,,0,0,0,,{\kf42}you'll {\kf24}end {\kf18}up {\kf42}loving {\kf30}them
+Dialogue: 0,0:03:28.92,0:03:29.99,Default,,0,0,0,,{\kf19}The {\kf38}perfect {\kf50}character
+Dialogue: 0,0:03:29.99,0:03:31.71,Default,,0,0,0,,{\kf70}impossible {\kf38}game, {\kf31}play {\kf33}dumb
+Dialogue: 0,0:03:31.71,0:03:33.23,Default,,0,0,0,,{\kf35}Way {\kf35}too {\kf82}adorable
+Dialogue: 0,0:03:33.23,0:03:34.22,Default,,0,0,0,,{\kf33}Grand {\kf27}Prix {\kf39}winner
+Dialogue: 0,0:03:34.22,0:03:35.91,Default,,0,0,0,,{\kf45}Ah, {\kf124}everything
+Dialogue: 0,0:03:35.91,0:03:37.26,Default,,0,0,0,,{\kf18}I {\kf45}want {\kf27}to {\kf45}know
 Dialogue: 0,0:03:37.26,0:03:38.93,Default,,0,0,0,,{\kf9}{\kf19}I {\kf49}want {\kf29}to {\kf61}taste
-Dialogue: 0,0:03:38.93,0:03:41.41,Default,,0,0,0,,{\kf17}{\kf70}Nobody {\kf40}can {\kf50}stop {\kf30}me {\kf41}now
-Dialogue: 0,0:03:41.41,0:03:44.35,Default,,0,0,0,,{\kf6}{\kf21}I {\kf53}just {\kf64}can't {\kf53}help {\kf42}but {\kf55}sing
+Dialogue: 0,0:03:38.93,0:03:41.41,Default,,0,0,0,,{\kf75}Nobody {\kf43}can {\kf53}stop {\kf32}me {\kf45}now
+Dialogue: 0,0:03:41.41,0:03:44.35,Default,,0,0,0,,{\kf21}I {\kf54}just {\kf65}can't {\kf54}help {\kf43}but {\kf57}sing

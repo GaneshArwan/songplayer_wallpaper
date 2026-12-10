@@ -16,74 +16,74 @@ Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:27.66,0:00:30.55,Default,,0,0,0,,{\kf19}{\kf117}Reflected {\kf35}in {\kf58}your {\kf60}eyes
-Dialogue: 0,0:00:30.55,0:00:33.75,Default,,0,0,0,,{\kf29}{\kf41}A {\kf124}quiet {\kf126}world
+Dialogue: 0,0:00:30.55,0:00:33.75,Default,,0,0,0,,{\kf45}A {\kf137}quiet {\kf138}world
 Dialogue: 0,0:00:33.75,0:00:38.54,Default,,0,0,0,,{\kf16}{\kf89}What {\kf89}were {\kf71}you {\kf142}looking {\kf72}at?
 Dialogue: 0,0:00:39.36,0:00:42.25,Default,,0,0,0,,{\kf17}{\kf119}Gentle {\kf153}memories
-Dialogue: 0,0:00:42.25,0:00:45.03,Default,,0,0,0,,{\kf26}{\kf29}A {\kf103}sealed {\kf120}keyhole
+Dialogue: 0,0:00:42.25,0:00:45.03,Default,,0,0,0,,{\kf32}A {\kf114}sealed {\kf132}keyhole
 Dialogue: 0,0:00:45.03,0:00:49.44,Default,,0,0,0,,{\kf13}{\kf168}Untouchable, {\kf90}colors {\kf51}all {\kf64}your {\kf55}own
 Dialogue: 0,0:00:49.44,0:00:51.93,Default,,0,0,0,,{\kf18}{\kf28}Go {\kf57}ahead {\kf38}and {\kf28}be {\kf80}selfish
-Dialogue: 0,0:00:51.93,0:00:52.63,Default,,0,0,0,,{\kf28}{\kf10}(Is {\kf13}that {\kf19}okay?)
-Dialogue: 0,0:00:52.63,0:00:54.63,Default,,0,0,0,,{\kf36}{\kf45}Play {\kf36}way {\kf36}too {\kf47}much
-Dialogue: 0,0:00:54.63,0:00:55.28,Default,,0,0,0,,{\kf45}{\kf6}(Of {\kf14}course!)
-Dialogue: 0,0:00:55.28,0:00:58.50,Default,,0,0,0,,{\kf60}{\kf70}Colors {\kf60}found {\kf80}nowhere {\kf52}else
+Dialogue: 0,0:00:51.93,0:00:52.63,Default,,0,0,0,,{\kf17}(Is {\kf21}that {\kf32}okay?)
+Dialogue: 0,0:00:52.63,0:00:54.63,Default,,0,0,0,,{\kf55}Play {\kf44}way {\kf44}too {\kf57}much
+Dialogue: 0,0:00:54.63,0:00:55.28,Default,,0,0,0,,{\kf20}(Of {\kf45}course!)
+Dialogue: 0,0:00:55.28,0:00:58.50,Default,,0,0,0,,{\kf86}Colors {\kf74}found {\kf99}nowhere {\kf63}else
 Dialogue: 0,0:00:58.50,0:01:01.98,Default,,0,0,0,,{\kf25}{\kf59}Come {\kf47}on, {\kf71}let's {\kf71}catch {\kf75}them!
 Dialogue: 0,0:01:01.98,0:01:03.44,Default,,0,0,0,,{\kf19}{\kf28}This {\kf40}single {\kf40}moment {\kf19}is
-Dialogue: 0,0:01:03.44,0:01:07.60,Default,,0,0,0,,{\kf34}{\kf63}The {\kf143}greatest {\kf95}party {\kf81}ever
+Dialogue: 0,0:01:03.44,0:01:07.60,Default,,0,0,0,,{\kf69}The {\kf156}greatest {\kf104}party {\kf87}ever
 Dialogue: 0,0:01:07.60,0:01:10.79,Default,,0,0,0,,{\kf17}{\kf54}Let's {\kf45}hold {\kf27}on {\kf54}tight {\kf27}to {\kf54}every {\kf41}bit
-Dialogue: 0,0:01:10.79,0:01:12.63,Default,,0,0,0,,{\kf8}{\kf22}Of {\kf45}these {\kf68}dazzling {\kf41}days
+Dialogue: 0,0:01:10.79,0:01:12.63,Default,,0,0,0,,{\kf24}Of {\kf48}these {\kf72}dazzling {\kf40}days
 Dialogue: 0,0:01:12.63,0:01:15.47,Default,,0,0,0,,{\kf11}{\kf48}Hey, {\kf58}let's {\kf48}mess {\kf68}around {\kf51}more
 Dialogue: 0,0:01:15.47,0:01:18.43,Default,,0,0,0,,{\kf9}{\kf95}Sharing {\kf59}only {\kf47}our {\kf86}dreams
 Dialogue: 0,0:01:18.43,0:01:19.80,Default,,0,0,0,,{\kf12}{\kf65}Ordinary, {\kf60}everyday
-Dialogue: 0,0:01:19.80,0:01:21.00,Default,,0,0,0,,{\kf59}{\kf28}Things {\kf12}we {\kf21}love
-Dialogue: 0,0:01:21.00,0:01:24.58,Default,,0,0,0,,{\kf82}{\kf74}Always {\kf116}surrounded {\kf31}by {\kf55}them
+Dialogue: 0,0:01:19.80,0:01:21.00,Default,,0,0,0,,{\kf56}Things {\kf24}we {\kf40}love
+Dialogue: 0,0:01:21.00,0:01:24.58,Default,,0,0,0,,{\kf96}Always {\kf151}surrounded {\kf41}by {\kf70}them
 Dialogue: 0,0:01:24.58,0:01:27.40,Default,,0,0,0,,{\kf11}{\kf50}That {\kf50}room {\kf20}I {\kf60}spent {\kf50}with {\kf41}you
-Dialogue: 0,0:01:27.40,0:01:30.24,Default,,0,0,0,,{\kf56}{\kf36}And {\kf36}the {\kf36}sea {\kf27}of {\kf93}electrons
+Dialogue: 0,0:01:27.40,0:01:30.24,Default,,0,0,0,,{\kf45}And {\kf45}the {\kf45}sea {\kf34}of {\kf115}electrons
 Dialogue: 0,0:01:30.24,0:01:32.77,Default,,0,0,0,,{\kf11}{\kf40}Pack {\kf40}them {\kf32}all {\kf40}into {\kf32}our {\kf58}chests
 Dialogue: 0,0:01:32.77,0:01:35.10,Default,,0,0,0,,{\kf8}{\kf40}Tuck {\kf40}them {\kf24}in {\kf16}a {\kf72}treasure {\kf33}box
 Dialogue: 0,0:01:35.10,0:01:37.88,Default,,0,0,0,,{\kf21}{\kf42}Hey, {\kf51}let's {\kf42}have {\kf42}even {\kf42}more {\kf38}fun
-Dialogue: 0,0:01:37.88,0:01:40.92,Default,,0,0,0,,{\kf110}{\kf42}Asking {\kf42}"isn't {\kf36}there {\kf18}an {\kf56}encore?"
+Dialogue: 0,0:01:37.88,0:01:40.92,Default,,0,0,0,,{\kf66}Asking {\kf66}"isn't {\kf57}there {\kf28}an {\kf87}encore?"
 Dialogue: 0,0:01:40.92,0:01:42.46,Default,,0,0,0,,{\kf22}{\kf50}Begging {\kf25}for {\kf25}one {\kf32}more
 Dialogue: 0,0:01:42.46,0:01:44.39,Default,,0,0,0,,{\kf12}{\kf181}Extraordinarily
 Dialogue: 0,0:01:44.39,0:01:48.98,Default,,0,0,0,,{\kf8}{\kf117}Let's {\kf156}sparkle {\kf78}and {\kf100}sing
 Dialogue: 0,0:01:58.07,0:02:00.94,Default,,0,0,0,,{\kf19}{\kf67}An {\kf201}ordinary
-Dialogue: 0,0:02:00.94,0:02:04.08,Default,,0,0,0,,{\kf102}{\kf87}Ending {\kf62}like {\kf63}that
+Dialogue: 0,0:02:00.94,0:02:04.08,Default,,0,0,0,,{\kf129}Ending {\kf92}like {\kf93}that
 Dialogue: 0,0:02:04.08,0:02:08.86,Default,,0,0,0,,{\kf18}{\kf48}You {\kf96}laughed {\kf48}and {\kf60}said {\kf36}we {\kf72}don't {\kf60}need {\kf40}it
 Dialogue: 0,0:02:09.74,0:02:12.49,Default,,0,0,0,,{\kf14}{\kf65}Always {\kf27}so {\kf46}wild {\kf37}and {\kf86}reckless
-Dialogue: 0,0:02:12.49,0:02:15.42,Default,,0,0,0,,{\kf187}{\kf14}Yet {\kf21}still {\kf10}so {\kf61}straightforward
+Dialogue: 0,0:02:12.49,0:02:15.42,Default,,0,0,0,,{\kf40}Yet {\kf60}still {\kf30}so {\kf163}straightforward
 Dialogue: 0,0:02:15.42,0:02:19.78,Default,,0,0,0,,{\kf13}{\kf70}Never {\kf105}dulling, {\kf23}a {\kf70}voice {\kf47}all {\kf58}your {\kf50}own
 Dialogue: 0,0:02:19.78,0:02:22.19,Default,,0,0,0,,{\kf20}{\kf65}Walking {\kf65}without {\kf91}hesitation
 Dialogue: 0,0:02:22.19,0:02:22.93,Default,,0,0,0,,{\kf10}{\kf29}(You {\kf35}were)
-Dialogue: 0,0:02:22.93,0:02:25.09,Default,,0,0,0,,{\kf1}{\kf50}Before {\kf14}I {\kf35}knew {\kf28}it, {\kf21}so {\kf28}far {\kf39}away
-Dialogue: 0,0:02:25.09,0:02:25.70,Default,,0,0,0,,{\kf56}{\kf2}(You {\kf3}were)
-Dialogue: 0,0:02:25.70,0:02:27.01,Default,,0,0,0,,{\kf12}{\kf14}To {\kf19}the {\kf24}very {\kf24}same {\kf38}ending
-Dialogue: 0,0:02:27.01,0:02:29.92,Default,,0,0,0,,{\kf117}{\kf52}You'd {\kf43}take {\kf26}me {\kf53}along
+Dialogue: 0,0:02:22.93,0:02:25.09,Default,,0,0,0,,{\kf50}Before {\kf14}I {\kf36}knew {\kf28}it, {\kf21}so {\kf28}far {\kf39}away
+Dialogue: 0,0:02:25.09,0:02:25.70,Default,,0,0,0,,{\kf27}(You {\kf34}were)
+Dialogue: 0,0:02:25.70,0:02:27.01,Default,,0,0,0,,{\kf16}To {\kf21}the {\kf27}very {\kf27}same {\kf40}ending
+Dialogue: 0,0:02:27.01,0:02:29.92,Default,,0,0,0,,{\kf87}You'd {\kf72}take {\kf43}me {\kf89}along
 Dialogue: 0,0:02:29.92,0:02:34.94,Default,,0,0,0,,{\kf6}{\kf105}That's {\kf75}what {\kf30}I {\kf75}used {\kf45}to {\kf105}think, {\kf61}yet
 Dialogue: 0,0:02:43.27,0:02:44.82,Default,,0,0,0,,{\kf12}{\kf26}The {\kf32}rest {\kf19}of {\kf66}yesterday
-Dialogue: 0,0:02:44.82,0:02:46.28,Default,,0,0,0,,{\kf38}{\kf17}(I {\kf39}wanted {\kf17}to {\kf35}talk)
-Dialogue: 0,0:02:46.28,0:02:47.54,Default,,0,0,0,,{\kf32}{\kf24}Even {\kf14}if {\kf24}it's {\kf32}silly
-Dialogue: 0,0:02:47.54,0:02:48.99,Default,,0,0,0,,{\kf49}{\kf19}(It {\kf19}was {\kf24}just {\kf34}right)
-Dialogue: 0,0:02:48.99,0:02:51.69,Default,,0,0,0,,{\kf63}{\kf13}I {\kf48}wanted {\kf20}to {\kf34}stay {\kf20}by {\kf34}your {\kf38}side
+Dialogue: 0,0:02:44.82,0:02:46.28,Default,,0,0,0,,{\kf23}(I {\kf53}wanted {\kf23}to {\kf47}talk)
+Dialogue: 0,0:02:46.28,0:02:47.54,Default,,0,0,0,,{\kf33}Even {\kf19}if {\kf33}it's {\kf41}silly
+Dialogue: 0,0:02:47.54,0:02:48.99,Default,,0,0,0,,{\kf29}(It {\kf29}was {\kf36}just {\kf51}right)
+Dialogue: 0,0:02:48.99,0:02:51.69,Default,,0,0,0,,{\kf18}I {\kf63}wanted {\kf27}to {\kf45}stay {\kf27}by {\kf45}your {\kf45}side
 Dialogue: 0,0:02:51.69,0:02:54.59,Default,,0,0,0,,{\kf21}{\kf31}In {\kf41}our {\kf62}messy {\kf72}little {\kf63}space
 Dialogue: 0,0:02:54.59,0:02:56.18,Default,,0,0,0,,{\kf11}{\kf35}Being {\kf23}the {\kf65}reasonable {\kf25}one
-Dialogue: 0,0:02:56.18,0:02:57.59,Default,,0,0,0,,{\kf15}{\kf14}(I {\kf29}can't {\kf38}pretend {\kf45}anymore)
-Dialogue: 0,0:02:57.59,0:02:58.93,Default,,0,0,0,,{\kf14}{\kf20}Your {\kf20}back {\kf12}as {\kf16}you {\kf20}take {\kf32}flight
-Dialogue: 0,0:02:58.93,0:03:00.38,Default,,0,0,0,,{\kf17}{\kf14}(I {\kf23}want {\kf14}to {\kf28}chase {\kf28}after {\kf21}it)
-Dialogue: 0,0:03:00.38,0:03:03.00,Default,,0,0,0,,{\kf10}{\kf32}Let {\kf24}me {\kf40}hear {\kf40}your {\kf40}true {\kf76}feelings
+Dialogue: 0,0:02:56.18,0:02:57.59,Default,,0,0,0,,{\kf16}(I {\kf32}can't {\kf43}pretend {\kf50}anymore)
+Dialogue: 0,0:02:57.59,0:02:58.93,Default,,0,0,0,,{\kf23}Your {\kf23}back {\kf13}as {\kf18}you {\kf23}take {\kf34}flight
+Dialogue: 0,0:02:58.93,0:03:00.38,Default,,0,0,0,,{\kf16}(I {\kf26}want {\kf16}to {\kf32}chase {\kf32}after {\kf23}it)
+Dialogue: 0,0:03:00.38,0:03:03.00,Default,,0,0,0,,{\kf33}Let {\kf25}me {\kf42}hear {\kf42}your {\kf42}true {\kf78}feelings
 Dialogue: 0,0:03:03.00,0:03:09.52,Default,,0,0,0,,{\kf20}{\kf133}Because {\kf33}I {\kf83}just {\kf83}want {\kf49}to {\kf83}make {\kf83}them {\kf85}real
 Dialogue: 0,0:03:10.86,0:03:13.27,Default,,0,0,0,,{\kf8}{\kf61}This {\kf85}single {\kf87}moment
-Dialogue: 0,0:03:13.27,0:03:17.46,Default,,0,0,0,,{\kf19}{\kf72}Let's {\kf60}make {\kf36}it {\kf48}the {\kf109}greatest {\kf75}party
+Dialogue: 0,0:03:13.27,0:03:17.46,Default,,0,0,0,,{\kf76}Let's {\kf63}make {\kf38}it {\kf50}the {\kf114}greatest {\kf78}party
 Dialogue: 0,0:03:17.46,0:03:18.96,Default,,0,0,0,,{\kf17}{\kf48}And {\kf85}gently
-Dialogue: 0,0:03:18.96,0:03:22.40,Default,,0,0,0,,{\kf94}{\kf54}Connect {\kf27}our {\kf27}map {\kf20}to {\kf27}the {\kf33}same {\kf62}tomorrow
+Dialogue: 0,0:03:18.96,0:03:22.40,Default,,0,0,0,,{\kf74}Connect {\kf37}our {\kf37}map {\kf27}to {\kf37}the {\kf46}same {\kf86}tomorrow
 Dialogue: 0,0:03:22.40,0:03:25.31,Default,,0,0,0,,{\kf21}{\kf56}Hey, {\kf56}stir {\kf33}up {\kf56}your {\kf69}heart
-Dialogue: 0,0:03:25.31,0:03:28.31,Default,,0,0,0,,{\kf82}{\kf62}Share {\kf51}your {\kf62}smile {\kf43}too
+Dialogue: 0,0:03:25.31,0:03:28.31,Default,,0,0,0,,{\kf85}Share {\kf71}your {\kf85}smile {\kf59}too
 Dialogue: 0,0:03:28.31,0:03:29.72,Default,,0,0,0,,{\kf12}{\kf67}Ordinary, {\kf62}everyday
-Dialogue: 0,0:03:29.72,0:03:31.05,Default,,0,0,0,,{\kf34}{\kf46}Things {\kf19}we {\kf34}love
-Dialogue: 0,0:03:31.05,0:03:34.48,Default,,0,0,0,,{\kf57}{\kf77}Always {\kf121}surrounded {\kf33}by {\kf55}them
+Dialogue: 0,0:03:29.72,0:03:31.05,Default,,0,0,0,,{\kf62}Things {\kf26}we {\kf45}love
+Dialogue: 0,0:03:31.05,0:03:34.48,Default,,0,0,0,,{\kf92}Always {\kf145}surrounded {\kf39}by {\kf67}them
 Dialogue: 0,0:03:34.48,0:03:37.33,Default,,0,0,0,,{\kf9}{\kf51}Back {\kf30}to {\kf51}that {\kf51}room {\kf51}with {\kf42}you
-Dialogue: 0,0:03:37.33,0:03:40.02,Default,,0,0,0,,{\kf67}{\kf38}Into {\kf31}the {\kf31}sea {\kf23}of {\kf79}electrons
+Dialogue: 0,0:03:37.33,0:03:40.02,Default,,0,0,0,,{\kf51}Into {\kf41}the {\kf41}sea {\kf31}of {\kf105}electrons
 Dialogue: 0,0:03:40.02,0:03:42.60,Default,,0,0,0,,{\kf25}{\kf49}Let's {\kf41}dive {\kf24}in {\kf33}one {\kf41}more {\kf45}time
-Dialogue: 0,0:03:42.60,0:03:45.13,Default,,0,0,0,,{\kf74}{\kf31}Turn {\kf19}it {\kf31}into {\kf12}a {\kf57}treasure {\kf29}box
+Dialogue: 0,0:03:42.60,0:03:45.13,Default,,0,0,0,,{\kf45}Turn {\kf27}it {\kf45}into {\kf18}a {\kf81}treasure {\kf37}box
 Dialogue: 0,0:03:45.13,0:03:47.84,Default,,0,0,0,,{\kf8}{\kf48}Hey, {\kf58}let's {\kf48}keep {\kf68}having {\kf41}fun
-Dialogue: 0,0:03:47.84,0:03:50.87,Default,,0,0,0,,{\kf31}{\kf95}Encore {\kf81}after {\kf96}encore
+Dialogue: 0,0:03:47.84,0:03:50.87,Default,,0,0,0,,{\kf106}Encore {\kf90}after {\kf107}encore
 Dialogue: 0,0:03:50.87,0:03:54.17,Default,,0,0,0,,{\kf16}{\kf40}Of {\kf27}a {\kf136}brand-new {\kf111}scenery
 Dialogue: 0,0:03:54.17,0:03:59.10,Default,,0,0,0,,{\kf21}{\kf97}Let's {\kf97}paint {\kf32}a {\kf97}story {\kf149}together

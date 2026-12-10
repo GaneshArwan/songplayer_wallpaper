@@ -16,77 +16,77 @@ Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:22.19,0:00:23.79,Default,,0,0,0,,{\kf13}{\kf63}Where {\kf21}0 {\kf42}and {\kf21}1
-Dialogue: 0,0:00:23.79,0:00:25.54,Default,,0,0,0,,{\kf14}{\kf80}Cross {\kf81}paths
+Dialogue: 0,0:00:23.79,0:00:25.54,Default,,0,0,0,,{\kf87}Cross {\kf88}paths
 Dialogue: 0,0:00:25.54,0:00:27.74,Default,,0,0,0,,{\kf10}{\kf61}Full {\kf37}of {\kf112}mistakes
 Dialogue: 0,0:00:28.03,0:00:29.11,Default,,0,0,0,,{\kf16}{\kf92}Communication
-Dialogue: 0,0:00:29.11,0:00:30.91,Default,,0,0,0,,{\kf59}{\kf75}What {\kf46}is
-Dialogue: 0,0:00:30.91,0:00:32.62,Default,,0,0,0,,{\kf63}{\kf49}Your {\kf59}name?
+Dialogue: 0,0:00:29.11,0:00:30.91,Default,,0,0,0,,{\kf112}What {\kf68}is
+Dialogue: 0,0:00:30.91,0:00:32.62,Default,,0,0,0,,{\kf77}Your {\kf94}name?
 Dialogue: 0,0:00:32.62,0:00:34.45,Default,,0,0,0,,{\kf13}{\kf19}In {\kf26}ten {\kf71}characters {\kf19}or {\kf35}less
-Dialogue: 0,0:00:34.45,0:00:36.38,Default,,0,0,0,,{\kf19}{\kf121}Answer {\kf53}me
+Dialogue: 0,0:00:34.45,0:00:36.38,Default,,0,0,0,,{\kf135}Answer {\kf58}me
 Dialogue: 0,0:00:36.38,0:00:37.97,Default,,0,0,0,,{\kf13}{\kf39}Where {\kf33}past {\kf26}and {\kf48}future
-Dialogue: 0,0:00:37.97,0:00:39.97,Default,,0,0,0,,{\kf32}{\kf84}Cross {\kf84}paths
-Dialogue: 0,0:00:39.97,0:00:42.19,Default,,0,0,0,,{\kf11}{\kf61}Having {\kf43}lost {\kf52}where {\kf26}to {\kf29}go
-Dialogue: 0,0:00:42.19,0:00:43.37,Default,,0,0,0,,{\kf34}{\kf39}Current {\kf45}location
-Dialogue: 0,0:00:43.37,0:00:45.14,Default,,0,0,0,,{\kf52}{\kf41}Why {\kf41}are {\kf43}you
-Dialogue: 0,0:00:45.14,0:00:46.88,Default,,0,0,0,,{\kf44}{\kf130}Alive?
+Dialogue: 0,0:00:37.97,0:00:39.97,Default,,0,0,0,,{\kf100}Cross {\kf100}paths
+Dialogue: 0,0:00:39.97,0:00:42.19,Default,,0,0,0,,{\kf64}Having {\kf46}lost {\kf55}where {\kf27}to {\kf30}go
+Dialogue: 0,0:00:42.19,0:00:43.37,Default,,0,0,0,,{\kf55}Current {\kf63}location
+Dialogue: 0,0:00:43.37,0:00:45.14,Default,,0,0,0,,{\kf59}Why {\kf59}are {\kf59}you
+Dialogue: 0,0:00:45.14,0:00:46.88,Default,,0,0,0,,{\kf174}Alive?
 Dialogue: 0,0:00:46.88,0:00:48.67,Default,,0,0,0,,{\kf9}{\kf15}In {\kf10}a {\kf42}hundred {\kf58}characters {\kf15}or {\kf30}less
-Dialogue: 0,0:00:48.67,0:00:50.72,Default,,0,0,0,,{\kf15}{\kf133}Answer {\kf57}me
-Dialogue: 0,0:00:50.72,0:00:52.26,Default,,0,0,0,,{\kf55}{\kf57}Faster {\kf42}than
-Dialogue: 0,0:00:52.26,0:00:53.69,Default,,0,0,0,,{\kf27}{\kf116}Ever
+Dialogue: 0,0:00:48.67,0:00:50.72,Default,,0,0,0,,{\kf143}Answer {\kf62}me
+Dialogue: 0,0:00:50.72,0:00:52.26,Default,,0,0,0,,{\kf89}Faster {\kf65}than
+Dialogue: 0,0:00:52.26,0:00:53.69,Default,,0,0,0,,{\kf143}Ever
 Dialogue: 0,0:00:53.69,0:00:54.91,Default,,0,0,0,,{\kf17}{\kf105}Before,
-Dialogue: 0,0:00:54.91,0:00:56.47,Default,,0,0,0,,{\kf47}{\kf43}The {\kf66}night
+Dialogue: 0,0:00:54.91,0:00:56.47,Default,,0,0,0,,{\kf62}The {\kf94}night
 Dialogue: 0,0:00:56.47,0:00:57.53,Default,,0,0,0,,{\kf6}{\kf100}Breaks
 Dialogue: 0,0:00:57.53,0:00:59.38,Default,,0,0,0,,{\kf14}{\kf65}Even {\kf106}keeping
-Dialogue: 0,0:00:59.38,0:01:02.36,Default,,0,0,0,,{\kf48}{\kf68}My {\kf182}balance
+Dialogue: 0,0:00:59.38,0:01:02.36,Default,,0,0,0,,{\kf81}My {\kf217}balance
 Dialogue: 0,0:01:02.36,0:01:04.67,Default,,0,0,0,,{\kf20}{\kf48}Is {\kf113}beyond {\kf50}me
 Dialogue: 0,0:01:04.67,0:01:06.44,Default,,0,0,0,,{\kf9}{\kf44}Only {\kf17}I {\kf35}was {\kf72}somehow
-Dialogue: 0,0:01:06.44,0:01:08.22,Default,,0,0,0,,{\kf26}{\kf63}Left {\kf89}behind
+Dialogue: 0,0:01:06.44,0:01:08.22,Default,,0,0,0,,{\kf74}Left {\kf104}behind
 Dialogue: 0,0:01:08.22,0:01:09.93,Default,,0,0,0,,{\kf11}{\kf17}A {\kf88}soundless {\kf55}world
-Dialogue: 0,0:01:09.93,0:01:11.91,Default,,0,0,0,,{\kf54}{\kf15}A {\kf83}fabricated {\kf46}world
-Dialogue: 0,0:01:11.91,0:01:13.57,Default,,0,0,0,,{\kf54}{\kf12}If {\kf20}it's {\kf20}just {\kf37}throwing {\kf23}away
-Dialogue: 0,0:01:13.57,0:01:15.40,Default,,0,0,0,,{\kf110}{\kf9}A {\kf36}bruised {\kf28}fruit
-Dialogue: 0,0:01:15.40,0:01:17.08,Default,,0,0,0,,{\kf112}{\kf9}We {\kf18}don't {\kf15}need {\kf14}two
-Dialogue: 0,0:01:17.08,0:01:20.26,Default,,0,0,0,,{\kf42}{\kf30}I {\kf61}can {\kf46}do {\kf46}it {\kf93}alone
+Dialogue: 0,0:01:09.93,0:01:11.91,Default,,0,0,0,,{\kf20}A {\kf114}fabricated {\kf64}world
+Dialogue: 0,0:01:11.91,0:01:13.57,Default,,0,0,0,,{\kf18}If {\kf30}it's {\kf30}just {\kf55}throwing {\kf33}away
+Dialogue: 0,0:01:13.57,0:01:15.40,Default,,0,0,0,,{\kf22}A {\kf91}bruised {\kf70}fruit
+Dialogue: 0,0:01:15.40,0:01:17.08,Default,,0,0,0,,{\kf28}We {\kf56}don't {\kf46}need {\kf38}two
+Dialogue: 0,0:01:17.08,0:01:20.26,Default,,0,0,0,,{\kf35}I {\kf70}can {\kf53}do {\kf53}it {\kf107}alone
 Dialogue: 0,0:01:33.22,0:01:34.92,Default,,0,0,0,,{\kf24}{\kf43}Where {\kf29}day {\kf29}and {\kf45}night
-Dialogue: 0,0:01:34.92,0:01:36.55,Default,,0,0,0,,{\kf29}{\kf67}Cross {\kf67}paths
-Dialogue: 0,0:01:36.55,0:01:37.58,Default,,0,0,0,,{\kf11}{\kf92}Someone
-Dialogue: 0,0:01:37.58,0:01:39.12,Default,,0,0,0,,{\kf57}{\kf12}I {\kf32}want {\kf19}to {\kf34}meet
-Dialogue: 0,0:01:39.12,0:01:40.14,Default,,0,0,0,,{\kf21}{\kf20}Yet {\kf35}cannot {\kf26}meet
+Dialogue: 0,0:01:34.92,0:01:36.55,Default,,0,0,0,,{\kf81}Cross {\kf82}paths
+Dialogue: 0,0:01:36.55,0:01:37.58,Default,,0,0,0,,{\kf103}Someone
+Dialogue: 0,0:01:37.58,0:01:39.12,Default,,0,0,0,,{\kf20}I {\kf51}want {\kf30}to {\kf53}meet
+Dialogue: 0,0:01:39.12,0:01:40.14,Default,,0,0,0,,{\kf25}Yet {\kf44}cannot {\kf33}meet
 Dialogue: 0,0:01:40.14,0:01:41.94,Default,,0,0,0,,{\kf19}{\kf100}What {\kf61}is
-Dialogue: 0,0:01:41.94,0:01:43.70,Default,,0,0,0,,{\kf80}{\kf32}My {\kf64}name?
+Dialogue: 0,0:01:41.94,0:01:43.70,Default,,0,0,0,,{\kf58}My {\kf118}name?
 Dialogue: 0,0:01:43.70,0:01:45.55,Default,,0,0,0,,{\kf16}{\kf19}In {\kf26}ten {\kf71}characters {\kf19}or {\kf34}less
-Dialogue: 0,0:01:45.55,0:01:47.47,Default,,0,0,0,,{\kf22}{\kf106}Tell {\kf64}me
+Dialogue: 0,0:01:45.55,0:01:47.47,Default,,0,0,0,,{\kf120}Tell {\kf72}me
 Dialogue: 0,0:01:47.47,0:01:49.07,Default,,0,0,0,,{\kf17}{\kf40}Where {\kf34}lies {\kf27}and {\kf42}truth
-Dialogue: 0,0:01:49.07,0:01:50.85,Default,,0,0,0,,{\kf75}{\kf51}Cross {\kf52}paths
+Dialogue: 0,0:01:49.07,0:01:50.85,Default,,0,0,0,,{\kf89}Cross {\kf89}paths
 Dialogue: 0,0:01:50.85,0:01:51.82,Default,,0,0,0,,{\kf13}{\kf15}As {\kf15}if {\kf15}my {\kf39}breath
-Dialogue: 0,0:01:51.82,0:01:53.27,Default,,0,0,0,,{\kf88}{\kf31}Might {\kf26}stop
-Dialogue: 0,0:01:53.27,0:01:54.45,Default,,0,0,0,,{\kf28}{\kf18}This {\kf43}suffocating {\kf29}feeling
+Dialogue: 0,0:01:51.82,0:01:53.27,Default,,0,0,0,,{\kf79}Might {\kf66}stop
+Dialogue: 0,0:01:53.27,0:01:54.45,Default,,0,0,0,,{\kf23}This {\kf56}suffocating {\kf39}feeling
 Dialogue: 0,0:01:54.45,0:01:56.18,Default,,0,0,0,,{\kf10}{\kf72}Why {\kf54}am {\kf37}I
-Dialogue: 0,0:01:56.18,0:01:57.96,Default,,0,0,0,,{\kf18}{\kf160}Alive?
+Dialogue: 0,0:01:56.18,0:01:57.96,Default,,0,0,0,,{\kf178}Alive?
 Dialogue: 0,0:01:57.96,0:01:59.86,Default,,0,0,0,,{\kf13}{\kf16}In {\kf11}a {\kf44}hundred {\kf60}characters {\kf16}or {\kf30}less
-Dialogue: 0,0:01:59.86,0:02:01.46,Default,,0,0,0,,{\kf26}{\kf83}Tell {\kf51}me
+Dialogue: 0,0:01:59.86,0:02:01.46,Default,,0,0,0,,{\kf100}Tell {\kf60}me
 Dialogue: 0,0:02:01.46,0:02:03.14,Default,,0,0,0,,{\kf17}{\kf151}Love
 Dialogue: 0,0:02:03.14,0:02:04.05,Default,,0,0,0,,{\kf6}{\kf85}Hate
-Dialogue: 0,0:02:04.05,0:02:04.90,Default,,0,0,0,,{\kf11}{\kf74}Love
+Dialogue: 0,0:02:04.05,0:02:04.90,Default,,0,0,0,,{\kf85}Love
 Dialogue: 0,0:02:04.90,0:02:05.66,Default,,0,0,0,,{\kf7}{\kf69}Hate
-Dialogue: 0,0:02:05.66,0:02:08.65,Default,,0,0,0,,{\kf127}{\kf71}Repeating {\kf35}over {\kf28}and {\kf38}over
+Dialogue: 0,0:02:05.66,0:02:08.65,Default,,0,0,0,,{\kf124}Repeating {\kf62}over {\kf49}and {\kf64}over
 Dialogue: 0,0:02:08.65,0:02:11.28,Default,,0,0,0,,{\kf11}{\kf63}Worn {\kf50}out {\kf139}completely
-Dialogue: 0,0:02:11.28,0:02:13.51,Default,,0,0,0,,{\kf38}{\kf69}Of {\kf116}love
+Dialogue: 0,0:02:11.28,0:02:13.51,Default,,0,0,0,,{\kf83}Of {\kf140}love
 Dialogue: 0,0:02:13.51,0:02:15.67,Default,,0,0,0,,{\kf16}{\kf16}I {\kf50}don't {\kf41}need {\kf25}it {\kf68}anymore
 Dialogue: 0,0:02:15.67,0:02:17.04,Default,,0,0,0,,{\kf18}{\kf59}Only {\kf60}time
-Dialogue: 0,0:02:17.04,0:02:17.57,Default,,0,0,0,,{\kf10}{\kf43}Always
-Dialogue: 0,0:02:17.57,0:02:19.29,Default,,0,0,0,,{\kf61}{\kf39}Keeps {\kf52}passing {\kf20}by
+Dialogue: 0,0:02:17.04,0:02:17.57,Default,,0,0,0,,{\kf53}Always
+Dialogue: 0,0:02:17.57,0:02:19.29,Default,,0,0,0,,{\kf60}Keeps {\kf80}passing {\kf32}by
 Dialogue: 0,0:02:19.29,0:02:21.05,Default,,0,0,0,,{\kf15}{\kf32}With {\kf38}every {\kf45}single {\kf46}second
-Dialogue: 0,0:02:21.05,0:02:22.95,Default,,0,0,0,,{\kf86}{\kf11}A {\kf57}crumbling {\kf36}world
-Dialogue: 0,0:02:22.95,0:02:24.67,Default,,0,0,0,,{\kf67}{\kf15}In {\kf10}a {\kf52}distorted {\kf28}view
-Dialogue: 0,0:02:24.67,0:02:26.41,Default,,0,0,0,,{\kf104}{\kf43}Painted {\kf27}over
+Dialogue: 0,0:02:21.05,0:02:22.95,Default,,0,0,0,,{\kf21}A {\kf105}crumbling {\kf64}world
+Dialogue: 0,0:02:22.95,0:02:24.67,Default,,0,0,0,,{\kf25}In {\kf17}a {\kf86}distorted {\kf44}view
+Dialogue: 0,0:02:24.67,0:02:26.41,Default,,0,0,0,,{\kf107}Painted {\kf67}over
 Dialogue: 0,0:02:26.41,0:02:28.15,Default,,0,0,0,,{\kf14}{\kf13}I {\kf41}don't {\kf34}need {\kf27}the {\kf45}truth
-Dialogue: 0,0:02:28.15,0:02:30.02,Default,,0,0,0,,{\kf30}{\kf22}A {\kf44}lie {\kf33}is {\kf58}fine
-Dialogue: 0,0:02:30.02,0:02:31.77,Default,,0,0,0,,{\kf62}{\kf29}Only {\kf11}I {\kf23}was {\kf50}somehow
-Dialogue: 0,0:02:31.77,0:02:33.53,Default,,0,0,0,,{\kf64}{\kf46}Left {\kf66}behind
+Dialogue: 0,0:02:28.15,0:02:30.02,Default,,0,0,0,,{\kf26}A {\kf53}lie {\kf40}is {\kf68}fine
+Dialogue: 0,0:02:30.02,0:02:31.77,Default,,0,0,0,,{\kf46}Only {\kf18}I {\kf36}was {\kf75}somehow
+Dialogue: 0,0:02:31.77,0:02:33.53,Default,,0,0,0,,{\kf73}Left {\kf103}behind
 Dialogue: 0,0:02:33.53,0:02:35.33,Default,,0,0,0,,{\kf12}{\kf18}A {\kf93}colorless {\kf57}world
-Dialogue: 0,0:02:35.33,0:02:37.33,Default,,0,0,0,,{\kf56}{\kf12}A {\kf36}world {\kf30}seen {\kf18}in {\kf12}a {\kf36}dream
-Dialogue: 0,0:02:37.33,0:02:38.88,Default,,0,0,0,,{\kf41}{\kf30}Even {\kf54}throwing {\kf30}away
-Dialogue: 0,0:02:38.88,0:02:40.66,Default,,0,0,0,,{\kf118}{\kf7}A {\kf30}bruised {\kf23}fruit
+Dialogue: 0,0:02:35.33,0:02:37.33,Default,,0,0,0,,{\kf16}A {\kf50}world {\kf41}seen {\kf25}in {\kf16}a {\kf52}dream
+Dialogue: 0,0:02:37.33,0:02:38.88,Default,,0,0,0,,{\kf40}Even {\kf73}throwing {\kf42}away
+Dialogue: 0,0:02:38.88,0:02:40.66,Default,,0,0,0,,{\kf22}A {\kf89}bruised {\kf67}fruit
 Dialogue: 0,0:02:40.66,0:02:42.37,Default,,0,0,0,,{\kf8}{\kf19}I {\kf57}can't {\kf28}do {\kf59}alone
-Dialogue: 0,0:02:42.37,0:02:46.23,Default,,0,0,0,,{\kf386}{\kf1}Because {\kf1}I {\kf1}want {\kf1}you {\kf1}by {\kf1}my {\kf1}side
+Dialogue: 0,0:02:42.37,0:02:46.23,Default,,0,0,0,,{\kf102}Because {\kf25}I {\kf64}want {\kf51}you {\kf38}by {\kf38}my {\kf68}side

@@ -15,54 +15,54 @@ Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:02.01,0:00:03.27,Default,,0,0,0,,{\kf43}{\kf27}Happy {\kf56}Synthesizer
-Dialogue: 0,0:00:03.27,0:00:05.37,Default,,0,0,0,,{\kf9}{\kf47}Deep {\kf47}into {\kf47}your {\kf60}heart
-Dialogue: 0,0:00:05.37,0:00:07.24,Default,,0,0,0,,{\kf27}{\kf14}A {\kf50}melody {\kf36}that {\kf60}reaches
-Dialogue: 0,0:00:07.24,0:00:09.40,Default,,0,0,0,,{\kf7}{\kf58}I'll {\kf58}play {\kf46}for {\kf47}you
-Dialogue: 0,0:00:16.39,0:00:18.05,Default,,0,0,0,,{\kf7}{\kf83}Fleetingly {\kf76}scattered
-Dialogue: 0,0:00:18.05,0:00:20.00,Default,,0,0,0,,{\kf23}{\kf14}A {\kf43}faint {\kf78}unrequited {\kf37}love
-Dialogue: 0,0:00:20.00,0:00:21.71,Default,,0,0,0,,{\kf71}{\kf20}It's {\kf20}just {\kf8}a {\kf25}funny {\kf27}story
-Dialogue: 0,0:00:21.71,0:00:23.60,Default,,0,0,0,,{\kf15}{\kf81}Looking {\kf51}back {\kf42}now
-Dialogue: 0,0:00:23.60,0:00:25.26,Default,,0,0,0,,{\kf69}{\kf62}Everything {\kf11}I {\kf24}saw
-Dialogue: 0,0:00:25.26,0:00:27.20,Default,,0,0,0,,{\kf32}{\kf43}Seemed {\kf18}to {\kf37}shine {\kf18}so {\kf46}bright
+Dialogue: 0,0:00:02.01,0:00:03.27,Default,,0,0,0,,{\kf42}Happy {\kf84}Synthesizer
+Dialogue: 0,0:00:03.27,0:00:05.37,Default,,0,0,0,,{\kf50}Deep {\kf50}into {\kf50}your {\kf60}heart
+Dialogue: 0,0:00:05.37,0:00:07.24,Default,,0,0,0,,{\kf17}A {\kf59}melody {\kf42}that {\kf69}reaches
+Dialogue: 0,0:00:07.24,0:00:09.40,Default,,0,0,0,,{\kf60}I'll {\kf60}play {\kf48}for {\kf48}you
+Dialogue: 0,0:00:16.39,0:00:18.05,Default,,0,0,0,,{\kf86}Fleetingly {\kf80}scattered
+Dialogue: 0,0:00:18.05,0:00:20.00,Default,,0,0,0,,{\kf16}A {\kf48}faint {\kf89}unrequited {\kf42}love
+Dialogue: 0,0:00:20.00,0:00:21.71,Default,,0,0,0,,{\kf35}It's {\kf35}just {\kf14}a {\kf42}funny {\kf45}story
+Dialogue: 0,0:00:21.71,0:00:23.60,Default,,0,0,0,,{\kf88}Looking {\kf55}back {\kf46}now
+Dialogue: 0,0:00:23.60,0:00:25.26,Default,,0,0,0,,{\kf107}Everything {\kf19}I {\kf40}saw
+Dialogue: 0,0:00:25.26,0:00:27.20,Default,,0,0,0,,{\kf52}Seemed {\kf22}to {\kf44}shine {\kf22}so {\kf54}bright
 Dialogue: 0,0:00:27.20,0:00:28.86,Default,,0,0,0,,{\kf5}{\kf40}Those {\kf33}days {\kf26}are {\kf62}prettily
-Dialogue: 0,0:00:28.86,0:00:30.96,Default,,0,0,0,,{\kf18}{\kf109}Smiling {\kf41}at {\kf42}me
-Dialogue: 0,0:00:30.96,0:00:32.50,Default,,0,0,0,,{\kf3}{\kf18}Is {\kf48}holding {\kf66}everything {\kf19}in
-Dialogue: 0,0:00:32.50,0:00:34.51,Default,,0,0,0,,{\kf31}{\kf32}All {\kf16}I {\kf40}have {\kf24}to {\kf58}learn?
-Dialogue: 0,0:00:34.51,0:00:36.06,Default,,0,0,0,,{\kf29}{\kf31}"Please {\kf19}grow {\kf11}up {\kf35}already, {\kf30}okay?"
+Dialogue: 0,0:00:28.86,0:00:30.96,Default,,0,0,0,,{\kf120}Smiling {\kf45}at {\kf45}me
+Dialogue: 0,0:00:30.96,0:00:32.50,Default,,0,0,0,,{\kf18}Is {\kf49}holding {\kf67}everything {\kf20}in
+Dialogue: 0,0:00:32.50,0:00:34.51,Default,,0,0,0,,{\kf38}All {\kf19}I {\kf47}have {\kf28}to {\kf69}learn?
+Dialogue: 0,0:00:34.51,0:00:36.06,Default,,0,0,0,,{\kf38}"Please {\kf24}grow {\kf14}up {\kf43}already, {\kf36}okay?"
 Dialogue: 0,0:00:36.06,0:00:38.07,Default,,0,0,0,,{\kf8}{\kf42}You {\kf64}don't {\kf53}have {\kf34}to
-Dialogue: 0,0:00:38.07,0:00:39.64,Default,,0,0,0,,{\kf41}{\kf12}So {\kf20}many {\kf29}things {\kf8}I {\kf24}don't {\kf23}know
-Dialogue: 0,0:00:39.64,0:00:40.78,Default,,0,0,0,,{\kf7}{\kf29}That {\kf11}I {\kf35}don't {\kf32}know
-Dialogue: 0,0:00:40.78,0:00:41.76,Default,,0,0,0,,{\kf1}{\kf12}I {\kf58}couldn't {\kf27}say
-Dialogue: 0,0:00:41.76,0:00:43.32,Default,,0,0,0,,{\kf5}{\kf29}"You {\kf29}look {\kf34}great {\kf59}together"
-Dialogue: 0,0:00:43.32,0:00:45.32,Default,,0,0,0,,{\kf18}{\kf47}Sorry {\kf31}for {\kf47}lying {\kf23}to {\kf34}you
+Dialogue: 0,0:00:38.07,0:00:39.64,Default,,0,0,0,,{\kf16}So {\kf28}many {\kf39}things {\kf11}I {\kf33}don't {\kf30}know
+Dialogue: 0,0:00:39.64,0:00:40.78,Default,,0,0,0,,{\kf31}That {\kf12}I {\kf38}don't {\kf33}know
+Dialogue: 0,0:00:40.78,0:00:41.76,Default,,0,0,0,,{\kf13}I {\kf58}couldn't {\kf27}say
+Dialogue: 0,0:00:41.76,0:00:43.32,Default,,0,0,0,,{\kf30}"You {\kf30}look {\kf36}great {\kf60}together"
+Dialogue: 0,0:00:43.32,0:00:45.32,Default,,0,0,0,,{\kf52}Sorry {\kf34}for {\kf52}lying {\kf26}to {\kf36}you
 Dialogue: 0,0:00:45.32,0:00:46.61,Default,,0,0,0,,{\kf4}{\kf41}Happy {\kf84}Synthesizer
-Dialogue: 0,0:00:46.61,0:00:48.74,Default,,0,0,0,,{\kf13}{\kf47}Deep {\kf47}into {\kf47}your {\kf59}heart
-Dialogue: 0,0:00:48.74,0:00:50.58,Default,,0,0,0,,{\kf27}{\kf14}A {\kf49}melody {\kf35}that {\kf59}reaches
-Dialogue: 0,0:00:50.58,0:00:52.48,Default,,0,0,0,,{\kf32}{\kf43}I'll {\kf43}play {\kf35}for {\kf37}you
+Dialogue: 0,0:00:46.61,0:00:48.74,Default,,0,0,0,,{\kf50}Deep {\kf50}into {\kf50}your {\kf63}heart
+Dialogue: 0,0:00:48.74,0:00:50.58,Default,,0,0,0,,{\kf16}A {\kf58}melody {\kf41}that {\kf69}reaches
+Dialogue: 0,0:00:50.58,0:00:52.48,Default,,0,0,0,,{\kf52}I'll {\kf52}play {\kf42}for {\kf44}you
 Dialogue: 0,0:00:52.48,0:00:54.42,Default,,0,0,0,,{\kf6}{\kf57}Boring {\kf98}"pretenses" {\kf33}and
-Dialogue: 0,0:00:54.42,0:00:56.02,Default,,0,0,0,,{\kf24}{\kf74}Everything {\kf27}you {\kf35}hate
-Dialogue: 0,0:00:56.02,0:00:57.79,Default,,0,0,0,,{\kf18}{\kf28}I'll {\kf34}erase {\kf28}them {\kf22}all {\kf22}for {\kf25}you
-Dialogue: 0,0:00:57.79,0:01:00.02,Default,,0,0,0,,{\kf35}{\kf58}With {\kf58}this {\kf72}sound
-Dialogue: 0,0:01:00.02,0:01:01.83,Default,,0,0,0,,{\kf27}{\kf32}With {\kf19}no {\kf51}special {\kf52}talents
-Dialogue: 0,0:01:01.83,0:01:03.57,Default,,0,0,0,,{\kf52}{\kf21}The {\kf21}one {\kf21}and {\kf26}only {\kf33}thing
-Dialogue: 0,0:01:03.57,0:01:04.94,Default,,0,0,0,,{\kf7}{\kf29}Just {\kf11}a {\kf47}little, {\kf43}though
-Dialogue: 0,0:01:04.94,0:01:07.15,Default,,0,0,0,,{\kf15}{\kf73}That {\kf29}I {\kf58}can {\kf46}do
+Dialogue: 0,0:00:54.42,0:00:56.02,Default,,0,0,0,,{\kf88}Everything {\kf32}you {\kf40}hate
+Dialogue: 0,0:00:56.02,0:00:57.79,Default,,0,0,0,,{\kf31}I'll {\kf37}erase {\kf31}them {\kf25}all {\kf25}for {\kf28}you
+Dialogue: 0,0:00:57.79,0:01:00.02,Default,,0,0,0,,{\kf69}With {\kf69}this {\kf85}sound
+Dialogue: 0,0:01:00.02,0:01:01.83,Default,,0,0,0,,{\kf37}With {\kf22}no {\kf60}special {\kf62}talents
+Dialogue: 0,0:01:01.83,0:01:03.57,Default,,0,0,0,,{\kf30}The {\kf30}one {\kf30}and {\kf37}only {\kf47}thing
+Dialogue: 0,0:01:03.57,0:01:04.94,Default,,0,0,0,,{\kf31}Just {\kf12}a {\kf49}little, {\kf45}though
+Dialogue: 0,0:01:04.94,0:01:07.15,Default,,0,0,0,,{\kf78}That {\kf31}I {\kf63}can {\kf49}do
 Dialogue: 0,0:01:07.15,0:01:09.04,Default,,0,0,0,,{\kf8}{\kf63}Making {\kf63}hearts {\kf55}dance
-Dialogue: 0,0:01:09.04,0:01:10.83,Default,,0,0,0,,{\kf34}{\kf90}Unadorned {\kf55}words
+Dialogue: 0,0:01:09.04,0:01:10.83,Default,,0,0,0,,{\kf111}Unadorned {\kf68}words
 Dialogue: 0,0:01:10.83,0:01:14.17,Default,,0,0,0,,{\kf4}{\kf47}I'll {\kf47}send {\kf75}through {\kf103}electronic {\kf58}sound
-Dialogue: 0,0:01:14.17,0:01:15.56,Default,,0,0,0,,{\kf17}{\kf40}Happy {\kf82}Synthesizer
-Dialogue: 0,0:01:15.56,0:01:17.62,Default,,0,0,0,,{\kf6}{\kf52}Look, {\kf43}it's {\kf69}getting {\kf36}fun
-Dialogue: 0,0:01:17.62,0:01:19.40,Default,,0,0,0,,{\kf52}{\kf9}A {\kf31}melody {\kf13}to {\kf22}wipe {\kf22}your {\kf29}tears
-Dialogue: 0,0:01:19.40,0:01:21.45,Default,,0,0,0,,{\kf20}{\kf51}I'll {\kf51}play {\kf41}for {\kf42}you
-Dialogue: 0,0:01:21.45,0:01:23.26,Default,,0,0,0,,{\kf50}{\kf23}Even {\kf14}if {\kf18}you {\kf28}don't {\kf18}act {\kf30}tough
-Dialogue: 0,0:01:23.26,0:01:24.85,Default,,0,0,0,,{\kf16}{\kf37}Isn't {\kf18}it {\kf49}totally {\kf39}fine?
-Dialogue: 0,0:01:24.85,0:01:26.71,Default,,0,0,0,,{\kf31}{\kf51}Honest {\kf36}with {\kf68}yourself
-Dialogue: 0,0:01:26.71,0:01:28.91,Default,,0,0,0,,{\kf22}{\kf58}Just {\kf34}be {\kf58}that {\kf48}way
-Dialogue: 0,0:01:28.91,0:01:30.68,Default,,0,0,0,,{\kf8}{\kf35}With {\kf21}no {\kf56}special {\kf57}talents
-Dialogue: 0,0:01:30.68,0:01:32.47,Default,,0,0,0,,{\kf23}{\kf27}The {\kf27}one {\kf27}and {\kf33}only {\kf42}thing
-Dialogue: 0,0:01:32.47,0:01:33.87,Default,,0,0,0,,{\kf30}{\kf25}Just {\kf10}a {\kf40}little, {\kf35}though
-Dialogue: 0,0:01:33.87,0:01:36.12,Default,,0,0,0,,{\kf37}{\kf67}That {\kf26}I {\kf53}can {\kf42}do
-Dialogue: 0,0:01:36.12,0:01:37.87,Default,,0,0,0,,{\kf42}{\kf12}A {\kf42}little {\kf79}embarrassing
-Dialogue: 0,0:01:37.87,0:01:39.70,Default,,0,0,0,,{\kf40}{\kf62}Simple {\kf81}feelings
-Dialogue: 0,0:01:39.70,0:01:43.13,Default,,0,0,0,,{\kf59}{\kf40}I'll {\kf40}send {\kf64}through {\kf89}electronic {\kf51}sound
+Dialogue: 0,0:01:14.17,0:01:15.56,Default,,0,0,0,,{\kf46}Happy {\kf93}Synthesizer
+Dialogue: 0,0:01:15.56,0:01:17.62,Default,,0,0,0,,{\kf53}Look, {\kf44}it's {\kf71}getting {\kf38}fun
+Dialogue: 0,0:01:17.62,0:01:19.40,Default,,0,0,0,,{\kf12}A {\kf44}melody {\kf19}to {\kf31}wipe {\kf31}your {\kf41}tears
+Dialogue: 0,0:01:19.40,0:01:21.45,Default,,0,0,0,,{\kf56}I'll {\kf56}play {\kf45}for {\kf48}you
+Dialogue: 0,0:01:21.45,0:01:23.26,Default,,0,0,0,,{\kf32}Even {\kf19}if {\kf25}you {\kf38}don't {\kf25}act {\kf42}tough
+Dialogue: 0,0:01:23.26,0:01:24.85,Default,,0,0,0,,{\kf41}Isn't {\kf20}it {\kf55}totally {\kf43}fine?
+Dialogue: 0,0:01:24.85,0:01:26.71,Default,,0,0,0,,{\kf62}Honest {\kf44}with {\kf80}yourself
+Dialogue: 0,0:01:26.71,0:01:28.91,Default,,0,0,0,,{\kf64}Just {\kf38}be {\kf64}that {\kf54}way
+Dialogue: 0,0:01:28.91,0:01:30.68,Default,,0,0,0,,{\kf36}With {\kf22}no {\kf59}special {\kf60}talents
+Dialogue: 0,0:01:30.68,0:01:32.47,Default,,0,0,0,,{\kf31}The {\kf31}one {\kf31}and {\kf38}only {\kf48}thing
+Dialogue: 0,0:01:32.47,0:01:33.87,Default,,0,0,0,,{\kf31}Just {\kf12}a {\kf50}little, {\kf47}though
+Dialogue: 0,0:01:33.87,0:01:36.12,Default,,0,0,0,,{\kf80}That {\kf32}I {\kf64}can {\kf49}do
+Dialogue: 0,0:01:36.12,0:01:37.87,Default,,0,0,0,,{\kf15}A {\kf55}little {\kf105}embarrassing
+Dialogue: 0,0:01:37.87,0:01:39.70,Default,,0,0,0,,{\kf80}Simple {\kf103}feelings
+Dialogue: 0,0:01:39.70,0:01:43.13,Default,,0,0,0,,{\kf49}I'll {\kf49}send {\kf78}through {\kf107}electronic {\kf60}sound

@@ -16,113 +16,113 @@ Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.24,0:00:02.06,B,B,0,0,0,,{\kf27}{\kf27}Di {\kf72}seluruh {\kf56}dunia
-Dialogue: 0,0:00:02.06,0:00:04.03,B,B,0,0,0,,{\kf60}{\kf39}akulah {\kf34}putri {\kf34}nomor {\kf30}satu
+Dialogue: 0,0:00:02.06,0:00:04.03,B,B,0,0,0,,{\kf57}akulah {\kf49}putri {\kf49}nomor {\kf42}satu
 Dialogue: 0,0:00:04.03,0:00:06.52,B,B,0,0,0,,{\kf28}{\kf105}Perlakukan {\kf38}aku {\kf78}begitu,
-Dialogue: 0,0:00:06.52,0:00:12.52,B,B,0,0,0,,{\kf66}{\kf343}pastikan {\kf191}kamu
+Dialogue: 0,0:00:06.52,0:00:12.52,B,B,0,0,0,,{\kf385}pastikan {\kf215}kamu
 Dialogue: 0,0:00:12.52,0:00:13.80,F,F,0,0,0,,{\kf17}{\kf90}mengingatnya {\kf21}ya
 Dialogue: 0,0:00:28.70,0:00:29.54,F,F,0,0,0,,{\kf28}{\kf24}Aturan {\kf32}pertama:
-Dialogue: 0,0:00:29.54,0:00:30.88,F,F,0,0,0,,{\kf58}{\kf22}kalau {\kf19}gaya {\kf35}rambutku
-Dialogue: 0,0:00:30.88,0:00:31.94,F,F,0,0,0,,{\kf34}{\kf26}berbeda {\kf16}dari {\kf30}biasanya
-Dialogue: 0,0:00:31.94,0:00:33.45,F,F,0,0,0,,{\kf55}{\kf20}kamu {\kf24}harus {\kf52}menyadarinya
+Dialogue: 0,0:00:29.54,0:00:30.88,F,F,0,0,0,,{\kf40}kalau {\kf33}gaya {\kf61}rambutku
+Dialogue: 0,0:00:30.88,0:00:31.94,F,F,0,0,0,,{\kf38}berbeda {\kf24}dari {\kf44}biasanya
+Dialogue: 0,0:00:31.94,0:00:33.45,F,F,0,0,0,,{\kf31}kamu {\kf37}harus {\kf83}menyadarinya
 Dialogue: 0,0:00:33.45,0:00:34.08,M,M,0,0,0,,{\kf26}{\kf18}Aturan {\kf19}kedua:
-Dialogue: 0,0:00:34.08,0:00:34.84,M,M,0,0,0,,{\kf31}{\kf23}perhatikan {\kf22}baik-baik
-Dialogue: 0,0:00:34.84,0:00:36.64,M,M,0,0,0,,{\kf78}{\kf37}sampai {\kf16}ke {\kf49}sepatuku
+Dialogue: 0,0:00:34.08,0:00:34.84,M,M,0,0,0,,{\kf39}perhatikan {\kf37}baik-baik
+Dialogue: 0,0:00:34.84,0:00:36.64,M,M,0,0,0,,{\kf66}sampai {\kf28}ke {\kf86}sepatuku
 Dialogue: 0,0:00:36.64,0:00:37.26,M,M,0,0,0,,{\kf15}{\kf47}Mengerti?
 Dialogue: 0,0:00:37.26,0:00:37.89,F,F,0,0,0,,{\kf11}{\kf24}Aturan {\kf28}ketiga:
-Dialogue: 0,0:00:37.89,0:00:39.52,F,F,0,0,0,,{\kf46}{\kf28}untuk {\kf32}setiap {\kf23}satu {\kf34}kataku
+Dialogue: 0,0:00:37.89,0:00:39.52,F,F,0,0,0,,{\kf39}untuk {\kf45}setiap {\kf32}satu {\kf47}kataku
 Dialogue: 0,0:00:39.52,0:00:40.56,F,F,0,0,0,,{\kf8}{\kf54}balaslah {\kf42}dengan
-Dialogue: 0,0:00:40.56,0:00:41.84,F,F,0,0,0,,{\kf33}{\kf27}tiga {\kf27}kata {\kf41}darimu
+Dialogue: 0,0:00:40.56,0:00:41.84,F,F,0,0,0,,{\kf37}tiga {\kf37}kata {\kf54}darimu
 Dialogue: 0,0:00:41.84,0:00:43.26,M,M,0,0,0,,{\kf12}{\kf37}Kalau {\kf37}sudah {\kf56}mengerti
-Dialogue: 0,0:00:43.26,0:00:44.56,M,M,0,0,0,,{\kf40}{\kf21}tangan {\kf24}kananku {\kf21}sedang {\kf24}kosong
-Dialogue: 0,0:00:44.56,0:00:46.08,M,M,0,0,0,,{\kf41}{\kf40}lakukan {\kf40}sesuatu {\kf31}dong!
+Dialogue: 0,0:00:43.26,0:00:44.56,M,M,0,0,0,,{\kf31}tangan {\kf35}kananku {\kf31}sedang {\kf33}kosong
+Dialogue: 0,0:00:44.56,0:00:46.08,M,M,0,0,0,,{\kf55}lakukan {\kf55}sesuatu {\kf42}dong!
 Dialogue: 0,0:00:46.08,0:00:47.10,F,F,0,0,0,,{\kf21}{\kf56}Bukannya {\kf25}aku
 Dialogue: 0,0:00:47.10,0:00:48.28,F,F,0,0,0,,{\kf16}{\kf61}bersikap {\kf41}manja
-Dialogue: 0,0:00:48.28,0:00:50.21,F,F,0,0,0,,{\kf56}{\kf42}atau {\kf95}semacamnya
+Dialogue: 0,0:00:48.28,0:00:50.21,F,F,0,0,0,,{\kf60}atau {\kf133}semacamnya
 Dialogue: 0,0:00:50.21,0:00:51.21,M,M,0,0,0,,{\kf14}{\kf16}Aku {\kf24}hanya {\kf24}ingin {\kf22}kamu
-Dialogue: 0,0:00:51.21,0:00:53.50,M,M,0,0,0,,{\kf87}{\kf90}sungguh-sungguh {\kf52}berpikir
-Dialogue: 0,0:00:53.50,0:00:54.30,M,M,0,0,0,,{\kf35}{\kf12}dari {\kf15}lubuk {\kf18}hatimu
-Dialogue: 0,0:00:54.30,0:00:55.42,M,M,0,0,0,,{\kf58}{\kf16}kalau {\kf10}aku {\kf10}ini {\kf18}manis
-Dialogue: 0,0:00:55.42,0:00:56.33,M,M,0,0,0,,{\kf34}{\kf16}(aku {\kf20}ingin {\kf21}kamu)
-Dialogue: 0,0:00:56.33,0:00:57.52,M,M,0,0,0,,{\kf63}{\kf21}(kalau {\kf12}aku {\kf23}manis)
-Dialogue: 0,0:00:57.52,0:00:58.47,M,M,0,0,0,,{\kf49}{\kf17}(kalau {\kf10}aku {\kf19}manis)
-Dialogue: 0,0:00:58.47,0:00:59.44,M,M,0,0,0,,{\kf28}{\kf26}(kalau {\kf15}aku {\kf28}manis)
-Dialogue: 0,0:00:59.44,0:01:00.46,M,M,0,0,0,,{\kf34}{\kf20}(aku {\kf24}ingin {\kf24}kamu)
-Dialogue: 0,0:01:00.46,0:01:01.30,M,M,0,0,0,,{\kf63}{\kf8}(kalau {\kf4}aku {\kf9}manis)
+Dialogue: 0,0:00:51.21,0:00:53.50,M,M,0,0,0,,{\kf146}sungguh-sungguh {\kf83}berpikir
+Dialogue: 0,0:00:53.50,0:00:54.30,M,M,0,0,0,,{\kf22}dari {\kf26}lubuk {\kf32}hatimu
+Dialogue: 0,0:00:54.30,0:00:55.42,M,M,0,0,0,,{\kf33}kalau {\kf22}aku {\kf22}ini {\kf35}manis
+Dialogue: 0,0:00:55.42,0:00:56.33,M,M,0,0,0,,{\kf26}(aku {\kf32}ingin {\kf33}kamu)
+Dialogue: 0,0:00:56.33,0:00:57.52,M,M,0,0,0,,{\kf46}(kalau {\kf26}aku {\kf47}manis)
+Dialogue: 0,0:00:57.52,0:00:58.47,M,M,0,0,0,,{\kf36}(kalau {\kf21}aku {\kf38}manis)
+Dialogue: 0,0:00:58.47,0:00:59.44,M,M,0,0,0,,{\kf37}(kalau {\kf21}aku {\kf39}manis)
+Dialogue: 0,0:00:59.44,0:01:00.46,M,M,0,0,0,,{\kf30}(aku {\kf36}ingin {\kf36}kamu)
+Dialogue: 0,0:01:00.46,0:01:01.30,M,M,0,0,0,,{\kf32}(kalau {\kf18}aku {\kf34}manis)
 Dialogue: 0,0:01:01.30,0:01:03.04,B,B,0,0,0,,{\kf21}{\kf27}Di {\kf72}seluruh {\kf54}dunia
-Dialogue: 0,0:01:03.04,0:01:05.15,B,B,0,0,0,,{\kf65}{\kf42}akulah {\kf36}putri {\kf36}nomor {\kf32}satu
+Dialogue: 0,0:01:03.04,0:01:05.15,B,B,0,0,0,,{\kf61}akulah {\kf52}putri {\kf52}nomor {\kf46}satu
 Dialogue: 0,0:01:05.15,0:01:07.61,B,B,0,0,0,,{\kf18}{\kf62}Sadar {\kf62}dong, {\kf51}hei, {\kf53}hei!
 Dialogue: 0,0:01:07.61,0:01:09.43,B,B,0,0,0,,{\kf20}{\kf43}Membuatku {\kf39}menunggu {\kf17}tak {\kf21}bisa {\kf42}diterima
-Dialogue: 0,0:01:09.43,0:01:11.25,B,B,0,0,0,,{\kf140}{\kf21}Kamu {\kf21}kira
-Dialogue: 0,0:01:11.25,0:01:13.38,B,B,0,0,0,,{\kf93}{\kf48}siapa {\kf32}aku {\kf40}ini?
+Dialogue: 0,0:01:09.43,0:01:11.25,B,B,0,0,0,,{\kf91}Kamu {\kf91}kira
+Dialogue: 0,0:01:11.25,0:01:13.38,B,B,0,0,0,,{\kf85}siapa {\kf56}aku {\kf72}ini?
 Dialogue: 0,0:01:13.38,0:01:15.70,B,B,0,0,0,,{\kf11}{\kf102}Entah {\kf119}kenapa
 Dialogue: 0,0:01:15.70,0:01:16.85,B,B,0,0,0,,{\kf21}{\kf39}makanan {\kf24}yang {\kf31}manis
-Dialogue: 0,0:01:16.85,0:01:20.16,B,B,0,0,0,,{\kf45}{\kf114}ingin {\kf172}kumakan!
+Dialogue: 0,0:01:16.85,0:01:20.16,B,B,0,0,0,,{\kf132}ingin {\kf199}kumakan!
 Dialogue: 0,0:01:21.35,0:01:22.88,M,M,0,0,0,,{\kf16}{\kf72}Sekarang {\kf40}juga {\kf25}ya
 Dialogue: 0,0:01:29.31,0:01:30.46,F,F,0,0,0,,{\kf11}{\kf37}Hey {\kf67}baby~?
 Dialogue: 0,0:01:37.98,0:01:38.70,F,F,0,0,0,,{\kf28}{\kf44}Kekurangan?
-Dialogue: 0,0:01:38.70,0:01:39.52,F,F,0,0,0,,{\kf30}{\kf52}Maksudmu
-Dialogue: 0,0:01:39.52,0:01:40.71,F,F,0,0,0,,{\kf59}{\kf35}manis, {\kf25}kan?
+Dialogue: 0,0:01:38.70,0:01:39.52,F,F,0,0,0,,{\kf82}Maksudmu
+Dialogue: 0,0:01:39.52,0:01:40.71,F,F,0,0,0,,{\kf69}manis, {\kf50}kan?
 Dialogue: 0,0:01:40.71,0:01:42.72,M,M,0,0,0,,{\kf14}{\kf59}Keluhan {\kf44}tidak {\kf84}diizinkan!
-Dialogue: 0,0:01:42.72,0:01:43.29,M,M,0,0,0,,{\kf40}{\kf5}Hei, {\kf7}dengar {\kf5}ya,
-Dialogue: 0,0:01:43.29,0:01:44.38,M,M,0,0,0,,{\kf77}{\kf6}apa {\kf7}kamu {\kf19}benar-benar
-Dialogue: 0,0:01:44.38,0:01:45.76,M,M,0,0,0,,{\kf38}{\kf100}mendengarkanku?
-Dialogue: 0,0:01:45.76,0:01:46.64,M,M,0,0,0,,{\kf43}{\kf15}Hei, {\kf30}ayolah...
+Dialogue: 0,0:01:42.72,0:01:43.29,M,M,0,0,0,,{\kf17}Hei, {\kf24}dengar {\kf16}ya,
+Dialogue: 0,0:01:43.29,0:01:44.38,M,M,0,0,0,,{\kf20}apa {\kf25}kamu {\kf64}benar-benar
+Dialogue: 0,0:01:44.38,0:01:45.76,M,M,0,0,0,,{\kf138}mendengarkanku?
+Dialogue: 0,0:01:45.76,0:01:46.64,M,M,0,0,0,,{\kf29}Hei, {\kf59}ayolah...
 Dialogue: 0,0:01:46.64,0:01:47.56,F,F,0,0,0,,{\kf10}{\kf19}Oh, {\kf24}satu {\kf24}lagi {\kf15}ya
-Dialogue: 0,0:01:47.56,0:01:48.65,F,F,0,0,0,,{\kf55}{\kf21}seekor {\kf15}kuda {\kf18}putih
-Dialogue: 0,0:01:48.65,0:01:49.88,F,F,0,0,0,,{\kf47}{\kf25}sudah {\kf29}pasti, {\kf22}kan?
+Dialogue: 0,0:01:47.56,0:01:48.65,F,F,0,0,0,,{\kf42}seekor {\kf30}kuda {\kf37}putih
+Dialogue: 0,0:01:48.65,0:01:49.88,F,F,0,0,0,,{\kf41}sudah {\kf47}pasti, {\kf35}kan?
 Dialogue: 0,0:01:49.88,0:01:50.97,F,F,0,0,0,,{\kf10}{\kf70}Jemputlah {\kf29}aku
 Dialogue: 0,0:01:50.97,0:01:52.41,M,M,0,0,0,,{\kf15}{\kf36}Kalau {\kf36}sudah {\kf57}mengerti
-Dialogue: 0,0:01:52.41,0:01:53.11,M,M,0,0,0,,{\kf51}{\kf9}berlututlah {\kf2}di {\kf8}depanku
-Dialogue: 0,0:01:53.11,0:01:55.20,M,M,0,0,0,,{\kf31}{\kf39}genggam {\kf49}tanganku, {\kf39}panggil {\kf51}"Putriku"
+Dialogue: 0,0:01:52.41,0:01:53.11,M,M,0,0,0,,{\kf36}berlututlah {\kf9}di {\kf25}depanku
+Dialogue: 0,0:01:53.11,0:01:55.20,M,M,0,0,0,,{\kf46}genggam {\kf58}tanganku, {\kf46}panggil {\kf59}"Putriku"
 Dialogue: 0,0:01:55.20,0:01:56.25,F,F,0,0,0,,{\kf20}{\kf58}Bukannya {\kf27}aku
 Dialogue: 0,0:01:56.25,0:01:57.49,F,F,0,0,0,,{\kf15}{\kf65}bersikap {\kf44}manja
-Dialogue: 0,0:01:57.49,0:01:59.34,F,F,0,0,0,,{\kf52}{\kf41}atau {\kf92}semacamnya
+Dialogue: 0,0:01:57.49,0:01:59.34,F,F,0,0,0,,{\kf57}atau {\kf128}semacamnya
 Dialogue: 0,0:01:59.34,0:02:00.31,M,M,0,0,0,,{\kf16}{\kf25}Tapi {\kf25}tahu {\kf31}tidak
 Dialogue: 0,0:02:00.31,0:02:01.90,M,M,0,0,0,,{\kf22}{\kf137}sesekali
-Dialogue: 0,0:02:01.90,0:02:03.46,M,M,0,0,0,,{\kf57}{\kf72}memarahiku {\kf27}pun
-Dialogue: 0,0:02:03.46,0:02:04.63,M,M,0,0,0,,{\kf56}{\kf18}tidak {\kf27}apa-apa, {\kf16}kok?
-Dialogue: 0,0:02:04.63,0:02:05.69,M,M,0,0,0,,{\kf43}{\kf44}(memarahiku {\kf19}pun)
-Dialogue: 0,0:02:05.69,0:02:06.60,M,M,0,0,0,,{\kf43}{\kf19}(tidak {\kf29}apa-apa?)
-Dialogue: 0,0:02:06.60,0:02:07.45,M,M,0,0,0,,{\kf46}{\kf16}(tidak {\kf23}apa-apa?)
-Dialogue: 0,0:02:07.45,0:02:08.72,M,M,0,0,0,,{\kf69}{\kf23}(tidak {\kf35}apa-apa?)
-Dialogue: 0,0:02:08.72,0:02:09.74,M,M,0,0,0,,{\kf96}{\kf4}(memarahiku {\kf2}pun)
-Dialogue: 0,0:02:09.74,0:02:10.43,M,M,0,0,0,,{\kf37}{\kf13}(tidak {\kf19}apa-apa?)
+Dialogue: 0,0:02:01.90,0:02:03.46,M,M,0,0,0,,{\kf114}memarahiku {\kf42}pun
+Dialogue: 0,0:02:03.46,0:02:04.63,M,M,0,0,0,,{\kf35}tidak {\kf52}apa-apa, {\kf30}kok?
+Dialogue: 0,0:02:04.63,0:02:05.69,M,M,0,0,0,,{\kf74}(memarahiku {\kf32}pun)
+Dialogue: 0,0:02:05.69,0:02:06.60,M,M,0,0,0,,{\kf37}(tidak {\kf54}apa-apa?)
+Dialogue: 0,0:02:06.60,0:02:07.45,M,M,0,0,0,,{\kf35}(tidak {\kf50}apa-apa?)
+Dialogue: 0,0:02:07.45,0:02:08.72,M,M,0,0,0,,{\kf52}(tidak {\kf75}apa-apa?)
+Dialogue: 0,0:02:08.72,0:02:09.74,M,M,0,0,0,,{\kf72}(memarahiku {\kf30}pun)
+Dialogue: 0,0:02:09.74,0:02:10.43,M,M,0,0,0,,{\kf28}(tidak {\kf41}apa-apa?)
 Dialogue: 0,0:02:10.43,0:02:12.12,B,B,0,0,0,,{\kf22}{\kf25}Di {\kf69}seluruh {\kf53}dunia
-Dialogue: 0,0:02:12.12,0:02:14.35,B,B,0,0,0,,{\kf50}{\kf62}pangeran {\kf55}milikku {\kf56}seorang
+Dialogue: 0,0:02:12.12,0:02:14.35,B,B,0,0,0,,{\kf80}pangeran {\kf71}milikku {\kf72}seorang
 Dialogue: 0,0:02:14.35,0:02:16.89,B,B,0,0,0,,{\kf13}{\kf62}Sadar {\kf62}dong, {\kf62}lihat {\kf55}ini!
 Dialogue: 0,0:02:16.89,0:02:18.64,B,B,0,0,0,,{\kf5}{\kf58}Tanganku {\kf39}masih {\kf45}kosong {\kf28}nih
-Dialogue: 0,0:02:18.64,0:02:20.48,B,B,0,0,0,,{\kf76}{\kf44}Pangeran {\kf24}yang {\kf40}pendiam
-Dialogue: 0,0:02:20.48,0:02:22.62,B,B,0,0,0,,{\kf28}{\kf41}dan {\kf72}tampak {\kf73}dingin
-Dialogue: 0,0:02:22.62,0:02:24.96,B,B,0,0,0,,{\kf46}{\kf62}Aduh, {\kf73}kenapa {\kf53}sih!
+Dialogue: 0,0:02:18.64,0:02:20.48,B,B,0,0,0,,{\kf75}Pangeran {\kf41}yang {\kf68}pendiam
+Dialogue: 0,0:02:20.48,0:02:22.62,B,B,0,0,0,,{\kf47}dan {\kf83}tampak {\kf84}dingin
+Dialogue: 0,0:02:22.62,0:02:24.96,B,B,0,0,0,,{\kf78}Aduh, {\kf91}kenapa {\kf65}sih!
 Dialogue: 0,0:02:24.96,0:02:27.73,B,B,0,0,0,,{\kf15}{\kf117}Cepatlah {\kf78}sadar {\kf67}dong
 Dialogue: 0,0:02:27.73,0:02:29.81,B,B,0,0,0,,{\kf20}{\kf188}Pasti
 Dialogue: 0,0:02:29.81,0:02:31.06,B,B,0,0,0,,{\kf9}{\kf34}kamu {\kf34}sama {\kf48}sekali
-Dialogue: 0,0:02:31.06,0:02:32.88,B,B,0,0,0,,{\kf60}{\kf45}tidak {\kf77}mengerti!
+Dialogue: 0,0:02:31.06,0:02:32.88,B,B,0,0,0,,{\kf68}tidak {\kf114}mengerti!
 Dialogue: 0,0:02:32.88,0:02:37.37,B,B,0,0,0,,{\kf10}{\kf73}Sama {\kf102}sekali {\kf87}tidak {\kf177}mengerti...
 Dialogue: 0,0:02:43.06,0:02:45.34,M,M,0,0,0,,{\kf19}{\kf52}Kue {\kf65}bolu {\kf92}lembut
-Dialogue: 0,0:02:45.62,0:02:47.18,M,M,0,0,0,,{\kf40}{\kf50}dengan {\kf66}stroberi
+Dialogue: 0,0:02:45.62,0:02:47.18,M,M,0,0,0,,{\kf68}dengan {\kf88}stroberi
 Dialogue: 0,0:02:47.18,0:02:49.38,F,F,0,0,0,,{\kf16}{\kf109}puding {\kf95}lumer
-Dialogue: 0,0:02:49.38,0:02:51.47,F,F,0,0,0,,{\kf60}{\kf39}dari {\kf47}telur {\kf63}pilihan
+Dialogue: 0,0:02:49.38,0:02:51.47,F,F,0,0,0,,{\kf55}dari {\kf66}telur {\kf88}pilihan
 Dialogue: 0,0:02:51.47,0:02:51.98,B,B,0,0,0,,{\kf15}{\kf36}Semuanya
-Dialogue: 0,0:02:51.98,0:02:52.50,B,B,0,0,0,,{\kf52}{\kf1}semuanya
-Dialogue: 0,0:02:52.50,0:02:53.56,B,B,0,0,0,,{\kf49}{\kf13}akan {\kf21}kutahan {\kf23}dulu...
+Dialogue: 0,0:02:51.98,0:02:52.50,B,B,0,0,0,,{\kf52}semuanya
+Dialogue: 0,0:02:52.50,0:02:53.56,B,B,0,0,0,,{\kf25}akan {\kf40}kutahan {\kf41}dulu...
 Dialogue: 0,0:02:53.56,0:02:54.68,M,M,0,0,0,,{\kf11}{\kf44}Jangan {\kf31}kira {\kf26}aku
-Dialogue: 0,0:02:54.68,0:02:55.61,M,M,0,0,0,,{\kf24}{\kf21}anak {\kf21}yang {\kf27}manja
-Dialogue: 0,0:02:55.61,0:02:56.52,F,F,0,0,0,,{\kf30}{\kf17}Aku {\kf21}juga {\kf23}bisa
-Dialogue: 0,0:02:56.52,0:02:57.55,F,F,0,0,0,,{\kf42}{\kf16}kalau {\kf45}sungguh-sungguh
-Dialogue: 0,0:02:57.55,0:02:59.80,B,B,0,0,0,,{\kf41}{\kf46}Nanti {\kf38}kamu {\kf69}menyesal {\kf31}lho
+Dialogue: 0,0:02:54.68,0:02:55.61,M,M,0,0,0,,{\kf29}anak {\kf29}yang {\kf35}manja
+Dialogue: 0,0:02:55.61,0:02:56.52,F,F,0,0,0,,{\kf26}Aku {\kf32}juga {\kf33}bisa
+Dialogue: 0,0:02:56.52,0:02:57.55,F,F,0,0,0,,{\kf28}kalau {\kf75}sungguh-sungguh
+Dialogue: 0,0:02:57.55,0:02:59.80,B,B,0,0,0,,{\kf56}Nanti {\kf46}kamu {\kf84}menyesal {\kf39}lho
 Dialogue: 0,0:03:05.69,0:03:06.47,B,B,0,0,0,,{\kf15}{\kf31}Tentu {\kf32}saja!
-Dialogue: 0,0:03:06.47,0:03:07.46,B,B,0,0,0,,{\kf53}{\kf12}Karena {\kf25}bagaimanapun, {\kf9}aku
-Dialogue: 0,0:03:07.46,0:03:09.19,B,B,0,0,0,,{\kf42}{\kf23}Di {\kf61}seluruh {\kf47}dunia
-Dialogue: 0,0:03:09.19,0:03:11.28,B,B,0,0,0,,{\kf61}{\kf52}putri {\kf52}nomor {\kf44}satu
+Dialogue: 0,0:03:06.47,0:03:07.46,B,B,0,0,0,,{\kf27}Karena {\kf55}bagaimanapun, {\kf17}aku
+Dialogue: 0,0:03:07.46,0:03:09.19,B,B,0,0,0,,{\kf30}Di {\kf81}seluruh {\kf62}dunia
+Dialogue: 0,0:03:09.19,0:03:11.28,B,B,0,0,0,,{\kf73}putri {\kf73}nomor {\kf63}satu
 Dialogue: 0,0:03:11.28,0:03:12.48,B,B,0,0,0,,{\kf13}{\kf78}Perhatikan {\kf29}aku
-Dialogue: 0,0:03:12.48,0:03:13.80,B,B,0,0,0,,{\kf62}{\kf53}baik-baik {\kf17}ya
+Dialogue: 0,0:03:12.48,0:03:13.80,B,B,0,0,0,,{\kf101}baik-baik {\kf31}ya
 Dialogue: 0,0:03:13.80,0:03:14.56,B,B,0,0,0,,{\kf8}{\kf25}Nanti {\kf17}aku {\kf26}pergi
-Dialogue: 0,0:03:14.56,0:03:15.58,B,B,0,0,0,,{\kf37}{\kf10}ke {\kf36}mana-mana {\kf19}lho?
-Dialogue: 0,0:03:15.58,0:03:16.64,B,B,0,0,0,,{\kf106}{\kf1}Tiba-tiba
-Dialogue: 0,0:03:16.64,0:03:17.67,B,B,0,0,0,,{\kf21}{\kf32}tiba-tiba {\kf16}kamu {\kf34}memelukku
+Dialogue: 0,0:03:14.56,0:03:15.58,B,B,0,0,0,,{\kf17}ke {\kf56}mana-mana {\kf29}lho?
+Dialogue: 0,0:03:15.58,0:03:16.64,B,B,0,0,0,,{\kf106}Tiba-tiba
+Dialogue: 0,0:03:16.64,0:03:17.67,B,B,0,0,0,,{\kf41}tiba-tiba {\kf20}kamu {\kf42}memelukku
 Dialogue: 0,0:03:17.67,0:03:19.59,B,B,0,0,0,,{\kf13}{\kf68}Tiba-tiba {\kf55}begini, {\kf56}eh—hah?
-Dialogue: 0,0:03:19.59,0:03:21.92,B,B,0,0,0,,{\kf73}{\kf33}"Awas {\kf55}ketabrak, {\kf38}bahaya {\kf34}tahu"
+Dialogue: 0,0:03:19.59,0:03:21.92,B,B,0,0,0,,{\kf48}"Awas {\kf80}ketabrak, {\kf56}bahaya {\kf49}tahu"
 Dialogue: 0,0:03:21.92,0:03:26.30,B,B,0,0,0,,{\kf11}{\kf93}Katamu {\kf93}sambil {\kf160}memalingkan {\kf81}wajah
 Dialogue: 0,0:03:26.30,0:03:29.24,B,B,0,0,0,,{\kf16}{\kf58}...Ini {\kf42}jauh {\kf50}lebih {\kf84}berbahaya {\kf44}tahu
 Dialogue: 0,0:03:35.39,0:03:36.65,F,F,0,0,0,,{\kf45}{\kf29}Hey {\kf52}baby~?

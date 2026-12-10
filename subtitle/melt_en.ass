@@ -16,95 +16,95 @@ Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:01.30,0:00:02.40,Default,,0,0,0,,{\kf13}{\kf97}Melt
-Dialogue: 0,0:00:02.40,0:00:05.49,Default,,0,0,0,,{\kf30}{\kf20}I {\kf51}feel {\kf51}like {\kf51}I'll {\kf51}melt {\kf55}away
+Dialogue: 0,0:00:02.40,0:00:05.49,Default,,0,0,0,,{\kf22}I {\kf57}feel {\kf57}like {\kf57}I'll {\kf57}melt {\kf59}away
 Dialogue: 0,0:00:06.40,0:00:06.96,Default,,0,0,0,,{\kf5}{\kf51}Drops
 Dialogue: 0,0:00:16.74,0:00:17.28,Default,,0,0,0,,{\kf21}{\kf33}Okay
 Dialogue: 0,0:00:27.66,0:00:29.61,Default,,0,0,0,,{\kf18}{\kf49}Waking {\kf21}up {\kf21}in {\kf28}the {\kf58}morning
-Dialogue: 0,0:00:29.61,0:00:31.97,Default,,0,0,0,,{\kf64}{\kf32}the {\kf40}very {\kf49}first {\kf51}thing
-Dialogue: 0,0:00:31.97,0:00:33.19,Default,,0,0,0,,{\kf33}{\kf23}that {\kf28}comes {\kf14}to {\kf24}mind
-Dialogue: 0,0:00:33.19,0:00:36.21,Default,,0,0,0,,{\kf149}{\kf65}is {\kf88}you
+Dialogue: 0,0:00:29.61,0:00:31.97,Default,,0,0,0,,{\kf44}the {\kf56}very {\kf67}first {\kf69}thing
+Dialogue: 0,0:00:31.97,0:00:33.19,Default,,0,0,0,,{\kf32}that {\kf38}comes {\kf19}to {\kf33}mind
+Dialogue: 0,0:00:33.19,0:00:36.21,Default,,0,0,0,,{\kf129}is {\kf173}you
 Dialogue: 0,0:00:38.02,0:00:40.10,Default,,0,0,0,,{\kf17}{\kf63}Taking {\kf18}a {\kf45}deep {\kf65}breath
-Dialogue: 0,0:00:40.10,0:00:42.00,Default,,0,0,0,,{\kf27}{\kf21}I {\kf43}cut {\kf32}my {\kf67}bangs
-Dialogue: 0,0:00:42.00,0:00:43.82,Default,,0,0,0,,{\kf14}{\kf38}Just {\kf53}hoping {\kf45}you'd {\kf32}ask
-Dialogue: 0,0:00:43.82,0:00:46.39,Default,,0,0,0,,{\kf83}{\kf61}"What {\kf113}happened?"
+Dialogue: 0,0:00:40.10,0:00:42.00,Default,,0,0,0,,{\kf25}I {\kf50}cut {\kf38}my {\kf77}bangs
+Dialogue: 0,0:00:42.00,0:00:43.82,Default,,0,0,0,,{\kf41}Just {\kf57}hoping {\kf49}you'd {\kf35}ask
+Dialogue: 0,0:00:43.82,0:00:46.39,Default,,0,0,0,,{\kf90}"What {\kf167}happened?"
 Dialogue: 0,0:00:47.79,0:00:50.36,Default,,0,0,0,,{\kf17}{\kf36}A {\kf92}pink {\kf112}skirt
-Dialogue: 0,0:00:50.36,0:00:52.88,Default,,0,0,0,,{\kf23}{\kf39}and {\kf19}a {\kf69}floral {\kf49}hair {\kf53}clip
+Dialogue: 0,0:00:50.36,0:00:52.88,Default,,0,0,0,,{\kf43}and {\kf21}a {\kf76}floral {\kf54}hair {\kf58}clip
 Dialogue: 0,0:00:52.88,0:00:53.99,Default,,0,0,0,,{\kf28}{\kf32}pinned {\kf13}in {\kf13}my {\kf25}hair
-Dialogue: 0,0:00:53.99,0:00:55.50,Default,,0,0,0,,{\kf70}{\kf20}I'm {\kf40}heading {\kf21}out
-Dialogue: 0,0:00:55.50,0:00:57.12,Default,,0,0,0,,{\kf157}{\kf5}Today's
+Dialogue: 0,0:00:53.99,0:00:55.50,Default,,0,0,0,,{\kf37}I'm {\kf75}heading {\kf39}out
+Dialogue: 0,0:00:55.50,0:00:57.12,Default,,0,0,0,,{\kf162}Today's
 Dialogue: 0,0:00:57.12,0:00:58.51,Default,,0,0,0,,{\kf20}{\kf59}me {\kf60}is
-Dialogue: 0,0:00:58.51,0:01:01.08,Default,,0,0,0,,{\kf147}{\kf30}super {\kf30}cute, {\kf20}you {\kf30}know!
-Dialogue: 0,0:01:01.08,0:01:03.67,Default,,0,0,0,,{\kf4}{\kf74}(Super {\kf63}cute, {\kf42}you {\kf76}know!)
-Dialogue: 0,0:01:03.67,0:01:06.44,Default,,0,0,0,,{\kf13}{\kf77}(Super {\kf66}cute, {\kf44}you {\kf77}know!)
+Dialogue: 0,0:00:58.51,0:01:01.08,Default,,0,0,0,,{\kf70}super {\kf70}cute, {\kf46}you {\kf71}know!
+Dialogue: 0,0:01:01.08,0:01:03.67,Default,,0,0,0,,{\kf75}(Super {\kf64}cute, {\kf43}you {\kf77}know!)
+Dialogue: 0,0:01:03.67,0:01:06.44,Default,,0,0,0,,{\kf80}(Super {\kf69}cute, {\kf46}you {\kf82}know!)
 Dialogue: 0,0:01:08.70,0:01:09.98,Default,,0,0,0,,{\kf13}{\kf115}Melt
 Dialogue: 0,0:01:09.98,0:01:13.01,Default,,0,0,0,,{\kf4}{\kf22}I {\kf55}feel {\kf55}like {\kf55}I'll {\kf55}melt {\kf57}away
 Dialogue: 0,0:01:13.01,0:01:15.03,Default,,0,0,0,,{\kf25}{\kf34}That {\kf27}I'm {\kf20}in {\kf34}love {\kf34}with {\kf28}you
-Dialogue: 0,0:01:15.03,0:01:16.41,Default,,0,0,0,,{\kf73}{\kf9}I {\kf27}could {\kf29}never
-Dialogue: 0,0:01:16.41,0:01:18.34,Default,,0,0,0,,{\kf9}{\kf38}say {\kf29}it {\kf38}out {\kf79}loud...
+Dialogue: 0,0:01:15.03,0:01:16.41,Default,,0,0,0,,{\kf19}I {\kf59}could {\kf60}never
+Dialogue: 0,0:01:16.41,0:01:18.34,Default,,0,0,0,,{\kf40}say {\kf30}it {\kf40}out {\kf83}loud...
 Dialogue: 0,0:01:18.34,0:01:19.30,Default,,0,0,0,,{\kf11}{\kf42}And {\kf43}yet
-Dialogue: 0,0:01:19.43,0:01:20.33,Default,,0,0,0,,{\kf103}{\kf1}Melt
+Dialogue: 0,0:01:19.43,0:01:20.33,Default,,0,0,0,,{\kf90}Melt
 Dialogue: 0,0:01:20.33,0:01:23.48,Default,,0,0,0,,{\kf8}{\kf21}I {\kf65}can't {\kf54}even {\kf54}meet {\kf54}your {\kf59}eyes
 Dialogue: 0,0:01:23.48,0:01:25.55,Default,,0,0,0,,{\kf16}{\kf58}Falling {\kf22}in {\kf36}love {\kf36}with {\kf39}love
-Dialogue: 0,0:01:25.55,0:01:26.71,Default,,0,0,0,,{\kf35}{\kf10}I {\kf30}won't {\kf15}do {\kf26}that
-Dialogue: 0,0:01:26.71,0:01:29.29,Default,,0,0,0,,{\kf62}{\kf112}not {\kf84}me
+Dialogue: 0,0:01:25.55,0:01:26.71,Default,,0,0,0,,{\kf14}I {\kf43}won't {\kf21}do {\kf38}that
+Dialogue: 0,0:01:26.71,0:01:29.29,Default,,0,0,0,,{\kf147}not {\kf111}me
 Dialogue: 0,0:01:29.29,0:01:30.62,Default,,0,0,0,,{\kf17}{\kf116}because
-Dialogue: 0,0:01:30.62,0:01:33.91,Default,,0,0,0,,{\kf74}{\kf91}it's {\kf72}you {\kf92}that
+Dialogue: 0,0:01:30.62,0:01:33.91,Default,,0,0,0,,{\kf117}it's {\kf94}you {\kf118}that
 Dialogue: 0,0:01:33.91,0:01:35.06,Default,,0,0,0,,{\kf26}{\kf31}...I'm {\kf13}in {\kf22}love {\kf23}with
 Dialogue: 0,0:01:45.53,0:01:47.55,Default,,0,0,0,,{\kf15}{\kf35}The {\kf71}weather {\kf81}forecast
 Dialogue: 0,0:01:47.55,0:01:48.84,Default,,0,0,0,,{\kf7}{\kf55}told {\kf22}a {\kf45}lie
-Dialogue: 0,0:01:48.84,0:01:50.47,Default,,0,0,0,,{\kf87}{\kf46}Pouring {\kf30}rain
-Dialogue: 0,0:01:50.47,0:01:53.94,Default,,0,0,0,,{\kf124}{\kf66}comes {\kf100}crashing {\kf57}down
+Dialogue: 0,0:01:48.84,0:01:50.47,Default,,0,0,0,,{\kf100}Pouring {\kf63}rain
+Dialogue: 0,0:01:50.47,0:01:53.94,Default,,0,0,0,,{\kf104}comes {\kf156}crashing {\kf87}down
 Dialogue: 0,0:01:55.73,0:01:56.70,Default,,0,0,0,,{\kf14}{\kf41}Inside {\kf17}my {\kf25}bag
-Dialogue: 0,0:01:56.70,0:01:57.92,Default,,0,0,0,,{\kf22}{\kf33}still {\kf38}tucked {\kf29}away
+Dialogue: 0,0:01:56.70,0:01:57.92,Default,,0,0,0,,{\kf40}still {\kf47}tucked {\kf35}away
 Dialogue: 0,0:01:57.92,0:01:59.20,Default,,0,0,0,,{\kf10}{\kf17}my {\kf47}folding {\kf54}umbrella
-Dialogue: 0,0:01:59.20,0:02:01.28,Default,,0,0,0,,{\kf22}{\kf43}Not {\kf65}happy {\kf32}at {\kf46}all
+Dialogue: 0,0:01:59.20,0:02:01.28,Default,,0,0,0,,{\kf48}Not {\kf73}happy {\kf36}at {\kf51}all
 Dialogue: 0,0:02:01.28,0:02:02.78,Default,,0,0,0,,{\kf14}{\kf27}I {\kf54}let {\kf55}out
-Dialogue: 0,0:02:02.78,0:02:03.97,Default,,0,0,0,,{\kf48}{\kf10}a {\kf32}heavy {\kf29}sigh
-Dialogue: 0,0:02:03.97,0:02:05.63,Default,,0,0,0,,{\kf80}{\kf24}Right {\kf12}at {\kf20}that {\kf30}moment
+Dialogue: 0,0:02:02.78,0:02:03.97,Default,,0,0,0,,{\kf18}a {\kf54}heavy {\kf47}sigh
+Dialogue: 0,0:02:03.97,0:02:05.63,Default,,0,0,0,,{\kf47}Right {\kf23}at {\kf39}that {\kf57}moment
 Dialogue: 0,0:02:05.63,0:02:07.92,Default,,0,0,0,,{\kf14}{\kf47}"Oh {\kf71}well, {\kf23}I {\kf74}guess
-Dialogue: 0,0:02:07.92,0:02:10.77,Default,,0,0,0,,{\kf36}{\kf47}I'll {\kf57}share {\kf47}it," {\kf38}you {\kf60}tease
-Dialogue: 0,0:02:10.77,0:02:12.94,Default,,0,0,0,,{\kf121}{\kf45}Standing {\kf35}beside {\kf16}me
-Dialogue: 0,0:02:12.94,0:02:14.99,Default,,0,0,0,,{\kf40}{\kf36}you {\kf55}flash {\kf18}a {\kf56}smile
+Dialogue: 0,0:02:07.92,0:02:10.77,Default,,0,0,0,,{\kf54}I'll {\kf65}share {\kf54}it," {\kf43}you {\kf69}tease
+Dialogue: 0,0:02:10.77,0:02:12.94,Default,,0,0,0,,{\kf102}Standing {\kf79}beside {\kf36}me
+Dialogue: 0,0:02:12.94,0:02:14.99,Default,,0,0,0,,{\kf45}you {\kf68}flash {\kf22}a {\kf70}smile
 Dialogue: 0,0:02:14.99,0:02:16.06,Default,,0,0,0,,{\kf17}{\kf22}I {\kf68}heard
-Dialogue: 0,0:02:16.06,0:02:17.51,Default,,0,0,0,,{\kf23}{\kf48}the {\kf74}sound
-Dialogue: 0,0:02:17.51,0:02:18.87,Default,,0,0,0,,{\kf85}{\kf8}of {\kf21}falling {\kf8}in {\kf14}love
-Dialogue: 0,0:02:18.87,0:02:20.15,Default,,0,0,0,,{\kf18}{\kf110}(Falling)
+Dialogue: 0,0:02:16.06,0:02:17.51,Default,,0,0,0,,{\kf58}the {\kf87}sound
+Dialogue: 0,0:02:17.51,0:02:18.87,Default,,0,0,0,,{\kf21}of {\kf57}falling {\kf21}in {\kf37}love
+Dialogue: 0,0:02:18.87,0:02:20.15,Default,,0,0,0,,{\kf128}(Falling)
 Dialogue: 0,0:02:20.15,0:02:21.54,Default,,0,0,0,,{\kf8}{\kf19}(I {\kf39}heard {\kf26}the {\kf47}sound)
 Dialogue: 0,0:02:21.54,0:02:22.73,Default,,0,0,0,,{\kf8}{\kf111}(Falling)
-Dialogue: 0,0:02:22.73,0:02:24.25,Default,,0,0,0,,{\kf20}{\kf19}(I {\kf39}heard {\kf26}the {\kf48}sound)
+Dialogue: 0,0:02:22.73,0:02:24.25,Default,,0,0,0,,{\kf22}(I {\kf45}heard {\kf30}the {\kf55}sound)
 Dialogue: 0,0:02:26.67,0:02:27.75,Default,,0,0,0,,{\kf5}{\kf103}Melt
-Dialogue: 0,0:02:27.75,0:02:30.94,Default,,0,0,0,,{\kf18}{\kf28}I {\kf57}can {\kf100}barely {\kf116}breathe
+Dialogue: 0,0:02:27.75,0:02:30.94,Default,,0,0,0,,{\kf30}I {\kf60}can {\kf106}barely {\kf123}breathe
 Dialogue: 0,0:02:30.94,0:02:32.90,Default,,0,0,0,,{\kf15}{\kf77}Brushing {\kf68}against {\kf36}you
 Dialogue: 0,0:02:32.90,0:02:34.18,Default,,0,0,0,,{\kf14}{\kf24}my {\kf48}right {\kf42}hand
-Dialogue: 0,0:02:34.18,0:02:36.22,Default,,0,0,0,,{\kf89}{\kf26}is {\kf89}trembling
-Dialogue: 0,0:02:36.22,0:02:38.17,Default,,0,0,0,,{\kf58}{\kf25}My {\kf59}racing {\kf53}heart
-Dialogue: 0,0:02:38.17,0:02:41.45,Default,,0,0,0,,{\kf70}{\kf51}one {\kf90}shared {\kf117}umbrella
-Dialogue: 0,0:02:41.45,0:02:43.28,Default,,0,0,0,,{\kf10}{\kf34}If {\kf23}I {\kf69}reach {\kf47}out
+Dialogue: 0,0:02:34.18,0:02:36.22,Default,,0,0,0,,{\kf47}is {\kf157}trembling
+Dialogue: 0,0:02:36.22,0:02:38.17,Default,,0,0,0,,{\kf36}My {\kf85}racing {\kf74}heart
+Dialogue: 0,0:02:38.17,0:02:41.45,Default,,0,0,0,,{\kf65}one {\kf114}shared {\kf149}umbrella
+Dialogue: 0,0:02:41.45,0:02:43.28,Default,,0,0,0,,{\kf36}If {\kf24}I {\kf73}reach {\kf50}out
 Dialogue: 0,0:02:43.28,0:02:44.64,Default,,0,0,0,,{\kf14}{\kf32}you're {\kf28}right {\kf32}within {\kf30}grasp
-Dialogue: 0,0:02:44.64,0:02:47.11,Default,,0,0,0,,{\kf44}{\kf59}What {\kf35}do {\kf23}I {\kf86}do...!
+Dialogue: 0,0:02:44.64,0:02:47.11,Default,,0,0,0,,{\kf72}What {\kf43}do {\kf29}I {\kf103}do...!
 Dialogue: 0,0:02:47.11,0:02:48.34,Default,,0,0,0,,{\kf19}{\kf20}Oh {\kf20}my {\kf64}feelings
-Dialogue: 0,0:02:48.34,0:02:49.75,Default,,0,0,0,,{\kf90}{\kf27}please {\kf24}reach
-Dialogue: 0,0:02:49.75,0:02:52.10,Default,,0,0,0,,{\kf55}{\kf37}all {\kf37}the {\kf37}way {\kf28}to {\kf41}you
+Dialogue: 0,0:02:48.34,0:02:49.75,Default,,0,0,0,,{\kf75}please {\kf66}reach
+Dialogue: 0,0:02:49.75,0:02:52.10,Default,,0,0,0,,{\kf49}all {\kf49}the {\kf49}way {\kf37}to {\kf51}you
 Dialogue: 0,0:02:52.10,0:02:52.65,Default,,0,0,0,,{\kf7}{\kf48}Please
-Dialogue: 0,0:02:52.65,0:02:55.90,Default,,0,0,0,,{\kf154}{\kf38}make {\kf38}time {\kf46}stand {\kf49}still
+Dialogue: 0,0:02:52.65,0:02:55.90,Default,,0,0,0,,{\kf73}make {\kf73}time {\kf88}stand {\kf91}still
 Dialogue: 0,0:02:55.90,0:02:57.70,Default,,0,0,0,,{\kf18}{\kf17}I {\kf42}feel {\kf42}like {\kf61}crying
 Dialogue: 0,0:02:57.70,0:02:58.53,Default,,0,0,0,,{\kf15}{\kf68}yet
-Dialogue: 0,0:02:58.53,0:03:01.39,Default,,0,0,0,,{\kf35}{\kf77}I'm {\kf57}so {\kf117}happy
+Dialogue: 0,0:02:58.53,0:03:01.39,Default,,0,0,0,,{\kf88}I'm {\kf66}so {\kf132}happy
 Dialogue: 0,0:03:01.39,0:03:03.31,Default,,0,0,0,,{\kf16}{\kf19}I {\kf58}could {\kf48}just {\kf51}die!
-Dialogue: 0,0:03:04.04,0:03:04.69,Default,,0,0,0,,{\kf48}{\kf17}Okay
+Dialogue: 0,0:03:04.04,0:03:04.69,Default,,0,0,0,,{\kf65}Okay
 Dialogue: 0,0:03:44.47,0:03:45.55,Default,,0,0,0,,{\kf21}{\kf87}Melt
-Dialogue: 0,0:03:45.55,0:03:48.72,Default,,0,0,0,,{\kf68}{\kf48}We're {\kf56}almost {\kf24}at {\kf32}the {\kf89}station...
+Dialogue: 0,0:03:45.55,0:03:48.72,Default,,0,0,0,,{\kf61}We're {\kf71}almost {\kf30}at {\kf40}the {\kf115}station...
 Dialogue: 0,0:03:48.72,0:03:50.70,Default,,0,0,0,,{\kf21}{\kf14}I {\kf44}won't {\kf29}see {\kf29}you {\kf61}anymore
 Dialogue: 0,0:03:50.70,0:03:52.09,Default,,0,0,0,,{\kf18}{\kf40}So {\kf81}close
-Dialogue: 0,0:03:52.09,0:03:53.96,Default,,0,0,0,,{\kf34}{\kf38}yet {\kf28}so {\kf38}far {\kf49}away
+Dialogue: 0,0:03:52.09,0:03:53.96,Default,,0,0,0,,{\kf46}yet {\kf35}so {\kf46}far {\kf60}away
 Dialogue: 0,0:03:53.96,0:03:54.99,Default,,0,0,0,,{\kf18}{\kf25}So {\kf60}please
-Dialogue: 0,0:03:55.10,0:03:56.03,Default,,0,0,0,,{\kf94}{\kf1}Melt
-Dialogue: 0,0:03:56.03,0:03:57.43,Default,,0,0,0,,{\kf12}{\kf73}Holding {\kf55}hands
-Dialogue: 0,0:03:57.43,0:03:59.07,Default,,0,0,0,,{\kf19}{\kf11}I {\kf29}want {\kf17}to {\kf29}walk {\kf29}with {\kf30}you!
+Dialogue: 0,0:03:55.10,0:03:56.03,Default,,0,0,0,,{\kf93}Melt
+Dialogue: 0,0:03:56.03,0:03:57.43,Default,,0,0,0,,{\kf80}Holding {\kf60}hands
+Dialogue: 0,0:03:57.43,0:03:59.07,Default,,0,0,0,,{\kf13}I {\kf32}want {\kf19}to {\kf32}walk {\kf32}with {\kf36}you!
 Dialogue: 0,0:03:59.07,0:04:01.07,Default,,0,0,0,,{\kf24}{\kf40}Do {\kf40}we {\kf96}really
 Dialogue: 0,0:04:01.07,0:04:02.50,Default,,0,0,0,,{\kf18}{\kf52}have {\kf31}to {\kf42}say
-Dialogue: 0,0:04:02.50,0:04:04.99,Default,,0,0,0,,{\kf34}{\kf101}bye-bye {\kf114}already?
+Dialogue: 0,0:04:02.50,0:04:04.99,Default,,0,0,0,,{\kf117}bye-bye {\kf132}already?
 Dialogue: 0,0:04:04.99,0:04:06.32,Default,,0,0,0,,{\kf15}{\kf39}Right {\kf32}this {\kf47}second
-Dialogue: 0,0:04:06.32,0:04:07.60,Default,,0,0,0,,{\kf89}{\kf7}wrap {\kf7}your {\kf7}arms {\kf10}around {\kf8}me
-Dialogue: 0,0:04:07.60,0:04:09.74,Default,,0,0,0,,{\kf19}{\kf41}and {\kf51}hold {\kf30}me {\kf73}tight!
+Dialogue: 0,0:04:06.32,0:04:07.60,Default,,0,0,0,,{\kf25}wrap {\kf25}your {\kf25}arms {\kf35}around {\kf18}me
+Dialogue: 0,0:04:07.60,0:04:09.74,Default,,0,0,0,,{\kf45}and {\kf56}hold {\kf33}me {\kf80}tight!
 Dialogue: 0,0:04:09.74,0:04:10.74,Default,,0,0,0,,{\kf10}{\kf45}...Just {\kf45}kidding

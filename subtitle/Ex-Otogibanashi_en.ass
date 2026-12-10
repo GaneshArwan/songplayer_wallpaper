@@ -16,13 +16,13 @@ Style: B,Arial,54,&H00FFD6C7,&H00666666,&H00000000,&H64000000,0,0,0,0,100,100,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:07.87,0:00:09.40,M,M,0,0,0,,{\kf7}{\kf42}Once {\kf42}upon {\kf17}a {\kf45}time
-Dialogue: 0,0:00:09.40,0:00:12.90,M,M,0,0,0,,{\kf24}{\kf28}A {\kf85}story {\kf127}everyone {\kf86}knows
+Dialogue: 0,0:00:09.40,0:00:12.90,M,M,0,0,0,,{\kf30}A {\kf91}story {\kf136}everyone {\kf93}knows
 Dialogue: 0,0:00:12.90,0:00:15.68,M,M,0,0,0,,{\kf7}{\kf40}The {\kf70}famous {\kf90}Princess {\kf71}Kaguya
-Dialogue: 0,0:00:15.68,0:00:17.82,M,M,0,0,0,,{\kf41}{\kf57}Spoke {\kf57}these {\kf59}words
+Dialogue: 0,0:00:15.68,0:00:17.82,M,M,0,0,0,,{\kf71}Spoke {\kf71}these {\kf72}words
 Dialogue: 0,0:00:17.82,0:00:20.34,F,F,0,0,0,,{\kf19}{\kf21}An {\kf50}ending {\kf36}like {\kf43}that, {\kf29}not {\kf21}at {\kf33}all
-Dialogue: 0,0:00:20.34,0:00:22.96,F,F,0,0,0,,{\kf46}{\kf19}I {\kf58}never {\kf68}wished {\kf39}for {\kf32}it
+Dialogue: 0,0:00:20.34,0:00:22.96,F,F,0,0,0,,{\kf23}I {\kf71}never {\kf83}wished {\kf47}for {\kf38}it
 Dialogue: 0,0:00:22.96,0:00:25.08,F,F,0,0,0,,{\kf13}{\kf29}Just {\kf46}because {\kf29}it's {\kf35}fate, {\kf35}would {\kf25}you
-Dialogue: 0,0:00:25.08,0:00:28.06,F,F,0,0,0,,{\kf32}{\kf71}Really {\kf40}nod {\kf40}and {\kf71}accept {\kf44}it?
+Dialogue: 0,0:00:25.08,0:00:28.06,F,F,0,0,0,,{\kf80}Really {\kf45}nod {\kf45}and {\kf80}accept {\kf48}it?
 Dialogue: 0,0:00:28.06,0:00:30.53,M,M,0,0,0,,{\kf10}{\kf79}Written {\kf29}by {\kf79}someone {\kf50}else
 Dialogue: 0,0:00:30.53,0:00:33.08,M,M,0,0,0,,{\kf12}{\kf45}It's {\kf36}not {\kf45}that {\kf45}kind {\kf27}of {\kf45}tale
 Dialogue: 0,0:00:33.08,0:00:35.57,F,F,0,0,0,,{\kf11}{\kf95}Right {\kf79}here {\kf64}are
@@ -32,72 +32,72 @@ Dialogue: 0,0:00:40.59,0:00:43.06,F,F,0,0,0,,{\kf17}{\kf23}As {\kf23}if {\kf30}f
 Dialogue: 0,0:00:43.06,0:00:45.73,B,B,0,0,0,,{\kf21}{\kf71}That's {\kf41}the {\kf51}kind {\kf30}of {\kf53}song
 Dialogue: 0,0:00:45.73,0:00:47.75,B,B,0,0,0,,{\kf9}{\kf120}This {\kf73}is
 Dialogue: 0,0:00:48.23,0:00:50.03,B,B,0,0,0,,{\kf8}{\kf46}Seeing {\kf33}with {\kf26}you {\kf39}right {\kf28}now
-Dialogue: 0,0:00:50.03,0:00:51.11,B,B,0,0,0,,{\kf35}{\kf36}This {\kf37}view
+Dialogue: 0,0:00:50.03,0:00:51.11,B,B,0,0,0,,{\kf54}This {\kf54}view
 Dialogue: 0,0:00:51.11,0:00:53.85,B,B,0,0,0,,{\kf9}{\kf80}Countless {\kf48}times {\kf40}I've {\kf72}recalled {\kf25}it
 Dialogue: 0,0:00:53.85,0:00:56.12,B,B,0,0,0,,{\kf19}{\kf80}Sparkling {\kf24}in {\kf48}seven {\kf56}colors
-Dialogue: 0,0:00:56.12,0:00:59.02,B,B,0,0,0,,{\kf144}{\kf146}Ex-Otogibanashi
+Dialogue: 0,0:00:56.12,0:00:59.02,B,B,0,0,0,,{\kf290}Ex-Otogibanashi
 Dialogue: 0,0:00:59.02,0:01:01.21,B,B,0,0,0,,{\kf7}{\kf49}That's {\kf49}right, {\kf28}I'm {\kf28}the {\kf58}heroine
 Dialogue: 0,0:01:01.21,0:01:02.38,B,B,0,0,0,,{\kf7}{\kf27}That {\kf33}heart {\kf16}of {\kf34}yours
-Dialogue: 0,0:01:02.38,0:01:04.06,B,B,0,0,0,,{\kf63}{\kf18}I'll {\kf22}shoot {\kf22}right {\kf30}through {\kf13}it
+Dialogue: 0,0:01:02.38,0:01:04.06,B,B,0,0,0,,{\kf30}I'll {\kf36}shoot {\kf36}right {\kf48}through {\kf18}it
 Dialogue: 0,0:01:04.06,0:01:05.22,B,B,0,0,0,,{\kf8}{\kf30}Saying {\kf17}you {\kf25}don't {\kf21}know {\kf15}me
-Dialogue: 0,0:01:05.22,0:01:06.30,B,B,0,0,0,,{\kf39}{\kf8}I {\kf25}won't {\kf17}let {\kf19}you
+Dialogue: 0,0:01:05.22,0:01:06.30,B,B,0,0,0,,{\kf13}I {\kf40}won't {\kf27}let {\kf28}you
 Dialogue: 0,0:01:06.30,0:01:07.52,B,B,0,0,0,,{\kf6}{\kf44}Call {\kf26}my {\kf46}name
-Dialogue: 0,0:01:07.52,0:01:08.77,B,B,0,0,0,,{\kf37}{\kf35}Who {\kf26}am {\kf27}I?
+Dialogue: 0,0:01:07.52,0:01:08.77,B,B,0,0,0,,{\kf50}Who {\kf37}am {\kf38}I?
 Dialogue: 0,0:01:08.77,0:01:11.76,B,B,0,0,0,,{\kf12}{\kf47}The {\kf131}undisputed {\kf109}princess
 Dialogue: 0,0:01:15.43,0:01:16.02,M,M,0,0,0,,{\kf6}{\kf12}(I {\kf20}miss {\kf21}you)
 Dialogue: 0,0:01:16.02,0:01:19.04,M,M,0,0,0,,{\kf11}{\kf15}I {\kf38}have {\kf45}eight {\kf68}thousand {\kf45}years {\kf22}of {\kf58}wishes
-Dialogue: 0,0:01:19.04,0:01:21.09,M,M,0,0,0,,{\kf22}{\kf39}Is {\kf65}that {\kf79}okay?
+Dialogue: 0,0:01:19.04,0:01:21.09,M,M,0,0,0,,{\kf43}Is {\kf73}that {\kf89}okay?
 Dialogue: 0,0:01:21.09,0:01:22.87,M,M,0,0,0,,{\kf10}{\kf30}Hold {\kf18}me {\kf18}as {\kf36}tight {\kf18}as {\kf24}you {\kf24}can
-Dialogue: 0,0:01:22.87,0:01:25.34,M,M,0,0,0,,{\kf61}{\kf35}Yes, {\kf35}hold {\kf21}me {\kf35}even {\kf60}tighter
+Dialogue: 0,0:01:22.87,0:01:25.34,M,M,0,0,0,,{\kf47}Yes, {\kf47}hold {\kf28}me {\kf47}even {\kf78}tighter
 Dialogue: 0,0:01:26.11,0:01:27.51,F,F,0,0,0,,{\kf9}{\kf24}Um, {\kf31}hey, {\kf24}you {\kf52}know...
-Dialogue: 0,0:01:27.51,0:01:31.19,F,F,0,0,0,,{\kf60}{\kf79}Because {\kf39}I'm {\kf49}just {\kf39}way {\kf39}too {\kf63}happy
+Dialogue: 0,0:01:27.51,0:01:31.19,F,F,0,0,0,,{\kf94}Because {\kf47}I'm {\kf59}just {\kf47}way {\kf47}too {\kf74}happy
 Dialogue: 0,0:01:31.19,0:01:33.57,F,F,0,0,0,,{\kf8}{\kf34}Even {\kf48}though {\kf27}I'm {\kf62}laughing {\kf20}so {\kf39}hard
-Dialogue: 0,0:01:33.57,0:01:36.34,F,F,0,0,0,,{\kf65}{\kf31}My {\kf63}tears {\kf63}won't {\kf55}stop
+Dialogue: 0,0:01:33.57,0:01:36.34,F,F,0,0,0,,{\kf41}My {\kf83}tears {\kf83}won't {\kf70}stop
 Dialogue: 0,0:01:57.43,0:01:59.96,M,M,0,0,0,,{\kf4}{\kf16}I {\kf49}wrote {\kf41}down {\kf58}things {\kf49}you'd {\kf36}say
 Dialogue: 0,0:01:59.96,0:02:00.43,M,M,0,0,0,,{\kf4}{\kf43}Wrote
-Dialogue: 0,0:02:00.43,0:02:00.93,M,M,0,0,0,,{\kf2}{\kf48}Wrote
-Dialogue: 0,0:02:00.93,0:02:02.49,M,M,0,0,0,,{\kf15}{\kf32}Wrote {\kf16}on {\kf21}and {\kf21}on, {\kf21}and {\kf30}then
+Dialogue: 0,0:02:00.43,0:02:00.93,M,M,0,0,0,,{\kf50}Wrote
+Dialogue: 0,0:02:00.93,0:02:02.49,M,M,0,0,0,,{\kf36}Wrote {\kf18}on {\kf24}and {\kf24}on, {\kf24}and {\kf30}then
 Dialogue: 0,0:02:02.49,0:02:04.95,F,F,0,0,0,,{\kf6}{\kf32}I'd {\kf32}ask {\kf24}it {\kf72}anything {\kf24}at {\kf56}random
 Dialogue: 0,0:02:04.95,0:02:07.56,F,F,0,0,0,,{\kf13}{\kf33}And {\kf41}then {\kf24}it {\kf49}would {\kf57}answer {\kf44}back
 Dialogue: 0,0:02:07.56,0:02:08.15,B,B,0,0,0,,{\kf5}{\kf12}The {\kf15}next {\kf12}day {\kf15}too
 Dialogue: 0,0:02:08.50,0:02:08.86,B,B,0,0,0,,{\kf16}{\kf4}The {\kf5}next {\kf4}day {\kf7}too
-Dialogue: 0,0:02:08.86,0:02:10.02,B,B,0,0,0,,{\kf3}{\kf26}The {\kf33}next {\kf26}day {\kf28}too
+Dialogue: 0,0:02:08.86,0:02:10.02,B,B,0,0,0,,{\kf27}The {\kf34}next {\kf27}day {\kf28}too
 Dialogue: 0,0:02:10.02,0:02:10.59,B,B,0,0,0,,{\kf8}{\kf16}So {\kf33}bored
-Dialogue: 0,0:02:10.59,0:02:11.47,B,B,0,0,0,,{\kf31}{\kf17}So {\kf40}lonely
-Dialogue: 0,0:02:11.47,0:02:12.60,B,B,0,0,0,,{\kf5}{\kf46}So {\kf62}sad
+Dialogue: 0,0:02:10.59,0:02:11.47,B,B,0,0,0,,{\kf26}So {\kf62}lonely
+Dialogue: 0,0:02:11.47,0:02:12.60,B,B,0,0,0,,{\kf48}So {\kf65}sad
 Dialogue: 0,0:02:12.60,0:02:13.25,B,B,0,0,0,,{\kf5}{\kf22}Crying {\kf9}my {\kf15}eyes {\kf14}out
-Dialogue: 0,0:02:13.25,0:02:13.99,B,B,0,0,0,,{\kf30}{\kf22}Screaming {\kf22}endlessly
-Dialogue: 0,0:02:13.99,0:02:15.11,B,B,0,0,0,,{\kf1}{\kf34}Lashing {\kf17}out {\kf12}at {\kf48}everything
+Dialogue: 0,0:02:13.25,0:02:13.99,B,B,0,0,0,,{\kf37}Screaming {\kf37}endlessly
+Dialogue: 0,0:02:13.99,0:02:15.11,B,B,0,0,0,,{\kf34}Lashing {\kf17}out {\kf12}at {\kf49}everything
 Dialogue: 0,0:02:15.11,0:02:15.85,B,B,0,0,0,,{\kf5}{\kf21}Growing {\kf15}tired {\kf7}of {\kf13}that {\kf13}too
-Dialogue: 0,0:02:15.85,0:02:16.72,B,B,0,0,0,,{\kf7}{\kf42}Wanting {\kf16}to {\kf22}die
-Dialogue: 0,0:02:16.72,0:02:19.25,M,M,0,0,0,,{\kf35}{\kf65}Someday, {\kf36}will {\kf36}this {\kf81}loneliness
+Dialogue: 0,0:02:15.85,0:02:16.72,B,B,0,0,0,,{\kf46}Wanting {\kf17}to {\kf24}die
+Dialogue: 0,0:02:16.72,0:02:19.25,M,M,0,0,0,,{\kf75}Someday, {\kf42}will {\kf42}this {\kf94}loneliness
 Dialogue: 0,0:02:19.25,0:02:21.72,M,M,0,0,0,,{\kf5}{\kf110}Ever {\kf132}heal?
 Dialogue: 0,0:02:21.72,0:02:24.26,F,F,0,0,0,,{\kf5}{\kf249}Unchanging
 Dialogue: 0,0:02:24.26,0:02:26.74,F,F,0,0,0,,{\kf9}{\kf146}Everything {\kf39}at {\kf54}all
 Dialogue: 0,0:02:26.74,0:02:29.30,B,B,0,0,0,,{\kf9}{\kf59}Let's {\kf59}think {\kf29}of {\kf49}even {\kf51}that
 Dialogue: 0,0:02:29.30,0:02:31.74,B,B,0,0,0,,{\kf9}{\kf30}As {\kf51}just {\kf20}a {\kf61}brief {\kf73}moment
 Dialogue: 0,0:02:31.74,0:02:33.10,B,B,0,0,0,,{\kf13}{\kf55}Even {\kf68}those
-Dialogue: 0,0:02:33.10,0:02:34.36,B,B,0,0,0,,{\kf13}{\kf33}Eight {\kf50}thousand {\kf30}ages
+Dialogue: 0,0:02:33.10,0:02:34.36,B,B,0,0,0,,{\kf37}Eight {\kf56}thousand {\kf33}ages
 Dialogue: 0,0:02:34.36,0:02:36.36,B,B,0,0,0,,{\kf8}{\kf138}Transcending {\kf54}them
 Dialogue: 0,0:02:36.85,0:02:38.62,B,B,0,0,0,,{\kf8}{\kf45}Seeing {\kf32}with {\kf26}you {\kf39}right {\kf27}now
-Dialogue: 0,0:02:38.62,0:02:39.78,B,B,0,0,0,,{\kf25}{\kf45}This {\kf46}view
+Dialogue: 0,0:02:38.62,0:02:39.78,B,B,0,0,0,,{\kf58}This {\kf58}view
 Dialogue: 0,0:02:39.78,0:02:42.56,B,B,0,0,0,,{\kf5}{\kf78}Countless {\kf46}times {\kf39}I've {\kf62}dreamed {\kf23}of {\kf25}it
 Dialogue: 0,0:02:42.56,0:02:44.82,B,B,0,0,0,,{\kf9}{\kf27}If {\kf45}your {\kf45}song {\kf72}reaches {\kf28}me
-Dialogue: 0,0:02:44.82,0:02:47.69,B,B,0,0,0,,{\kf140}{\kf147}Ex-Otogibanashi
-Dialogue: 0,0:02:47.69,0:02:49.83,B,B,0,0,0,,{\kf42}{\kf28}Look {\kf51}straight {\kf28}into {\kf34}these {\kf31}eyes
+Dialogue: 0,0:02:44.82,0:02:47.69,B,B,0,0,0,,{\kf287}Ex-Otogibanashi
+Dialogue: 0,0:02:47.69,0:02:49.83,B,B,0,0,0,,{\kf35}Look {\kf64}straight {\kf35}into {\kf42}these {\kf38}eyes
 Dialogue: 0,0:02:49.83,0:02:52.64,B,B,0,0,0,,{\kf10}{\kf36}I'll {\kf36}make {\kf36}your {\kf43}heart {\kf36}race {\kf21}in {\kf14}a {\kf49}flash
 Dialogue: 0,0:02:52.64,0:02:54.93,B,B,0,0,0,,{\kf10}{\kf60}Shining {\kf22}in {\kf30}the {\kf60}moonlit {\kf47}night
-Dialogue: 0,0:02:54.93,0:02:55.91,B,B,0,0,0,,{\kf25}{\kf22}That {\kf51}silhouette
-Dialogue: 0,0:02:55.91,0:02:57.47,B,B,0,0,0,,{\kf14}{\kf22}Ah, {\kf22}how {\kf28}pure {\kf22}and {\kf48}radiant
-Dialogue: 0,0:02:57.47,0:03:00.46,B,B,0,0,0,,{\kf83}{\kf49}Truly {\kf16}a {\kf74}precious {\kf77}princess
+Dialogue: 0,0:02:54.93,0:02:55.91,B,B,0,0,0,,{\kf30}That {\kf68}silhouette
+Dialogue: 0,0:02:55.91,0:02:57.47,B,B,0,0,0,,{\kf24}Ah, {\kf24}how {\kf31}pure {\kf24}and {\kf53}radiant
+Dialogue: 0,0:02:57.47,0:03:00.46,B,B,0,0,0,,{\kf69}Truly {\kf23}a {\kf103}precious {\kf104}princess
 Dialogue: 0,0:03:00.87,0:03:03.39,B,B,0,0,0,,{\kf11}{\kf18}A {\kf176}once-in-a-lifetime {\kf47}life
-Dialogue: 0,0:03:03.39,0:03:06.23,B,B,0,0,0,,{\kf20}{\kf25}In {\kf42}this {\kf161}once-in-a-lifetime {\kf36}now
+Dialogue: 0,0:03:03.39,0:03:06.23,B,B,0,0,0,,{\kf27}In {\kf45}this {\kf174}once-in-a-lifetime {\kf38}now
 Dialogue: 0,0:03:06.23,0:03:07.50,B,B,0,0,0,,{\kf11}{\kf116}Hey
-Dialogue: 0,0:03:07.50,0:03:10.30,B,B,0,0,0,,{\kf32}{\kf41}We {\kf55}are {\kf82}right {\kf70}here
+Dialogue: 0,0:03:07.50,0:03:10.30,B,B,0,0,0,,{\kf46}We {\kf62}are {\kf93}right {\kf79}here
 Dialogue: 0,0:03:10.98,0:03:13.50,B,B,0,0,0,,{\kf7}{\kf31}It {\kf42}was {\kf74}surely {\kf98}eternity
 Dialogue: 0,0:03:13.50,0:03:16.33,B,B,0,0,0,,{\kf12}{\kf50}Until {\kf16}I {\kf59}wished {\kf25}to {\kf33}see {\kf33}you {\kf55}again
 Dialogue: 0,0:03:16.33,0:03:17.58,B,B,0,0,0,,{\kf9}{\kf62}That's {\kf54}right
-Dialogue: 0,0:03:17.58,0:03:20.60,B,B,0,0,0,,{\kf75}{\kf90}I {\kf137}am
+Dialogue: 0,0:03:17.58,0:03:20.60,B,B,0,0,0,,{\kf120}I {\kf182}am
 Dialogue: 0,0:03:21.83,0:03:24.58,M,M,0,0,0,,{\kf9}{\kf102}That {\kf102}kind {\kf62}of
-Dialogue: 0,0:03:24.58,0:03:27.22,F,F,0,0,0,,{\kf214}{\kf50}Fairy
+Dialogue: 0,0:03:24.58,0:03:27.22,F,F,0,0,0,,{\kf264}Fairy
 Dialogue: 0,0:03:27.22,0:03:31.91,B,B,0,0,0,,{\kf11}{\kf458}Tale

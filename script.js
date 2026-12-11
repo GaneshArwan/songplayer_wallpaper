@@ -15038,8 +15038,21 @@ function watchFilePickerBlocked(inputEl, anchorEl, timeoutMs = 750) {
         filePickerGuardCleanup();
     }
     const hadFocusAtClick = typeof document.hasFocus === 'function' ? document.hasFocus() : true;
+    const startedAt = typeof performance !== 'undefined' ? performance.now() : Date.now();
     let settled = false;
     let blurred = false;
+    const triggerBlockedNotice = () => {
+        cleanup();
+        const proto = window.location?.protocol || '';
+        const isHttp = proto === 'http:' || proto === 'https:';
+        const msg = isHttp
+            ? t('filePickerBlockedLocal', 'Wallpaper Engine blocks file picker popups. Open this URL in Chrome/Edge to upload, or drag & drop files in Play in Window.')
+            : t('filePickerBlockedWe', 'Wallpaper Engine blocks file picker popups on desktop. Use Play in Window (drag & drop), Local Mode in a browser, or WE Custom Folder settings.');
+        if (anchorEl && addSongModal?.classList.contains('show') && addSongModal.contains(anchorEl)) {
+            setAddSongSrtError(msg);
+        }
+        showUploadToast(msg, anchorEl || null, 5500);
+    };
     const onBlur = () => {
         blurred = true;
         cleanup();
@@ -15050,21 +15063,26 @@ function watchFilePickerBlocked(inputEl, anchorEl, timeoutMs = 750) {
             cleanup();
         }
     };
-    const onInputEvent = () => {
+    const onChange = () => {
         cleanup();
+    };
+    const onCancel = () => {
+        const elapsed = (typeof performance !== 'undefined' ? performance.now() : Date.now()) - startedAt;
+        if (!blurred && elapsed < 250) {
+            triggerBlockedNotice();
+        } else {
+            cleanup();
+        }
     };
     const timer = setTimeout(() => {
         if (settled) return;
         const stillFocused = typeof document.hasFocus === 'function' ? document.hasFocus() : false;
         const lostFocus = blurred || (hadFocusAtClick && !stillFocused);
-        cleanup();
-        if (lostFocus) return;
-        const proto = window.location?.protocol || '';
-        const isHttp = proto === 'http:' || proto === 'https:';
-        const msg = isHttp
-            ? t('filePickerBlockedLocal', 'Wallpaper Engine blocks file picker popups. Open this URL in Chrome/Edge to upload, or drag & drop files in Play in Window.')
-            : t('filePickerBlockedWe', 'Wallpaper Engine blocks file picker popups on desktop. Use Play in Window (drag & drop), Local Mode in a browser, or WE Custom Folder settings.');
-        showUploadToast(msg, anchorEl || null, 5500);
+        if (lostFocus) {
+            cleanup();
+            return;
+        }
+        triggerBlockedNotice();
     }, timeoutMs);
     function cleanup() {
         if (settled) return;
@@ -15072,15 +15090,15 @@ function watchFilePickerBlocked(inputEl, anchorEl, timeoutMs = 750) {
         clearTimeout(timer);
         window.removeEventListener('blur', onBlur);
         document.removeEventListener('visibilitychange', onVis);
-        inputEl?.removeEventListener('change', onInputEvent);
-        inputEl?.removeEventListener('cancel', onInputEvent);
+        inputEl?.removeEventListener('change', onChange);
+        inputEl?.removeEventListener('cancel', onCancel);
         if (filePickerGuardCleanup === cleanup) filePickerGuardCleanup = null;
     }
     filePickerGuardCleanup = cleanup;
     window.addEventListener('blur', onBlur);
     document.addEventListener('visibilitychange', onVis);
-    inputEl?.addEventListener('change', onInputEvent);
-    inputEl?.addEventListener('cancel', onInputEvent);
+    inputEl?.addEventListener('change', onChange);
+    inputEl?.addEventListener('cancel', onCancel);
 }
 
 addSongModal?.querySelectorAll('label.add-song-pick-btn[for]').forEach((lbl) => {

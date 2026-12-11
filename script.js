@@ -7148,7 +7148,7 @@ function renderPlaylist() {
         const scrollbar = document.createElement('div');
         scrollbar.id = 'playlist-scrollbar';
         Object.assign(scrollbar.style, {
-            width: '35px',
+            width: '3.4vh',
             display: 'flex',
             flexDirection: 'column',
             borderLeft: '1px solid rgba(var(--text-color-rgb),0.1)'
@@ -12212,6 +12212,7 @@ if (typeof window !== 'undefined' && typeof window.addEventListener === 'functio
 }
 
 let lastLocalConfigStamp = null;
+let hadAppliedNonDefaultLocalConfig = false;
 let isSyncingLocalConfig = false;
 let localConfigFailCount = 0;
 
@@ -12240,7 +12241,12 @@ async function syncLocalHttpConfig() {
         if (stamp === lastLocalConfigStamp) return false;
         lastLocalConfigStamp = stamp;
         if (cfg._isDefault !== true) {
+            hadAppliedNonDefaultLocalConfig = true;
             window.wallpaperPropertyListener?.applyUserProperties?.(cfg);
+        } else if (hadAppliedNonDefaultLocalConfig) {
+            hadAppliedNonDefaultLocalConfig = false;
+            window.wallpaperPropertyListener?.applyUserProperties?.(cfg);
+            if (isAppInitialized) saveState();
         } else if (typeof cfg.ui_language === 'string') {
             const normCfgLang = cfg.ui_language.trim().toLowerCase();
             if (UI_LANGS.includes(normCfgLang) && normCfgLang !== uiLanguage) {
@@ -12602,15 +12608,14 @@ function handleGeneralProperties(properties) {
 let creditToastTimer = null;
 function positionAndShowToast(anchorEl, durationMs = 1400) {
     if (!creditToast) return;
-    const appRect = appWrapper ? appWrapper.getBoundingClientRect() : { left: 0, top: 0, width: window.innerWidth, height: window.innerHeight };
-    const boxW = appRect.width || window.innerWidth;
-    const boxH = appRect.height || window.innerHeight;
+    const boxW = window.innerWidth || document.documentElement?.clientWidth || 1280;
+    const boxH = window.innerHeight || document.documentElement?.clientHeight || 720;
     const tw = creditToast.offsetWidth || 260;
     const th = creditToast.offsetHeight || 36;
     const rect = anchorEl && typeof anchorEl.getBoundingClientRect === 'function' ? anchorEl.getBoundingClientRect() : null;
     if (rect && rect.width > 0 && rect.height > 0) {
-        const left = Math.min(Math.max(12, boxW - tw - 12), Math.max(12, rect.left - appRect.left));
-        const top = Math.min(Math.max(12, boxH - th - 12), Math.max(12, rect.top - appRect.top - th - 8));
+        const left = Math.min(Math.max(12, boxW - tw - 12), Math.max(12, rect.left));
+        const top = Math.min(Math.max(12, boxH - th - 12), Math.max(12, rect.top - th - 8));
         creditToast.style.left = `${Math.round(left)}px`;
         creditToast.style.top = `${Math.round(top)}px`;
     } else {
@@ -13921,6 +13926,7 @@ async function addIdbCustomSongImpl({ audioFile: audioFileArg, coverFile = null,
             for (const lang of SUB_LANGS) {
                 if (!srtMap[lang]) continue;
                 failStep = `upload subtitle (${lang})`;
+                const pickedEntry = srtFilesMap && srtFilesMap[lang];
                 const subBlob = new Blob([srtMap[lang]], { type: 'text/plain;charset=utf-8' });
                 const subExt = (pickedEntry && typeof pickedEntry.name === 'string' && /\.ass$/i.test(pickedEntry.name)) ? 'ass' : 'srt';
                 const subMeta = await uploadFileToDiskServerMeta('subtitle', subBlob, `${cleanTitle}_${lang}.${subExt}`);
@@ -15642,7 +15648,13 @@ function updateMediaSessionMetadata(song) {
     const title = getDisplayTitle(song);
     const artist = getDisplayArtist(song);
     const safeCover = song.coverImage ? sanitizeDisplayImgUrl(song.coverImage) : '';
-    const artwork = (safeCover && !safeCover.startsWith('blob:null/')) ? [{ src: safeCover }] : [];
+    let artwork = [];
+    if (safeCover && !safeCover.startsWith('blob:null/')) {
+        try {
+            const abs = new URL(safeCover, window.location.href);
+            if (/^(?:https?|data|blob):$/i.test(abs.protocol)) artwork = [{ src: abs.href }];
+        } catch {}
+    }
     try {
         navigator.mediaSession.metadata = new MediaMetadata({ title, artist, artwork });
     } catch {

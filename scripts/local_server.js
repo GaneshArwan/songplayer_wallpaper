@@ -420,19 +420,21 @@ function findMatchingFileInDirSync(realTargetDir, dirName, desiredStem, ext, tar
             }
         }
     }
-    for (const bp of loadBundledProtectedPathsSync()) {
-        if (bp.startsWith(`${dirName}/`)) refPaths.add(bp);
+    const bundledProtected = loadBundledProtectedPathsSync();
+    if (bundledProtected) {
+        for (const bp of bundledProtected) {
+            if (bp.startsWith(`${dirName}/`)) refPaths.add(bp);
+        }
     }
 
     const stemBase = desiredStem.slice(0, Math.max(1, 120 - ext.length));
-    const bundledProtected = loadBundledProtectedPathsSync();
     let firstFreeName = '';
     let firstFreePath = '';
     for (let n = 1; n <= 9999; n++) {
         const name = n === 1 ? `${stemBase}${ext}` : `${stemBase}_${n}${ext}`;
         const candidateRel = `${dirName}/${name}`;
         const res = checkCandidate(name);
-        if (res.matches && !bundledProtected.has(candidateRel.toLowerCase())) {
+        if (res.matches && bundledProtected && !bundledProtected.has(candidateRel.toLowerCase())) {
             return { deduplicated: true, relPath: res.relPath };
         }
         if (!res.exists) {
@@ -443,7 +445,7 @@ function findMatchingFileInDirSync(realTargetDir, dirName, desiredStem, ext, tar
     }
     for (const rp of refPaths) {
         if (typeof rp !== 'string' || path.extname(rp).toLowerCase() !== ext || !isSafeMediaRelPath(rp, dirName)) continue;
-        if (bundledProtected && bundledProtected.has(rp.replace(/\\/g, '/').toLowerCase())) continue;
+        if (!bundledProtected || bundledProtected.has(rp.replace(/\\/g, '/').toLowerCase())) continue;
         const h = hashRelMediaSync(rp, dirName);
         if (h && h.size === targetSize && h.sha256 === targetSha256) {
             return { deduplicated: true, relPath: rp };
@@ -455,7 +457,7 @@ function findMatchingFileInDirSync(realTargetDir, dirName, desiredStem, ext, tar
             if (path.extname(entryName).toLowerCase() !== ext) continue;
             const candidateRel = `${dirName}/${entryName}`;
             if (!isSafeMediaRelPath(candidateRel, dirName)) continue;
-            if (bundledProtected && bundledProtected.has(candidateRel.toLowerCase())) continue;
+            if (!bundledProtected || bundledProtected.has(candidateRel.toLowerCase())) continue;
             const full = path.join(realTargetDir, entryName);
             const st = fs.lstatSync(full);
             if (st.isSymbolicLink() || !st.isFile() || st.size !== targetSize) continue;

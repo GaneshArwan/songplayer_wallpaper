@@ -164,8 +164,8 @@ const CLI_I18N = Object.freeze({
         nodeUpdFail: '  [!] Node.js update failed or was cancelled (exit {code}).',
         menuOptL: '  [L] Change Language',
         menuOpt0: '  [0] Exit',
-        menuPrompt: '\nSelect option [1-4, L, 0] (Enter = 1): ',
-        menuInvalid: 'Invalid selection. Enter 1-4, L, or 0 to exit.',
+        menuPrompt: '\nSelect option [1-5, L, 0] (Enter = 1): ',
+        menuInvalid: 'Invalid selection. Enter 1-5, L, or 0 to exit.',
         exiting: '\nExiting.',
         settingsSynced: 'Settings updated — open/focused player will sync automatically.',
         settingsSavedNeedStart: 'Settings saved. Choose [1] to start the background server.',
@@ -309,8 +309,8 @@ const CLI_I18N = Object.freeze({
         nodeUpdFail: '  [!] Node.js の更新に失敗またはキャンセルされました（終了コード {code}）。',
         menuOptL: '  [L] 言語を変更',
         menuOpt0: '  [0] 終了',
-        menuPrompt: '\n番号を選択 [1-4, L, 0] (Enter = 1): ',
-        menuInvalid: '無効な選択です。1-4、L、または終了用の 0 を入力してください。',
+        menuPrompt: '\n番号を選択 [1-5, L, 0] (Enter = 1): ',
+        menuInvalid: '無効な選択です。1-5、L、または終了用の 0 を入力してください。',
         exiting: '\n終了します。',
         settingsSynced: '設定を更新しました。開いているプレーヤーに自動同期されます。',
         settingsSavedNeedStart: '設定を保存しました。[1] を選んでバックグラウンドサーバーを起動してください。',
@@ -454,8 +454,8 @@ const CLI_I18N = Object.freeze({
         nodeUpdFail: '  [!] Node.js 업데이트 실패 또는 취소됨 (코드 {code}).',
         menuOptL: '  [L] 언어 변경',
         menuOpt0: '  [0] 종료',
-        menuPrompt: '\n옵션 선택 [1-4, L, 0] (Enter = 1): ',
-        menuInvalid: '잘못된 선택입니다. 1-4, L 또는 종료(0)를 입력하세요.',
+        menuPrompt: '\n옵션 선택 [1-5, L, 0] (Enter = 1): ',
+        menuInvalid: '잘못된 선택입니다. 1-5, L 또는 종료(0)를 입력하세요.',
         exiting: '\n종료합니다.',
         settingsSynced: '설정이 업데이트되었습니다 — 열려 있는 플레이어에 자동 동기화됩니다.',
         settingsSavedNeedStart: '설정이 저장되었습니다. 백그라운드 서버를 시작하려면 [1]을 선택하세요.',
@@ -599,8 +599,8 @@ const CLI_I18N = Object.freeze({
         nodeUpdFail: '  [!] Node.js 更新失败或已取消（退出码 {code}）。',
         menuOptL: '  [L] 切换语言',
         menuOpt0: '  [0] 退出',
-        menuPrompt: '\n请选择 [1-4, L, 0] (Enter = 1): ',
-        menuInvalid: '无效选择，请输入 1-4、L 或输入 0 退出。',
+        menuPrompt: '\n请选择 [1-5, L, 0] (Enter = 1): ',
+        menuInvalid: '无效选择，请输入 1-5、L 或输入 0 退出。',
         exiting: '\n正在退出。',
         settingsSynced: '设置已更新 — 已打开/聚焦的播放器将自动同步。',
         settingsSavedNeedStart: '设置已保存。请选择 [1] 启动后台服务器。',
@@ -744,8 +744,8 @@ const CLI_I18N = Object.freeze({
         nodeUpdFail: '  [!] Pembaruan Node.js gagal atau dibatalkan (kode {code}).',
         menuOptL: '  [L] Ganti Bahasa',
         menuOpt0: '  [0] Keluar',
-        menuPrompt: '\nPilih opsi [1-4, L, 0] (Enter = 1): ',
-        menuInvalid: 'Pilihan tidak valid. Masukkan 1-4, L, atau 0 untuk keluar.',
+        menuPrompt: '\nPilih opsi [1-5, L, 0] (Enter = 1): ',
+        menuInvalid: 'Pilihan tidak valid. Masukkan 1-5, L, atau 0 untuk keluar.',
         exiting: '\nKeluar.',
         settingsSynced: 'Setelan diperbarui — pemutar yang terbuka akan sinkron otomatis.',
         settingsSavedNeedStart: 'Setelan disimpan. Pilih [1] untuk menjalankan server latar belakang.',
@@ -1481,10 +1481,6 @@ function registerStartup(serveRoot = SCRIPT_DIR, { highPriority = true, startNow
         if (elevatedOk && isHighPriorityTaskInstalled()) {
             removeStartupShortcutFiles();
             console.log(t('regHighDone', { name: HIGH_PRIORITY_TASK_NAME }));
-            return 'high-priority';
-        }
-        if (isHighPriorityTaskInstalled()) {
-            console.log(t('regFallbackNotice'));
             return 'high-priority';
         }
         console.log(t('regFallbackNotice'));

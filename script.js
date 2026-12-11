@@ -673,6 +673,8 @@ const I18N_STRINGS = Object.freeze({
         exportCustomFailed: 'Failed to export custom backup.',
         importCustomDone: 'Imported $1 song(s), $2 BG(s), $3 preset(s), $5 playlist(s) ($4 skipped) + settings.',
         importCustomInvalid: 'Invalid or corrupted .spbackup file.',
+        filePickerBlockedLocal: 'Wallpaper Engine blocks file picker popups. Open this URL in Chrome/Edge to upload, or drag & drop files in Play in Window.',
+        filePickerBlockedWe: 'Wallpaper Engine blocks file picker popups on desktop. Use Play in Window (drag & drop), Local Mode in a browser, or WE Custom Folder settings.',
         importCustomProgress: 'Importing custom backup...',
         clickToConfirm: 'Click again to confirm',
         creditsTitle: 'Credits',
@@ -915,6 +917,8 @@ const I18N_STRINGS = Object.freeze({
         exportCustomFailed: 'カスタムバックアップのエクスポートに失敗しました。',
         importCustomDone: '曲 $1件・背景 $2件・プリセット $3件・プレイリスト $5件を読込（スキップ $4件）＋設定復元。',
         importCustomInvalid: '無効または破損した .spbackup ファイルです。',
+        filePickerBlockedLocal: 'Wallpaper Engine はファイル選択ダイアログをブロックします。Chrome/Edge でこの URL を開いてアップロードするか、「ウィンドウで再生」でドラッグ＆ドロップしてください。',
+        filePickerBlockedWe: 'Wallpaper Engine のデスクトップ表示ではファイル選択がブロックされます。「ウィンドウで再生」でドラッグ＆ドロップ、ブラウザのローカルモード、または WE のカスタムフォルダ設定を使用してください。',
         importCustomProgress: 'カスタムバックアップをインポート中...',
         clickToConfirm: 'もう一度押して確定',
         creditsTitle: 'クレジット',
@@ -1157,6 +1161,8 @@ const I18N_STRINGS = Object.freeze({
         exportCustomFailed: '커스텀 백업 내보내기에 실패했습니다.',
         importCustomDone: '곡 $1개, 배경 $2개, 프리셋 $3개, 재생목록 $5개 가져오기 완료 ($4개 건너뜀) + 설정 복원.',
         importCustomInvalid: '유효하지 않거나 손상된 .spbackup 파일입니다.',
+        filePickerBlockedLocal: 'Wallpaper Engine은 파일 선택 창을 차단합니다. Chrome/Edge에서 이 URL을 열어 업로드하거나 "창에서 재생"에서 드래그 앤 드롭하세요.',
+        filePickerBlockedWe: 'Wallpaper Engine 바탕화면 모드에서는 파일 선택 창이 차단됩니다. "창에서 재생"(드래그 앤 드롭), 브라우저 로컬 모드 또는 WE 사용자 지정 폴더 설정을 사용하세요.',
         importCustomProgress: '커스텀 백업 가져오는 중...',
         clickToConfirm: '다시 눌러 확인',
         creditsTitle: '크레딧',
@@ -1399,6 +1405,8 @@ const I18N_STRINGS = Object.freeze({
         exportCustomFailed: '导出自定义备份失败。',
         importCustomDone: '已导入 $1 首歌曲、$2 张背景、$3 个预设、$5 个播放列表（跳过 $4 项）并恢复设置。',
         importCustomInvalid: '无效或已损坏的 .spbackup 文件。',
+        filePickerBlockedLocal: 'Wallpaper Engine 会阻止文件选择弹窗。请在 Chrome/Edge 中打开此网址上传，或在“在窗口中播放”里拖放文件。',
+        filePickerBlockedWe: 'Wallpaper Engine 桌面模式会阻止文件选择弹窗。请使用“在窗口中播放”（拖放）、浏览器本地模式，或 WE 自定义文件夹设置。',
         importCustomProgress: '正在导入自定义备份...',
         clickToConfirm: '再次点击确认',
         creditsTitle: '制作与鸣谢',
@@ -1641,6 +1649,8 @@ const I18N_STRINGS = Object.freeze({
         exportCustomFailed: 'Gagal mengekspor cadangan kustom.',
         importCustomDone: 'Mengimpor $1 lagu, $2 background, $3 preset, $5 playlist ($4 dilewati) + pengaturan.',
         importCustomInvalid: 'File .spbackup tidak valid atau rusak.',
+        filePickerBlockedLocal: 'Wallpaper Engine memblokir popup pilih file. Buka URL ini di Chrome/Edge untuk unggah, atau seret & lepas file di Play in Window.',
+        filePickerBlockedWe: 'Wallpaper Engine memblokir popup pilih file di desktop. Gunakan Play in Window (seret & lepas), Mode Lokal di browser, atau pengaturan Folder Kustom WE.',
         importCustomProgress: 'Mengimpor cadangan kustom...',
         clickToConfirm: 'Klik lagi untuk konfirmasi',
         creditsTitle: 'Kredit',
@@ -12231,6 +12241,12 @@ async function syncLocalHttpConfig() {
         lastLocalConfigStamp = stamp;
         if (cfg._isDefault !== true) {
             window.wallpaperPropertyListener?.applyUserProperties?.(cfg);
+        } else if (typeof cfg.ui_language === 'string') {
+            const normCfgLang = cfg.ui_language.trim().toLowerCase();
+            if (UI_LANGS.includes(normCfgLang) && normCfgLang !== uiLanguage) {
+                applyUiLanguage(normCfgLang);
+                if (isAppInitialized) saveState();
+            }
         }
         if (typeof cfg.hotkeys_enabled === 'boolean') {
             isLocalHotkeysEnabled = cfg.hotkeys_enabled;
@@ -12615,10 +12631,10 @@ function showCreditCopiedToast(anchorEl) {
     positionAndShowToast(anchorEl, 1400);
 }
 
-function showUploadToast(msg, anchorEl = null) {
+function showUploadToast(msg, anchorEl = null, durationMs = 3200) {
     if (!creditToast || !msg) return;
     creditToast.textContent = String(msg);
-    positionAndShowToast(anchorEl, 3200);
+    positionAndShowToast(anchorEl, durationMs);
 }
 
 const creditContent = creditModal?.querySelector('.credit-content');
@@ -14932,6 +14948,7 @@ async function openEditSongModal(song) {
 
 function closeAddSongModal() {
     editSongOpenSeq++;
+    if (typeof filePickerGuardCleanup === 'function') filePickerGuardCleanup();
     closeAddSongOsk('both');
     editingIdbSongId = null;
     editingExistingRec = null;
@@ -15015,8 +15032,69 @@ if (typeof window !== 'undefined' && typeof window.addEventListener === 'functio
     window.addEventListener('blur', clearAllDropHovers);
 }
 
+let filePickerGuardCleanup = null;
+function watchFilePickerBlocked(inputEl, anchorEl, timeoutMs = 750) {
+    if (typeof filePickerGuardCleanup === 'function') {
+        filePickerGuardCleanup();
+    }
+    const hadFocusAtClick = typeof document.hasFocus === 'function' ? document.hasFocus() : true;
+    let settled = false;
+    let blurred = false;
+    const onBlur = () => {
+        blurred = true;
+        cleanup();
+    };
+    const onVis = () => {
+        if (document.hidden) {
+            blurred = true;
+            cleanup();
+        }
+    };
+    const onInputEvent = () => {
+        cleanup();
+    };
+    const timer = setTimeout(() => {
+        if (settled) return;
+        const stillFocused = typeof document.hasFocus === 'function' ? document.hasFocus() : false;
+        const lostFocus = blurred || (hadFocusAtClick && !stillFocused);
+        cleanup();
+        if (lostFocus) return;
+        const proto = window.location?.protocol || '';
+        const isHttp = proto === 'http:' || proto === 'https:';
+        const msg = isHttp
+            ? t('filePickerBlockedLocal', 'Wallpaper Engine blocks file picker popups. Open this URL in Chrome/Edge to upload, or drag & drop files in Play in Window.')
+            : t('filePickerBlockedWe', 'Wallpaper Engine blocks file picker popups on desktop. Use Play in Window (drag & drop), Local Mode in a browser, or WE Custom Folder settings.');
+        showUploadToast(msg, anchorEl || null, 5500);
+    }, timeoutMs);
+    function cleanup() {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        window.removeEventListener('blur', onBlur);
+        document.removeEventListener('visibilitychange', onVis);
+        inputEl?.removeEventListener('change', onInputEvent);
+        inputEl?.removeEventListener('cancel', onInputEvent);
+        if (filePickerGuardCleanup === cleanup) filePickerGuardCleanup = null;
+    }
+    filePickerGuardCleanup = cleanup;
+    window.addEventListener('blur', onBlur);
+    document.addEventListener('visibilitychange', onVis);
+    inputEl?.addEventListener('change', onInputEvent);
+    inputEl?.addEventListener('cancel', onInputEvent);
+}
+
+addSongModal?.querySelectorAll('label.add-song-pick-btn[for]').forEach((lbl) => {
+    lbl.addEventListener('click', (e) => {
+        if (e.isTrusted === false) return;
+        const targetId = lbl.getAttribute('for');
+        const inp = targetId ? document.getElementById(targetId) : null;
+        if (inp) watchFilePickerBlocked(inp, lbl);
+    });
+});
+
 bgAddBtn?.addEventListener('click', (e) => {
     e.stopPropagation();
+    if (e.isTrusted !== false) watchFilePickerBlocked(bgFileInput, bgAddBtn);
     bgFileInput?.click();
 });
 bgFileInput?.addEventListener('change', async () => {
@@ -16473,8 +16551,9 @@ exportCustomBtn?.addEventListener('click', () => {
     exportCustomBackupBundle();
 });
 
-importCustomBtn?.addEventListener('click', () => {
+importCustomBtn?.addEventListener('click', (e) => {
     if (isCustomTransferBusy) return;
+    if (e.isTrusted !== false) watchFilePickerBlocked(importCustomFileInput, importCustomBtn);
     importCustomFileInput?.click();
 });
 

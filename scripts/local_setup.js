@@ -1304,10 +1304,6 @@ function sanitizeArgPath(val, label = 'path') {
     return str;
 }
 
-function encodePowerShellCommand(scriptBody) {
-    return Buffer.from(String(scriptBody), 'utf16le').toString('base64');
-}
-
 function quoteWinArg(val) {
     const s = String(val || '');
     return `"${s.replace(/(\\+)$/, '$1$1')}"`;
@@ -1357,9 +1353,6 @@ function buildHighPriorityTaskScript({
     const safeUser = String(userId || '').replace(/[\r\n\0"]/g, '').trim() || getCurrentWindowsUserId();
     const safeNodeDir = path.dirname(safeNode);
     const nodeArgs = `${quoteWinArg(safeServer)} ${quoteWinArg(safeRoot)} ${safeHost} ${safePort}`;
-    const innerLaunchPs = `& ${psSingleQuote(safeNode)} ${psSingleQuote(safeServer)} ${psSingleQuote(safeRoot)} ${psSingleQuote(safeHost)} ${psSingleQuote(String(safePort))}`;
-    const innerEncoded = encodePowerShellCommand(innerLaunchPs);
-    const fallbackArgs = `-NoProfile -NonInteractive -WindowStyle Hidden -EncodedCommand ${innerEncoded}`;
 
     const lines = [
         `$taskName = ${psSingleQuote(safeTask)}`,
@@ -1371,7 +1364,7 @@ function buildHighPriorityTaskScript({
         `    $principal = New-ScheduledTaskPrincipal -UserId $taskUser -LogonType S4U -RunLevel Limited`,
         `    Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $trigger -Principal $principal -Settings $settings -Force -ErrorAction Stop | Out-Null`,
         `} catch {`,
-        `    $action = New-ScheduledTaskAction -Execute ${psSingleQuote(POWERSHELL_EXE)} -Argument ${psSingleQuote(fallbackArgs)} -WorkingDirectory ${psSingleQuote(safeNodeDir)}`,
+        `    $action = New-ScheduledTaskAction -Execute ${psSingleQuote(safeNode)} -Argument ${psSingleQuote(nodeArgs)} -WorkingDirectory ${psSingleQuote(safeNodeDir)}`,
         `    $trigger = New-ScheduledTaskTrigger -AtLogOn -User $taskUser`,
         `    $principal = New-ScheduledTaskPrincipal -UserId $taskUser -LogonType Interactive -RunLevel Limited`,
         `    Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $trigger -Principal $principal -Settings $settings -Force -ErrorAction Stop | Out-Null`,
@@ -1400,19 +1393,24 @@ function isProcessElevated() {
 }
 
 function runElevatedPowerShellScript(scriptBody) {
-    const encoded = encodePowerShellCommand(scriptBody);
-    if (!/^[A-Za-z0-9+/=]+$/.test(encoded)) {
-        throw new Error('Invalid encoded PowerShell payload.');
-    }
     if (isProcessElevated()) {
-        execFileSync(POWERSHELL_EXE, ['-NoProfile', '-NonInteractive', '-EncodedCommand', encoded], { stdio: 'ignore' });
-    } else {
+        execFileSync(POWERSHELL_EXE, ['-NoProfile', '-NonInteractive', '-Command', String(scriptBody)], { stdio: 'ignore' });
+        return;
+    }
+    const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'sp_elev_'));
+    try {
+        const tmpFile = path.join(tmpDir, 'task.ps1');
+        fs.writeFileSync(tmpFile, '\uFEFF' + String(scriptBody), { encoding: 'utf8', flag: 'wx', mode: 0o600 });
+        const safeTmpPs1 = sanitizeArgPath(tmpFile, 'tmpFile');
+        const quotedPs1Arg = psSingleQuote(`"${safeTmpPs1}"`);
         execFileSync(POWERSHELL_EXE, [
             '-NoProfile',
             '-NonInteractive',
             '-Command',
-            `$p = Start-Process -FilePath ${psSingleQuote(POWERSHELL_EXE)} -Verb RunAs -Wait -PassThru -WindowStyle Hidden -ArgumentList '-NoProfile','-NonInteractive','-EncodedCommand','${encoded}'; if ($p) { exit $p.ExitCode } else { exit 1 }`
+            `$p = Start-Process -FilePath ${psSingleQuote(POWERSHELL_EXE)} -Verb RunAs -Wait -PassThru -WindowStyle Minimized -ArgumentList @('-NoProfile','-NonInteractive','-ExecutionPolicy','Bypass','-File',${quotedPs1Arg}); if ($p) { exit $p.ExitCode } else { exit 1 }`
         ], { stdio: 'ignore' });
+    } finally {
+        try { fs.rmSync(tmpDir, { recursive: true, force: true }); } catch {}
     }
 }
 

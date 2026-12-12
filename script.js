@@ -16516,7 +16516,35 @@ async function exportCustomBackupBundle({ returnBlob = false } = {}) {
     }
 }
 
-function mergeImportedPlaylists(rawPlaylists, requestedActiveId, { preferLocalDefault = false } = {}) {
+function getPlaylistContentSignature(pl) {
+    if (!pl || typeof pl !== 'object') return '[]';
+    const checkedSet = new Set();
+    if (pl.prefs && typeof pl.prefs === 'object') {
+        for (const [k, v] of Object.entries(pl.prefs)) {
+            if (typeof k === 'string' && k.length > 0 && v === true) {
+                checkedSet.add(k);
+            }
+        }
+    }
+    const orderedChecked = [];
+    const seen = new Set();
+    if (Array.isArray(pl.order)) {
+        for (const k of pl.order) {
+            if (typeof k === 'string' && checkedSet.has(k) && !seen.has(k)) {
+                seen.add(k);
+                orderedChecked.push(k);
+            }
+        }
+    }
+    const extras = [];
+    for (const k of checkedSet) {
+        if (!seen.has(k)) extras.push(k);
+    }
+    extras.sort();
+    return JSON.stringify([...orderedChecked, ...extras]);
+}
+
+function mergeImportedPlaylists(rawPlaylists, requestedActiveId) {
     ensureInitialPlaylist();
     const existing = userPlaylists
         .map((pl, idx) => normalizePlaylistEntry(pl, idx))
@@ -16529,6 +16557,20 @@ function mergeImportedPlaylists(rawPlaylists, requestedActiveId, { preferLocalDe
         order: [...pl.order],
         prefs: { ...pl.prefs }
     }));
+    const usedIds = new Set(merged.map((p) => p.id));
+    const allocateCustomPlaylistId = (preferredId, idx) => {
+        if (typeof preferredId === 'string' && preferredId && preferredId !== 'default' && !usedIds.has(preferredId)) {
+            usedIds.add(preferredId);
+            return preferredId;
+        }
+        let cand = '';
+        do {
+            cand = `pl-${Date.now().toString(36)}-${idx}-${Math.random().toString(36).slice(2, 6)}`;
+        } while (usedIds.has(cand));
+        usedIds.add(cand);
+        return cand;
+    };
+
     let importedCount = 0;
     let resolvedActiveId = '';
 
@@ -16536,56 +16578,67 @@ function mergeImportedPlaylists(rawPlaylists, requestedActiveId, { preferLocalDe
         const inc = normalizePlaylistEntry(rawPlaylists[i], i);
         if (!inc) continue;
         const wasRequestedActive = Boolean(requestedActiveId && inc.id === requestedActiveId);
-        if (inc.isDefault || inc.id === 'default') {
-            let defIdx = merged.findIndex((p) => p.isDefault || p.id === 'default');
-            if (defIdx === -1) {
-                defIdx = 0;
-                merged.unshift({ ...inc, id: 'default', isDefault: true });
-            } else {
-                const prevDef = merged[defIdx];
-                const primaryOrder = preferLocalDefault ? prevDef.order : inc.order;
-                const secondaryOrder = preferLocalDefault ? inc.order : prevDef.order;
-                const mergedOrder = [...primaryOrder];
-                for (const k of secondaryOrder) {
-                    if (!mergedOrder.includes(k)) mergedOrder.push(k);
-                }
-                const mergedPrefs = preferLocalDefault
-                    ? { ...inc.prefs, ...prevDef.prefs }
-                    : { ...prevDef.prefs, ...inc.prefs };
-                merged[defIdx] = {
-                    ...prevDef,
-                    name: preferLocalDefault ? (prevDef.name || inc.name) : (inc.name || prevDef.name),
-                    order: mergedOrder,
-                    prefs: mergedPrefs,
-                    currentSongKey: preferLocalDefault ? (prevDef.currentSongKey || inc.currentSongKey) : (inc.currentSongKey || prevDef.currentSongKey)
-                };
+        const incIsDefault = Boolean(inc.isDefault || inc.id === 'default');
+        const baseName = inc.name;
+        const incPrefs = { ...inc.prefs };
+        if (incIsDefault && Object.keys(incPrefs).length === 0 && inc.order.length > 0) {
+            for (const k of inc.order) incPrefs[k] = true;
+        }
+        const incSig = getPlaylistContentSignature({ ...inc, prefs: incPrefs });
+
+        let exactDup = null;
+        if (incIsDefault) {
+            const localDef = merged.find((p) => p.isDefault || p.id === 'default');
+            if (localDef && getPlaylistContentSignature(localDef) === incSig) {
+                exactDup = localDef;
             }
-            importedCount++;
-            if (wasRequestedActive) resolvedActiveId = merged[defIdx].id;
+        }
+        if (!exactDup) {
+            const directNameMatch = merged.find((p) => p.name.toLowerCase() === baseName.toLowerCase());
+            if (directNameMatch && getPlaylistContentSignature(directNameMatch) === incSig) {
+                exactDup = directNameMatch;
+            }
+        }
+
+        let targetName = '';
+        if (!exactDup) {
+            if (!merged.some((p) => p.name.toLowerCase() === baseName.toLowerCase())) {
+                targetName = baseName;
+            } else {
+                for (let n = 2; n <= 99; n++) {
+                    const suffix = `_${n}`;
+                    const cand = `${baseName.slice(0, MAX_PLAYLIST_NAME_LEN - suffix.length)}${suffix}`;
+                    const existingCand = merged.find((p) => p.name.toLowerCase() === cand.toLowerCase());
+                    if (existingCand) {
+                        if (getPlaylistContentSignature(existingCand) === incSig) {
+                            exactDup = existingCand;
+                            break;
+                        }
+                        continue;
+                    }
+                    targetName = cand;
+                    break;
+                }
+            }
+        }
+
+        if (exactDup) {
+            if (wasRequestedActive) resolvedActiveId = exactDup.id;
             continue;
         }
-        const matchIdx = merged.findIndex((p) => !p.isDefault && (
-            p.id === inc.id || p.name.toLowerCase() === inc.name.toLowerCase()
-        ));
-        if (matchIdx >= 0) {
-            const prev = merged[matchIdx];
-            const mergedOrder = [...prev.order];
-            for (const k of inc.order) {
-                if (!mergedOrder.includes(k)) mergedOrder.push(k);
-            }
-            const mergedPrefs = { ...inc.prefs, ...prev.prefs };
-            merged[matchIdx] = {
-                ...prev,
-                order: mergedOrder,
-                prefs: mergedPrefs,
-                currentSongKey: prev.currentSongKey || inc.currentSongKey
-            };
+
+        if (targetName && merged.length < MAX_PLAYLISTS) {
+            const newId = allocateCustomPlaylistId(incIsDefault ? '' : inc.id, i);
+            merged.push({
+                id: newId,
+                name: targetName,
+                isDefault: false,
+                order: [...inc.order],
+                prefs: incPrefs,
+                currentSongKey: inc.currentSongKey
+            });
             importedCount++;
-            if (wasRequestedActive) resolvedActiveId = prev.id;
-        } else if (merged.length < MAX_PLAYLISTS) {
-            merged.push({ ...inc, isDefault: false });
-            importedCount++;
-            if (wasRequestedActive) resolvedActiveId = inc.id;
+            if (wasRequestedActive) resolvedActiveId = newId;
         }
     }
     if (!resolvedActiveId) {
@@ -16910,8 +16963,7 @@ async function importCustomBackupBundle(file, { applySettings = true } = {}) {
                 if (Array.isArray(remappedState.playlists) && remappedState.playlists.length > 0) {
                     const { mergedPlaylists, importedPlaylistsCount, resolvedActiveId } = mergeImportedPlaylists(
                         remappedState.playlists,
-                        remappedState.activePlaylistId,
-                        { preferLocalDefault: !applySettings }
+                        remappedState.activePlaylistId
                     );
                     remappedState.playlists = mergedPlaylists;
                     remappedState.activePlaylistId = applySettings ? resolvedActiveId : prevActivePlaylistId;

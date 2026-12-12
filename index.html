@@ -78,7 +78,14 @@
                                     <i class="fas fa-chevron-down pl-dropdown-caret" aria-hidden="true"></i>
                                 </button>
                                 <div id="pl-dropdown-menu" class="pl-dropdown-menu" style="display: none;" role="dialog" aria-label="Playlists Menu">
-                                    <div id="pl-dropdown-list" class="pl-dropdown-list" role="listbox" aria-label="Available Playlists"></div>
+                                    <div class="manual-scroll-wrap">
+                                        <div id="pl-dropdown-list" class="pl-dropdown-list" role="listbox" aria-label="Available Playlists"></div>
+                                        <div id="pl-dropdown-scrollbar" class="manual-scroll-bar" aria-hidden="true">
+                                            <div id="pl-dropdown-scroll-track" class="manual-scroll-track">
+                                                <div id="pl-dropdown-scroll-thumb" class="manual-scroll-thumb"></div>
+                                            </div>
+                                        </div>
+                                    </div>
                                     <button id="pl-new-trigger-btn" type="button" class="pl-new-trigger-btn thin-font" title="Create New Playlist" aria-label="Create New Playlist" data-i18n-title="createNewPlaylist">
                                         <i class="fas fa-plus" aria-hidden="true"></i>
                                         <span data-i18n="newPlaylist">New Playlist</span>
@@ -441,6 +448,11 @@
                         <div id="preset-custom-select" class="preset-custom-select thin-font" tabindex="0" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-controls="preset-custom-options" aria-label="Select Preset">
                             <div id="preset-custom-selected" class="preset-custom-selected" data-i18n="selectPreset">Select Preset</div>
                             <div id="preset-custom-options" class="preset-custom-options" style="display: none;" role="listbox"></div>
+                            <div id="preset-custom-scrollbar" class="manual-scroll-bar manual-scroll-bar-overlay" aria-hidden="true">
+                                <div id="preset-custom-scroll-track" class="manual-scroll-track">
+                                    <div id="preset-custom-scroll-thumb" class="manual-scroll-thumb"></div>
+                                </div>
+                            </div>
                         </div>
                         <div class="preset-name-row">
                             <input type="text" id="preset-name-input" class="preset-input thin-font" placeholder="New preset name..." aria-label="New preset name" data-i18n-placeholder="newPresetPlaceholder" maxlength="48" autocomplete="off" spellcheck="false" inputmode="text">
@@ -491,7 +503,14 @@
                     </div>
                 </div>
                 <p id="confirm-delete-msg" class="confirm-delete-msg"></p>
-                <div id="confirm-delete-details" class="confirm-delete-details" style="display: none;"></div>
+                <div class="manual-scroll-wrap">
+                    <div id="confirm-delete-details" class="confirm-delete-details" style="display: none;"></div>
+                    <div id="confirm-details-scrollbar" class="manual-scroll-bar" aria-hidden="true">
+                        <div id="confirm-details-scroll-track" class="manual-scroll-track">
+                            <div id="confirm-details-scroll-thumb" class="manual-scroll-thumb"></div>
+                        </div>
+                    </div>
+                </div>
                 <label id="confirm-delete-option-row" class="confirm-delete-option-row" style="display: none;">
                     <input type="checkbox" id="confirm-delete-option-chk">
                     <span id="confirm-delete-option-label"></span>
@@ -516,7 +535,14 @@
                 </div>
                 <button id="close-restore-modal-btn" type="button" class="control-btn" aria-label="Close" style="width: 3vh; height: 3vh; font-size: 1.8vh;"><i class="fas fa-times"></i></button>
             </div>
-            <div id="restore-items-list" class="restore-items-list thin-font"></div>
+            <div class="manual-scroll-wrap">
+                <div id="restore-items-list" class="restore-items-list thin-font"></div>
+                <div id="restore-items-scrollbar" class="manual-scroll-bar" aria-hidden="true">
+                    <div id="restore-items-scroll-track" class="manual-scroll-track">
+                        <div id="restore-items-scroll-thumb" class="manual-scroll-thumb"></div>
+                    </div>
+                </div>
+            </div>
             <div class="restore-modal-footer thin-font">
                 <button id="restore-all-btn" type="button" class="restore-all-btn thin-font">
                     <i class="fas fa-undo" aria-hidden="true"></i> <span data-i18n="restoreAllBtn">Restore All</span>
@@ -536,7 +562,8 @@
                 </div>
                 <button id="close-add-song-btn" type="button" class="control-btn" aria-label="Close" style="width: 3vh; height: 3vh; font-size: 1.8vh;"><i class="fas fa-times"></i></button>
             </div>
-            <div class="add-song-body thin-font">
+            <div class="manual-scroll-wrap add-song-scroll-wrap">
+                <div id="add-song-body" class="add-song-body thin-font">
                 <div class="add-song-field">
                     <label for="add-song-title" class="add-song-label"><span data-i18n="addSongTitleLabel">Title</span> <span class="add-song-tag req" data-i18n="addSongRequiredTag">*</span></label>
                     <div class="add-song-input-row">
@@ -597,6 +624,12 @@
                     <div id="add-song-srt-error" class="add-song-srt-error" style="display: none;"></div>
                 </div>
                 <p id="add-song-hint" class="confirm-delete-hint" data-i18n="addSongHint">Cover art, MV (.webm), and subtitles (.srt/.lrc/.ass) are optional. Without audio, MV audio is used. Subtitles require a language suffix (_ja/_jp, _romaji/_ro, _en, _ko/_kr, _zh/_cn, _id); word-timed .lrc/.ass give exact mid-line karaoke speed (UTF-8/UTF-16/Shift-JIS; optional [M]/[F]/[A]/[B]/[S1]-[S8] singer tags).</p>
+                </div>
+                <div id="add-song-scrollbar" class="manual-scroll-bar" aria-hidden="true">
+                    <div id="add-song-scroll-track" class="manual-scroll-track">
+                        <div id="add-song-scroll-thumb" class="manual-scroll-thumb"></div>
+                    </div>
+                </div>
             </div>
             <div class="restore-modal-footer thin-font">
                 <button id="add-song-cancel-btn" type="button" class="confirm-no-btn thin-font" data-i18n="cancelBtn">Cancel</button>

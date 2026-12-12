@@ -17130,3 +17130,123 @@ importCustomFileInput?.addEventListener('change', async (e) => {
     e.target.value = '';
     await handlePickedBackupFile(file);
 });
+
+const manualScrollControllers = [];
+function attachManualScrollbar(scrollEl, { barEl, trackEl, thumbEl, watchEl = null, overlay = false } = {}) {
+    if (!scrollEl || !barEl || !trackEl || !thumbEl) return null;
+    scrollEl.classList.add('manual-scroll-target');
+    let isDragging = false;
+
+    const update = () => {
+        const visible = scrollEl.offsetParent !== null && scrollEl.clientHeight > 0;
+        const maxScroll = Math.max(0, scrollEl.scrollHeight - scrollEl.clientHeight);
+        if (!visible || maxScroll <= 1) {
+            barEl.style.display = 'none';
+            scrollEl.classList.remove('has-manual-scroll');
+            return;
+        }
+        scrollEl.classList.add('has-manual-scroll');
+        barEl.style.display = 'flex';
+        if (overlay) {
+            barEl.style.top = `${scrollEl.offsetTop + 3}px`;
+            barEl.style.height = `${Math.max(24, scrollEl.offsetHeight - 6)}px`;
+        }
+        const thumbPct = Math.max(18, Math.min(100, (scrollEl.clientHeight / scrollEl.scrollHeight) * 100));
+        const topPct = (scrollEl.scrollTop / maxScroll) * (100 - thumbPct);
+        thumbEl.style.height = `${thumbPct}%`;
+        thumbEl.style.top = `${topPct}%`;
+    };
+
+    const jumpFromPointer = (clientY) => {
+        const maxScroll = Math.max(0, scrollEl.scrollHeight - scrollEl.clientHeight);
+        if (maxScroll <= 0) return;
+        const rect = trackEl.getBoundingClientRect();
+        const thumbH = thumbEl.getBoundingClientRect().height || rect.height * 0.25;
+        const usable = Math.max(1, rect.height - thumbH);
+        const ratio = Math.min(1, Math.max(0, (clientY - rect.top - thumbH / 2) / usable));
+        scrollEl.scrollTop = Math.round(ratio * maxScroll);
+        update();
+    };
+
+    trackEl.addEventListener('mousedown', (e) => {
+        if (e.button !== 0) return;
+        e.preventDefault();
+        e.stopPropagation();
+        isDragging = true;
+        trackEl.classList.add('is-dragging');
+        jumpFromPointer(e.clientY);
+    });
+    barEl.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+    });
+    window.addEventListener('mousemove', (e) => {
+        if (isDragging) jumpFromPointer(e.clientY);
+    });
+    const stopDrag = () => {
+        if (!isDragging) return;
+        isDragging = false;
+        trackEl.classList.remove('is-dragging');
+        const swallowClick = (ev) => {
+            ev.preventDefault();
+            ev.stopPropagation();
+        };
+        window.addEventListener('click', swallowClick, true);
+        setTimeout(() => window.removeEventListener('click', swallowClick, true), 120);
+    };
+    window.addEventListener('mouseup', stopDrag);
+    window.addEventListener('blur', stopDrag);
+
+    scrollEl.addEventListener('scroll', update, { passive: true });
+    if (typeof ResizeObserver === 'function') {
+        const ro = new ResizeObserver(() => requestAnimationFrame(update));
+        ro.observe(scrollEl);
+    }
+    if (typeof MutationObserver === 'function') {
+        const scheduleUpdate = () => requestAnimationFrame(update);
+        const mo = new MutationObserver(scheduleUpdate);
+        mo.observe(scrollEl, { childList: true, subtree: true, attributes: true, attributeFilter: ['style', 'class'] });
+        if (watchEl && watchEl !== scrollEl) {
+            const wmo = new MutationObserver(scheduleUpdate);
+            wmo.observe(watchEl, { attributes: true, attributeFilter: ['style', 'class'] });
+        }
+    }
+    requestAnimationFrame(update);
+    const ctrl = { update };
+    manualScrollControllers.push(ctrl);
+    return ctrl;
+}
+
+attachManualScrollbar(document.getElementById('pl-dropdown-list'), {
+    barEl: document.getElementById('pl-dropdown-scrollbar'),
+    trackEl: document.getElementById('pl-dropdown-scroll-track'),
+    thumbEl: document.getElementById('pl-dropdown-scroll-thumb'),
+    watchEl: document.getElementById('pl-dropdown-menu')
+});
+attachManualScrollbar(document.getElementById('preset-custom-options'), {
+    barEl: document.getElementById('preset-custom-scrollbar'),
+    trackEl: document.getElementById('preset-custom-scroll-track'),
+    thumbEl: document.getElementById('preset-custom-scroll-thumb'),
+    overlay: true
+});
+attachManualScrollbar(document.getElementById('confirm-delete-details'), {
+    barEl: document.getElementById('confirm-details-scrollbar'),
+    trackEl: document.getElementById('confirm-details-scroll-track'),
+    thumbEl: document.getElementById('confirm-details-scroll-thumb'),
+    watchEl: document.getElementById('confirm-delete-modal')
+});
+attachManualScrollbar(document.getElementById('restore-items-list'), {
+    barEl: document.getElementById('restore-items-scrollbar'),
+    trackEl: document.getElementById('restore-items-scroll-track'),
+    thumbEl: document.getElementById('restore-items-scroll-thumb'),
+    watchEl: document.getElementById('restore-modal')
+});
+attachManualScrollbar(document.getElementById('add-song-body'), {
+    barEl: document.getElementById('add-song-scrollbar'),
+    trackEl: document.getElementById('add-song-scroll-track'),
+    thumbEl: document.getElementById('add-song-scroll-thumb'),
+    watchEl: document.getElementById('add-song-modal')
+});
+window.addEventListener('resize', () => {
+    requestAnimationFrame(() => manualScrollControllers.forEach((c) => c.update()));
+});

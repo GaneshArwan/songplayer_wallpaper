@@ -3073,7 +3073,7 @@ body.custom-glass-opacity-zero .settings-panel.glass {
     width: 44vh;
     max-width: 92vw;
     max-height: 90vh;
-    overflow-y: auto;
+    overflow: hidden;
     padding: 2.4vh 2.6vh;
     display: flex;
     flex-direction: column;
@@ -3092,10 +3092,16 @@ body.custom-glass-opacity-zero .settings-panel.glass {
     pointer-events: auto;
     transition: opacity 0.25s cubic-bezier(0.25, 1, 0.5, 1), transform 0.25s cubic-bezier(0.25, 1, 0.5, 1), visibility 0s linear 0s;
 }
+.add-song-scroll-wrap {
+    flex: 1 1 auto;
+    min-height: 0;
+}
 .add-song-body {
     display: flex;
     flex-direction: column;
     gap: 1.05vh;
+    overflow-y: auto;
+    min-height: 0;
 }
 .add-song-field {
     display: flex;
@@ -3725,4 +3731,68 @@ body.we-bridge-mode .local-bridge-badge {
 .settings-action-btn:disabled {
     opacity: 0.55;
     cursor: wait;
+}
+
+/* Reusable manual draggable scrollbars (WE desktop-friendly) */
+.manual-scroll-wrap {
+    display: flex;
+    align-items: stretch;
+    gap: 0.55vh;
+    width: 100%;
+    min-height: 0;
+}
+.manual-scroll-target {
+    flex: 1 1 auto;
+    min-width: 0;
+    min-height: 0;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+.manual-scroll-target::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+}
+.manual-scroll-bar {
+    flex: 0 0 1.1vh;
+    display: none;
+    flex-direction: column;
+    padding: 0.15vh 0;
+    user-select: none;
+    -webkit-user-select: none;
+}
+.manual-scroll-bar-overlay {
+    position: absolute;
+    right: 0.35vh;
+    width: 1.05vh;
+    z-index: 105;
+    padding: 0;
+}
+.preset-custom-options.has-manual-scroll {
+    padding-right: 1.5vh;
+    box-sizing: border-box;
+}
+.manual-scroll-track {
+    flex: 1;
+    position: relative;
+    min-height: 3vh;
+    border-radius: 0.6vh;
+    background: rgba(var(--text-color-rgb), 0.12);
+    cursor: pointer;
+}
+.manual-scroll-thumb {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0%;
+    height: 30%;
+    min-height: 1.8vh;
+    border-radius: 0.6vh;
+    background: rgba(var(--text-color-rgb), 0.42);
+    transition: background 0.15s ease;
+    pointer-events: none;
+}
+.manual-scroll-track:hover .manual-scroll-thumb,
+.manual-scroll-track.is-dragging .manual-scroll-thumb {
+    background: #4da6ff;
 }

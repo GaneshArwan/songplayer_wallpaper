@@ -929,10 +929,21 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
         }, (err, stdout) => {
             isNativePickerOpen = false;
             lastNativePickerClosedAt = Date.now();
-            if (err) return failEmpty(500, 'save_dialog_failed');
-            let destPath = String(stdout || '').replace(/\r/g, '').trim();
+            if (err) {
+                logServerError('local.save_backup_begin', err);
+                return failEmpty(500, 'save_dialog_failed');
+            }
+            const raw = String(stdout || '').trim();
+            if (!raw) return sendJson(res, 200, { ok: true, cancelled: true }, corsHeaders);
+            let destPath = '';
+            try {
+                const parsed = JSON.parse(raw);
+                destPath = typeof parsed === 'string' ? parsed.trim() : '';
+            } catch {
+                return failEmpty(500, 'save_parse_error');
+            }
             if (!destPath) return sendJson(res, 200, { ok: true, cancelled: true }, corsHeaders);
-            if (!/\.spbackup$/i.test(destPath)) destPath += '.spbackup';
+            if (!destPath.toLowerCase().endsWith('.spbackup')) destPath += '.spbackup';
             try {
                 if (fs.existsSync(destPath) && fs.lstatSync(destPath).isSymbolicLink()) {
                     return failEmpty(400, 'invalid_destination');

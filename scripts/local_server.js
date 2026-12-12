@@ -1215,11 +1215,29 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
         return;
     }
 
+    const CHUNKED_UPLOAD_TTL_MS = 10 * 60 * 1000;
+    const pruneStaleChunkedUploads = () => {
+        if (!global.__spChunkedUploads || global.__spChunkedUploads.size === 0) return;
+        const now = Date.now();
+        for (const [id, sess] of global.__spChunkedUploads.entries()) {
+            if (!sess || sess.closed || (now - (sess.lastTouch || 0) > CHUNKED_UPLOAD_TTL_MS && !sess.busy)) {
+                global.__spChunkedUploads.delete(id);
+                if (sess && !sess.closed) {
+                    sess.closed = true;
+                    try { sess.ws.destroy(); } catch {}
+                    try { if (fs.existsSync(sess.tmpPath)) fs.unlinkSync(sess.tmpPath); } catch {}
+                    activeUploads = Math.max(0, activeUploads - 1);
+                }
+            }
+        }
+    };
+
     if (reqPath === '/api/custom/file/begin') {
         if (req.method !== 'POST') {
             res.writeHead(405, { ...SECURITY_HEADERS, Allow: 'POST' });
             return res.end();
         }
+        pruneStaleChunkedUploads();
         const kind = String(params.get('kind') || '').trim().toLowerCase();
         const rule = Object.prototype.hasOwnProperty.call(UPLOAD_RULES, kind) ? UPLOAD_RULES[kind] : null;
         if (!rule) return failEmpty(400, 'invalid_kind');
@@ -1995,6 +2013,17 @@ let realRoot;
 try {
     realRoot = (fs.realpathSync.native || fs.realpathSync)(root);
 } catch (err) {
+    if (err && err.code === 'ENOENT' && process.platform === 'win32' && process.env.SONGPLAYER_DISABLE_AUTOCLEAN !== '1') {
+        try {
+            const appData = process.env.APPDATA || path.join(os.homedir(), 'AppData', 'Roaming');
+            const startupDir = path.join(appData, 'Microsoft', 'Windows', 'Start Menu', 'Programs', 'Startup');
+            for (const name of ['SongPlayerWallpaper_LocalServer.lnk', 'SongPlayerWallpaper_LocalServer.vbs']) {
+                const p = path.join(startupDir, name);
+                if (fs.existsSync(p)) fs.unlinkSync(p);
+            }
+        } catch {}
+        process.exit(0);
+    }
     console.error(`Invalid serve root "${root}": ${err && err.message ? err.message : err}`);
     process.exit(1);
 }

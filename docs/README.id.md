@@ -34,13 +34,13 @@ Karena file audio, MV, dan gambar berhak cipta tidak di-host di GitHub, pilih **
 1. **Subscribe di Steam Workshop**: Subscribe [**超かぐや姫！ (Enhanced | Multi-Lang)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3844845621) melalui Wallpaper Engine agar Steam mengunduh aset media (`music/`, `mv/`, `cover/`, `background/`, `subtitle/`).
 2. **Unduh & ekstrak ZIP 1-klik** (berisi `Run_SongPlayer.bat` + `scripts/` + UI web, ~1.5 MB):
    - [**Unduh `SongPlayer-LocalMode.zip` (Rilis Terbaru)**](https://github.com/GaneshArwan/songplayer_wallpaper/releases/latest/download/SongPlayer-LocalMode.zip) (atau `git clone` repo ini untuk pengembangan)
-   - Ekstrak ke folder permanen (mis. `Documents\SongPlayer-LocalMode`). Jalankan **`[4]`** sebelum menghapus folder tersebut.
+   - Ekstrak ke folder permanen terpisah (mis. `Documents\SongPlayer-LocalMode`, disarankan agar `Run_SongPlayer.bat` dan `scripts/` tetap aman saat Steam Workshop diperbarui) atau langsung ke folder Steam Workshop Anda (`C:\Program Files (x86)\Steam\steamapps\workshop\content\431960\3844845621`) untuk berjalan di tempat. Kedua cara ini tetap melakukan stream media langsung dari Steam (`0 GB` ruang disk tambahan). Jalankan **`[4]`** sebelum menghapus folder tersebut.
 3. **Jalankan launcher sekali**:
    - Klik ganda **`Run_SongPlayer.bat`** (Windows)
    - Pilih bahasa antarmuka CLI di layar awal **Pilih Bahasa** (`EN / JA / KO / ZH / ID` — bisa diganti kapan saja lewat **`[L]`** di menu utama)
    - Pilih **`[1]` Install / Start Server & Configure Settings**:
      - Atur 7 setelan lokal (`UI Language`, `Container Opacity`, `Playback Speed`, `Text Color`, `Subtitle Color`, `Visualizer Color`, `Mouse Animation Sensitivity`) dan opsional **`[8]` Keyboard Hotkeys** — tekan `Enter` atau ketik `D` untuk **Default**.
-     - Otomatis mendeteksi folder Steam Workshop Anda dan memberi pilihan untuk **menyalin seluruh 5 folder media** secara lokal atau **stream langsung dari Steam** (`0 GB` ruang disk tambahan).
+     - Otomatis mendeteksi folder Steam Workshop Anda (`3844845621`) dan **melakukan stream media langsung dari Steam** (`0 GB` ruang disk tambahan, tanpa menyalin ulang file media).
      - Mendaftarkan startup Windows — **Scheduled Task pra-login Prioritas Tinggi** (`SongPlayerWallpaper_LocalServer`, dengan fallback shortcut `.lnk` standar bila Admin ditolak).
      - Menjalankan server HTTP latar belakang di **`http://127.0.0.1:29170/`**.
    - Opsi menu launcher lainnya:
@@ -169,7 +169,7 @@ Ringkasan teknis cara kerja hidrasi saat startup, unggahan Mode Lokal vs. Wallpa
 
 ```mermaid
 flowchart TD
-    L1["Run_SongPlayer.bat -> scripts/local_setup.js"] --> L2["Deteksi Steam Workshop -> salin atau stream (0 GB)"]
+    L1["Run_SongPlayer.bat -> scripts/local_setup.js"] --> L2["Deteksi media Steam Workshop -> stream langsung (0 GB)"]
     L2 --> L3["Jalankan server HTTP lokal (scripts/local_server.js di 127.0.0.1:29170)"]
     L3 -->|"WE Open from URL / Browser"| B0["bootApp()"]
     WE["Wallpaper Engine Desktop (file:///)"] -->|"ipc early buffer: pendingWeProps / pendingWeDirEvents"| B0
@@ -262,7 +262,7 @@ File audio, video, dan gambar berhak cipta dikecualikan melalui `.gitignore` dan
 - `cover/`, `background/`, `preview.jpg` (`.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`)
 - `subtitle/*.srt`
 
-Gunakan `Run_SongPlayer.bat` (Windows) untuk melakukan stream atau menyalin aset langsung dari folder Steam Workshop Anda, atau impor file berlisensi Anda sendiri di dalam aplikasi.
+Gunakan `Run_SongPlayer.bat` (Windows) untuk melakukan stream aset langsung dari folder Steam Workshop Anda (`3844845621`, `0 GB` ruang disk tambahan), atau impor file berlisensi Anda sendiri di dalam aplikasi.
 
 ## Atribusi & Asal
 

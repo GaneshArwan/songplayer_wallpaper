@@ -141,8 +141,8 @@ jobs:
 
           ### Quick Start
           1. Subscribe to the Steam Workshop wallpaper so Steam downloads the bundled media.
-          2. Extract \`SongPlayer-LocalMode.zip\` to a permanent folder (e.g. \`Documents\\SongPlayer-LocalMode\`).
-          3. Double-click \`Run_SongPlayer.bat\` and choose \`[1]\` (auto-reads Steam Workshop \`3844845621\` media or copies locally; run \`[4]\` before deleting).
+          2. Extract \`SongPlayer-LocalMode.zip\` to a separate permanent folder (e.g. \`Documents\\SongPlayer-LocalMode\`, recommended so updates preserve \`Run_SongPlayer.bat\` & \`scripts/\`) or directly into your Steam Workshop folder (\`C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\431960\\3844845621\`) to run in-place.
+          3. Double-click \`Run_SongPlayer.bat\` and choose \`[1]\` (auto-detects Steam Workshop \`3844845621\` and streams media directly with \`0 GB\` extra disk space; run \`[4]\` before deleting).
 
           **SHA-256:** \`$SHA256\`"
           if gh release view local-mode-latest >/dev/null 2>&1; then

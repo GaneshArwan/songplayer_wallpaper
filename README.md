@@ -40,13 +40,13 @@ Because copyrighted audio, MV, and image files are not hosted on GitHub — and 
 1. **Subscribe on Steam Workshop**: Subscribe to [**超かぐや姫！ (Enhanced | Multi-Lang)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3844845621) in Wallpaper Engine so Steam downloads the media assets (`music/`, `mv/`, `cover/`, `background/`, `subtitle/`).
 2. **Download & extract** the 1-click Local Mode companion zip (contains `Run_SongPlayer.bat` + `scripts/` + web UI, ~1.5 MB):
    - [**Download `SongPlayer-LocalMode.zip` (Latest Release)**](https://github.com/GaneshArwan/songplayer_wallpaper/releases/latest/download/SongPlayer-LocalMode.zip) (or `git clone` this repo for development)
-   - Extract to a permanent folder on your PC (e.g. `Documents\SongPlayer-LocalMode`). Run **`[4]`** before deleting that folder.
+   - Extract to a separate permanent folder (e.g. `Documents\SongPlayer-LocalMode`, recommended so `Run_SongPlayer.bat` and `scripts/` are preserved across Steam Workshop updates), or directly into your Steam Workshop folder (`C:\Program Files (x86)\Steam\steamapps\workshop\content\431960\3844845621`) to run in-place. Both locations stream media directly from Steam (`0 GB` extra disk space). Run **`[4]`** before deleting the folder.
 3. **Run the launcher once**:
    - Double-click **`Run_SongPlayer.bat`** (Windows)
    - Pick your CLI language on the opening **Select Language** screen (`EN / JA / KO / ZH / ID` — also switchable anytime via **`[L]`** in the main menu)
    - Choose **`[1]` Install / Start Server & Configure Settings**:
      - Configure the local settings (`UI Language`, `Container Opacity`, `Playback Speed`, `Text Color`, `Subtitle Color`, `Visualizer Color`, `Mouse Animation Sensitivity`) and optional **`[8]` Keyboard Hotkeys** — press `Enter` or type `D` for **Defaults**.
-     - Auto-detects your subscribed Steam Workshop folder and lets you either **copy all 5 media folders** locally or **stream directly from Steam** (`0 GB` extra disk space).
+     - Automatically detects your subscribed Steam Workshop folder (`3844845621`) and **streams media directly from Steam** (`0 GB` extra disk space, no duplicate media copy).
      - Registers Windows startup — **High-Priority pre-login Scheduled Task** (`SongPlayerWallpaper_LocalServer`, with standard Startup `.lnk` fallback if Admin is declined).
      - Starts the background HTTP server at **`http://127.0.0.1:29170/`**.
    - Other launcher menu options:
@@ -182,7 +182,7 @@ Deep technical overview of how startup hydration, Local Mode vs. Wallpaper Engin
 
 ```mermaid
 flowchart TD
-    L1["Run_SongPlayer.bat -> scripts/local_setup.js"] --> L2["Auto-detect Steam Workshop media -> copy or stream (0 GB)"]
+    L1["Run_SongPlayer.bat -> scripts/local_setup.js"] --> L2["Auto-detect Steam Workshop media -> stream directly (0 GB)"]
     L2 --> L3["Start loopback HTTP server (scripts/local_server.js on 127.0.0.1:29170)"]
     L3 -->|"WE Open from URL / Browser"| B0["bootApp()"]
     WE["Wallpaper Engine Desktop (file:///)"] -->|"ipc early buffer: pendingWeProps / pendingWeDirEvents"| B0
@@ -275,7 +275,7 @@ Copyrighted and large media files are intentionally excluded via `.gitignore` an
 - `cover/`, `background/`, `preview.jpg` (`.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`)
 - `subtitle/*.srt`
 
-Use `Run_SongPlayer.bat` (Windows) to automatically stream or copy these assets from your subscribed Steam Workshop folder, or import your own licensed files directly inside the app.
+Use `Run_SongPlayer.bat` (Windows) to automatically stream these assets directly from your subscribed Steam Workshop folder (`3844845621`, `0 GB` extra disk space), or import your own licensed files directly inside the app.
 
 ## Attribution & Origin
 

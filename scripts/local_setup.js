@@ -24,7 +24,6 @@ const POWERSHELL_EXE = path.join(SYSTEM_ROOT, 'System32', 'WindowsPowerShell', '
 const SCHTASKS_EXE = path.join(SYSTEM_ROOT, 'System32', 'schtasks.exe');
 const REG_EXE = path.join(SYSTEM_ROOT, 'System32', 'reg.exe');
 const MAX_CONFIG_BYTES = 65536;
-const MEDIA_DIRS = ['music', 'mv', 'cover', 'background'];
 const ALL_MEDIA_DIRS = ['music', 'mv', 'cover', 'background', 'subtitle'];
 
 const DEFAULT_HOTKEYS = Object.freeze({
@@ -146,11 +145,12 @@ const CLI_I18N = Object.freeze({
         startupHigh: 'HIGH PRIORITY (Pre-Login Boot)',
         startupStd: 'STANDARD (Startup Folder)',
         startupNone: 'NOT INSTALLED',
-        statusMedia: '  Local Media    : {val}',
+        statusMedia: '  Media Source   : {val}',
         statusNode: '  Node.js        : {val}',
         nodeOutdatedWarn: ' (outdated/EOL — press [5] to patch)',
-        mediaComplete: 'COMPLETE ({count}/{total} folders)',
-        mediaNotCopied: 'NOT COPIED YET',
+        mediaComplete: 'COMPLETE (In-Place, {count}/{total} folders)',
+        mediaStreamingWorkshop: 'STREAMING (Workshop, 0 GB extra disk space)',
+        mediaNotFoundStatus: 'NOT DETECTED (Subscribe on Steam Workshop)',
         mediaPartial: 'PARTIAL ({count}/{total}; missing: {list})',
         mediaMissingCount: '{dir}({count} missing)',
         menuOpt1: '  [1] Install / Start Server & Configure Settings',
@@ -218,23 +218,12 @@ const CLI_I18N = Object.freeze({
         hkSwapped: '  Swapped: {label} -> {key}, {conflict} -> {prev}',
         hkUpdated: '  Updated: {label} -> {key}',
         hkInvalidSel: '  Invalid selection. Enter T, 1-11, D, or B.',
-        mediaPartialNotice: '\nLocal media is partial ({summary}).',
-        mediaFoundNotice: '\nFound Wallpaper Engine media at:\n  {found}',
-        mediaOptCopy: '  [1] Copy / repair missing media files into this folder [Default]',
-        mediaOptStream: '  [2] Stream directly from Wallpaper Engine folder (0 GB extra disk space)',
-        mediaChoosePrompt: 'Choose [1 / 2] (Enter = 1): ',
-        mediaChooseInvalid: '  Enter 1 or 2.',
+        mediaStreamNotice: '\nStreaming media directly from Wallpaper Engine folder (0 GB extra disk space):\n  {found}',
         mediaNotFound: '\n[Notice] Could not auto-detect your subscribed Wallpaper Engine folder.',
         mediaPastePrompt: 'Paste your Wallpaper Engine wallpaper folder path (or press Enter to skip): ',
-        mediaCopyOrPlacePrompt: 'Copy files here [1] or use in-place [2] (Enter = 1): ',
         mediaInvalidRoot: '  Could not find music/ inside that path. Try again or press Enter to skip.',
-        mediaSyncStart: '\nSyncing all 5 media folders from:\n  {src}\ninto:\n  {dst}',
-        mediaSyncDirLine: '  {dir}/: {copied} copied, {skipped} already present',
-        mediaSyncSubLine: '  subtitle/*.srt: {copied} copied, {skipped} already present',
-        mediaSyncDone: 'Media sync complete.',
-        mediaSkipWarn: '  [Warn] Skipped "{name}": {err}',
         mediaIncompleteNotice: '[Notice] Media folders are incomplete and no subscribed Wallpaper Engine folder was detected.',
-        mediaSubscribeHint: '         Subscribe on Steam Workshop in Wallpaper Engine or copy your media folders here.',
+        mediaSubscribeHint: '         Subscribe on Steam Workshop in Wallpaper Engine so media can stream directly.',
         regStdDone: 'Registered standard login startup shortcut: {path}',
         regHighDone: 'Registered HIGH PRIORITY pre-login startup task: {name}',
         regFallbackNotice: '[Notice] Admin prompt declined or unavailable; falling back to standard Startup shortcut.',
@@ -291,11 +280,12 @@ const CLI_I18N = Object.freeze({
         startupHigh: '高優先度 (サインイン前起動)',
         startupStd: '標準 (スタートアップフォルダ)',
         startupNone: '未登録',
-        statusMedia: '  ローカルメディア: {val}',
+        statusMedia: '  メディア参照先 : {val}',
         statusNode: '  Node.js        : {val}',
         nodeOutdatedWarn: ' (旧版/サポート終了 — [5] で更新)',
-        mediaComplete: '完了 ({count}/{total} フォルダ)',
-        mediaNotCopied: '未コピー',
+        mediaComplete: '完了 (ローカル配置, {count}/{total} フォルダ)',
+        mediaStreamingWorkshop: 'ストリーミング (Workshop, 追加容量 0 GB)',
+        mediaNotFoundStatus: '未検出 (Steam Workshop でサブスクライブ)',
         mediaPartial: '一部のみ ({count}/{total}; 不足: {list})',
         mediaMissingCount: '{dir}({count}件不足)',
         menuOpt1: '  [1] インストール / サーバー起動＆設定',
@@ -363,23 +353,12 @@ const CLI_I18N = Object.freeze({
         hkSwapped: '  入れ替えました: {label} -> {key}, {conflict} -> {prev}',
         hkUpdated: '  更新しました: {label} -> {key}',
         hkInvalidSel: '  無効な選択です。T、1-11、D、または B を入力してください。',
-        mediaPartialNotice: '\nローカルメディアが不完全です ({summary})。',
-        mediaFoundNotice: '\nWallpaper Engine メディアが見つかりました:\n  {found}',
-        mediaOptCopy: '  [1] 不足しているメディアファイルをこのフォルダへコピー / 修復 [既定]',
-        mediaOptStream: '  [2] Wallpaper Engine フォルダから直接ストリーミング (追加容量 0 GB)',
-        mediaChoosePrompt: '選択 [1 / 2] (Enter = 1): ',
-        mediaChooseInvalid: '  1 または 2 を入力してください。',
+        mediaStreamNotice: '\nWallpaper Engine フォルダから直接ストリーミングします (追加容量 0 GB):\n  {found}',
         mediaNotFound: '\n[通知] サブスクライブ済みの Wallpaper Engine フォルダを自動検出できませんでした。',
         mediaPastePrompt: 'Wallpaper Engine の壁紙フォルダパスを貼り付け (Enter でスキップ): ',
-        mediaCopyOrPlacePrompt: 'ここへコピー [1] またはそのまま使用 [2] (Enter = 1): ',
         mediaInvalidRoot: '  そのパス内に music/ が見つかりません。再試行するか Enter でスキップしてください。',
-        mediaSyncStart: '\n5つのメディアフォルダを同期中:\n  {src}\n->\n  {dst}',
-        mediaSyncDirLine: '  {dir}/: {copied} 件コピー, {skipped} 件既存',
-        mediaSyncSubLine: '  subtitle/*.srt: {copied} 件コピー, {skipped} 件既存',
-        mediaSyncDone: 'メディア同期が完了しました。',
-        mediaSkipWarn: '  [警告] "{name}" をスキップ: {err}',
         mediaIncompleteNotice: '[通知] メディアフォルダが不完全で、Wallpaper Engine フォルダも検出されませんでした。',
-        mediaSubscribeHint: '         Wallpaper Engine でサブスクライブするか、メディアフォルダをここへコピーしてください。',
+        mediaSubscribeHint: '         Wallpaper Engine の Steam Workshop でサブスクライブすると直接ストリーミングできます。',
         regStdDone: '標準のスタートアップショートカットを登録しました: {path}',
         regHighDone: '高優先度のサインイン前起動タスクを登録しました: {name}',
         regFallbackNotice: '[通知] 管理者権限が拒否または利用不可のため、標準スタートアップへ切り替えました。',
@@ -436,11 +415,12 @@ const CLI_I18N = Object.freeze({
         startupHigh: '높은 우선순위 (로그인 전 시작)',
         startupStd: '표준 (시작프로그램 폴더)',
         startupNone: '설치되지 않음',
-        statusMedia: '  로컬 미디어    : {val}',
+        statusMedia: '  미디어 소스    : {val}',
         statusNode: '  Node.js        : {val}',
         nodeOutdatedWarn: ' (구버전/지원종료 — [5]로 보안 패치)',
-        mediaComplete: '완료 ({count}/{total} 폴더)',
-        mediaNotCopied: '아직 복사 안 됨',
+        mediaComplete: '완료 (로컬 배치, {count}/{total} 폴더)',
+        mediaStreamingWorkshop: '스트리밍 (Workshop, 추가 디스크 0 GB)',
+        mediaNotFoundStatus: '감지 안 됨 (Steam Workshop에서 구독)',
         mediaPartial: '일부 ({count}/{total}; 누락: {list})',
         mediaMissingCount: '{dir}({count}개 누락)',
         menuOpt1: '  [1] 서버 설치 / 시작 및 설정 구성',
@@ -508,23 +488,12 @@ const CLI_I18N = Object.freeze({
         hkSwapped: '  교체됨: {label} -> {key}, {conflict} -> {prev}',
         hkUpdated: '  업데이트됨: {label} -> {key}',
         hkInvalidSel: '  잘못된 선택입니다. T, 1-11, D 또는 B를 입력하세요.',
-        mediaPartialNotice: '\n로컬 미디어가 일부만 있습니다 ({summary}).',
-        mediaFoundNotice: '\nWallpaper Engine 미디어를 찾았습니다:\n  {found}',
-        mediaOptCopy: '  [1] 누락된 미디어 파일을 이 폴더로 복사 / 복구 [기본값]',
-        mediaOptStream: '  [2] Wallpaper Engine 폴더에서 직접 스트리밍 (추가 디스크 사용 0 GB)',
-        mediaChoosePrompt: '선택 [1 / 2] (Enter = 1): ',
-        mediaChooseInvalid: '  1 또는 2를 입력하세요.',
+        mediaStreamNotice: '\nWallpaper Engine 폴더에서 직접 스트리밍합니다 (추가 디스크 사용 0 GB):\n  {found}',
         mediaNotFound: '\n[알림] 구독 중인 Wallpaper Engine 폴더를 자동으로 찾지 못했습니다.',
         mediaPastePrompt: 'Wallpaper Engine 배경화면 폴더 경로 붙여넣기 (Enter로 건너뛰기): ',
-        mediaCopyOrPlacePrompt: '여기로 복사 [1] 또는 현재 위치 사용 [2] (Enter = 1): ',
         mediaInvalidRoot: '  해당 경로에서 music/ 폴더를 찾을 수 없습니다. 다시 시도하거나 Enter로 건너뛰세요.',
-        mediaSyncStart: '\n5개 미디어 폴더 동기화 중:\n  {src}\n->\n  {dst}',
-        mediaSyncDirLine: '  {dir}/: {copied}개 복사됨, {skipped}개 이미 있음',
-        mediaSyncSubLine: '  subtitle/*.srt: {copied}개 복사됨, {skipped}개 이미 있음',
-        mediaSyncDone: '미디어 동기화 완료.',
-        mediaSkipWarn: '  [경고] "{name}" 건너뜀: {err}',
         mediaIncompleteNotice: '[알림] 미디어 폴더가 불완전하며 구독 중인 Wallpaper Engine 폴더를 찾지 못했습니다.',
-        mediaSubscribeHint: '         Wallpaper Engine에서 구독하거나 미디어 폴더를 이 위치에 복사하세요.',
+        mediaSubscribeHint: '         Wallpaper Engine의 Steam Workshop에서 구독하면 미디어를 직접 스트리밍할 수 있습니다.',
         regStdDone: '표준 로그인 시작프로그램 바로가기를 등록했습니다: {path}',
         regHighDone: '높은 우선순위 로그인 전 시작 작업을 등록했습니다: {name}',
         regFallbackNotice: '[알림] 관리자 권한이 거부되었거나 사용할 수 없어 표준 시작프로그램으로 대체합니다.',
@@ -581,11 +550,12 @@ const CLI_I18N = Object.freeze({
         startupHigh: '高优先级 (登录前启动)',
         startupStd: '标准 (启动文件夹)',
         startupNone: '未安装',
-        statusMedia: '  本地媒体       : {val}',
+        statusMedia: '  媒体来源       : {val}',
         statusNode: '  Node.js        : {val}',
         nodeOutdatedWarn: ' (旧版本/已停止支持 — 按 [5] 更新)',
-        mediaComplete: '完整 ({count}/{total} 个文件夹)',
-        mediaNotCopied: '尚未复制',
+        mediaComplete: '完整 (本地目录, {count}/{total} 个文件夹)',
+        mediaStreamingWorkshop: '串流模式 (Workshop, 0 GB 额外空间)',
+        mediaNotFoundStatus: '未检测到 (请在 Steam Workshop 订阅)',
         mediaPartial: '部分 ({count}/{total}; 缺少: {list})',
         mediaMissingCount: '{dir}(缺 {count} 项)',
         menuOpt1: '  [1] 安装 / 启动服务器并配置设置',
@@ -653,23 +623,12 @@ const CLI_I18N = Object.freeze({
         hkSwapped: '  已交换: {label} -> {key}, {conflict} -> {prev}',
         hkUpdated: '  已更新: {label} -> {key}',
         hkInvalidSel: '  无效选择，请输入 T、1-11、D 或 B。',
-        mediaPartialNotice: '\n本地媒体不完整 ({summary})。',
-        mediaFoundNotice: '\n已检测到 Wallpaper Engine 媒体目录:\n  {found}',
-        mediaOptCopy: '  [1] 复制 / 修复缺失的媒体文件到此目录 [默认]',
-        mediaOptStream: '  [2] 直接从 Wallpaper Engine 目录串流 (不占用额外 0 GB 空间)',
-        mediaChoosePrompt: '选择 [1 / 2] (Enter = 1): ',
-        mediaChooseInvalid: '  请输入 1 或 2。',
+        mediaStreamNotice: '\n将直接从 Wallpaper Engine 目录串流媒体 (0 GB 额外磁盘空间):\n  {found}',
         mediaNotFound: '\n[提示] 未能自动检测到已订阅的 Wallpaper Engine 目录。',
         mediaPastePrompt: '粘贴 Wallpaper Engine 壁纸目录路径 (按 Enter 跳过): ',
-        mediaCopyOrPlacePrompt: '复制到此处 [1] 或原地使用 [2] (Enter = 1): ',
         mediaInvalidRoot: '  该路径下未找到 music/ 文件夹，请重试或按 Enter 跳过。',
-        mediaSyncStart: '\n正在同步全部 5 个媒体文件夹:\n  {src}\n到:\n  {dst}',
-        mediaSyncDirLine: '  {dir}/: 已复制 {copied} 项, 已存在 {skipped} 项',
-        mediaSyncSubLine: '  subtitle/*.srt: 已复制 {copied} 项, 已存在 {skipped} 项',
-        mediaSyncDone: '媒体同步完成。',
-        mediaSkipWarn: '  [警告] 已跳过 "{name}": {err}',
         mediaIncompleteNotice: '[提示] 媒体文件夹不完整，且未检测到已订阅的 Wallpaper Engine 目录。',
-        mediaSubscribeHint: '         请在 Wallpaper Engine 中订阅，或将媒体文件夹复制到此处。',
+        mediaSubscribeHint: '         请在 Wallpaper Engine 的 Steam Workshop 中订阅以直接串流媒体。',
         regStdDone: '已注册标准登录启动快捷方式: {path}',
         regHighDone: '已注册高优先级登录前启动任务: {name}',
         regFallbackNotice: '[提示] 管理员权限被拒绝或不可用，已回退到标准启动快捷方式。',
@@ -726,11 +685,12 @@ const CLI_I18N = Object.freeze({
         startupHigh: 'PRIORITAS TINGGI (Pra-Login)',
         startupStd: 'STANDAR (Folder Startup)',
         startupNone: 'BELUM TERPASANG',
-        statusMedia: '  Media Lokal    : {val}',
+        statusMedia: '  Sumber Media   : {val}',
         statusNode: '  Node.js        : {val}',
         nodeOutdatedWarn: ' (usang/EOL — tekan [5] untuk patch)',
-        mediaComplete: 'LENGKAP ({count}/{total} folder)',
-        mediaNotCopied: 'BELUM DISALIN',
+        mediaComplete: 'LENGKAP (Di Tempat, {count}/{total} folder)',
+        mediaStreamingWorkshop: 'STREAMING (Workshop, 0 GB ruang disk tambahan)',
+        mediaNotFoundStatus: 'TIDAK TERDETEKSI (Berlangganan di Steam Workshop)',
         mediaPartial: 'SEBAGIAN ({count}/{total}; kurang: {list})',
         mediaMissingCount: '{dir}({count} kurang)',
         menuOpt1: '  [1] Pasang / Jalankan Server & Atur Setelan',
@@ -798,23 +758,12 @@ const CLI_I18N = Object.freeze({
         hkSwapped: '  Ditukar: {label} -> {key}, {conflict} -> {prev}',
         hkUpdated: '  Diperbarui: {label} -> {key}',
         hkInvalidSel: '  Pilihan tidak valid. Masukkan T, 1-11, D, atau B.',
-        mediaPartialNotice: '\nMedia lokal belum lengkap ({summary}).',
-        mediaFoundNotice: '\nMedia Wallpaper Engine ditemukan di:\n  {found}',
-        mediaOptCopy: '  [1] Salin / perbaiki file media yang kurang ke folder ini [Default]',
-        mediaOptStream: '  [2] Stream langsung dari folder Wallpaper Engine (0 GB ruang disk tambahan)',
-        mediaChoosePrompt: 'Pilih [1 / 2] (Enter = 1): ',
-        mediaChooseInvalid: '  Masukkan 1 atau 2.',
+        mediaStreamNotice: '\nStreaming media langsung dari folder Wallpaper Engine (0 GB ruang disk tambahan):\n  {found}',
         mediaNotFound: '\n[Info] Tidak dapat mendeteksi folder Wallpaper Engine secara otomatis.',
         mediaPastePrompt: 'Tempel path folder wallpaper Wallpaper Engine Anda (atau tekan Enter untuk lewati): ',
-        mediaCopyOrPlacePrompt: 'Salin ke sini [1] atau gunakan langsung [2] (Enter = 1): ',
         mediaInvalidRoot: '  Folder music/ tidak ditemukan di path tersebut. Coba lagi atau Enter untuk lewati.',
-        mediaSyncStart: '\nMenyinkronkan seluruh 5 folder media dari:\n  {src}\nke:\n  {dst}',
-        mediaSyncDirLine: '  {dir}/: {copied} disalin, {skipped} sudah ada',
-        mediaSyncSubLine: '  subtitle/*.srt: {copied} disalin, {skipped} sudah ada',
-        mediaSyncDone: 'Sinkronisasi media selesai.',
-        mediaSkipWarn: '  [Peringatan] Melewati "{name}": {err}',
         mediaIncompleteNotice: '[Info] Folder media belum lengkap dan folder Wallpaper Engine tidak terdeteksi.',
-        mediaSubscribeHint: '         Berlangganan di Steam Workshop melalui Wallpaper Engine atau salin folder media ke sini.',
+        mediaSubscribeHint: '         Berlangganan di Steam Workshop melalui Wallpaper Engine agar media dapat di-stream langsung.',
         regStdDone: 'Pintasan startup login standar terdaftar: {path}',
         regHighDone: 'Tugas startup pra-login PRIORITAS TINGGI terdaftar: {name}',
         regFallbackNotice: '[Info] Izin Admin ditolak atau tidak tersedia; beralih ke pintasan Startup standar.',
@@ -1171,11 +1120,14 @@ function inspectMediaStatus(targetRoot, srcRoot = '') {
     }
 
     const complete = missingDirs.length === 0;
+    const hasValidSrc = Boolean(srcRoot && isValidMediaRoot(srcRoot));
     const summaryText = complete
         ? t('mediaComplete', { count: completeCount, total: ALL_MEDIA_DIRS.length })
-        : (completeCount === 0
-            ? t('mediaNotCopied')
-            : t('mediaPartial', { count: completeCount, total: ALL_MEDIA_DIRS.length, list: missingDirs.join(', ') }));
+        : (hasValidSrc
+            ? t('mediaStreamingWorkshop')
+            : (completeCount === 0
+                ? t('mediaNotFoundStatus')
+                : t('mediaPartial', { count: completeCount, total: ALL_MEDIA_DIRS.length, list: missingDirs.join(', ') })));
 
     return { complete, completeCount, totalDirs: ALL_MEDIA_DIRS.length, missingDirs, summaryText };
 }
@@ -1233,61 +1185,6 @@ function findWorkshopSource() {
     const withKaraoke = valid.find((c) => fs.existsSync(path.join(c, 'karaoke.json')));
     if (withKaraoke) return withKaraoke;
     return valid[0] || '';
-}
-
-function copyDirRecursive(srcDir, dstDir, onlyExt = null, skipExisting = false, depth = 0, maxDepth = 16) {
-    if (depth > maxDepth || !fs.existsSync(srcDir)) return { copied: 0, skipped: 0 };
-    fs.mkdirSync(dstDir, { recursive: true });
-    let copied = 0;
-    let skipped = 0;
-    for (const entry of fs.readdirSync(srcDir, { withFileTypes: true })) {
-        const s = path.join(srcDir, entry.name);
-        const d = path.join(dstDir, entry.name);
-        if (entry.isDirectory()) {
-            if (!onlyExt) {
-                const sub = copyDirRecursive(s, d, null, skipExisting, depth + 1, maxDepth);
-                copied += sub.copied;
-                skipped += sub.skipped;
-            }
-        } else if (entry.isFile()) {
-            if (entry.name.endsWith('.songplayer_tmp') || entry.name.startsWith('.')) continue;
-            if (!matchesOnlyExt(entry.name, onlyExt)) continue;
-            if (skipExisting && fs.existsSync(d)) {
-                try {
-                    if (fs.statSync(s).size === fs.statSync(d).size) {
-                        skipped++;
-                        continue;
-                    }
-                } catch {}
-            }
-            const tmp = `${d}.songplayer_tmp`;
-            try {
-                fs.copyFileSync(s, tmp);
-                renameSyncWithRetry(tmp, d);
-                copied++;
-            } catch (err) {
-                try { if (fs.existsSync(tmp)) fs.unlinkSync(tmp); } catch {}
-                console.warn(t('mediaSkipWarn', { name: entry.name, err: err && err.message ? err.message : err }));
-            }
-        }
-    }
-    return { copied, skipped };
-}
-
-function copyMediaWithProgress(srcRoot) {
-    console.log(t('mediaSyncStart', { src: srcRoot, dst: SCRIPT_DIR }));
-    for (const dir of MEDIA_DIRS) {
-        const s = path.join(srcRoot, dir);
-        if (!fs.existsSync(s)) continue;
-        const { copied, skipped } = copyDirRecursive(s, path.join(SCRIPT_DIR, dir), null, true);
-        console.log(t('mediaSyncDirLine', { dir, copied, skipped }));
-    }
-    const subSrc = path.join(srcRoot, 'subtitle');
-    if (fs.existsSync(subSrc)) {
-        const { copied, skipped } = copyDirRecursive(subSrc, path.join(SCRIPT_DIR, 'subtitle'), SUBTITLE_EXTS, true);
-        console.log(t('mediaSyncSubLine', { copied, skipped }));
-    }
-    console.log(t('mediaSyncDone'));
 }
 
 function getCurrentWindowsUserId() {
@@ -1780,25 +1677,8 @@ async function resolveInteractiveMediaRoot(ask) {
     if (status.complete) return SCRIPT_DIR;
 
     if (found) {
-        if (status.completeCount > 0) {
-            console.log(t('mediaPartialNotice', { summary: status.summaryText }));
-        } else {
-            console.log(t('mediaFoundNotice', { found }));
-        }
-        console.log(t('mediaOptCopy'));
-        console.log(t('mediaOptStream'));
-        while (true) {
-            const ans = (await ask(t('mediaChoosePrompt'))).trim();
-            if (ask.isClosed()) return SCRIPT_DIR;
-            if (!ans || ans === '1') {
-                copyMediaWithProgress(found);
-                return SCRIPT_DIR;
-            }
-            if (ans === '2') {
-                return found;
-            }
-            console.log(t('mediaChooseInvalid'));
-        }
+        console.log(t('mediaStreamNotice', { found }));
+        return found;
     }
 
     console.log(t('mediaNotFound'));
@@ -1810,27 +1690,24 @@ async function resolveInteractiveMediaRoot(ask) {
             clean = path.dirname(clean);
         }
         if (isValidMediaRoot(clean)) {
-            const copyChoice = (await ask(t('mediaCopyOrPlacePrompt'))).trim();
-            if (copyChoice === '2') return clean;
-            copyMediaWithProgress(clean);
-            return SCRIPT_DIR;
+            console.log(t('mediaStreamNotice', { found: clean }));
+            return clean;
         }
         console.log(t('mediaInvalidRoot'));
     }
 }
 
-async function ensureMediaAndStartServer({ skipCopy = false, restartIfRunning = false, customRoot = null } = {}) {
+async function ensureMediaAndStartServer({ restartIfRunning = false, customRoot = null } = {}) {
     let serveRoot = customRoot || SCRIPT_DIR;
-    const skipScanOnAutostart = isAutostart && !customRoot && isValidMediaRoot(SCRIPT_DIR);
+    const skipScanOnAutostart = isAutostart && !customRoot && inspectMediaStatus(SCRIPT_DIR).complete;
     if (!customRoot && !skipScanOnAutostart) {
         const found = findWorkshopSource();
         const status = inspectMediaStatus(SCRIPT_DIR, found);
         if (!status.complete) {
             if (found) {
-                if (!isAutostart && !skipCopy) {
-                    copyMediaWithProgress(found);
-                } else {
-                    serveRoot = found;
+                serveRoot = found;
+                if (!isAutostart) {
+                    console.log(t('mediaStreamNotice', { found }));
                 }
             } else if (!isAutostart) {
                 console.log(t('mediaIncompleteNotice'));
@@ -2014,7 +1891,7 @@ async function updateNodeJsLts() {
         execFileSync(wingetExe, ['upgrade', '--id', 'OpenJS.NodeJS.LTS', '-e', '--accept-package-agreements', '--accept-source-agreements'], { stdio: 'inherit' });
         console.log(t('nodeUpdDone'));
         if (await isSongPlayerServerRunning(HOST, PORT)) {
-            await ensureMediaAndStartServer({ skipCopy: true, restartIfRunning: true });
+            await ensureMediaAndStartServer({ restartIfRunning: true });
         }
         return true;
     } catch (err) {
@@ -2043,7 +1920,8 @@ async function runInteractiveMenu() {
             const startupLabel = startupMode === 'high-priority'
                 ? t('startupHigh')
                 : (startupMode === 'standard' ? t('startupStd') : t('startupNone'));
-            const mediaStatus = inspectMediaStatus(SCRIPT_DIR);
+            const workshopSource = findWorkshopSource();
+            const mediaStatus = inspectMediaStatus(SCRIPT_DIR, workshopSource);
             const serverStatusVal = online
                 ? t('statusOnline', { url: `http://${HOST}:${PORT}/` })
                 : t('statusOffline');
@@ -2078,7 +1956,7 @@ async function runInteractiveMenu() {
                 if (ask.isClosed()) break;
                 const serveRoot = await resolveInteractiveMediaRoot(ask);
                 if (ask.isClosed()) break;
-                await ensureMediaAndStartServer({ skipCopy: true, restartIfRunning: true, customRoot: serveRoot });
+                await ensureMediaAndStartServer({ restartIfRunning: true, customRoot: serveRoot });
                 continue;
             }
             if (choice === '2') {
@@ -2127,7 +2005,7 @@ async function main() {
         await runInteractiveMenu();
         return;
     }
-    await ensureMediaAndStartServer({ skipCopy: noCopy });
+    await ensureMediaAndStartServer();
 }
 
 function logSetupError(scope, err) {
@@ -2178,8 +2056,8 @@ module.exports = {
     formatColorDisplay,
     formatLangDisplay,
     tryParseColorToWeFloats,
+    findWorkshopSource,
     inspectMediaStatus,
-    copyMediaWithProgress,
     saveLocalConfig,
     loadLocalConfig,
     buildStartupShortcutSpec,

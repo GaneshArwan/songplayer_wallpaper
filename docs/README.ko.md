@@ -34,13 +34,13 @@
 1. **Steam 창작마당 구독**: Wallpaper Engine에서 [**초 카구야히메! (Enhanced | Multi-Lang)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3844845621) 을 구독해 미디어 파일(`music/`, `mv/`, `cover/`, `background/`, `subtitle/`)을 다운로드합니다.
 2. **원클릭 ZIP 다운로드 및 압축 해제**(`Run_SongPlayer.bat` + `scripts/` + 웹 UI 포함, 약 1.5 MB):
    - [**`SongPlayer-LocalMode.zip` 다운로드 (최신 릴리스)**](https://github.com/GaneshArwan/songplayer_wallpaper/releases/latest/download/SongPlayer-LocalMode.zip) (개발용으로는 `git clone` 가능)
-   - 고정 폴더(예: `Documents\SongPlayer-LocalMode`)에 압축을 해제하세요(폴더 삭제 전 `[4]` 실행).
+   - 별도의 고정 폴더(예: `Documents\SongPlayer-LocalMode`, Steam 창작마당 업데이트 시에도 `Run_SongPlayer.bat`과 `scripts/`가 유지되므로 권장)에 압축을 풀거나, Steam 창작마당 폴더(`C:\Program Files (x86)\Steam\steamapps\workshop\content\431960\3844845621`)에 직접 풀어 바로 실행할 수 있습니다. 어느 쪽이든 미디어는 Steam에서 직접 스트리밍됩니다(추가 디스크 사용 `0 GB`). 폴더 삭제 전 **`[4]`**를 실행하세요.
 3. **최초 1회 런처 실행**:
    - **`Run_SongPlayer.bat`** 더블 클릭 (Windows)
    - 첫 화면 **언어 선택**에서 CLI 표시 언어를 선택(`EN / JA / KO / ZH / ID`, 메인 메뉴의 **`[L]`**로 언제든 변경 가능)
    - 메뉴 **`[1]` 설치 / 서버 시작 및 설정** 선택:
      - 7가지 로컬 설정(UI 언어, 컨테이너 투명도, 재생 속도, 텍스트 색상, 자막 색상, 비주얼라이저 색상, 마우스 감도)과 선택적 **`[8]` 키보드 단축키**를 설정합니다(`Enter` 또는 `D`로 **기본값**).
-     - 구독 중인 Steam 창작마당 폴더를 자동 탐지해 **5개 미디어 폴더 전체 복사** 또는 **Steam 폴더에서 직접 스트리밍**(추가 디스크 사용 `0 GB`)을 선택합니다.
+     - 구독 중인 Steam 창작마당 폴더(`3844845621`)를 자동 탐지해 **Steam에서 미디어를 직접 스트리밍**합니다(추가 디스크 사용 `0 GB`, 중복 복사 없음).
      - Windows 자동 시작을 등록합니다(**고우선순위 로그인 전 예약 작업** `SongPlayerWallpaper_LocalServer`, 관리자 거부 시 시작프로그램 `.lnk`로 대체).
      - 백그라운드 HTTP 서버를 **`http://127.0.0.1:29170/`** 에서 시작합니다.
    - 기타 런처 메뉴:
@@ -169,7 +169,7 @@
 
 ```mermaid
 flowchart TD
-    L1["Run_SongPlayer.bat -> scripts/local_setup.js"] --> L2["Steam 창작마당 자동 탐지 -> 복사 또는 직접 스트리밍 (0 GB)"]
+    L1["Run_SongPlayer.bat -> scripts/local_setup.js"] --> L2["Steam 창작마당 미디어 자동 탐지 -> 직접 스트리밍 (0 GB)"]
     L2 --> L3["루프백 HTTP 서버 시작 (scripts/local_server.js 127.0.0.1:29170)"]
     L3 -->|"WE Open from URL / 브라우저"| B0["bootApp()"]
     WE["Wallpaper Engine 데스크톱 (file:///)"] -->|"IPC 초기 버퍼: pendingWeProps / pendingWeDirEvents"| B0
@@ -262,7 +262,7 @@ flowchart LR
 - `cover/`, `background/`, `preview.jpg` (`.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`)
 - `subtitle/*.srt`
 
-`Run_SongPlayer.bat`(Windows)로 구독 중인 Steam 창작마당 폴더에서 직접 스트리밍하거나 복사해 사용하세요.
+`Run_SongPlayer.bat`(Windows)로 구독 중인 Steam 창작마당 폴더(`3844845621`)에서 추가 디스크 사용 없이(`0 GB`) 직접 스트리밍하거나, 앱 내에서 직접 파일을 가져와 사용할 수 있습니다.
 
 ## 출처 및 기여
 

@@ -34,13 +34,13 @@
 1. **Steam ワークショップでサブスクライブ**: Wallpaper Engine で [**超かぐや姫！ (Enhanced | Multi-Lang)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3844845621) をサブスクライブし、メディアファイル（`music/`, `mv/`, `cover/`, `background/`, `subtitle/`）をダウンロードします。
 2. **ワンクリック ZIP をダウンロード＆展開**（`Run_SongPlayer.bat` + `scripts/` + Web UI 同梱、約 1.5 MB）：
    - [**`SongPlayer-LocalMode.zip` をダウンロード（最新リリース）**](https://github.com/GaneshArwan/songplayer_wallpaper/releases/latest/download/SongPlayer-LocalMode.zip)（開発者向けに `git clone` も可）
-   - 削除しにくい恒久フォルダ（例：`Documents\SongPlayer-LocalMode`）へ展開してください（フォルダ削除前は `[4]` を実行）。
+   - 別の恒久フォルダ（例：`Documents\SongPlayer-LocalMode`。Steam ワークショップ更新時も `Run_SongPlayer.bat` と `scripts/` が保持されるため推奨）へ展開するか、Steam ワークショップフォルダ（`C:\Program Files (x86)\Steam\steamapps\workshop\content\431960\3844845621`）内へ直接展開してそのまま実行できます。どちらの場合もメディアは Steam フォルダから直接ストリーミングされます（追加ディスク容量 `0 GB`）。フォルダ削除前は **`[4]`** を実行してください。
 3. **初回セットアップを起動**:
    - **`Run_SongPlayer.bat`** をダブルクリック（Windows）
    - 最初の **言語選択** 画面で CLI 表示言語を選択（`EN / JA / KO / ZH / ID`、メインメニューの **`[L]`** でいつでも変更可能）
    - メニュー **`[1]` インストール／サーバー起動＆設定** を選択:
      - 7つのローカル設定（UI言語・コンテナ不透明度・再生速度・文字色・字幕色・ビジュアライザー色・マウス感度）と任意の **`[8]` キーボードショートカット** を設定（`Enter` または `D` で**デフォルト値**）。
-     - サブスクライブ済み Steam ワークショップフォルダを自動検出し、**5つのメディアフォルダをすべてコピー**するか、**Steam フォルダから直接ストリーミング**（追加ディスク容量 `0 GB`）するかを選択できます。
+     - サブスクライブ済みの Steam ワークショップフォルダ（`3844845621`）を自動検出し、**メディアを Steam から直接ストリーミング**します（追加ディスク容量 `0 GB`、重複コピーなし）。
      - Windows 自動起動を登録（**高優先度ログイン前タスクスケジューラ** `SongPlayerWallpaper_LocalServer`、管理者拒否時はスタートアップ `.lnk` へフォールバック）。
      - バックグラウンド HTTP サーバーを **`http://127.0.0.1:29170/`** で起動します。
    - その他のメニュー項目:
@@ -172,7 +172,7 @@
 
 ```mermaid
 flowchart TD
-    L1["Run_SongPlayer.bat -> scripts/local_setup.js"] --> L2["Steam ワークショップ自動検出 -> コピーまたは直接ストリーミング (0 GB)"]
+    L1["Run_SongPlayer.bat -> scripts/local_setup.js"] --> L2["Steam ワークショップメディア自動検出 -> 直接ストリーミング (0 GB)"]
     L2 --> L3["ローカル HTTP サーバー起動 (scripts/local_server.js 127.0.0.1:29170)"]
     L3 -->|"WE Open from URL / ブラウザ"| B0["bootApp()"]
     WE["Wallpaper Engine デスクトップ (file:///)"] -->|"IPC 先行バッファ: pendingWeProps / pendingWeDirEvents"| B0
@@ -265,7 +265,7 @@ flowchart LR
 - `cover/`, `background/`, `preview.jpg` (`.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`)
 - `subtitle/*.srt`
 
-`Run_SongPlayer.bat`（Windows）を使ってサブスクライブ済みの Steam ワークショップフォルダから直接ストリーミングまたはコピーするか、アプリ内アップローダーからご自身のファイルを取り込んでください。
+`Run_SongPlayer.bat`（Windows）を使うとサブスクライブ済みの Steam ワークショップフォルダ（`3844845621`）から直接ストリーミング（追加ディスク容量 `0 GB`）できます。アプリ内アップローダーからご自身のファイルを取り込むことも可能です。
 
 ## クレジット＆由来
 

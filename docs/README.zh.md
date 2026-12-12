@@ -34,13 +34,13 @@
 1. **订阅 Steam 创意工坊**：在 Wallpaper Engine 中订阅 [**超辉夜姬！ (Enhanced | Multi-Lang)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3844845621) 以下载媒体文件（`music/`, `mv/`, `cover/`, `background/`, `subtitle/`）。
 2. **一键下载并解压本地模式压缩包**（含 `Run_SongPlayer.bat` + `scripts/` + 网页界面，约 1.5 MB）：
    - [**下载 `SongPlayer-LocalMode.zip`（最新版）**](https://github.com/GaneshArwan/songplayer_wallpaper/releases/latest/download/SongPlayer-LocalMode.zip)（开发者也可 `git clone` 本仓库）
-   - 解压到固定目录（例如 `Documents\SongPlayer-LocalMode`）；删除目录前请先运行 `[4]`。
+   - 解压到独立的固定目录（例如 `Documents\SongPlayer-LocalMode`，推荐，这样在 Steam 创意工坊更新时仍会保留 `Run_SongPlayer.bat` 与 `scripts/`），或直接解压到 Steam 创意工坊目录（`C:\Program Files (x86)\Steam\steamapps\workshop\content\431960\3844845621`）中就地运行。两种方式均直接从 Steam 串流媒体（额外磁盘占用 `0 GB`）。删除目录前请先运行 **`[4]`**。
 3. **运行一次启动器**：
    - 双击 **`Run_SongPlayer.bat`**（Windows）
    - 在首个 **选择语言** 界面选择 CLI 显示语言（`EN / JA / KO / ZH / ID`，也可随时在主菜单按 **`[L]`** 切换）
    - 选择 **`[1]` 安装 / 启动服务器并配置设置**：
      - 配置 7 项本地设置（界面语言、容器不透明度、播放速度、文字颜色、字幕颜色、频谱颜色、鼠标灵敏度）及可选的 **`[8]` 键盘快捷键**（按 `Enter` 或输入 `D` 使用**默认值**）。
-     - 自动检测已订阅的 Steam 创意工坊目录，可选择**复制全部 5 个媒体文件夹**到本地，或**直接从 Steam 目录串流**（不占用额外 `0 GB` 磁盘空间）。
+     - 自动检测已订阅的 Steam 创意工坊目录（`3844845621`），**直接从 Steam 串流媒体**（额外磁盘占用 `0 GB`，不重复复制媒体文件）。
      - 注册 Windows 开机自启（**高优先级登录前计划任务** `SongPlayerWallpaper_LocalServer`，若拒绝管理员权限则回退至启动文件夹 `.lnk`）。
      - 在 **`http://127.0.0.1:29170/`** 启动轻量级后台 HTTP 服务器。
    - 其他菜单选项：
@@ -169,7 +169,7 @@
 
 ```mermaid
 flowchart TD
-    L1["Run_SongPlayer.bat -> scripts/local_setup.js"] --> L2["自动检测 Steam 创意工坊 -> 复制或直接串流 (0 GB)"]
+    L1["Run_SongPlayer.bat -> scripts/local_setup.js"] --> L2["自动检测 Steam 创意工坊媒体 -> 直接串流 (0 GB)"]
     L2 --> L3["启动本地回环 HTTP 服务器 (scripts/local_server.js 127.0.0.1:29170)"]
     L3 -->|"WE Open from URL / 浏览器"| B0["bootApp()"]
     WE["Wallpaper Engine 桌面模式 (file:///)"] -->|"IPC 早期缓冲: pendingWeProps / pendingWeDirEvents"| B0
@@ -262,7 +262,7 @@ flowchart LR
 - `cover/`, `background/`, `preview.jpg` (`.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`)
 - `subtitle/*.srt`
 
-可通过 `Run_SongPlayer.bat`（Windows）直接从您订阅的 Steam 创意工坊目录串流或复制，或在应用内直接导入本地媒体文件。
+可通过 `Run_SongPlayer.bat`（Windows）直接从您订阅的 Steam 创意工坊目录（`3844845621`）串流（额外磁盘占用 `0 GB`），或在应用内直接导入本地媒体文件。
 
 ## 致谢与来源
 

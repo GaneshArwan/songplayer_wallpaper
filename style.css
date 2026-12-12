@@ -3708,3 +3708,21 @@ body.we-bridge-mode .local-bridge-badge {
     box-shadow: 0 0 6px rgba(64, 210, 140, 0.8);
     flex-shrink: 0;
 }
+
+@keyframes spTransferSpin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+.settings-action-btn.is-loading {
+    opacity: 0.85;
+    pointer-events: none;
+    border-color: rgba(120, 210, 255, 0.55);
+    box-shadow: 0 0 10px rgba(120, 210, 255, 0.25);
+}
+.settings-action-btn.is-loading i {
+    animation: spTransferSpin 0.85s linear infinite;
+}
+.settings-action-btn:disabled {
+    opacity: 0.55;
+    cursor: wait;
+}

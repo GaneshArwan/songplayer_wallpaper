@@ -16256,9 +16256,26 @@ function remapTransferStateKeys(rawState, songKeyMap, bgKeyMap, droppedSongKeys 
     return clean;
 }
 
+function setTransferBtnLoading(mode) {
+    const setBtn = (btn, active, baseIcon, spinIcon) => {
+        if (!btn) return;
+        btn.classList.toggle('is-loading', active);
+        btn.disabled = Boolean(mode);
+        btn.setAttribute('aria-busy', active ? 'true' : 'false');
+        const ic = btn.querySelector('i');
+        if (ic) {
+            ic.classList.remove(active ? baseIcon : spinIcon);
+            ic.classList.add(active ? spinIcon : baseIcon);
+        }
+    };
+    setBtn(exportCustomBtn, mode === 'export', 'fa-file-export', 'fa-spinner');
+    setBtn(importCustomBtn, mode === 'import', 'fa-file-import', 'fa-spinner');
+}
+
 async function exportCustomBackupBundle({ returnBlob = false } = {}) {
     if (isCustomTransferBusy) return { ok: false, busy: true };
     isCustomTransferBusy = true;
+    if (!returnBlob) setTransferBtnLoading('export');
     try {
         const snapshot = (typeof captureStateSnapshot === 'function') ? captureStateSnapshot({ includePlaylists: true }) : null;
         const exportedPresets = Array.isArray(userPresets)
@@ -16495,8 +16512,7 @@ async function exportCustomBackupBundle({ returnBlob = false } = {}) {
         return { ok: false, error: true };
     } finally {
         isCustomTransferBusy = false;
-        if (exportCustomBtn) exportCustomBtn.disabled = false;
-        if (importCustomBtn) importCustomBtn.disabled = false;
+        setTransferBtnLoading(null);
     }
 }
 
@@ -16605,6 +16621,7 @@ async function importCustomBackupBundle(file, { applySettings = true } = {}) {
     if (!isBackupReadableFile(file)) return { ok: false, invalid: true };
     if (isCustomTransferBusy) return { ok: false, busy: true };
     isCustomTransferBusy = true;
+    setTransferBtnLoading('import');
     try {
         if (file.size < 12) throw new Error('Too small');
         const headBuf = await file.slice(0, 12).arrayBuffer();
@@ -16992,8 +17009,7 @@ async function importCustomBackupBundle(file, { applySettings = true } = {}) {
         return { ok: false, invalid: true };
     } finally {
         isCustomTransferBusy = false;
-        if (exportCustomBtn) exportCustomBtn.disabled = false;
-        if (importCustomBtn) importCustomBtn.disabled = false;
+        setTransferBtnLoading(null);
     }
 }
 

@@ -29,12 +29,12 @@ const SCHTASKS_EXE = path.join(SYSTEM_ROOT, 'System32', 'schtasks.exe');
 const POWERSHELL_EXE = path.join(SYSTEM_ROOT, 'System32', 'WindowsPowerShell', 'v1.0', 'powershell.exe');
 const MAX_URL_LENGTH = 2048;
 const MAX_CONFIG_BYTES = 65536;
-const MAX_CUSTOM_MANIFEST_BYTES = 4 * 1024 * 1024;
+const MAX_CUSTOM_MANIFEST_BYTES = 32 * 1024 * 1024;
 const MAX_API_JSON_BYTES = 2 * 1024 * 1024;
 const MAX_KARAOKE_ENTRY_BYTES = 256 * 1024;
 const MAX_CONCURRENT_UPLOADS = 2;
-const MAX_CUSTOM_SONGS = 100;
-const MAX_CUSTOM_BGS = 100;
+const MAX_CUSTOM_SONGS = 1000;
+const MAX_CUSTOM_BGS = 1000;
 const SERVER_LOG_PATH = path.join(os.tmpdir(), 'songplayer_server_errors.log');
 const MAX_SERVER_LOG_BYTES = 128 * 1024;
 const SERVER_LOG_TRIM_BYTES = 32 * 1024;
@@ -105,25 +105,52 @@ const PICK_FILTERS = Object.freeze({
     audio:    { filter: 'Audio (*.mp3;*.flac;*.wav;*.ogg;*.m4a;*.aac;*.opus)|*.mp3;*.flac;*.wav;*.ogg;*.m4a;*.aac;*.opus', exts: UPLOAD_RULES.audio.exts, maxBytes: UPLOAD_RULES.audio.maxBytes },
     mv:       { filter: 'Video (*.webm)|*.webm', exts: UPLOAD_RULES.mv.exts, maxBytes: UPLOAD_RULES.mv.maxBytes },
     subtitle: { filter: 'Subtitles (*.srt;*.lrc;*.ass)|*.srt;*.lrc;*.ass', exts: UPLOAD_RULES.subtitle.exts, maxBytes: UPLOAD_RULES.subtitle.maxBytes },
-    backup:   { filter: 'SongPlayer Backup (*.spbackup)|*.spbackup', exts: new Set(['.spbackup']), maxBytes: 512 * 1024 * 1024 }
+    backup:   { filter: 'SongPlayer Backup (*.spbackup)|*.spbackup', exts: new Set(['.spbackup']), maxBytes: 32 * 1024 * 1024 * 1024 }
 });
 const PICK_FILE_PS1 = path.resolve(__dirname, 'pick_file.ps1');
 const SAVE_FILE_PS1 = path.resolve(__dirname, 'save_file.ps1');
-const MAX_SAVE_BACKUP_BYTES = 1536 * 1024 * 1024;
+const MAX_SAVE_BACKUP_BYTES = 32 * 1024 * 1024 * 1024;
+const MAX_SAVE_CHUNK_BYTES = 64 * 1024 * 1024;
+const MAX_PICKED_SLICE_BYTES = 512 * 1024 * 1024;
 const PICKED_TOKEN_TTL_MS = 60000;
+const PICKED_BACKUP_TOKEN_TTL_MS = 30 * 60 * 1000;
+const SAVE_BACKUP_SESSION_TTL_MS = 10 * 60 * 1000;
 const NATIVE_PICKER_COOLDOWN_MS = 1500;
 const pickedFilesMap = new Map();
+const saveBackupSessions = new Map();
 let isNativePickerOpen = false;
 let lastNativePickerClosedAt = 0;
 function prunePickedFilesMap() {
     const now = Date.now();
     for (const [tok, entry] of pickedFilesMap.entries()) {
-        if (!entry || now - entry.createdAt > PICKED_TOKEN_TTL_MS) pickedFilesMap.delete(tok);
+        const ttl = (entry && entry.kind === 'backup') ? PICKED_BACKUP_TOKEN_TTL_MS : PICKED_TOKEN_TTL_MS;
+        const refTime = (entry && entry.lastAccessedAt) ? entry.lastAccessedAt : (entry ? entry.createdAt : 0);
+        if (!entry || now - refTime > ttl) pickedFilesMap.delete(tok);
     }
     while (pickedFilesMap.size > 24) {
         const oldest = pickedFilesMap.keys().next().value;
         if (!oldest) break;
         pickedFilesMap.delete(oldest);
+    }
+}
+function closeAndCleanupSaveSession(sessionId, removeTmp = true) {
+    const sess = saveBackupSessions.get(sessionId);
+    if (!sess) return;
+    saveBackupSessions.delete(sessionId);
+    if (typeof sess.fd === 'number') {
+        try { fs.closeSync(sess.fd); } catch {}
+        sess.fd = null;
+    }
+    if (removeTmp && sess.tmpPath) {
+        try { fs.unlinkSync(sess.tmpPath); } catch {}
+    }
+}
+function pruneSaveBackupSessions() {
+    const now = Date.now();
+    for (const [id, sess] of saveBackupSessions.entries()) {
+        if (!sess || (!sess.writing && now - sess.lastActivityAt > SAVE_BACKUP_SESSION_TTL_MS)) {
+            closeAndCleanupSaveSession(id, true);
+        }
     }
 }
 let manifestMutex = Promise.resolve();
@@ -772,13 +799,24 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
                     const tok = crypto.randomBytes(24).toString('hex');
                     const name = path.basename(fp);
                     const mime = MIME_TYPES[ext] || 'application/octet-stream';
-                    pickedFilesMap.set(tok, { filePath: fp, name, size: st.size, mime, createdAt: Date.now() });
+                    pickedFilesMap.set(tok, { filePath: fp, name, size: st.size, mime, kind, createdAt: Date.now(), lastAccessedAt: Date.now() });
                     outFiles.push({ token: tok, name, size: st.size, mime });
                 } catch {}
             }
             return sendJson(res, 200, { ok: true, cancelled: outFiles.length === 0, files: outFiles }, corsHeaders);
         });
         return;
+    }
+
+    if (reqPath === '/api/local/picked/release') {
+        if (req.method !== 'POST') {
+            res.writeHead(405, { ...SECURITY_HEADERS, ...corsHeaders, Allow: 'POST' });
+            return res.end();
+        }
+        const tok = String(params.get('token') || '').trim();
+        if (!/^[a-f0-9]{48}$/.test(tok)) return failEmpty(400, 'invalid_token');
+        pickedFilesMap.delete(tok);
+        return sendJson(res, 200, { ok: true }, corsHeaders);
     }
 
     if (reqPath === '/api/local/picked') {
@@ -791,17 +829,62 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
         prunePickedFilesMap();
         const entry = pickedFilesMap.get(tok);
         if (!entry) return failEmpty(404, 'token_not_found');
-        pickedFilesMap.delete(tok);
+        const hasQuerySlice = params.has('start') || params.has('end');
+        const rangeHeader = String(req.headers.range || '').trim();
+        const isSliceReq = hasQuerySlice || Boolean(rangeHeader);
+        if (!isSliceReq || entry.kind !== 'backup') {
+            pickedFilesMap.delete(tok);
+        } else {
+            entry.lastAccessedAt = Date.now();
+        }
         try {
             const st = fs.lstatSync(entry.filePath);
             if (st.isSymbolicLink() || !st.isFile() || st.size !== entry.size) {
+                pickedFilesMap.delete(tok);
                 return failEmpty(404, 'file_unavailable');
+            }
+            if (isSliceReq) {
+                let start = 0;
+                let endInclusive = st.size - 1;
+                if (hasQuerySlice) {
+                    start = Number(params.get('start') || 0);
+                    const endExclusive = Number(params.get('end') || st.size);
+                    if (!Number.isInteger(start) || !Number.isInteger(endExclusive) || start < 0 || endExclusive <= start || endExclusive > st.size) {
+                        return failEmpty(416, 'invalid_range');
+                    }
+                    endInclusive = endExclusive - 1;
+                } else {
+                    const m = /^bytes=(\d+)-(\d*)$/i.exec(rangeHeader);
+                    if (!m) return failEmpty(416, 'invalid_range');
+                    start = Number(m[1]);
+                    endInclusive = m[2] ? Number(m[2]) : (st.size - 1);
+                    if (!Number.isInteger(start) || !Number.isInteger(endInclusive) || start < 0 || endInclusive < start || endInclusive >= st.size) {
+                        return failEmpty(416, 'invalid_range');
+                    }
+                }
+                const sliceLen = (endInclusive - start) + 1;
+                if (sliceLen > MAX_PICKED_SLICE_BYTES) return failEmpty(413, 'slice_too_large');
+                res.writeHead(206, {
+                    ...SECURITY_HEADERS,
+                    ...corsHeaders,
+                    'Content-Type': entry.mime,
+                    'Content-Length': sliceLen,
+                    'Content-Range': `bytes ${start}-${endInclusive}/${st.size}`,
+                    'Accept-Ranges': 'bytes',
+                    'Cache-Control': 'no-store',
+                    'X-SongPlayer-Server': '1',
+                    'X-SongPlayer-Disk-Api': '1'
+                });
+                const rs = fs.createReadStream(entry.filePath, { start, end: endInclusive });
+                rs.on('error', () => { try { res.destroy(); } catch {} });
+                return rs.pipe(res);
             }
             res.writeHead(200, {
                 ...SECURITY_HEADERS,
                 ...corsHeaders,
                 'Content-Type': entry.mime,
                 'Content-Length': st.size,
+                'Accept-Ranges': 'bytes',
                 'Cache-Control': 'no-store',
                 'X-SongPlayer-Server': '1',
                 'X-SongPlayer-Disk-Api': '1'
@@ -810,8 +893,182 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
             rs.on('error', () => { try { res.destroy(); } catch {} });
             return rs.pipe(res);
         } catch {
+            pickedFilesMap.delete(tok);
             return failEmpty(404, 'file_unavailable');
         }
+    }
+
+    if (reqPath === '/api/local/save-backup/begin') {
+        if (req.method !== 'POST') {
+            res.writeHead(405, { ...SECURITY_HEADERS, ...corsHeaders, Allow: 'POST' });
+            return res.end();
+        }
+        if (process.platform !== 'win32') return failEmpty(501, 'unsupported_platform');
+        pruneSaveBackupSessions();
+        if (saveBackupSessions.size >= 2) return failEmpty(429, 'too_many_save_sessions');
+        if (isNativePickerOpen) return failEmpty(409, 'picker_already_open');
+        if (lastNativePickerClosedAt && (Date.now() - lastNativePickerClosedAt) < NATIVE_PICKER_COOLDOWN_MS) {
+            return failEmpty(429, 'picker_cooldown');
+        }
+        const rawName = String(params.get('name') || 'songplayer-custom-backup.spbackup').trim();
+        const safeStem = sanitizeMediaFileStem(rawName.replace(/\.spbackup$/i, ''), 'songplayer-custom-backup');
+        const defaultName = `${safeStem}.spbackup`;
+        const downloadsDir = path.join(os.homedir(), 'Downloads');
+        isNativePickerOpen = true;
+        execFile(POWERSHELL_EXE, [
+            '-NoProfile',
+            '-NonInteractive',
+            '-STA',
+            '-File', SAVE_FILE_PS1,
+            '-DefaultName', defaultName,
+            '-InitialDir', downloadsDir
+        ], {
+            windowsHide: false,
+            timeout: 300000,
+            maxBuffer: 256 * 1024
+        }, (err, stdout) => {
+            isNativePickerOpen = false;
+            lastNativePickerClosedAt = Date.now();
+            if (err) return failEmpty(500, 'save_dialog_failed');
+            let destPath = String(stdout || '').replace(/\r/g, '').trim();
+            if (!destPath) return sendJson(res, 200, { ok: true, cancelled: true }, corsHeaders);
+            if (!/\.spbackup$/i.test(destPath)) destPath += '.spbackup';
+            try {
+                if (fs.existsSync(destPath) && fs.lstatSync(destPath).isSymbolicLink()) {
+                    return failEmpty(400, 'invalid_destination');
+                }
+                const tmpPath = `${destPath}.tmp.${crypto.randomBytes(6).toString('hex')}`;
+                const fd = fs.openSync(tmpPath, 'w');
+                const sessionId = crypto.randomBytes(24).toString('hex');
+                saveBackupSessions.set(sessionId, {
+                    id: sessionId,
+                    destPath,
+                    tmpPath,
+                    fd,
+                    bytesWritten: 0,
+                    headerBuf: Buffer.alloc(0),
+                    writing: false,
+                    lastActivityAt: Date.now()
+                });
+                return sendJson(res, 200, {
+                    ok: true,
+                    cancelled: false,
+                    sessionId,
+                    filename: path.basename(destPath),
+                    path: destPath
+                }, corsHeaders);
+            } catch {
+                return failEmpty(500, 'save_begin_failed');
+            }
+        });
+        return;
+    }
+
+    if (reqPath === '/api/local/save-backup/chunk') {
+        if (req.method !== 'POST') {
+            res.writeHead(405, { ...SECURITY_HEADERS, ...corsHeaders, Allow: 'POST' });
+            return res.end();
+        }
+        pruneSaveBackupSessions();
+        const sessionId = String(params.get('id') || '').trim();
+        if (!/^[a-f0-9]{48}$/.test(sessionId)) return failEmpty(400, 'invalid_session');
+        const sess = saveBackupSessions.get(sessionId);
+        if (!sess || typeof sess.fd !== 'number') return failEmpty(404, 'session_not_found');
+        if (sess.writing) return failEmpty(409, 'session_busy');
+        const cl = Number(req.headers['content-length'] || 0);
+        if (Number.isFinite(cl) && cl > MAX_SAVE_CHUNK_BYTES) return failEmpty(413, 'chunk_too_large');
+        sess.writing = true;
+        sess.lastActivityAt = Date.now();
+        let chunkBytes = 0;
+        let aborted = false;
+        const failChunk = (status, reason, destroySession = false) => {
+            if (aborted) return;
+            aborted = true;
+            sess.writing = false;
+            if (destroySession) closeAndCleanupSaveSession(sessionId, true);
+            return failEmpty(status, reason);
+        };
+        req.on('aborted', () => {
+            if (aborted) return;
+            aborted = true;
+            sess.writing = false;
+            closeAndCleanupSaveSession(sessionId, true);
+        });
+        req.on('error', () => failChunk(500, 'chunk_stream_error', true));
+        req.on('data', (buf) => {
+            if (aborted) return;
+            chunkBytes += buf.length;
+            if (chunkBytes > MAX_SAVE_CHUNK_BYTES) return failChunk(413, 'chunk_too_large', false);
+            if (sess.bytesWritten + buf.length > MAX_SAVE_BACKUP_BYTES) return failChunk(413, 'too_large', true);
+            if (sess.headerBuf.length < 8) {
+                sess.headerBuf = Buffer.concat([sess.headerBuf, buf.subarray(0, 8 - sess.headerBuf.length)]);
+                if (sess.headerBuf.length === 8 && sess.headerBuf.toString('ascii', 0, 8) !== 'SPBK0001') {
+                    return failChunk(400, 'invalid_backup_header', true);
+                }
+            }
+            try {
+                fs.writeSync(sess.fd, buf, 0, buf.length);
+                sess.bytesWritten += buf.length;
+                sess.lastActivityAt = Date.now();
+            } catch {
+                return failChunk(500, 'chunk_write_failed', true);
+            }
+        });
+        req.on('end', () => {
+            if (aborted) return;
+            sess.writing = false;
+            sess.lastActivityAt = Date.now();
+            return sendJson(res, 200, { ok: true, bytesWritten: sess.bytesWritten }, corsHeaders);
+        });
+        return;
+    }
+
+    if (reqPath === '/api/local/save-backup/finish') {
+        if (req.method !== 'POST') {
+            res.writeHead(405, { ...SECURITY_HEADERS, ...corsHeaders, Allow: 'POST' });
+            return res.end();
+        }
+        const sessionId = String(params.get('id') || '').trim();
+        if (!/^[a-f0-9]{48}$/.test(sessionId)) return failEmpty(400, 'invalid_session');
+        const sess = saveBackupSessions.get(sessionId);
+        if (!sess || typeof sess.fd !== 'number') return failEmpty(404, 'session_not_found');
+        if (sess.writing) return failEmpty(409, 'session_busy');
+        if (sess.bytesWritten < 12 || sess.headerBuf.toString('ascii', 0, 8) !== 'SPBK0001') {
+            closeAndCleanupSaveSession(sessionId, true);
+            return failEmpty(400, 'invalid_backup_header');
+        }
+        const { destPath, tmpPath, bytesWritten } = sess;
+        closeAndCleanupSaveSession(sessionId, false);
+        try {
+            if (fs.existsSync(destPath)) {
+                if (fs.lstatSync(destPath).isSymbolicLink()) {
+                    try { fs.unlinkSync(tmpPath); } catch {}
+                    return failEmpty(400, 'invalid_destination');
+                }
+                fs.unlinkSync(destPath);
+            }
+            fs.renameSync(tmpPath, destPath);
+            return sendJson(res, 200, {
+                ok: true,
+                filename: path.basename(destPath),
+                path: destPath,
+                size: bytesWritten
+            }, corsHeaders);
+        } catch {
+            try { fs.unlinkSync(tmpPath); } catch {}
+            return failEmpty(500, 'save_finish_failed');
+        }
+    }
+
+    if (reqPath === '/api/local/save-backup/abort') {
+        if (req.method !== 'POST') {
+            res.writeHead(405, { ...SECURITY_HEADERS, ...corsHeaders, Allow: 'POST' });
+            return res.end();
+        }
+        const sessionId = String(params.get('id') || '').trim();
+        if (!/^[a-f0-9]{48}$/.test(sessionId)) return failEmpty(400, 'invalid_session');
+        closeAndCleanupSaveSession(sessionId, true);
+        return sendJson(res, 200, { ok: true }, corsHeaders);
     }
 
     if (reqPath === '/api/local/save-backup') {

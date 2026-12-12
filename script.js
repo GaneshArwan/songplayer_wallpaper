@@ -415,8 +415,8 @@ const MAX_PLAYLISTS = 20;
 const MAX_PLAYLIST_NAME_LEN = 32;
 const MAX_EXTRA_BG_PROBES = 50;
 const MAX_PRESETS = 50;
-const MAX_CUSTOM_SONGS = 100;
-const MAX_CUSTOM_BGS = 100;
+const MAX_CUSTOM_SONGS = 1000;
+const MAX_CUSTOM_BGS = 1000;
 const MAX_AUDIO_BYTES = 100 * 1024 * 1024;
 const MAX_MV_BYTES = 250 * 1024 * 1024;
 const MAX_IMAGE_BYTES = 25 * 1024 * 1024;
@@ -15224,6 +15224,44 @@ async function tryOpenLocalServerFilePicker(inputEl) {
         const pickedFiles = [];
         for (const item of data.files) {
             if (!item?.token || !item?.name) continue;
+            if (spec.kind === 'backup' && Number.isInteger(item.size) && item.size > 0) {
+                const tok = item.token;
+                const totalSize = item.size;
+                const mime = item.mime || 'application/octet-stream';
+                let released = false;
+                pickedFiles.push({
+                    isRemoteBackupFile: true,
+                    name: item.name,
+                    size: totalSize,
+                    type: mime,
+                    slice(start, end) {
+                        const s = Math.max(0, Math.floor(Number(start) || 0));
+                        const e = Math.min(totalSize, Math.floor(end === undefined ? totalSize : Number(end)));
+                        return {
+                            size: Math.max(0, e - s),
+                            async arrayBuffer() {
+                                if (e <= s) return new ArrayBuffer(0);
+                                const r = await fetch(`${base}/api/local/picked?token=${encodeURIComponent(tok)}&start=${s}&end=${e}`, {
+                                    headers: getHeaders()
+                                });
+                                if (!r.ok) throw new Error(`Backup slice HTTP ${r.status}`);
+                                return r.arrayBuffer();
+                            }
+                        };
+                    },
+                    async release() {
+                        if (released) return;
+                        released = true;
+                        try {
+                            await fetch(`${base}/api/local/picked/release?token=${encodeURIComponent(tok)}`, {
+                                method: 'POST',
+                                headers: getHeaders()
+                            });
+                        } catch {}
+                    }
+                });
+                continue;
+            }
             const fRes = await fetch(`${base}/api/local/picked?token=${encodeURIComponent(item.token)}`, {
                 headers: getHeaders()
             });
@@ -15242,8 +15280,10 @@ async function tryOpenLocalServerFilePicker(inputEl) {
     }
 }
 
-async function trySaveBackupViaLocalServer(bundleBlob, fileName) {
-    if (!(bundleBlob instanceof Blob) || isLocalServerPickerBusy) {
+async function trySaveBackupViaLocalServer(bundleSource, fileName) {
+    const isBlob = bundleSource instanceof Blob;
+    const isPartList = Array.isArray(bundleSource) && bundleSource.length > 0;
+    if ((!isBlob && !isPartList) || isLocalServerPickerBusy) {
         return { handled: false, saved: false, cancelled: false };
     }
     const useHttpLocal = isHttpOrigin() && localDiskApiAvailable;
@@ -15252,51 +15292,108 @@ async function trySaveBackupViaLocalServer(bundleBlob, fileName) {
         return { handled: false, saved: false, cancelled: false };
     }
     const base = useBridge ? LOCAL_BRIDGE_BASE : '';
-    const getHeaders = () => ({
-        'Content-Type': 'application/octet-stream',
+    const getHeaders = (contentType = null) => ({
+        ...(contentType ? { 'Content-Type': contentType } : {}),
         ...(useBridge
             ? { 'X-SongPlayer-Request': '1', ...(localBridgeToken ? { 'X-SongPlayer-Token': localBridgeToken } : {}) }
             : apiFetchHeaders())
     });
-    isLocalServerPickerBusy = true;
-    try {
-        if (useHttpLocal && !localDiskApiToken) await refreshLocalDiskApiToken();
-        const url = `${base}/api/local/save-backup?name=${encodeURIComponent(fileName || 'songplayer-custom-backup.spbackup')}`;
-        let res = await fetch(url, { method: 'POST', headers: getHeaders(), body: bundleBlob });
+    const fetchWithAuthRetry = async (url, initFactory) => {
+        let res = await fetch(url, initFactory());
         if (res.status === 403) {
             if (useBridge) {
                 if (await probeLocalServerBridge(true)) {
-                    res = await fetch(url, { method: 'POST', headers: getHeaders(), body: bundleBlob });
+                    res = await fetch(url, initFactory());
                 }
             } else {
                 const prevTok = localDiskApiToken;
                 const freshTok = await refreshLocalDiskApiToken();
                 if (freshTok && freshTok !== prevTok) {
-                    res = await fetch(url, { method: 'POST', headers: getHeaders(), body: bundleBlob });
+                    res = await fetch(url, initFactory());
                 }
             }
         }
-        if (res.status === 409 || res.status === 429) {
+        return res;
+    };
+    const CHUNK_BYTES = 16 * 1024 * 1024;
+    isLocalServerPickerBusy = true;
+    let sessionId = '';
+    try {
+        if (useHttpLocal && !localDiskApiToken) await refreshLocalDiskApiToken();
+        const beginUrl = `${base}/api/local/save-backup/begin?name=${encodeURIComponent(fileName || 'songplayer-custom-backup.spbackup')}`;
+        const beginRes = await fetchWithAuthRetry(beginUrl, () => ({ method: 'POST', headers: getHeaders() }));
+        if (beginRes.status === 409 || beginRes.status === 429) {
             return { handled: true, saved: false, cancelled: true };
         }
-        if (!res.ok) {
+        if (!beginRes.ok) {
             return { handled: false, saved: false, cancelled: false };
         }
-        const data = await res.json();
-        if (!data || !data.ok) {
+        const beginData = await beginRes.json();
+        if (!beginData || !beginData.ok) {
             return { handled: false, saved: false, cancelled: false };
         }
-        if (data.cancelled) {
+        if (beginData.cancelled) {
             return { handled: true, saved: false, cancelled: true };
         }
+        sessionId = String(beginData.sessionId || '');
+        if (!sessionId) return { handled: false, saved: false, cancelled: false };
+
+        const chunkUrl = `${base}/api/local/save-backup/chunk?id=${encodeURIComponent(sessionId)}`;
+        const sendChunk = async (sliceBody) => {
+            const cRes = await fetchWithAuthRetry(chunkUrl, () => ({
+                method: 'POST',
+                headers: getHeaders('application/octet-stream'),
+                body: sliceBody
+            }));
+            if (!cRes.ok) throw new Error(`save_chunk_http_${cRes.status}`);
+        };
+        const streamBlob = async (blob) => {
+            for (let off = 0; off < blob.size; off += CHUNK_BYTES) {
+                await sendChunk(blob.slice(off, Math.min(blob.size, off + CHUNK_BYTES)));
+            }
+        };
+
+        if (isBlob) {
+            await streamBlob(bundleSource);
+        } else {
+            for (const part of bundleSource) {
+                if (!part) continue;
+                if (part instanceof Uint8Array) {
+                    for (let off = 0; off < part.byteLength; off += CHUNK_BYTES) {
+                        await sendChunk(part.subarray(off, Math.min(part.byteLength, off + CHUNK_BYTES)));
+                    }
+                } else if (part instanceof Blob) {
+                    await streamBlob(part);
+                } else if (typeof part.fetchUrl === 'string' && part.fetchUrl) {
+                    const blob = await fetchLocalCustomBlob(part.fetchUrl);
+                    if (!blob || blob.size !== part.size) throw new Error('export_source_size_mismatch');
+                    await streamBlob(blob);
+                }
+            }
+        }
+
+        const finishUrl = `${base}/api/local/save-backup/finish?id=${encodeURIComponent(sessionId)}`;
+        const finRes = await fetchWithAuthRetry(finishUrl, () => ({ method: 'POST', headers: getHeaders() }));
+        if (!finRes.ok) throw new Error(`save_finish_http_${finRes.status}`);
+        const finData = await finRes.json();
+        sessionId = '';
+        if (!finData || !finData.ok) return { handled: false, saved: false, cancelled: false };
         return {
             handled: true,
             saved: true,
             cancelled: false,
-            filename: typeof data.filename === 'string' ? data.filename : '',
-            path: typeof data.path === 'string' ? data.path : ''
+            filename: typeof finData.filename === 'string' ? finData.filename : '',
+            path: typeof finData.path === 'string' ? finData.path : ''
         };
     } catch {
+        if (sessionId) {
+            try {
+                await fetch(`${base}/api/local/save-backup/abort?id=${encodeURIComponent(sessionId)}`, {
+                    method: 'POST',
+                    headers: getHeaders()
+                });
+            } catch {}
+        }
         return { handled: false, saved: false, cancelled: false };
     } finally {
         isLocalServerPickerBusy = false;
@@ -16244,12 +16341,33 @@ async function exportCustomBackupBundle({ returnBlob = false } = {}) {
                 });
             }
         } else if (localDiskApiAvailable) {
+            const useLazyDiskParts = !returnBlob;
+            const appendDiskUrl = async (url, name, fallbackKind) => {
+                if (!url) return null;
+                if (!useLazyDiskParts) {
+                    const blob = await fetchLocalCustomBlob(url);
+                    return appendBlob(blob, name, fallbackKind);
+                }
+                try {
+                    const r = await fetch(url, { method: 'HEAD', cache: 'no-store' });
+                    if (!r.ok) return null;
+                    const size = Number(r.headers.get('content-length') || 0);
+                    if (!Number.isInteger(size) || size <= 0) return null;
+                    const mime = String(r.headers.get('content-type') || '').split(';')[0].trim();
+                    const safeName = ensureFileNameExt(name, mime, fallbackKind);
+                    const desc = { offset: dataOffset, size, name: safeName, mime };
+                    blobParts.push({ fetchUrl: url, size });
+                    dataOffset += size;
+                    return desc;
+                } catch {
+                    return null;
+                }
+            };
             for (const bg of diskCustomBgs) {
                 if (!bg || !bg.bg) continue;
                 const srcKey = getBgBinKey(bg);
                 if (isBgExcluded(srcKey)) { excludedBgKeys.add(srcKey); continue; }
-                const blob = await fetchLocalCustomBlob(bg.bg);
-                const fileDesc = appendBlob(blob, bg.name || 'Custom BG', 'bg');
+                const fileDesc = await appendDiskUrl(bg.bg, bg.name || 'Custom BG', 'bg');
                 if (fileDesc) {
                     manifest.bgs.push({ sourceKey: srcKey, name: bg.name || 'Custom BG', file: fileDesc });
                 }
@@ -16259,13 +16377,10 @@ async function exportCustomBackupBundle({ returnBlob = false } = {}) {
                 const srcKey = getSongKey(s);
                 if (isSongExcluded(srcKey)) { excludedSongKeys.add(srcKey); continue; }
                 const mvAsAudio = Boolean(s.mv && s.mv === s.musicFile);
-                const audioBlob = await fetchLocalCustomBlob(s.musicFile);
-                const audioDesc = appendBlob(audioBlob, s.audioName || s.title || 'audio', mvAsAudio ? 'mv' : 'audio');
+                const audioDesc = await appendDiskUrl(s.musicFile, s.audioName || s.title || 'audio', mvAsAudio ? 'mv' : 'audio');
                 if (!audioDesc) continue;
-                const coverBlob = s.coverImage ? await fetchLocalCustomBlob(s.coverImage) : null;
-                const coverDesc = appendBlob(coverBlob, (s.coverImage && splitUrlDirAndBase(s.coverImage).filename) || s.title || 'cover', 'cover');
-                const mvBlob = (!mvAsAudio && s.mv) ? await fetchLocalCustomBlob(s.mv) : null;
-                const mvDesc = appendBlob(mvBlob, (s.mv && splitUrlDirAndBase(s.mv).filename) || s.title || 'mv', 'mv');
+                const coverDesc = s.coverImage ? await appendDiskUrl(s.coverImage, (s.coverImage && splitUrlDirAndBase(s.coverImage).filename) || s.title || 'cover', 'cover') : null;
+                const mvDesc = (!mvAsAudio && s.mv) ? await appendDiskUrl(s.mv, (s.mv && splitUrlDirAndBase(s.mv).filename) || s.title || 'mv', 'mv') : null;
                 const srtMap = {};
                 if (s.subtitle && typeof s.subtitle === 'object') {
                     for (const lang of SUB_LANGS) {
@@ -16311,7 +16426,9 @@ async function exportCustomBackupBundle({ returnBlob = false } = {}) {
         for (let i = 0; i < 8; i++) headerBytes[i] = SPBK_MAGIC.charCodeAt(i);
         new DataView(headerBytes.buffer).setUint32(8, manifestBytes.byteLength, true);
 
-        const bundleBlob = new Blob([headerBytes, manifestBytes, ...blobParts], { type: 'application/octet-stream' });
+        const hasLazyParts = blobParts.some((p) => p && typeof p.fetchUrl === 'string');
+        const streamParts = [headerBytes, manifestBytes, ...blobParts];
+        const bundleBlob = hasLazyParts ? null : new Blob(streamParts, { type: 'application/octet-stream' });
         if (returnBlob) {
             return {
                 ok: true,
@@ -16329,8 +16446,8 @@ async function exportCustomBackupBundle({ returnBlob = false } = {}) {
             || typeof window.wallpaperRegisterAudioListener === 'function'
             || typeof window.wallpaperRegisterMediaPropertiesListener === 'function';
 
-        if (isWeEnv) {
-            const savedViaLocal = await trySaveBackupViaLocalServer(bundleBlob, fileName);
+        if (isWeEnv || hasLazyParts) {
+            const savedViaLocal = await trySaveBackupViaLocalServer(hasLazyParts ? streamParts : bundleBlob, fileName);
             if (savedViaLocal.handled) {
                 if (savedViaLocal.cancelled) {
                     return { ok: false, cancelled: true };
@@ -16461,8 +16578,12 @@ function mergeImportedPlaylists(rawPlaylists, requestedActiveId, { preferLocalDe
     return { mergedPlaylists: merged, importedPlaylistsCount: importedCount, resolvedActiveId };
 }
 
+function isBackupReadableFile(file) {
+    return Boolean(file && ((file instanceof Blob) || (file.isRemoteBackupFile && typeof file.slice === 'function' && Number.isInteger(file.size))));
+}
+
 async function peekCustomBackupManifest(file) {
-    if (!file || !(file instanceof Blob) || file.size < 12) return null;
+    if (!isBackupReadableFile(file) || file.size < 12) return null;
     try {
         const headBuf = await file.slice(0, 12).arrayBuffer();
         const headBytes = new Uint8Array(headBuf);
@@ -16481,7 +16602,7 @@ async function peekCustomBackupManifest(file) {
 }
 
 async function importCustomBackupBundle(file, { applySettings = true } = {}) {
-    if (!file || !(file instanceof Blob)) return { ok: false, invalid: true };
+    if (!isBackupReadableFile(file)) return { ok: false, invalid: true };
     if (isCustomTransferBusy) return { ok: false, busy: true };
     isCustomTransferBusy = true;
     try {
@@ -16516,14 +16637,19 @@ async function importCustomBackupBundle(file, { applySettings = true } = {}) {
         }
 
         const dataStart = 12 + manifestLen;
-        const slicePart = (part, maxBytes, fallbackKind, overrideName = '') => {
+        const slicePart = async (part, maxBytes, fallbackKind, overrideName = '') => {
             if (!part || typeof part !== 'object') return null;
             if (!Number.isInteger(part.offset) || !Number.isInteger(part.size)) return null;
             if (part.offset < 0 || part.size <= 0 || part.size > maxBytes) return null;
             if ((dataStart + part.offset + part.size) > file.size) return null;
             const mime = typeof part.mime === 'string' ? part.mime : '';
             const safeName = ensureFileNameExt(overrideName || part.name, mime, fallbackKind);
-            return new File([file.slice(dataStart + part.offset, dataStart + part.offset + part.size)], safeName, { type: mime });
+            const rawSlice = file.slice(dataStart + part.offset, dataStart + part.offset + part.size);
+            if (file.isRemoteBackupFile) {
+                const buf = await rawSlice.arrayBuffer();
+                return new File([buf], safeName, { type: mime });
+            }
+            return new File([rawSlice], safeName, { type: mime });
         };
 
         let importedSongs = 0;
@@ -16584,7 +16710,7 @@ async function importCustomBackupBundle(file, { applySettings = true } = {}) {
             const bgName = String(bgRec.name || '').trim() || stripFileExt(bgRec.file?.name || '') || 'Custom BG';
             const extPart = ensureFileNameExt(bgRec.file?.name || '', bgRec.file?.mime || '', 'bg').split('.').pop();
             const safeBgFileName = `${bgName.replace(/[\\/:*?"<>|\u0000-\u001f]/g, '_').trim() || 'Custom BG'}.${extPart}`;
-            const bgFile = slicePart(bgRec.file, MAX_IMAGE_BYTES, 'bg', safeBgFileName);
+            const bgFile = await slicePart(bgRec.file, MAX_IMAGE_BYTES, 'bg', safeBgFileName);
             if (!bgFile) {
                 failed++;
                 if (typeof bgRec.sourceKey === 'string' && bgRec.sourceKey) failedBgKeys.add(bgRec.sourceKey);
@@ -16648,7 +16774,7 @@ async function importCustomBackupBundle(file, { applySettings = true } = {}) {
         for (const sRec of (httpBlocked ? [] : manifest.songs)) {
             if (!sRec || typeof sRec !== 'object') { failed++; continue; }
             const mvAsAudio = Boolean(sRec.mvAsAudio);
-            const audioFile = slicePart(sRec.audio, mvAsAudio ? MAX_MV_BYTES : MAX_AUDIO_BYTES, mvAsAudio ? 'mv' : 'audio');
+            const audioFile = await slicePart(sRec.audio, mvAsAudio ? MAX_MV_BYTES : MAX_AUDIO_BYTES, mvAsAudio ? 'mv' : 'audio');
             if (!audioFile) {
                 failed++;
                 if (typeof sRec.sourceKey === 'string' && sRec.sourceKey) failedSongKeys.add(sRec.sourceKey);
@@ -16666,8 +16792,8 @@ async function importCustomBackupBundle(file, { applySettings = true } = {}) {
                 continue;
             }
 
-            const coverFile = sRec.cover ? slicePart(sRec.cover, MAX_IMAGE_BYTES, 'cover') : null;
-            const mvFile = (!mvAsAudio && sRec.mv) ? slicePart(sRec.mv, MAX_MV_BYTES, 'mv') : null;
+            const coverFile = sRec.cover ? await slicePart(sRec.cover, MAX_IMAGE_BYTES, 'cover') : null;
+            const mvFile = (!mvAsAudio && sRec.mv) ? await slicePart(sRec.mv, MAX_MV_BYTES, 'mv') : null;
             const srtFilesMap = {};
             if (sRec.srtMap && typeof sRec.srtMap === 'object') {
                 for (const lang of SUB_LANGS) {
@@ -16888,6 +17014,7 @@ async function handlePickedBackupFile(file) {
     if (!file || isCustomTransferBusy) return;
     const manifest = await peekCustomBackupManifest(file);
     if (!manifest) {
+        if (file.isRemoteBackupFile && typeof file.release === 'function') await file.release();
         if (typeof showUploadToast === 'function') {
             showUploadToast(t('importCustomInvalid', 'Invalid or corrupted .spbackup file.'));
         }
@@ -16920,7 +17047,13 @@ async function handlePickedBackupFile(file) {
         }
     });
     if (confirmed) {
-        await importCustomBackupBundle(file, { applySettings: getLastConfirmOptionChecked() });
+        try {
+            await importCustomBackupBundle(file, { applySettings: getLastConfirmOptionChecked() });
+        } finally {
+            if (file.isRemoteBackupFile && typeof file.release === 'function') await file.release();
+        }
+    } else if (file.isRemoteBackupFile && typeof file.release === 'function') {
+        await file.release();
     }
 }
 

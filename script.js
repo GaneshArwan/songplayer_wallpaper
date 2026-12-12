@@ -418,7 +418,12 @@ const MAX_PRESETS = 50;
 const MAX_CUSTOM_SONGS = 1000;
 const MAX_CUSTOM_BGS = 1000;
 const MAX_AUDIO_BYTES = 100 * 1024 * 1024;
-const MAX_MV_BYTES = 250 * 1024 * 1024;
+const MAX_MV_BYTES = 2 * 1024 * 1024 * 1024;
+const CHUNKED_UPLOAD_THRESHOLD_BYTES = 2 * 1024 * 1024 * 1024;
+const CHUNKED_UPLOAD_SLICE_BYTES = 16 * 1024 * 1024;
+function getEffectiveMaxMvBytes() {
+    return (typeof localDiskApiAvailable !== 'undefined' && localDiskApiAvailable) ? Infinity : MAX_MV_BYTES;
+}
 const MAX_IMAGE_BYTES = 25 * 1024 * 1024;
 const MAX_SRT_BYTES = 2 * 1024 * 1024;
 const PL_LIMIT = 4;
@@ -4754,7 +4759,77 @@ async function fetchUrlSha256AndSize(url) {
     }
 }
 
+async function uploadFileToDiskServerChunked(kind, blob, fileName) {
+    const beginUrl = `/api/custom/file/begin?kind=${encodeURIComponent(kind)}&name=${encodeURIComponent(fileName || 'file')}`;
+    let beginRes = await fetch(beginUrl, { method: 'POST', headers: apiFetchHeaders() });
+    if (beginRes.status === 403 && isHttpOrigin()) {
+        const prevTok = localDiskApiToken;
+        const freshTok = await refreshLocalDiskApiToken();
+        if (freshTok && (freshTok !== prevTok || !prevTok)) {
+            beginRes = await fetch(beginUrl, { method: 'POST', headers: apiFetchHeaders() });
+        }
+    }
+    if (!beginRes.ok) {
+        const reason = await readApiErrorReason(beginRes);
+        const err = new Error(`upload ${kind} begin: HTTP ${beginRes.status}${reason ? ` (${reason})` : ''}`);
+        err.statusCode = beginRes.status;
+        throw err;
+    }
+    const beginData = await beginRes.json();
+    const uploadId = beginData && typeof beginData.uploadId === 'string' ? beginData.uploadId : '';
+    if (!beginData || !beginData.ok || !uploadId) {
+        throw new Error(`upload ${kind}: Invalid begin response`);
+    }
+    try {
+        for (let off = 0; off < blob.size; off += CHUNKED_UPLOAD_SLICE_BYTES) {
+            const slice = blob.slice(off, Math.min(blob.size, off + CHUNKED_UPLOAD_SLICE_BYTES));
+            const chunkRes = await fetch(`/api/custom/file/chunk?uploadId=${encodeURIComponent(uploadId)}`, {
+                method: 'POST',
+                headers: apiFetchHeaders(),
+                body: slice
+            });
+            if (!chunkRes.ok) {
+                const reason = await readApiErrorReason(chunkRes);
+                const err = new Error(`upload ${kind} chunk: HTTP ${chunkRes.status}${reason ? ` (${reason})` : ''}`);
+                err.statusCode = chunkRes.status;
+                throw err;
+            }
+        }
+        const finishRes = await fetch(`/api/custom/file/finish?uploadId=${encodeURIComponent(uploadId)}`, {
+            method: 'POST',
+            headers: apiFetchHeaders()
+        });
+        if (!finishRes.ok) {
+            const reason = await readApiErrorReason(finishRes);
+            const err = new Error(`upload ${kind} finish: HTTP ${finishRes.status}${reason ? ` (${reason})` : ''}`);
+            err.statusCode = finishRes.status;
+            throw err;
+        }
+        const data = await finishRes.json();
+        if (!data || !data.ok || typeof data.path !== 'string' || !data.path) {
+            throw new Error(`upload ${kind}: Invalid finish response`);
+        }
+        return {
+            path: data.path,
+            sha256: typeof data.sha256 === 'string' ? data.sha256 : '',
+            size: Number.isFinite(Number(data.size)) ? Number(data.size) : blob.size,
+            deduplicated: Boolean(data.deduplicated)
+        };
+    } catch (err) {
+        try {
+            await fetch(`/api/custom/file/abort?uploadId=${encodeURIComponent(uploadId)}`, {
+                method: 'POST',
+                headers: apiFetchHeaders()
+            });
+        } catch {}
+        throw err;
+    }
+}
+
 async function uploadFileToDiskServerMeta(kind, fileOrBlob, fileName) {
+    if (typeof Blob !== 'undefined' && fileOrBlob instanceof Blob && fileOrBlob.size > CHUNKED_UPLOAD_THRESHOLD_BYTES) {
+        return uploadFileToDiskServerChunked(kind, fileOrBlob, fileName);
+    }
     const url = `/api/custom/file?kind=${encodeURIComponent(kind)}&name=${encodeURIComponent(fileName || 'file')}`;
     let res = await fetch(url, {
         method: 'POST',
@@ -13601,7 +13676,7 @@ function pickValidCoverBlob(coverFile) {
 function pickValidMvBlob(mvFile) {
     if (!mvFile || !(mvFile instanceof Blob)) return null;
     const mvExt = getFileExtLower(mvFile.name || '');
-    return (MV_EXTENSIONS.includes(mvExt) && mvFile.size <= MAX_MV_BYTES) ? mvFile : null;
+    return (MV_EXTENSIONS.includes(mvExt) && mvFile.size <= getEffectiveMaxMvBytes()) ? mvFile : null;
 }
 
 async function buildSrtMapFromFilesMap(srtFilesMap, fallbackSrtFile = null) {
@@ -13823,8 +13898,9 @@ async function addIdbCustomSongImpl({ audioFile: audioFileArg, coverFile = null,
             if (typeof onError === 'function') onError(t('errUnsupportedVideo', '"$1" is not a supported video format (.webm).').replace('$1', () => audioName));
             return null;
         }
-        if (audioFile.size > MAX_MV_BYTES) {
-            const maxMb = String(Math.round(MAX_MV_BYTES / (1024 * 1024)));
+        const maxMv = getEffectiveMaxMvBytes();
+        if (audioFile.size > maxMv) {
+            const maxMb = String(Math.round(maxMv / (1024 * 1024)));
             if (typeof onError === 'function') onError(t('errVideoTooLarge', '"$1" exceeds max MV video size ($2 MB).').replace('$1', () => audioName).replace('$2', () => maxMb));
             return null;
         }
@@ -15568,8 +15644,9 @@ function validatePickedMediaFile(file, kind) {
         if (!MV_EXTENSIONS.includes(ext)) {
             return { ok: false, error: t('errUnsupportedVideo', '"$1" is not a supported video format (.webm).').replace('$1', () => fileName) };
         }
-        if (file.size > MAX_MV_BYTES) {
-            const maxMb = String(Math.round(MAX_MV_BYTES / (1024 * 1024)));
+        const maxMv = getEffectiveMaxMvBytes();
+        if (file.size > maxMv) {
+            const maxMb = String(Math.round(maxMv / (1024 * 1024)));
             return { ok: false, error: t('errVideoTooLarge', '"$1" exceeds max MV video size ($2 MB).').replace('$1', () => fileName).replace('$2', () => maxMb) };
         }
     }
@@ -16844,7 +16921,8 @@ async function importCustomBackupBundle(file, { applySettings = true } = {}) {
         for (const sRec of (httpBlocked ? [] : manifest.songs)) {
             if (!sRec || typeof sRec !== 'object') { failed++; continue; }
             const mvAsAudio = Boolean(sRec.mvAsAudio);
-            const audioFile = await slicePart(sRec.audio, mvAsAudio ? MAX_MV_BYTES : MAX_AUDIO_BYTES, mvAsAudio ? 'mv' : 'audio');
+            const maxMv = getEffectiveMaxMvBytes();
+            const audioFile = await slicePart(sRec.audio, mvAsAudio ? maxMv : MAX_AUDIO_BYTES, mvAsAudio ? 'mv' : 'audio');
             if (!audioFile) {
                 failed++;
                 if (typeof sRec.sourceKey === 'string' && sRec.sourceKey) failedSongKeys.add(sRec.sourceKey);
@@ -16863,7 +16941,7 @@ async function importCustomBackupBundle(file, { applySettings = true } = {}) {
             }
 
             const coverFile = sRec.cover ? await slicePart(sRec.cover, MAX_IMAGE_BYTES, 'cover') : null;
-            const mvFile = (!mvAsAudio && sRec.mv) ? await slicePart(sRec.mv, MAX_MV_BYTES, 'mv') : null;
+            const mvFile = (!mvAsAudio && sRec.mv) ? await slicePart(sRec.mv, maxMv, 'mv') : null;
             const srtFilesMap = {};
             if (sRec.srtMap && typeof sRec.srtMap === 'object') {
                 for (const lang of SUB_LANGS) {

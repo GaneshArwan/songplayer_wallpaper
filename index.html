@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' blob: data: file:; media-src 'self' blob: file:; connect-src 'self' file:; object-src 'none'; base-uri 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' blob: data: file:; media-src 'self' blob: file:; connect-src 'self' file: http://127.0.0.1:29170; object-src 'none'; base-uri 'none'">
     <title>Custom Song Player Wallpaper</title>
     <link rel="icon" href="data:,">
     <link rel="stylesheet" href="style.css">
@@ -456,6 +456,10 @@
                             <button id="preset-delete-btn" class="preset-btn preset-btn-ghost preset-btn-danger thin-font" type="button" data-i18n="deleteBtn">Delete</button>
                         </div>
                         <div style="flex-grow: 1; min-height: 0.8vh;"></div>
+                        <div id="local-bridge-badge" class="local-bridge-badge thin-font" role="status" aria-live="polite" title="Connected to local SongPlayer companion server (127.0.0.1:29170). Use On-Screen Keyboard to type, or Open from URL for physical keyboard hotkeys.">
+                            <span class="local-bridge-dot" aria-hidden="true"></span>
+                            <span>Local Bridge · Use OSK to type, or Open from URL for hotkeys</span>
+                        </div>
                         <div id="custom-transfer-row" class="settings-btn-pair" style="margin-bottom: 0.55vh;">
                             <button id="export-custom-btn" type="button" class="glass thin-font settings-action-btn settings-action-compact" title="Export custom songs, BGs, settings, presets & playlists (.spbackup)" data-i18n-title="exportCustomTitle"><i class="fas fa-file-export" aria-hidden="true"></i> <span data-i18n="exportCustomBtn">Export</span></button>
                             <button id="import-custom-btn" type="button" class="glass thin-font settings-action-btn settings-action-compact" title="Import custom backup (.spbackup)" data-i18n-title="importCustomTitle"><i class="fas fa-file-import" aria-hidden="true"></i> <span data-i18n="importCustomBtn">Import</span></button>

@@ -3673,3 +3673,38 @@ body.custom-glass-opacity-zero .settings-panel.glass {
 #credit-toast.show {
     opacity: 1;
 }
+
+body.we-no-picker-mode #pl-add-song-btn,
+body.we-no-picker-mode .bg-custom-actions,
+body.we-no-picker-mode #custom-transfer-row {
+    display: none !important;
+}
+
+.local-bridge-badge {
+    display: none;
+    align-items: center;
+    gap: 0.45vw;
+    padding: 0.45vh 0.65vw;
+    margin-bottom: 0.55vh;
+    border-radius: 0.45vw;
+    background: rgba(64, 210, 140, 0.14);
+    border: 1px solid rgba(64, 210, 140, 0.35);
+    color: rgba(235, 255, 245, 0.92);
+    font-size: 0.68vw;
+    line-height: 1.25;
+}
+
+body.we-bridge-mode .local-bridge-badge {
+    display: flex;
+}
+
+.local-bridge-dot {
+    width: 0.42vw;
+    height: 0.42vw;
+    min-width: 6px;
+    min-height: 6px;
+    border-radius: 50%;
+    background: #40d28c;
+    box-shadow: 0 0 6px rgba(64, 210, 140, 0.8);
+    flex-shrink: 0;
+}

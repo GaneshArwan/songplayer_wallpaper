@@ -30,6 +30,8 @@ tests/
 scripts/*
 !scripts/local_server.js
 !scripts/local_setup.js
+!scripts/pick_file.ps1
+!scripts/save_file.ps1
 .github/badges/
 
 # Workspace, agent metadata, environments & caches

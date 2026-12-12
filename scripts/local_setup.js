@@ -19,6 +19,7 @@ const SERVER_SCRIPT = path.join(__dirname, 'local_server.js');
 const CONFIG_PATH = path.join(SCRIPT_DIR, 'local_config.json');
 const HIGH_PRIORITY_TASK_NAME = 'SongPlayerWallpaper_LocalServer';
 const SYSTEM_ROOT = process.env.SystemRoot || 'C:\\Windows';
+const CONHOST_EXE = path.join(SYSTEM_ROOT, 'System32', 'conhost.exe');
 const POWERSHELL_EXE = path.join(SYSTEM_ROOT, 'System32', 'WindowsPowerShell', 'v1.0', 'powershell.exe');
 const SCHTASKS_EXE = path.join(SYSTEM_ROOT, 'System32', 'schtasks.exe');
 const REG_EXE = path.join(SYSTEM_ROOT, 'System32', 'reg.exe');
@@ -1309,6 +1310,27 @@ function quoteWinArg(val) {
     return `"${s.replace(/(\\+)$/, '$1$1')}"`;
 }
 
+function buildHeadlessServerLaunch(nodePath, serverScriptPath, serveRoot, host, port) {
+    const safeNode = sanitizeArgPath(nodePath, 'nodePath');
+    const safeServer = sanitizeArgPath(serverScriptPath, 'serverScriptPath');
+    const safeRoot = sanitizeArgPath(serveRoot, 'serveRoot');
+    const safeHost = String(host).replace(/[^a-zA-Z0-9.:-]/g, '') || HOST;
+    const safePort = Number.isInteger(Number(port)) ? Number(port) : PORT;
+    const nodeArgs = `${quoteWinArg(safeServer)} ${quoteWinArg(safeRoot)} ${safeHost} ${safePort}`;
+    if (process.platform === 'win32' && fs.existsSync(CONHOST_EXE)) {
+        return {
+            executable: CONHOST_EXE,
+            arguments: `--headless ${quoteWinArg(safeNode)} ${nodeArgs}`,
+            workingDirectory: path.dirname(safeNode)
+        };
+    }
+    return {
+        executable: safeNode,
+        arguments: nodeArgs,
+        workingDirectory: path.dirname(safeNode)
+    };
+}
+
 function buildStartupShortcutSpec(
     nodePath,
     serverScriptPath,
@@ -1317,16 +1339,12 @@ function buildStartupShortcutSpec(
     port = PORT,
     lnkPath = getWindowsStartupLnkPath()
 ) {
-    const safeNode = sanitizeArgPath(nodePath, 'nodePath');
-    const safeServer = sanitizeArgPath(serverScriptPath, 'serverScriptPath');
-    const safeRoot = sanitizeArgPath(serveRoot, 'serveRoot');
-    const safeHost = String(host).replace(/[^a-zA-Z0-9.:-]/g, '') || HOST;
-    const safePort = Number.isInteger(Number(port)) ? Number(port) : PORT;
+    const launch = buildHeadlessServerLaunch(nodePath, serverScriptPath, serveRoot, host, port);
     sanitizeArgPath(lnkPath, 'lnkPath');
     return {
-        targetPath: safeNode,
-        arguments: `${quoteWinArg(safeServer)} ${quoteWinArg(safeRoot)} ${safeHost} ${safePort}`,
-        workingDirectory: path.dirname(safeNode)
+        targetPath: launch.executable,
+        arguments: launch.arguments,
+        workingDirectory: launch.workingDirectory
     };
 }
 
@@ -1344,31 +1362,18 @@ function buildHighPriorityTaskScript({
     userId = getCurrentWindowsUserId(),
     startNow = false
 } = {}) {
-    const safeNode = sanitizeArgPath(nodePath, 'nodePath');
-    const safeServer = sanitizeArgPath(serverScript, 'serverScript');
-    const safeRoot = sanitizeArgPath(serveRoot, 'serveRoot');
-    const safeHost = String(host).replace(/[^a-zA-Z0-9.:-]/g, '') || HOST;
-    const safePort = Number.isInteger(Number(port)) ? Number(port) : PORT;
+    const launch = buildHeadlessServerLaunch(nodePath, serverScript, serveRoot, host, port);
     const safeTask = /^[A-Za-z0-9_-]{1,64}$/.test(String(taskName || '')) ? String(taskName) : HIGH_PRIORITY_TASK_NAME;
     const safeUser = String(userId || '').replace(/[\r\n\0"]/g, '').trim() || getCurrentWindowsUserId();
-    const safeNodeDir = path.dirname(safeNode);
-    const nodeArgs = `${quoteWinArg(safeServer)} ${quoteWinArg(safeRoot)} ${safeHost} ${safePort}`;
 
     const lines = [
         `$taskName = ${psSingleQuote(safeTask)}`,
         `$taskUser = ${psSingleQuote(safeUser)}`,
-        `$settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit ([TimeSpan]::Zero) -MultipleInstances IgnoreNew -Priority 4 -RestartCount 3 -RestartInterval (New-TimeSpan -Minutes 1)`,
-        `try {`,
-        `    $action = New-ScheduledTaskAction -Execute ${psSingleQuote(safeNode)} -Argument ${psSingleQuote(nodeArgs)} -WorkingDirectory ${psSingleQuote(safeNodeDir)}`,
-        `    $trigger = New-ScheduledTaskTrigger -AtStartup`,
-        `    $principal = New-ScheduledTaskPrincipal -UserId $taskUser -LogonType S4U -RunLevel Limited`,
-        `    Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $trigger -Principal $principal -Settings $settings -Force -ErrorAction Stop | Out-Null`,
-        `} catch {`,
-        `    $action = New-ScheduledTaskAction -Execute ${psSingleQuote(safeNode)} -Argument ${psSingleQuote(nodeArgs)} -WorkingDirectory ${psSingleQuote(safeNodeDir)}`,
-        `    $trigger = New-ScheduledTaskTrigger -AtLogOn -User $taskUser`,
-        `    $principal = New-ScheduledTaskPrincipal -UserId $taskUser -LogonType Interactive -RunLevel Limited`,
-        `    Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $trigger -Principal $principal -Settings $settings -Force -ErrorAction Stop | Out-Null`,
-        `}`
+        `$settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -Hidden -ExecutionTimeLimit ([TimeSpan]::Zero) -MultipleInstances IgnoreNew -Priority 4 -RestartCount 3 -RestartInterval (New-TimeSpan -Minutes 1)`,
+        `$action = New-ScheduledTaskAction -Execute ${psSingleQuote(launch.executable)} -Argument ${psSingleQuote(launch.arguments)} -WorkingDirectory ${psSingleQuote(launch.workingDirectory)}`,
+        `$trigger = New-ScheduledTaskTrigger -AtLogOn -User $taskUser`,
+        `$principal = New-ScheduledTaskPrincipal -UserId $taskUser -LogonType Interactive -RunLevel Limited`,
+        `Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $trigger -Principal $principal -Settings $settings -Force -ErrorAction Stop | Out-Null`
     ];
     if (startNow) {
         lines.unshift(buildStopServerPsCommand());

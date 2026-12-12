@@ -5488,6 +5488,9 @@ async function bootApp() {
         }
         isAppInitialized = true;
         window.isAppInitialized = true;
+        if (!isHttpOrigin() && typeof document !== 'undefined' && document.body && !localBridgeConnected) {
+            document.body.classList.add('we-no-picker-mode');
+        }
         earlyVolumeBuffered = false;
         extractAudioDurations().then((updated) => {
             if (updated && typeof renderPlaylist === 'function') renderPlaylist();
@@ -8970,6 +8973,9 @@ settingsBtn?.addEventListener('click', (e) => {
     settingsBtn.classList.toggle('active', isOpen);
     settingsBtn.setAttribute('aria-expanded', String(isOpen));
     if (isOpen) {
+        if (!isHttpOrigin() && !localBridgeConnected && typeof probeLocalServerBridge === 'function') {
+            probeLocalServerBridge();
+        }
         playlistWidget?.classList.remove('show');
         closePlaylistDropdown();
         closePlaylistSearchOsk();
@@ -9076,6 +9082,9 @@ const togglePlaylistDrawer = () => {
     const isShown = playlistWidget?.classList.toggle('show');
     coverWrapper?.setAttribute('aria-expanded', String(Boolean(isShown)));
     if (isShown) {
+        if (!isHttpOrigin() && !localBridgeConnected && typeof probeLocalServerBridge === 'function') {
+            probeLocalServerBridge();
+        }
         if (settingsWidget?.classList.contains('show')) {
             settingsWidget.classList.remove('show');
             settingsBtn?.classList.remove('active');
@@ -15038,6 +15047,262 @@ if (typeof window !== 'undefined' && typeof window.addEventListener === 'functio
     window.addEventListener('blur', clearAllDropHovers);
 }
 
+const LOCAL_BRIDGE_BASE = 'http://127.0.0.1:29170';
+const LOCAL_BRIDGE_PROBE_COOLDOWN_MS = 15000;
+let localBridgeToken = '';
+let localBridgeConnected = false;
+let localBridgeLastProbeAt = 0;
+
+async function probeLocalServerBridge(force = false) {
+    if (isHttpOrigin()) {
+        localBridgeConnected = false;
+        if (typeof document !== 'undefined' && document.body) {
+            document.body.classList.remove('we-no-picker-mode', 'we-bridge-mode');
+        }
+        return true;
+    }
+    if (typeof document !== 'undefined' && document.body && !localBridgeConnected) {
+        document.body.classList.add('we-no-picker-mode');
+    }
+    if (!force && !localBridgeConnected && localBridgeLastProbeAt && (Date.now() - localBridgeLastProbeAt) < LOCAL_BRIDGE_PROBE_COOLDOWN_MS) {
+        return false;
+    }
+    try {
+        const res = await fetch(`${LOCAL_BRIDGE_BASE}/api/local/bridge-hello`, {
+            method: 'GET',
+            cache: 'no-store'
+        });
+        if (res.ok) {
+            const data = await res.json();
+            if (data && data.ok && typeof data.token === 'string' && data.token) {
+                localBridgeToken = data.token;
+                localBridgeConnected = true;
+                localBridgeLastProbeAt = 0;
+                if (typeof document !== 'undefined' && document.body) {
+                    document.body.classList.remove('we-no-picker-mode');
+                    document.body.classList.add('we-bridge-mode');
+                }
+                return true;
+            }
+        }
+    } catch {}
+    localBridgeToken = '';
+    localBridgeConnected = false;
+    localBridgeLastProbeAt = Date.now();
+    if (typeof document !== 'undefined' && document.body) {
+        document.body.classList.add('we-no-picker-mode');
+        document.body.classList.remove('we-bridge-mode');
+    }
+    return false;
+}
+
+const LOCAL_PICK_KIND_MAP = Object.freeze({
+    'bg-file-input': { kind: 'bg', multiple: true },
+    'import-custom-file-input': { kind: 'backup', multiple: false },
+    'add-song-audio-input': { kind: 'audio', multiple: false },
+    'add-song-cover-input': { kind: 'cover', multiple: false },
+    'add-song-mv-input': { kind: 'mv', multiple: false },
+    'add-song-default-bg-input': { kind: 'cover', multiple: false },
+    'add-song-srt-input': { kind: 'subtitle', multiple: true }
+});
+let isLocalServerPickerBusy = false;
+
+async function applyPickedInputFiles(inputEl, rawFiles) {
+    const files = Array.from(rawFiles || []).filter(Boolean);
+    if (!inputEl || files.length === 0) return;
+    switch (inputEl.id) {
+        case 'bg-file-input':
+            await addIdbCustomBgFiles(files);
+            break;
+        case 'import-custom-file-input':
+            if (typeof handlePickedBackupFile === 'function') {
+                await handlePickedBackupFile(files[0]);
+            }
+            break;
+        case 'add-song-audio-input': {
+            const file = files[0];
+            setAddSongSrtError('');
+            const check = validatePickedMediaFile(file, 'audio');
+            if (!check.ok) {
+                setAddSongSrtError(check.error);
+                updateAddSongFormUI();
+                return;
+            }
+            pendingAddSongFiles.audio = file;
+            if (addSongTitleInput && !addSongTitleInput.value.trim()) {
+                addSongTitleInput.value = stripFileExt(file.name).slice(0, 80);
+            }
+            updateAddSongFormUI();
+            break;
+        }
+        case 'add-song-cover-input': {
+            const file = files[0];
+            setAddSongSrtError('');
+            const check = validatePickedMediaFile(file, 'cover');
+            if (!check.ok) {
+                setAddSongSrtError(check.error);
+                updateAddSongFormUI();
+                return;
+            }
+            pendingAddSongFiles.cover = file;
+            pendingAddSongFiles.removeCover = false;
+            updateAddSongFormUI();
+            break;
+        }
+        case 'add-song-mv-input': {
+            const file = files[0];
+            setAddSongSrtError('');
+            const check = validatePickedMediaFile(file, 'mv');
+            if (!check.ok) {
+                setAddSongSrtError(check.error);
+                updateAddSongFormUI();
+                return;
+            }
+            pendingAddSongFiles.mv = file;
+            pendingAddSongFiles.removeMv = false;
+            if (!pendingAddSongFiles.audio && addSongTitleInput && !addSongTitleInput.value.trim()) {
+                addSongTitleInput.value = stripFileExt(file.name).slice(0, 80);
+            }
+            updateAddSongFormUI();
+            break;
+        }
+        case 'add-song-default-bg-input': {
+            const file = files[0];
+            setAddSongSrtError('');
+            const check = validatePickedMediaFile(file, 'cover');
+            if (!check.ok) {
+                setAddSongSrtError(check.error);
+                return;
+            }
+            pendingAddSongFiles.defaultBgFile = file;
+            pendingAddSongFiles.removeDefaultBg = false;
+            updateAddSongFormUI();
+            break;
+        }
+        case 'add-song-srt-input':
+            await attachPendingSrtFiles(files);
+            break;
+        default:
+            break;
+    }
+}
+
+async function tryOpenLocalServerFilePicker(inputEl) {
+    if (!inputEl?.id || isLocalServerPickerBusy) return false;
+    const spec = LOCAL_PICK_KIND_MAP[inputEl.id];
+    if (!spec) return false;
+    const useHttpLocal = isHttpOrigin() && localDiskApiAvailable;
+    const useBridge = !isHttpOrigin() && (localBridgeConnected || await probeLocalServerBridge(true));
+    if (!useHttpLocal && !useBridge) return false;
+    const base = useBridge ? LOCAL_BRIDGE_BASE : '';
+    const getHeaders = () => (useBridge
+        ? { 'X-SongPlayer-Request': '1', ...(localBridgeToken ? { 'X-SongPlayer-Token': localBridgeToken } : {}) }
+        : apiFetchHeaders());
+    isLocalServerPickerBusy = true;
+    try {
+        if (useHttpLocal && !localDiskApiToken) await refreshLocalDiskApiToken();
+        const url = `${base}/api/local/pick-file?kind=${encodeURIComponent(spec.kind)}&multiple=${spec.multiple ? '1' : '0'}`;
+        let res = await fetch(url, { method: 'POST', headers: getHeaders() });
+        if (res.status === 403) {
+            if (useBridge) {
+                if (await probeLocalServerBridge(true)) {
+                    res = await fetch(url, { method: 'POST', headers: getHeaders() });
+                }
+            } else {
+                const prevTok = localDiskApiToken;
+                const freshTok = await refreshLocalDiskApiToken();
+                if (freshTok && freshTok !== prevTok) {
+                    res = await fetch(url, { method: 'POST', headers: getHeaders() });
+                }
+            }
+        }
+        if (res.status === 409 || res.status === 429) return true;
+        if (!res.ok) return false;
+        const data = await res.json();
+        if (!data || !data.ok) return false;
+        if (data.cancelled || !Array.isArray(data.files) || data.files.length === 0) return true;
+        const pickedFiles = [];
+        for (const item of data.files) {
+            if (!item?.token || !item?.name) continue;
+            const fRes = await fetch(`${base}/api/local/picked?token=${encodeURIComponent(item.token)}`, {
+                headers: getHeaders()
+            });
+            if (!fRes.ok) continue;
+            const blob = await fRes.blob();
+            pickedFiles.push(new File([blob], item.name, { type: item.mime || blob.type || 'application/octet-stream' }));
+        }
+        if (pickedFiles.length > 0) {
+            await applyPickedInputFiles(inputEl, pickedFiles);
+        }
+        return true;
+    } catch {
+        return false;
+    } finally {
+        isLocalServerPickerBusy = false;
+    }
+}
+
+async function trySaveBackupViaLocalServer(bundleBlob, fileName) {
+    if (!(bundleBlob instanceof Blob) || isLocalServerPickerBusy) {
+        return { handled: false, saved: false, cancelled: false };
+    }
+    const useHttpLocal = isHttpOrigin() && localDiskApiAvailable;
+    const useBridge = !isHttpOrigin() && (localBridgeConnected || await probeLocalServerBridge(true));
+    if (!useHttpLocal && !useBridge) {
+        return { handled: false, saved: false, cancelled: false };
+    }
+    const base = useBridge ? LOCAL_BRIDGE_BASE : '';
+    const getHeaders = () => ({
+        'Content-Type': 'application/octet-stream',
+        ...(useBridge
+            ? { 'X-SongPlayer-Request': '1', ...(localBridgeToken ? { 'X-SongPlayer-Token': localBridgeToken } : {}) }
+            : apiFetchHeaders())
+    });
+    isLocalServerPickerBusy = true;
+    try {
+        if (useHttpLocal && !localDiskApiToken) await refreshLocalDiskApiToken();
+        const url = `${base}/api/local/save-backup?name=${encodeURIComponent(fileName || 'songplayer-custom-backup.spbackup')}`;
+        let res = await fetch(url, { method: 'POST', headers: getHeaders(), body: bundleBlob });
+        if (res.status === 403) {
+            if (useBridge) {
+                if (await probeLocalServerBridge(true)) {
+                    res = await fetch(url, { method: 'POST', headers: getHeaders(), body: bundleBlob });
+                }
+            } else {
+                const prevTok = localDiskApiToken;
+                const freshTok = await refreshLocalDiskApiToken();
+                if (freshTok && freshTok !== prevTok) {
+                    res = await fetch(url, { method: 'POST', headers: getHeaders(), body: bundleBlob });
+                }
+            }
+        }
+        if (res.status === 409 || res.status === 429) {
+            return { handled: true, saved: false, cancelled: true };
+        }
+        if (!res.ok) {
+            return { handled: false, saved: false, cancelled: false };
+        }
+        const data = await res.json();
+        if (!data || !data.ok) {
+            return { handled: false, saved: false, cancelled: false };
+        }
+        if (data.cancelled) {
+            return { handled: true, saved: false, cancelled: true };
+        }
+        return {
+            handled: true,
+            saved: true,
+            cancelled: false,
+            filename: typeof data.filename === 'string' ? data.filename : '',
+            path: typeof data.path === 'string' ? data.path : ''
+        };
+    } catch {
+        return { handled: false, saved: false, cancelled: false };
+    } finally {
+        isLocalServerPickerBusy = false;
+    }
+}
+
 let filePickerGuardCleanup = null;
 function watchFilePickerBlocked(inputEl, anchorEl, timeoutMs = 750) {
     if (typeof filePickerGuardCleanup === 'function') {
@@ -15047,8 +15312,11 @@ function watchFilePickerBlocked(inputEl, anchorEl, timeoutMs = 750) {
     const startedAt = typeof performance !== 'undefined' ? performance.now() : Date.now();
     let settled = false;
     let blurred = false;
-    const triggerBlockedNotice = () => {
+    const triggerBlockedNotice = async () => {
         cleanup();
+        if (await tryOpenLocalServerFilePicker(inputEl)) {
+            return;
+        }
         const proto = window.location?.protocol || '';
         const isHttp = proto === 'http:' || proto === 'https:';
         const msg = isHttp
@@ -16055,11 +16323,40 @@ async function exportCustomBackupBundle({ returnBlob = false } = {}) {
             };
         }
 
+        const stamp = new Date().toISOString().slice(0, 10).replace(/-/g, '');
+        const fileName = `songplayer-custom-backup-${stamp}.spbackup`;
+        const isWeEnv = !isHttpOrigin()
+            || typeof window.wallpaperRegisterAudioListener === 'function'
+            || typeof window.wallpaperRegisterMediaPropertiesListener === 'function';
+
+        if (isWeEnv) {
+            const savedViaLocal = await trySaveBackupViaLocalServer(bundleBlob, fileName);
+            if (savedViaLocal.handled) {
+                if (savedViaLocal.cancelled) {
+                    return { ok: false, cancelled: true };
+                }
+                if (savedViaLocal.saved) {
+                    if (typeof showUploadToast === 'function') {
+                        const baseMsg = t('exportCustomDone', 'Exported $1 song(s), $2 BG(s), $3 preset(s), $4 playlist(s).')
+                            .replace('$1', () => String(manifest.songs.length))
+                            .replace('$2', () => String(manifest.bgs.length))
+                            .replace('$3', () => String(presetCount))
+                            .replace('$4', () => String(playlistCount));
+                        showUploadToast(savedViaLocal.filename ? `${baseMsg} (${savedViaLocal.filename})` : baseMsg);
+                    }
+                    return { ok: true, songCount: manifest.songs.length, bgCount: manifest.bgs.length, presetCount, playlistCount, path: savedViaLocal.path };
+                }
+            }
+            if (typeof showUploadToast === 'function') {
+                showUploadToast(t('exportBlockedWe', 'Wallpaper Engine blocks browser downloads. Start Run_SongPlayer.bat or export in Chrome/Edge.'), null, 5500);
+            }
+            return { ok: false, blocked: true };
+        }
+
         const url = URL.createObjectURL(bundleBlob);
         const a = document.createElement('a');
-        const stamp = new Date().toISOString().slice(0, 10).replace(/-/g, '');
         a.href = url;
-        a.download = `songplayer-custom-backup-${stamp}.spbackup`;
+        a.download = fileName;
         document.body.appendChild(a);
         a.click();
         a.remove();
@@ -16587,9 +16884,7 @@ importCustomBtn?.addEventListener('click', (e) => {
     importCustomFileInput?.click();
 });
 
-importCustomFileInput?.addEventListener('change', async (e) => {
-    const file = e.target?.files?.[0] || null;
-    e.target.value = '';
+async function handlePickedBackupFile(file) {
     if (!file || isCustomTransferBusy) return;
     const manifest = await peekCustomBackupManifest(file);
     if (!manifest) {
@@ -16627,4 +16922,10 @@ importCustomFileInput?.addEventListener('change', async (e) => {
     if (confirmed) {
         await importCustomBackupBundle(file, { applySettings: getLastConfirmOptionChecked() });
     }
+}
+
+importCustomFileInput?.addEventListener('change', async (e) => {
+    const file = e.target?.files?.[0] || null;
+    e.target.value = '';
+    await handlePickedBackupFile(file);
 });

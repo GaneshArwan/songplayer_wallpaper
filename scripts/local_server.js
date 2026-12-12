@@ -7,7 +7,7 @@ const fs = require('fs');
 const path = require('path');
 const os = require('os');
 const crypto = require('crypto');
-const { execFileSync } = require('child_process');
+const { execFile, execFileSync } = require('child_process');
 
 const root = path.resolve(process.argv[2] || process.cwd());
 const rawHost = String(process.argv[3] || '127.0.0.1').trim();
@@ -26,6 +26,7 @@ if (!Number.isInteger(port) || port < 1 || port > 65535) {
 const configPath = path.resolve(__dirname, '..', 'local_config.json');
 const SYSTEM_ROOT = process.env.SystemRoot || 'C:\\Windows';
 const SCHTASKS_EXE = path.join(SYSTEM_ROOT, 'System32', 'schtasks.exe');
+const POWERSHELL_EXE = path.join(SYSTEM_ROOT, 'System32', 'WindowsPowerShell', 'v1.0', 'powershell.exe');
 const MAX_URL_LENGTH = 2048;
 const MAX_CONFIG_BYTES = 65536;
 const MAX_CUSTOM_MANIFEST_BYTES = 4 * 1024 * 1024;
@@ -98,6 +99,33 @@ const MEDIA_DIRS_EXTS = Object.freeze({
     subtitle: UPLOAD_RULES.subtitle.exts
 });
 const SUB_LANGS_SET = new Set(['ja', 'romaji', 'en', 'ko', 'zh', 'id']);
+const PICK_FILTERS = Object.freeze({
+    bg:       { filter: 'Images (*.png;*.jpg;*.jpeg;*.webp;*.gif;*.avif;*.bmp)|*.png;*.jpg;*.jpeg;*.webp;*.gif;*.avif;*.bmp', exts: UPLOAD_RULES.bg.exts, maxBytes: UPLOAD_RULES.bg.maxBytes },
+    cover:    { filter: 'Images (*.png;*.jpg;*.jpeg;*.webp;*.gif;*.avif;*.bmp)|*.png;*.jpg;*.jpeg;*.webp;*.gif;*.avif;*.bmp', exts: UPLOAD_RULES.cover.exts, maxBytes: UPLOAD_RULES.cover.maxBytes },
+    audio:    { filter: 'Audio (*.mp3;*.flac;*.wav;*.ogg;*.m4a;*.aac;*.opus)|*.mp3;*.flac;*.wav;*.ogg;*.m4a;*.aac;*.opus', exts: UPLOAD_RULES.audio.exts, maxBytes: UPLOAD_RULES.audio.maxBytes },
+    mv:       { filter: 'Video (*.webm)|*.webm', exts: UPLOAD_RULES.mv.exts, maxBytes: UPLOAD_RULES.mv.maxBytes },
+    subtitle: { filter: 'Subtitles (*.srt;*.lrc;*.ass)|*.srt;*.lrc;*.ass', exts: UPLOAD_RULES.subtitle.exts, maxBytes: UPLOAD_RULES.subtitle.maxBytes },
+    backup:   { filter: 'SongPlayer Backup (*.spbackup)|*.spbackup', exts: new Set(['.spbackup']), maxBytes: 512 * 1024 * 1024 }
+});
+const PICK_FILE_PS1 = path.resolve(__dirname, 'pick_file.ps1');
+const SAVE_FILE_PS1 = path.resolve(__dirname, 'save_file.ps1');
+const MAX_SAVE_BACKUP_BYTES = 1536 * 1024 * 1024;
+const PICKED_TOKEN_TTL_MS = 60000;
+const NATIVE_PICKER_COOLDOWN_MS = 1500;
+const pickedFilesMap = new Map();
+let isNativePickerOpen = false;
+let lastNativePickerClosedAt = 0;
+function prunePickedFilesMap() {
+    const now = Date.now();
+    for (const [tok, entry] of pickedFilesMap.entries()) {
+        if (!entry || now - entry.createdAt > PICKED_TOKEN_TTL_MS) pickedFilesMap.delete(tok);
+    }
+    while (pickedFilesMap.size > 24) {
+        const oldest = pickedFilesMap.keys().next().value;
+        if (!oldest) break;
+        pickedFilesMap.delete(oldest);
+    }
+}
 let manifestMutex = Promise.resolve();
 function withManifestLock(fn) {
     const run = manifestMutex.then(() => fn(), () => fn());
@@ -507,9 +535,28 @@ function hasValidApiToken(req) {
         return false;
     }
 }
-function sendApiError(res, status, reason = '', closeSocketReq = null) {
+function isAllowedBridgeOrigin(req, reqPath = '') {
+    if (!reqPath.startsWith('/api/local/')) return false;
+    const origin = req.headers.origin !== undefined ? String(req.headers.origin).trim().toLowerCase() : '';
+    const secFetch = String(req.headers['sec-fetch-site'] || '').trim().toLowerCase();
+    if (origin !== 'null') return false;
+    return !secFetch || secFetch === 'none' || secFetch === 'cross-site';
+}
+function getBridgeCorsHeaders(req, reqPath = '') {
+    if (isAllowedBridgeOrigin(req, reqPath)) {
+        return {
+            'Access-Control-Allow-Origin': 'null',
+            'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
+            'Access-Control-Allow-Headers': 'X-SongPlayer-Request, X-SongPlayer-Token, Content-Type',
+            'Vary': 'Origin'
+        };
+    }
+    return {};
+}
+function sendApiError(res, status, reason = '', closeSocketReq = null, extraHeaders = null) {
     if (res.destroyed || res.writableEnded) return;
-    const headers = status === 413 ? { ...SECURITY_HEADERS, Connection: 'close' } : { ...SECURITY_HEADERS };
+    const base = status === 413 ? { ...SECURITY_HEADERS, Connection: 'close' } : { ...SECURITY_HEADERS };
+    const headers = extraHeaders ? { ...base, ...extraHeaders } : base;
     let body = undefined;
     if (reason) {
         body = JSON.stringify({ ok: false, error: reason });
@@ -526,35 +573,37 @@ function sendApiError(res, status, reason = '', closeSocketReq = null) {
         }
     });
 }
-function verifyApiCsrf(req, res) {
+function verifyApiCsrf(req, res, reqPath = '') {
+    const cors = getBridgeCorsHeaders(req, reqPath);
     if (String(req.headers['x-songplayer-request'] || '') !== '1') {
-        sendApiError(res, 403, 'csrf_header');
+        sendApiError(res, 403, 'csrf_header', null, cors);
         return false;
     }
     const secFetch = String(req.headers['sec-fetch-site'] || '').trim().toLowerCase();
-    if (secFetch && secFetch !== 'same-origin' && secFetch !== 'none') {
-        sendApiError(res, 403, 'csrf_sec_fetch');
+    if (secFetch && secFetch !== 'same-origin' && secFetch !== 'none' && !isAllowedBridgeOrigin(req, reqPath)) {
+        sendApiError(res, 403, 'csrf_sec_fetch', null, cors);
         return false;
     }
     const reqOrigin = req.headers.origin !== undefined ? String(req.headers.origin).trim().toLowerCase() : '';
     if (!ALLOWED_ORIGINS.has(reqOrigin)) {
         if (reqOrigin === '' || reqOrigin === 'null') {
             if (!hasValidApiToken(req)) {
-                sendApiError(res, 403, reqOrigin === '' ? 'csrf_no_origin_no_token' : 'csrf_null_origin_no_token');
+                sendApiError(res, 403, reqOrigin === '' ? 'csrf_no_origin_no_token' : 'csrf_null_origin_no_token', null, cors);
                 return false;
             }
         } else {
-            sendApiError(res, 403, 'csrf_origin');
+            sendApiError(res, 403, 'csrf_origin', null, cors);
             return false;
         }
     }
     return true;
 }
-function sendJson(res, status, obj) {
+function sendJson(res, status, obj, extraHeaders = null) {
     if (res.destroyed || res.writableEnded) return;
     const body = JSON.stringify(obj);
     res.writeHead(status, {
         ...SECURITY_HEADERS,
+        ...(extraHeaders || {}),
         'Content-Type': 'application/json; charset=utf-8',
         'Cache-Control': 'no-store',
         'X-SongPlayer-Server': '1',
@@ -639,9 +688,263 @@ function verifyUploadedFileExists(relPath, expectedDir) {
     }
 }
 function handleCustomApiRequest(req, res, reqPath, rawQuery) {
-    if (!verifyApiCsrf(req, res)) return;
+    const corsHeaders = getBridgeCorsHeaders(req, reqPath);
+    if (req.method === 'OPTIONS' && reqPath.startsWith('/api/local/')) {
+        const reqOrigin = req.headers.origin !== undefined ? String(req.headers.origin).trim().toLowerCase() : '';
+        const secFetch = String(req.headers['sec-fetch-site'] || '').trim().toLowerCase();
+        if (isAllowedBridgeOrigin(req, reqPath) || ((ALLOWED_ORIGINS.has(reqOrigin) || reqOrigin === '') && (!secFetch || secFetch === 'same-origin' || secFetch === 'none'))) {
+            res.writeHead(204, { ...SECURITY_HEADERS, ...corsHeaders, 'Cache-Control': 'no-store' });
+            return res.end();
+        }
+        return sendApiError(res, 403, 'csrf_preflight');
+    }
+    if (reqPath === '/api/local/bridge-hello') {
+        if (req.method !== 'GET') {
+            res.writeHead(405, { ...SECURITY_HEADERS, ...corsHeaders, Allow: 'GET' });
+            return res.end();
+        }
+        const secFetch = String(req.headers['sec-fetch-site'] || '').trim().toLowerCase();
+        if (secFetch && secFetch !== 'same-origin' && secFetch !== 'none' && !isAllowedBridgeOrigin(req, reqPath)) {
+            return sendApiError(res, 403, 'csrf_sec_fetch', null, corsHeaders);
+        }
+        const reqOrigin = req.headers.origin !== undefined ? String(req.headers.origin).trim().toLowerCase() : '';
+        if (!ALLOWED_ORIGINS.has(reqOrigin) && reqOrigin !== 'null' && reqOrigin !== '') {
+            return sendApiError(res, 403, 'csrf_origin', null, corsHeaders);
+        }
+        return sendJson(res, 200, { ok: true, token: API_TOKEN }, corsHeaders);
+    }
+    if (!verifyApiCsrf(req, res, reqPath)) return;
     const params = new URLSearchParams(rawQuery || '');
-    const failEmpty = (status, reason = '') => sendApiError(res, status, reason, req);
+    const failEmpty = (status, reason = '') => sendApiError(res, status, reason, req, corsHeaders);
+
+    if (reqPath === '/api/local/pick-file') {
+        if (req.method !== 'POST') {
+            res.writeHead(405, { ...SECURITY_HEADERS, ...corsHeaders, Allow: 'POST' });
+            return res.end();
+        }
+        if (process.platform !== 'win32') return failEmpty(501, 'unsupported_platform');
+        const kind = String(params.get('kind') || '').trim().toLowerCase();
+        const rule = Object.prototype.hasOwnProperty.call(PICK_FILTERS, kind) ? PICK_FILTERS[kind] : null;
+        if (!rule) return failEmpty(400, 'invalid_kind');
+        if (isNativePickerOpen) return failEmpty(409, 'picker_already_open');
+        if (lastNativePickerClosedAt && (Date.now() - lastNativePickerClosedAt) < NATIVE_PICKER_COOLDOWN_MS) {
+            return failEmpty(429, 'picker_cooldown');
+        }
+        const multiple = params.get('multiple') === '1';
+        isNativePickerOpen = true;
+        execFile(POWERSHELL_EXE, [
+            '-NoProfile',
+            '-NonInteractive',
+            '-STA',
+            '-File', PICK_FILE_PS1,
+            '-Filter', rule.filter,
+            '-Multiple', multiple ? '1' : '0'
+        ], {
+            windowsHide: false,
+            timeout: 300000,
+            maxBuffer: 1024 * 1024
+        }, (err, stdout) => {
+            isNativePickerOpen = false;
+            lastNativePickerClosedAt = Date.now();
+            if (err) {
+                logServerError('local.pick_file', err);
+                return failEmpty(500, 'picker_failed');
+            }
+            const raw = String(stdout || '').trim();
+            if (!raw) return sendJson(res, 200, { ok: true, cancelled: true, files: [] }, corsHeaders);
+            let selected = [];
+            try {
+                const parsed = JSON.parse(raw);
+                selected = Array.isArray(parsed) ? parsed : (typeof parsed === 'string' ? [parsed] : []);
+            } catch {
+                return failEmpty(500, 'picker_parse_error');
+            }
+            prunePickedFilesMap();
+            const outFiles = [];
+            for (const fp of selected.slice(0, multiple ? 20 : 1)) {
+                if (typeof fp !== 'string' || !fp.trim()) continue;
+                try {
+                    const st = fs.lstatSync(fp);
+                    if (st.isSymbolicLink() || !st.isFile() || st.size <= 0 || st.size > rule.maxBytes) continue;
+                    const ext = path.extname(fp).toLowerCase();
+                    if (!rule.exts.has(ext)) continue;
+                    const tok = crypto.randomBytes(24).toString('hex');
+                    const name = path.basename(fp);
+                    const mime = MIME_TYPES[ext] || 'application/octet-stream';
+                    pickedFilesMap.set(tok, { filePath: fp, name, size: st.size, mime, createdAt: Date.now() });
+                    outFiles.push({ token: tok, name, size: st.size, mime });
+                } catch {}
+            }
+            return sendJson(res, 200, { ok: true, cancelled: outFiles.length === 0, files: outFiles }, corsHeaders);
+        });
+        return;
+    }
+
+    if (reqPath === '/api/local/picked') {
+        if (req.method !== 'GET') {
+            res.writeHead(405, { ...SECURITY_HEADERS, ...corsHeaders, Allow: 'GET' });
+            return res.end();
+        }
+        const tok = String(params.get('token') || '').trim();
+        if (!/^[a-f0-9]{48}$/.test(tok)) return failEmpty(400, 'invalid_token');
+        prunePickedFilesMap();
+        const entry = pickedFilesMap.get(tok);
+        if (!entry) return failEmpty(404, 'token_not_found');
+        pickedFilesMap.delete(tok);
+        try {
+            const st = fs.lstatSync(entry.filePath);
+            if (st.isSymbolicLink() || !st.isFile() || st.size !== entry.size) {
+                return failEmpty(404, 'file_unavailable');
+            }
+            res.writeHead(200, {
+                ...SECURITY_HEADERS,
+                ...corsHeaders,
+                'Content-Type': entry.mime,
+                'Content-Length': st.size,
+                'Cache-Control': 'no-store',
+                'X-SongPlayer-Server': '1',
+                'X-SongPlayer-Disk-Api': '1'
+            });
+            const rs = fs.createReadStream(entry.filePath);
+            rs.on('error', () => { try { res.destroy(); } catch {} });
+            return rs.pipe(res);
+        } catch {
+            return failEmpty(404, 'file_unavailable');
+        }
+    }
+
+    if (reqPath === '/api/local/save-backup') {
+        if (req.method !== 'POST') {
+            res.writeHead(405, { ...SECURITY_HEADERS, ...corsHeaders, Allow: 'POST' });
+            return res.end();
+        }
+        if (process.platform !== 'win32') return failEmpty(501, 'unsupported_platform');
+        if (isNativePickerOpen) return failEmpty(409, 'picker_already_open');
+        if (lastNativePickerClosedAt && (Date.now() - lastNativePickerClosedAt) < NATIVE_PICKER_COOLDOWN_MS) {
+            return failEmpty(429, 'picker_cooldown');
+        }
+        const cl = Number(req.headers['content-length'] || 0);
+        if (Number.isFinite(cl) && cl > MAX_SAVE_BACKUP_BYTES) return failEmpty(413, 'too_large');
+        const rawName = String(params.get('name') || 'songplayer-custom-backup.spbackup').trim();
+        const safeStem = sanitizeMediaFileStem(rawName.replace(/\.spbackup$/i, ''), 'songplayer-custom-backup');
+        const defaultName = `${safeStem}.spbackup`;
+        const tmpPath = path.join(os.tmpdir(), `.spbk-save-${crypto.randomBytes(8).toString('hex')}.tmp`);
+        const cleanupTmp = () => { try { fs.unlinkSync(tmpPath); } catch {} };
+        const ws = fs.createWriteStream(tmpPath);
+        let received = 0;
+        let headBuf = Buffer.alloc(0);
+        let aborted = false;
+        isNativePickerOpen = true;
+
+        const failSave = (status, reason) => {
+            if (aborted) return;
+            aborted = true;
+            isNativePickerOpen = false;
+            lastNativePickerClosedAt = Date.now();
+            try { ws.destroy(); } catch {}
+            cleanupTmp();
+            return failEmpty(status, reason);
+        };
+
+        ws.on('error', () => failSave(500, 'save_tmp_failed'));
+        req.on('aborted', () => {
+            if (aborted) return;
+            aborted = true;
+            isNativePickerOpen = false;
+            lastNativePickerClosedAt = Date.now();
+            try { ws.destroy(); } catch {}
+            cleanupTmp();
+        });
+        req.on('error', () => failSave(500, 'save_stream_error'));
+        req.on('data', (chunk) => {
+            if (aborted) return;
+            received += chunk.length;
+            if (received > MAX_SAVE_BACKUP_BYTES) {
+                return failSave(413, 'too_large');
+            }
+            if (headBuf.length < 8) {
+                headBuf = Buffer.concat([headBuf, chunk.subarray(0, 8 - headBuf.length)]);
+            }
+            if (!ws.write(chunk)) {
+                req.pause();
+                ws.once('drain', () => { if (!aborted) req.resume(); });
+            }
+        });
+        req.on('end', () => {
+            if (aborted) return;
+            ws.end(() => {
+                if (aborted) return;
+                if (received < 12 || headBuf.toString('ascii', 0, 8) !== 'SPBK0001') {
+                    return failSave(400, 'invalid_backup_header');
+                }
+                const downloadsDir = path.join(os.homedir(), 'Downloads');
+                execFile(POWERSHELL_EXE, [
+                    '-NoProfile',
+                    '-NonInteractive',
+                    '-STA',
+                    '-File', SAVE_FILE_PS1,
+                    '-DefaultName', defaultName,
+                    '-InitialDir', downloadsDir
+                ], {
+                    windowsHide: false,
+                    timeout: 300000,
+                    maxBuffer: 256 * 1024
+                }, (err, stdout) => {
+                    isNativePickerOpen = false;
+                    lastNativePickerClosedAt = Date.now();
+                    if (err) {
+                        cleanupTmp();
+                        logServerError('local.save_backup', err);
+                        return failEmpty(500, 'save_dialog_failed');
+                    }
+                    const raw = String(stdout || '').trim();
+                    if (!raw) {
+                        cleanupTmp();
+                        return sendJson(res, 200, { ok: true, cancelled: true }, corsHeaders);
+                    }
+                    let destPath = '';
+                    try {
+                        const parsed = JSON.parse(raw);
+                        destPath = typeof parsed === 'string' ? parsed.trim() : '';
+                    } catch {
+                        cleanupTmp();
+                        return failEmpty(500, 'save_parse_error');
+                    }
+                    if (!destPath) {
+                        cleanupTmp();
+                        return sendJson(res, 200, { ok: true, cancelled: true }, corsHeaders);
+                    }
+                    if (!destPath.toLowerCase().endsWith('.spbackup')) {
+                        destPath += '.spbackup';
+                    }
+                    try {
+                        try {
+                            renameSyncWithRetry(tmpPath, destPath);
+                        } catch (mvErr) {
+                            if (mvErr && mvErr.code === 'EXDEV') {
+                                fs.copyFileSync(tmpPath, destPath);
+                                cleanupTmp();
+                            } else {
+                                throw mvErr;
+                            }
+                        }
+                        return sendJson(res, 200, {
+                            ok: true,
+                            cancelled: false,
+                            filename: path.basename(destPath),
+                            path: destPath,
+                            size: received
+                        }, corsHeaders);
+                    } catch (wrErr) {
+                        cleanupTmp();
+                        logServerError('local.save_backup.write', wrErr);
+                        return failEmpty(500, 'save_write_failed');
+                    }
+                });
+            });
+        });
+        return;
+    }
 
     if (reqPath === '/api/custom/file') {
         if (req.method !== 'POST') {
@@ -1385,7 +1688,9 @@ const server = http.createServer((req, res) => {
     const secFetchMode = String(req.headers['sec-fetch-mode'] || '').trim().toLowerCase();
     const secFetchDest = String(req.headers['sec-fetch-dest'] || '').trim().toLowerCase();
     const isTopLevelNav = req.method === 'GET' && secFetchMode === 'navigate' && secFetchDest === 'document';
-    if (secFetchSite === 'cross-site' && !isTopLevelNav) {
+    const qIdx = (req.url || '/').indexOf('?');
+    const rawUrlPath = qIdx === -1 ? (req.url || '/') : (req.url || '/').slice(0, qIdx);
+    if (secFetchSite === 'cross-site' && !isTopLevelNav && !isAllowedBridgeOrigin(req, rawUrlPath)) {
         res.writeHead(403, SECURITY_HEADERS);
         return res.end();
     }
@@ -1397,8 +1702,6 @@ const server = http.createServer((req, res) => {
         res.writeHead(400, SECURITY_HEADERS);
         return res.end();
     }
-    const qIdx = (req.url || '/').indexOf('?');
-    const rawUrlPath = qIdx === -1 ? (req.url || '/') : (req.url || '/').slice(0, qIdx);
     const rawUrlQuery = qIdx === -1 ? '' : (req.url || '/').slice(qIdx + 1);
     let apiReqPath = '/';
     try {
@@ -1411,7 +1714,7 @@ const server = http.createServer((req, res) => {
         res.writeHead(400, SECURITY_HEADERS);
         return res.end();
     }
-    if (apiReqPath.startsWith('/api/custom/') || apiReqPath.startsWith('/api/builtin/')) {
+    if (apiReqPath.startsWith('/api/custom/') || apiReqPath.startsWith('/api/builtin/') || apiReqPath.startsWith('/api/local/')) {
         return handleCustomApiRequest(req, res, apiReqPath, rawUrlQuery);
     }
     if (req.headers.origin !== undefined) {

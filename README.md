@@ -27,9 +27,15 @@ Features synchronized MV playback (Full-Screen Cinema or draggable Small Window)
 
 ## Quick Start & Installation
 
-Because copyrighted audio, MV, and image files are not hosted on GitHub, choose **Option A** (local browser / Wallpaper Engine **Open from URL** with full keyboard & media keys) or **Option B** (Steam Workshop desktop wallpaper).
+Because copyrighted audio, MV, and image files are not hosted on GitHub — and **Wallpaper Engine 2.9+** blocks native browser file pickers inside Steam Workshop web wallpapers — SongPlayer supports **3 modes** depending on how much setup you want:
 
-### Option A: One-Click Local Mode (Real Keyboard & Media Keys)
+| Mode | Setup Needed | WE Sidebar Sliders & Folders | In-App `+ Add Song` / `.spbackup` | Physical Keyboard & Hotkeys | Custom Storage |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| **1. Standard Workshop** | Subscribe only (zero setup) | Yes | Hidden (use WE Custom BG / MV Folders) | Mouse OSK | Browser IndexedDB / WE Disk Folders |
+| **2. Workshop + Local Bridge** | Subscribe + `Run_SongPlayer.bat` (`[1]`) | Yes | Yes (native Windows file dialog) | Mouse OSK | Browser IndexedDB |
+| **3. Full Local Mode** | Subscribe + `Run_SongPlayer.bat` (`[1]`) + **Open from URL** (`http://127.0.0.1:29170/`) or Browser | Via `Run_SongPlayer.bat` (`[2]`) | Yes (native picker / drag-and-drop) | Yes (hide desktop icons in WE) | Local Disk (`custom_data/` + media folders) |
+
+### Option A: One-Click Local Mode & Workshop Bridge (Modes 2 & 3)
 
 1. **Subscribe on Steam Workshop**: Subscribe to [**超かぐや姫！ (Enhanced | Multi-Lang)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3844845621) in Wallpaper Engine so Steam downloads the media assets (`music/`, `mv/`, `cover/`, `background/`, `subtitle/`).
 2. **Download & extract** the 1-click Local Mode companion zip (contains `Run_SongPlayer.bat` + `scripts/` + web UI, ~1.5 MB):
@@ -47,17 +53,19 @@ Because copyrighted audio, MV, and image files are not hosted on GitHub, choose 
      - **`[2]`** Edit local settings & **`[8]` Keyboard Hotkeys** (`local_config.json`, live-synced to the running player).
      - **`[3]`** Reset all local settings & hotkeys to **Defaults**.
      - **`[4]`** Uninstall startup task/shortcut & stop the background server (`--uninstall`; run before unsubscribing on Steam — the running server also auto-cleans the `.lnk` shortcut within ~10s if its folder disappears, though Admin-registered Scheduled Tasks require `[4]` to delete cleanly).
-4. **Open the player**:
-   - **Wallpaper Engine (`Open from URL`)**: choose **Open from URL** -> `http://127.0.0.1:29170/`
+4. **Choose how to use it**:
+   - **Mode 2 — Workshop + Local Bridge (No "Open from URL" needed)**: Stay on your subscribed Steam Workshop wallpaper! When you open **Settings** or **Playlist**, the wallpaper automatically detects the running local server, displays a subtle **Local Bridge Connected** badge, and unlocks **`+ Add Song`**, **`+ Add BG`**, and **`.spbackup` Import** while keeping all Wallpaper Engine sidebar sliders and Custom Folders.
+   - **Mode 3 — Wallpaper Engine (`Open from URL`)**: choose **Open from URL** -> `http://127.0.0.1:29170/`
      - **Direct Keyboard & Hotkeys on Desktop**: hide Windows desktop icons (Right-click Desktop -> **View** -> uncheck **Show desktop icons**, or bind Wallpaper Engine's **Hide Desktop Icons** hotkey) so Windows sends typing & hotkeys directly to the wallpaper.
      - Keep desktop icons visible? Append `?osk=1` (`http://127.0.0.1:29170/?osk=1`) to use the mouse On-Screen Keyboard (`?osk=0` forces it hidden).
-   - **Browser / App window** (no hiding desktop icons needed): open `http://127.0.0.1:29170/` or run `chrome --app=http://127.0.0.1:29170`.
+   - **Mode 3 — Browser / App window** (no hiding desktop icons needed): open `http://127.0.0.1:29170/` or run `chrome --app=http://127.0.0.1:29170`.
 
-### Option B: Steam Workshop (Wallpaper Engine Desktop — Standalone)
+### Option B: Steam Workshop (Wallpaper Engine Desktop — Standalone / Mode 1)
 
 - Subscribe to [**超かぐや姫！ (Enhanced | Multi-Lang)**](https://steamcommunity.com/sharedfiles/filedetails/?id=3844845621) in Wallpaper Engine on Steam Workshop and apply it to your desktop. The Workshop item is a 100% pure Web Wallpaper (no `.bat` or external scripts included) and works completely offline out of the box.
 - Customize **UI Language**, **Container Opacity**, **Playback Speed**, **Text Color**, **Subtitle Color**, **Visualizer Color**, **Audio Sensitivity**, **Mouse Animation Sensitivity**, **Custom BG Folder**, and **Custom MV Folder** in Wallpaper Engine's right-side settings panel.
 - Because Windows blocks physical keyboard input on desktop wallpapers, Search, Playlist, Presets, and Add Custom Song include a built-in **mouse On-Screen Keyboard** (`fa-keyboard` icon).
+- On Wallpaper Engine 2.9+, in-app file pickers (`+ Add Song`, `+ Add BG`, `.spbackup` Import) are automatically hidden in standalone Workshop mode unless the optional **Local Bridge** (Mode 2) is running. You can still load custom images and `.webm`/`.ogg`/`.mp4` music videos via **Custom BG Folder** and **Custom MV Folder** in Wallpaper Engine's sidebar.
 
 ### Adding Your Own Custom Songs, MVs, Covers & Subtitles
 

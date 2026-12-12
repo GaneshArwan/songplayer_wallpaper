@@ -1,6 +1,6 @@
 # 超かぐや姫！ (Cosmic Princess Kaguya!) — All-in-One 音楽・MV・カラオケ壁紙
 
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F64%20clean-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/666ac91e9e7b73f5be21a5d4348b403f0fcc702abd1d73d5fcae06f681ddae66)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F65%20clean-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/a8285438b81fea318aea398d8ab4dc4cd9f6176132a5a702c6c555791ce9a315)
 
 **言語:** [English](../README.md) | **日本語** | [한국어](README.ko.md) | [简体中文](README.zh.md) | [Bahasa Indonesia](README.id.md)
 

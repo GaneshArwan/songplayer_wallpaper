@@ -539,13 +539,14 @@ function isAllowedBridgeOrigin(req, reqPath = '') {
     if (!reqPath.startsWith('/api/local/')) return false;
     const origin = req.headers.origin !== undefined ? String(req.headers.origin).trim().toLowerCase() : '';
     const secFetch = String(req.headers['sec-fetch-site'] || '').trim().toLowerCase();
-    if (origin !== 'null') return false;
+    if (origin !== 'null' && origin !== 'file://') return false;
     return !secFetch || secFetch === 'none' || secFetch === 'cross-site';
 }
 function getBridgeCorsHeaders(req, reqPath = '') {
     if (isAllowedBridgeOrigin(req, reqPath)) {
+        const origin = String(req.headers.origin || '').trim().toLowerCase();
         return {
-            'Access-Control-Allow-Origin': 'null',
+            'Access-Control-Allow-Origin': origin === 'file://' ? 'file://' : 'null',
             'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
             'Access-Control-Allow-Headers': 'X-SongPlayer-Request, X-SongPlayer-Token, Content-Type',
             'Vary': 'Origin'
@@ -586,7 +587,7 @@ function verifyApiCsrf(req, res, reqPath = '') {
     }
     const reqOrigin = req.headers.origin !== undefined ? String(req.headers.origin).trim().toLowerCase() : '';
     if (!ALLOWED_ORIGINS.has(reqOrigin)) {
-        if (reqOrigin === '' || reqOrigin === 'null') {
+        if (reqOrigin === '' || reqOrigin === 'null' || (reqOrigin === 'file://' && isAllowedBridgeOrigin(req, reqPath))) {
             if (!hasValidApiToken(req)) {
                 sendApiError(res, 403, reqOrigin === '' ? 'csrf_no_origin_no_token' : 'csrf_null_origin_no_token', null, cors);
                 return false;
@@ -708,7 +709,7 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
             return sendApiError(res, 403, 'csrf_sec_fetch', null, corsHeaders);
         }
         const reqOrigin = req.headers.origin !== undefined ? String(req.headers.origin).trim().toLowerCase() : '';
-        if (!ALLOWED_ORIGINS.has(reqOrigin) && reqOrigin !== 'null' && reqOrigin !== '') {
+        if (!ALLOWED_ORIGINS.has(reqOrigin) && reqOrigin !== 'null' && reqOrigin !== '' && !isAllowedBridgeOrigin(req, reqPath)) {
             return sendApiError(res, 403, 'csrf_origin', null, corsHeaders);
         }
         return sendJson(res, 200, { ok: true, token: API_TOKEN }, corsHeaders);

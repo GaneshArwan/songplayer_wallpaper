@@ -15310,11 +15310,13 @@ async function tryOpenLocalServerFilePicker(inputEl) {
                     name: item.name,
                     size: totalSize,
                     type: mime,
-                    slice(start, end) {
+                    slice(start, end, contentType = '') {
                         const s = Math.max(0, Math.floor(Number(start) || 0));
                         const e = Math.min(totalSize, Math.floor(end === undefined ? totalSize : Number(end)));
+                        const sliceSize = Math.max(0, e - s);
+                        const sliceMime = typeof contentType === 'string' ? contentType : '';
                         return {
-                            size: Math.max(0, e - s),
+                            size: sliceSize,
                             async arrayBuffer() {
                                 if (e <= s) return new ArrayBuffer(0);
                                 const r = await fetch(`${base}/api/local/picked?token=${encodeURIComponent(tok)}&start=${s}&end=${e}`, {
@@ -15322,6 +15324,27 @@ async function tryOpenLocalServerFilePicker(inputEl) {
                                 });
                                 if (!r.ok) throw new Error(`Backup slice HTTP ${r.status}`);
                                 return r.arrayBuffer();
+                            },
+                            async blob() {
+                                if (e <= s) return new Blob([], { type: sliceMime });
+                                const CHUNK_BYTES = 16 * 1024 * 1024;
+                                if (sliceSize <= CHUNK_BYTES) {
+                                    const r = await fetch(`${base}/api/local/picked?token=${encodeURIComponent(tok)}&start=${s}&end=${e}`, {
+                                        headers: getHeaders()
+                                    });
+                                    if (!r.ok) throw new Error(`Backup slice HTTP ${r.status}`);
+                                    return r.blob();
+                                }
+                                const parts = [];
+                                for (let pos = s; pos < e; pos += CHUNK_BYTES) {
+                                    const chunkEnd = Math.min(e, pos + CHUNK_BYTES);
+                                    const r = await fetch(`${base}/api/local/picked?token=${encodeURIComponent(tok)}&start=${pos}&end=${chunkEnd}`, {
+                                        headers: getHeaders()
+                                    });
+                                    if (!r.ok) throw new Error(`Backup slice HTTP ${r.status}`);
+                                    parts.push(await r.blob());
+                                }
+                                return new Blob(parts, { type: sliceMime });
                             }
                         };
                     },
@@ -16791,10 +16814,10 @@ async function importCustomBackupBundle(file, { applySettings = true } = {}) {
             if ((dataStart + part.offset + part.size) > file.size) return null;
             const mime = typeof part.mime === 'string' ? part.mime : '';
             const safeName = ensureFileNameExt(overrideName || part.name, mime, fallbackKind);
-            const rawSlice = file.slice(dataStart + part.offset, dataStart + part.offset + part.size);
+            const rawSlice = file.slice(dataStart + part.offset, dataStart + part.offset + part.size, mime);
             if (file.isRemoteBackupFile) {
-                const buf = await rawSlice.arrayBuffer();
-                return new File([buf], safeName, { type: mime });
+                const blob = await rawSlice.blob();
+                return new File([blob], safeName, { type: mime });
             }
             return new File([rawSlice], safeName, { type: mime });
         };

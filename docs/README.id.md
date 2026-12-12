@@ -63,7 +63,7 @@ Karena file audio, MV, dan gambar berhak cipta tidak di-host di GitHub, pilih **
 
 - **Pengunggah Dalam Aplikasi (Berfungsi di Desktop, Open from URL & Browser)**:
   - Klik tombol **`+`** di bar pencarian playlist untuk mengimpor audio (`.mp3`, `.flac`, `.wav`, `.ogg`, `.m4a`, `.aac`, `.opus`) **atau MV-only `.webm` beraudio** (berfungsi sebagai Lagu + MV sekaligus; `.webm` bisu ditolak), **Cover Art** (opsional), **Video MV** (`.webm`, opsional), **Default BG** (opsional), dan hingga 6 **subtitle `.srt` / `.lrc` / `.ass`** berakhiran bahasa (`_ja`, `_romaji`, `_en`, `_ko`, `_zh`, `_id`). Seret & lepas berfungsi di mode Browser / Play in Window; lagu kustom dapat diedit lewat ikon pensil.
-  - Batas unggahan: hingga **1.000 lagu kustom** dan **1.000 latar kustom** (`100 MB` audio, `250 MB` MV, `25 MB` gambar, `2 MB` subtitle).
+  - Batas unggahan: hingga **1.000 lagu kustom** dan **1.000 latar kustom** (`100 MB` audio, MV `2 GiB` di Mode 2 / tanpa batas di Mode 3, `25 MB` gambar, `2 MB` subtitle).
   - Klik **`+ Add BG`** di Pengaturan untuk menambah latar kustom.
 - **Folder Latar & MV Kustom Wallpaper Engine**:
   - Atur **Folder Latar Kustom** di pengaturan kanan Wallpaper Engine untuk memuat latar otomatis dari folder, dan **Folder MV Kustom** untuk memuat video MV (`.webm`, `.ogv`, `.ogg`, `.mp4` yang memiliki trek audio; video bisu otomatis dilewati) langsung dari disk tanpa IndexedDB. Untuk lagu dengan audio terpisah, cover, dan subtitel `.ass`/`.lrc`/`.srt`, gunakan tombol **`+`** di dalam aplikasi.
@@ -72,7 +72,7 @@ Karena file audio, MV, dan gambar berhak cipta tidak di-host di GitHub, pilih **
 
 - **Format & Batas yang Didukung**:
   - **Audio**: `.mp3`, `.flac`, `.wav`, `.ogg`, `.m4a`, `.aac`, `.opus` (maks `100 MB`, tidak kosong, aliran audio valid).
-  - **Video MV**: `.webm` (maks `250 MB`, aliran video valid; **MV Kecil** otomatis menyesuaikan rasio `16:9`, `4:3`, `16:10`, `21:9`, `9:16` tanpa terpotong; MV-only wajib memiliki trek audio).
+  - **Video MV**: `.webm` (maks `2 GiB` di Mode 2 / tanpa batas di Mode 3, aliran video valid; **MV Kecil** otomatis menyesuaikan rasio `16:9`, `4:3`, `16:10`, `21:9`, `9:16` tanpa terpotong; MV-only wajib memiliki trek audio).
   - **Sampul & Latar Kustom**: `.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`, `.avif`, `.bmp` (maks `25 MB`, gambar raster valid; SVG ditolak).
   - **Subtitel**: `.srt` (maks `2 MB`, maks 6 per lagu — 1 per bahasa).
 - **Akhiran Bahasa SRT** (wajib saat Tambah Lagu / seret & lepas):

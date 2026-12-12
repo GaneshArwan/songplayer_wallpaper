@@ -1,6 +1,6 @@
 # 초 카구야히메! (超かぐや姫！ / Cosmic Princess Kaguya!) — All-in-One 음악·MV·가라오케 배경화면
 
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F65%20clean-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/0d446c59b1e20e03ab1829a84ec34f16a5bb08a2b01132f16d0edf5981eac148)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F65%20clean-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/19fb4e3382f465cee6c098dbde11162ea24750c9b164d12b37f609b5ea1a6b39)
 
 **언어:** [English](../README.md) | [日本語](README.ja.md) | **한국어** | [简体中文](README.zh.md) | [Bahasa Indonesia](README.id.md)
 

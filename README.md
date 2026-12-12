@@ -71,7 +71,7 @@ Because copyrighted audio, MV, and image files are not hosted on GitHub — and 
 
 - **In-App Uploader (Works in Desktop, Open from URL & Browser)**:
   - Click the **`+`** button in the Playlist search bar to import audio (`.mp3`, `.flac`, `.wav`, `.ogg`, `.m4a`, `.aac`, `.opus`) **or an MV-only `.webm` with an audio track** (acts as both Song + MV; silent video-only `.webm` files are rejected), optional **Cover Art**, optional **MV Video** (`.webm`), optional **Default BG** (dropdown or direct upload), and up to 6 language-suffixed **`.srt` / `.lrc` / `.ass` subtitles** (`_ja`, `_romaji`, `_en`, `_ko`, `_zh`, `_id`). Drag & drop also works in Browser / Play in Window mode; existing custom songs can be edited via the pencil icon.
-  - Per-file & storage limits: up to **100 custom songs** and **100 custom BGs** (`100 MB` audio, `250 MB` MV, `25 MB` image, `2 MB` subtitle).
+  - Per-file & storage limits: up to **1,000 custom songs** and **1,000 custom BGs** (`100 MB` audio, `250 MB` MV, `25 MB` image, `2 MB` subtitle).
   - Click **`+ Add BG`** in Settings to import custom backgrounds.
 - **Wallpaper Engine Custom BG & MV Folders**:
   - Set **Custom BG Folder** in Wallpaper Engine's right-side settings to auto-load background images from a folder, and **Custom MV Folder** to auto-load music videos (`.webm`, `.ogv`, `.ogg`, `.mp4` with an audio track; silent videos are skipped) directly from disk with zero IndexedDB usage. To add separate audio files, covers, and `.ass`/`.lrc`/`.srt` subtitles, use the in-app **`+`** button.

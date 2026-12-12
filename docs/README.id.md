@@ -63,7 +63,7 @@ Karena file audio, MV, dan gambar berhak cipta tidak di-host di GitHub, pilih **
 
 - **Pengunggah Dalam Aplikasi (Berfungsi di Desktop, Open from URL & Browser)**:
   - Klik tombol **`+`** di bar pencarian playlist untuk mengimpor audio (`.mp3`, `.flac`, `.wav`, `.ogg`, `.m4a`, `.aac`, `.opus`) **atau MV-only `.webm` beraudio** (berfungsi sebagai Lagu + MV sekaligus; `.webm` bisu ditolak), **Cover Art** (opsional), **Video MV** (`.webm`, opsional), **Default BG** (opsional), dan hingga 6 **subtitle `.srt` / `.lrc` / `.ass`** berakhiran bahasa (`_ja`, `_romaji`, `_en`, `_ko`, `_zh`, `_id`). Seret & lepas berfungsi di mode Browser / Play in Window; lagu kustom dapat diedit lewat ikon pensil.
-  - Batas unggahan: hingga **100 lagu kustom** dan **100 latar kustom** (`100 MB` audio, `250 MB` MV, `25 MB` gambar, `2 MB` subtitle).
+  - Batas unggahan: hingga **1.000 lagu kustom** dan **1.000 latar kustom** (`100 MB` audio, `250 MB` MV, `25 MB` gambar, `2 MB` subtitle).
   - Klik **`+ Add BG`** di Pengaturan untuk menambah latar kustom.
 - **Folder Latar & MV Kustom Wallpaper Engine**:
   - Atur **Folder Latar Kustom** di pengaturan kanan Wallpaper Engine untuk memuat latar otomatis dari folder, dan **Folder MV Kustom** untuk memuat video MV (`.webm`, `.ogv`, `.ogg`, `.mp4` yang memiliki trek audio; video bisu otomatis dilewati) langsung dari disk tanpa IndexedDB. Untuk lagu dengan audio terpisah, cover, dan subtitel `.ass`/`.lrc`/`.srt`, gunakan tombol **`+`** di dalam aplikasi.

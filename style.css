@@ -2906,7 +2906,8 @@ body.custom-glass-opacity-zero .settings-panel.glass {
     font-style: italic;
 }
 #confirm-delete-modal.has-details {
-    width: 46vh;
+    width: 48vh;
+    max-width: 92vw;
 }
 .confirm-delete-details {
     width: 100%;
@@ -2918,9 +2919,75 @@ body.custom-glass-opacity-zero .settings-panel.glass {
     border-radius: 0.9vh;
     background: rgba(var(--text-color-rgb), 0.06);
     border: 1px solid rgba(var(--text-color-rgb), 0.12);
-    max-height: 36vh;
+    max-height: 34vh;
     overflow-y: auto;
     box-sizing: border-box;
+}
+.confirm-checklist {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65vh;
+    width: 100%;
+}
+.confirm-check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8vh;
+    padding: 0.75vh 0.95vh;
+    border-radius: 0.7vh;
+    background: rgba(var(--text-color-rgb), 0.05);
+    border: 1px solid rgba(var(--text-color-rgb), 0.12);
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+    box-sizing: border-box;
+}
+.confirm-check-item:hover {
+    background: rgba(var(--text-color-rgb), 0.09);
+    border-color: rgba(var(--text-color-rgb), 0.22);
+}
+.confirm-check-item.is-danger {
+    background: rgba(239, 68, 68, 0.08);
+    border-color: rgba(239, 68, 68, 0.3);
+}
+.confirm-check-item.is-danger:hover {
+    background: rgba(239, 68, 68, 0.13);
+    border-color: rgba(239, 68, 68, 0.45);
+}
+.confirm-check-item input[type="checkbox"] {
+    flex: 0 0 auto;
+    width: 1.55vh;
+    height: 1.55vh;
+    margin-top: 0.15vh;
+    accent-color: #4da6ff;
+    cursor: pointer;
+}
+.confirm-check-item.is-danger input[type="checkbox"] {
+    accent-color: #ef4444;
+}
+.confirm-check-item input[type="checkbox"]:focus-visible {
+    outline: 2px solid #93c5fd;
+    outline-offset: 2px;
+}
+.confirm-check-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2vh;
+    min-width: 0;
+    flex: 1;
+}
+.confirm-check-title {
+    font-size: 1.28vh;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--text-color);
+}
+.confirm-check-item.is-danger .confirm-check-title {
+    color: #fca5a5;
+}
+.confirm-check-desc {
+    font-size: 1.12vh;
+    line-height: 1.32;
+    color: rgba(var(--text-color-rgb), 0.72);
 }
 .confirm-details-group {
     display: flex;
@@ -3024,6 +3091,13 @@ body.custom-glass-opacity-zero .settings-panel.glass {
 }
 .confirm-yes-btn:active {
     transform: scale(0.97);
+}
+.confirm-yes-btn:disabled,
+.confirm-yes-btn:disabled:hover {
+    opacity: 0.42;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
 }
 .confirm-no-btn {
     background: rgba(var(--text-color-rgb), 0.1);

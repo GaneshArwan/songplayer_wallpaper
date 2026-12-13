@@ -535,18 +535,25 @@ const I18N_STRINGS = Object.freeze({
         confirmEmptyBinMixedSongs: 'Permanently delete $1 uploaded song(s) and hide $2 bundled/folder song(s)?',
         confirmEmptyBinMixedBgs: 'Permanently delete $1 uploaded background(s) and hide $2 bundled/folder background(s)?',
         confirmPermDeleteHint: 'Erases the uploaded copy from wallpaper storage permanently. This cannot be undone.',
-        confirmHidePermHint: 'Original files on your PC or in the wallpaper package are never deleted. Use Reset Settings to show hidden items again.',
-        confirmResetTitle: 'Reset Settings',
-        confirmResetMsg: 'Reset wallpaper settings and lists to default?',
-        confirmResetWillHeading: 'Will be reset:',
-        confirmResetItemSettings: 'Layout, background, subtitle, clock, visualizer & audio settings (including hidden/deleted items)',
-        confirmResetItemPlaylists: 'All custom playlists and song selections',
-        confirmResetItemHidden: 'Soft-deleted items in the Restore Bin & permanently hidden bundled/folder items',
-        confirmResetKeptHeading: 'Kept safe:',
-        confirmResetKeptCustom: 'Your saved Presets and uploaded custom songs & backgrounds',
+        confirmHidePermHint: 'Original files on your PC or in the wallpaper package are never deleted. Use Reset to show hidden items again.',
+        confirmResetTitle: 'Reset',
+        confirmResetMsg: 'Choose what you want to reset:',
+        confirmResetOptSettingsTitle: 'Settings & Hidden Items',
+        confirmResetOptSettingsDesc: 'Layout, background, subtitles, clock, visualizer, audio, Restore Bin & permanently hidden items.',
+        confirmResetOptPlaylistsTitle: 'Custom Playlists & Selections',
+        confirmResetOptPlaylistsDesc: 'All custom playlists and song checkboxes.',
+        confirmResetOptPresetsTitle: 'Saved Presets',
+        confirmResetOptPresetsDesc: 'All user-saved presets. Built-in presets stay intact.',
+        confirmResetOptMediaTitle: 'Uploaded Songs & Backgrounds',
+        confirmResetOptMediaDesc: 'Permanently erase uploaded songs, MVs, covers, subtitles & backgrounds from wallpaper storage. Frees disk space or cleans data before unsubscribing.',
+        confirmResetOptMediaCount: '$1 song(s), $2 BG(s)',
+        confirmResetKeptHeading: 'Always kept safe:',
         confirmResetKeptPcFiles: 'Original files in your PC Custom Folders',
-        confirmResetHint: 'Double confirmation: click Reset Settings below, then click again to confirm.',
-        confirmResetYes: 'Reset Settings',
+        confirmResetHint: 'Double confirmation: click Reset below, then click again to confirm.',
+        confirmResetNoneSelected: 'Select at least one option to reset.',
+        confirmResetYes: 'Reset',
+        resetDoneToast: 'Reset complete.',
+        resetPartialErrorToast: 'Reset finished, but $1 item(s) could not be deleted from disk.',
         confirmImportTitle: 'Import Backup',
         confirmImportMsg: 'Merge this backup into your library?',
         confirmImportWillHeading: 'Backup contents (merged safely):',
@@ -558,7 +565,7 @@ const I18N_STRINGS = Object.freeze({
         addSongDefaultBgLabel: 'Default BG',
         errDuplicateSong: 'This exact song is already in your library ("$1").',
         errDeleteFailed: 'Failed to delete item. Please try again.',
-        confirmEmptyBinMixedHint: 'Uploaded copies will be erased permanently. Bundled and PC folder files are never deleted and can be shown again via Reset Settings.',
+        confirmEmptyBinMixedHint: 'Uploaded copies will be erased permanently. Bundled and PC folder files are never deleted and can be shown again via Reset.',
         doneBtn: 'Done',
         noDeletedItems: 'No deleted items.',
         totalSelectedTime: 'Total Selected Time',
@@ -668,7 +675,7 @@ const I18N_STRINGS = Object.freeze({
         overwriteBtn: 'Overwrite',
         deleteBtn: 'Delete',
         creditsBtn: 'Credits',
-        resetSettingsBtn: 'Reset Settings',
+        resetSettingsBtn: 'Reset',
         exportCustomBtn: 'Export',
         exportCustomTitle: 'Export custom songs, BGs, settings, presets & playlists (.spbackup)',
         importCustomBtn: 'Import',
@@ -779,18 +786,25 @@ const I18N_STRINGS = Object.freeze({
         confirmEmptyBinMixedSongs: 'アップロード曲 $1件を完全削除し、内蔵・フォルダ曲 $2件を完全非表示にしますか？',
         confirmEmptyBinMixedBgs: 'アップロード背景 $1件を完全削除し、内蔵・フォルダ背景 $2件を完全非表示にしますか？',
         confirmPermDeleteHint: 'アップロードしたコピーをストレージから完全に消去します。元に戻せません。',
-        confirmHidePermHint: 'PC上や壁紙パッケージ内の元ファイルは削除されません。再表示するには「設定をリセット」を使用してください。',
-        confirmResetTitle: '設定をリセット',
-        confirmResetMsg: '壁紙の設定とリストを初期状態にリセットしますか？',
-        confirmResetWillHeading: 'リセットされる項目:',
-        confirmResetItemSettings: 'レイアウト・背景・字幕・時計・ビジュアライザー・音量などの設定（非表示／削除済み項目を含む）',
-        confirmResetItemPlaylists: 'すべてのカスタムプレイリストと曲の選択状態',
-        confirmResetItemHidden: 'ゴミ箱内の項目と永久非表示にした内蔵・フォルダ項目',
-        confirmResetKeptHeading: '保持される項目:',
-        confirmResetKeptCustom: '保存済みプリセットとアップロード済みのカスタム曲・背景',
+        confirmHidePermHint: 'PC上や壁紙パッケージ内の元ファイルは削除されません。再表示するには「リセット」を使用してください。',
+        confirmResetTitle: 'リセット',
+        confirmResetMsg: 'リセットする項目を選択してください:',
+        confirmResetOptSettingsTitle: '設定と非表示項目',
+        confirmResetOptSettingsDesc: 'レイアウト・背景・字幕・時計・ビジュアライザー・音量、ゴミ箱と永久非表示項目を初期化します。',
+        confirmResetOptPlaylistsTitle: 'カスタムプレイリストと曲の選択',
+        confirmResetOptPlaylistsDesc: 'すべてのカスタムプレイリストと曲のチェック状態をリセットします。',
+        confirmResetOptPresetsTitle: '保存済みプリセット',
+        confirmResetOptPresetsDesc: 'ユーザーが保存したプリセットを削除します（内蔵プリセットは残ります）。',
+        confirmResetOptMediaTitle: 'アップロード済みの曲と背景',
+        confirmResetOptMediaDesc: '壁紙ストレージ内のアップロード済み曲・MV・カバー・字幕・背景を完全に消去します。空き容量の確保や購読解除前の整理に便利です。',
+        confirmResetOptMediaCount: '曲 $1件・背景 $2件',
+        confirmResetKeptHeading: '常に保持される項目:',
         confirmResetKeptPcFiles: 'PCのカスタムフォルダ内の元ファイル',
-        confirmResetHint: '二重確認：下の「設定をリセット」を押した後、もう一度押して確定してください。',
-        confirmResetYes: '設定をリセット',
+        confirmResetHint: '二重確認：下の「リセット」を押した後、もう一度押して確定してください。',
+        confirmResetNoneSelected: 'リセットする項目を1つ以上選択してください。',
+        confirmResetYes: 'リセット',
+        resetDoneToast: 'リセットが完了しました。',
+        resetPartialErrorToast: 'リセットは完了しましたが、$1 件をディスクから削除できませんでした。',
         confirmImportTitle: 'バックアップをインポート',
         confirmImportMsg: 'このバックアップをライブラリに統合しますか？',
         confirmImportWillHeading: 'バックアップ内容（安全に統合）:',
@@ -802,7 +816,7 @@ const I18N_STRINGS = Object.freeze({
         addSongDefaultBgLabel: 'デフォルト背景',
         errDuplicateSong: 'この曲はすでにライブラリに存在します（「$1」）。',
         errDeleteFailed: '項目を削除できませんでした。もう一度お試しください。',
-        confirmEmptyBinMixedHint: 'アップロード済みのコピーは完全に消去されます。内蔵およびPCフォルダの元ファイルは削除されず、設定リセットで再表示できます。',
+        confirmEmptyBinMixedHint: 'アップロード済みのコピーは完全に消去されます。内蔵およびPCフォルダの元ファイルは削除されず、リセットで再表示できます。',
         doneBtn: '完了',
         noDeletedItems: '削除された項目はありません。',
         totalSelectedTime: '選択曲の合計時間',
@@ -912,7 +926,7 @@ const I18N_STRINGS = Object.freeze({
         overwriteBtn: '上書き',
         deleteBtn: '削除',
         creditsBtn: 'クレジット',
-        resetSettingsBtn: '設定をリセット',
+        resetSettingsBtn: 'リセット',
         exportCustomBtn: '書出',
         exportCustomTitle: 'カスタム曲・背景・設定・プリセット・プレイリストを書き出す (.spbackup)',
         importCustomBtn: '読込',
@@ -1023,18 +1037,25 @@ const I18N_STRINGS = Object.freeze({
         confirmEmptyBinMixedSongs: '업로드한 곡 $1개를 영구 삭제하고 기본/폴더 곡 $2개를 영구 숨기기하시겠습니까?',
         confirmEmptyBinMixedBgs: '업로드한 배경 $1개를 영구 삭제하고 기본/폴더 배경 $2개를 영구 숨기기하시겠습니까?',
         confirmPermDeleteHint: '업로드한 사본을 배경화면 저장소에서 영구적으로 삭제합니다. 되돌릴 수 없습니다.',
-        confirmHidePermHint: 'PC 폴더나 배경화면 패키지의 원본 파일은 삭제되지 않습니다. 다시 표시하려면 설정 초기화를 사용하세요.',
-        confirmResetTitle: '설정 초기화',
-        confirmResetMsg: '배경화면 설정과 목록을 기본값으로 초기화하시겠습니까?',
-        confirmResetWillHeading: '초기화되는 항목:',
-        confirmResetItemSettings: '레이아웃, 배경, 자막, 시계, 비주얼라이저 및 오디오 설정 (숨김/삭제 항목 포함)',
-        confirmResetItemPlaylists: '모든 사용자 지정 재생목록 및 곡 선택 상태',
-        confirmResetItemHidden: '휴지통 항목 및 영구 숨김 처리된 기본/폴더 항목',
-        confirmResetKeptHeading: '안전하게 유지되는 항목:',
-        confirmResetKeptCustom: '저장된 프리셋과 업로드한 사용자 지정 곡 및 배경',
+        confirmHidePermHint: 'PC 폴더나 배경화면 패키지의 원본 파일은 삭제되지 않습니다. 다시 표시하려면 초기화를 사용하세요.',
+        confirmResetTitle: '초기화',
+        confirmResetMsg: '초기화할 항목을 선택하세요:',
+        confirmResetOptSettingsTitle: '설정 및 숨긴 항목',
+        confirmResetOptSettingsDesc: '레이아웃, 배경, 자막, 시계, 비주얼라이저, 오디오, 휴지통 및 영구 숨김 항목을 초기화합니다.',
+        confirmResetOptPlaylistsTitle: '사용자 지정 재생목록 및 곡 선택',
+        confirmResetOptPlaylistsDesc: '모든 사용자 지정 재생목록과 곡 선택 상태를 초기화합니다.',
+        confirmResetOptPresetsTitle: '저장된 프리셋',
+        confirmResetOptPresetsDesc: '사용자가 저장한 모든 프리셋을 삭제합니다(기본 프리셋은 유지됨).',
+        confirmResetOptMediaTitle: '업로드한 곡 및 배경',
+        confirmResetOptMediaDesc: '배경화면 저장소에서 업로드한 곡, MV, 커버, 자막, 배경을 영구 삭제합니다. 디스크 용량 확보나 구독 취소 전 정리에 유용합니다.',
+        confirmResetOptMediaCount: '곡 $1개, 배경 $2개',
+        confirmResetKeptHeading: '항상 안전하게 유지:',
         confirmResetKeptPcFiles: 'PC 사용자 지정 폴더의 원본 파일',
-        confirmResetHint: '이중 확인: 아래 설정 초기화를 누른 뒤 한 번 더 눌러 확인하세요.',
-        confirmResetYes: '설정 초기화',
+        confirmResetHint: '이중 확인: 아래 초기화를 누른 뒤 한 번 더 눌러 확인하세요.',
+        confirmResetNoneSelected: '초기화할 항목을 하나 이상 선택하세요.',
+        confirmResetYes: '초기화',
+        resetDoneToast: '초기화가 완료되었습니다.',
+        resetPartialErrorToast: '초기화를 완료했지만 $1개 항목을 디스크에서 삭제하지 못했습니다.',
         confirmImportTitle: '백업 가져오기',
         confirmImportMsg: '이 백업을 라이브러리에 병합하시겠습니까?',
         confirmImportWillHeading: '백업 내용 (안전하게 병합):',
@@ -1046,7 +1067,7 @@ const I18N_STRINGS = Object.freeze({
         addSongDefaultBgLabel: '기본 배경',
         errDuplicateSong: '이 곡은 이미 라이브러리에 있습니다 ("$1").',
         errDeleteFailed: '항목을 삭제하지 못했습니다. 다시 시도해 주세요.',
-        confirmEmptyBinMixedHint: '업로드한 사본은 영구 삭제됩니다. 기본 및 PC 폴더 원본 파일은 삭제되지 않으며 설정 초기화로 다시 표시할 수 있습니다.',
+        confirmEmptyBinMixedHint: '업로드한 사본은 영구 삭제됩니다. 기본 및 PC 폴더 원본 파일은 삭제되지 않으며 초기화로 다시 표시할 수 있습니다.',
         doneBtn: '완료',
         noDeletedItems: '삭제된 항목이 없습니다.',
         totalSelectedTime: '선택된 곡 총 시간',
@@ -1156,7 +1177,7 @@ const I18N_STRINGS = Object.freeze({
         overwriteBtn: '덮어쓰기',
         deleteBtn: '삭제',
         creditsBtn: '크레딧',
-        resetSettingsBtn: '설정 초기화',
+        resetSettingsBtn: '초기화',
         exportCustomBtn: '내보내기',
         exportCustomTitle: '커스텀 곡, 배경, 설정, 프리셋 및 재생목록 내보내기 (.spbackup)',
         importCustomBtn: '가져오기',
@@ -1267,18 +1288,25 @@ const I18N_STRINGS = Object.freeze({
         confirmEmptyBinMixedSongs: '永久删除 $1 首上传歌曲，并永久隐藏 $2 首内置/文件夹歌曲？',
         confirmEmptyBinMixedBgs: '永久删除 $1 张上传背景，并永久隐藏 $2 张内置/文件夹背景？',
         confirmPermDeleteHint: '将从壁纸存储中永久抹除已上传的副本，无法撤销。',
-        confirmHidePermHint: '不会删除电脑文件夹或壁纸包中的原始文件。使用“重置设置”可重新显示已隐藏项目。',
-        confirmResetTitle: '重置设置',
-        confirmResetMsg: '确定将壁纸设置和列表恢复为默认状态吗？',
-        confirmResetWillHeading: '将会重置：',
-        confirmResetItemSettings: '布局、背景、字幕、时钟、可视化与音频设置（包括已隐藏/删除项）',
-        confirmResetItemPlaylists: '所有自定义播放列表及曲目勾选状态',
-        confirmResetItemHidden: '回收站中的项目以及永久隐藏的内置/文件夹项目',
-        confirmResetKeptHeading: '安全保留：',
-        confirmResetKeptCustom: '已保存的预设以及上传的自定义歌曲与背景',
+        confirmHidePermHint: '不会删除电脑文件夹或壁纸包中的原始文件。使用“重置”可重新显示已隐藏项目。',
+        confirmResetTitle: '重置',
+        confirmResetMsg: '选择要重置的内容：',
+        confirmResetOptSettingsTitle: '设置与隐藏项目',
+        confirmResetOptSettingsDesc: '重置布局、背景、字幕、时钟、可视化、音频、回收站及永久隐藏项目。',
+        confirmResetOptPlaylistsTitle: '自定义播放列表与曲目勾选',
+        confirmResetOptPlaylistsDesc: '清除所有自定义播放列表与曲目勾选状态。',
+        confirmResetOptPresetsTitle: '已保存预设',
+        confirmResetOptPresetsDesc: '删除所有用户保存的预设（保留内置预设）。',
+        confirmResetOptMediaTitle: '已上传歌曲与背景',
+        confirmResetOptMediaDesc: '从壁纸存储中永久抹除已上传歌曲、MV、封面、字幕与背景。适合释放空间或在取消订阅前清理数据。',
+        confirmResetOptMediaCount: '$1 首歌曲、$2 张背景',
+        confirmResetKeptHeading: '始终安全保留：',
         confirmResetKeptPcFiles: '电脑自定义文件夹中的原始文件',
-        confirmResetHint: '双重确认：点击下方“重置设置”后，请再次点击以确认。',
-        confirmResetYes: '重置设置',
+        confirmResetHint: '双重确认：点击下方“重置”后，请再次点击以确认。',
+        confirmResetNoneSelected: '请至少选择一项要重置的内容。',
+        confirmResetYes: '重置',
+        resetDoneToast: '重置完成。',
+        resetPartialErrorToast: '重置已完成，但有 $1 个文件无法从磁盘删除。',
         confirmImportTitle: '导入备份',
         confirmImportMsg: '要将此备份合并到您的媒体库吗？',
         confirmImportWillHeading: '备份内容（安全合并）：',
@@ -1290,7 +1318,7 @@ const I18N_STRINGS = Object.freeze({
         addSongDefaultBgLabel: '默认背景',
         errDuplicateSong: '这首歌已存在于媒体库中（“$1”）。',
         errDeleteFailed: '删除项目失败，请重试。',
-        confirmEmptyBinMixedHint: '已上传的副本将被永久删除；内置及电脑文件夹中的原文件不会被删除，可通过重置设置重新显示。',
+        confirmEmptyBinMixedHint: '已上传的副本将被永久删除；内置及电脑文件夹中的原文件不会被删除，可通过重置重新显示。',
         doneBtn: '完成',
         noDeletedItems: '没有已删除的项目。',
         totalSelectedTime: '已选曲目总时长',
@@ -1400,7 +1428,7 @@ const I18N_STRINGS = Object.freeze({
         overwriteBtn: '覆盖',
         deleteBtn: '删除',
         creditsBtn: '致谢与信息',
-        resetSettingsBtn: '重置设置',
+        resetSettingsBtn: '重置',
         exportCustomBtn: '导出',
         exportCustomTitle: '导出自定义歌曲、背景、设置、预设与播放列表 (.spbackup)',
         importCustomBtn: '导入',
@@ -1511,18 +1539,25 @@ const I18N_STRINGS = Object.freeze({
         confirmEmptyBinMixedSongs: 'Hapus permanen $1 lagu unggahan dan sembunyikan permanen $2 lagu bawaan/folder?',
         confirmEmptyBinMixedBgs: 'Hapus permanen $1 latar unggahan dan sembunyikan permanen $2 latar bawaan/folder?',
         confirmPermDeleteHint: 'Menghapus permanen salinan unggahan dari penyimpanan wallpaper. Tindakan ini tidak dapat dibatalkan.',
-        confirmHidePermHint: 'File asli di PC atau paket wallpaper tidak akan dihapus. Gunakan Reset Pengaturan untuk menampilkannya lagi.',
-        confirmResetTitle: 'Reset Pengaturan',
-        confirmResetMsg: 'Kembalikan pengaturan wallpaper dan daftar ke default?',
-        confirmResetWillHeading: 'Akan direset:',
-        confirmResetItemSettings: 'Pengaturan tata letak, latar, subtitel, jam, visualizer & audio (termasuk item tersembunyi/terhapus)',
-        confirmResetItemPlaylists: 'Semua playlist kustom dan pilihan lagu',
-        confirmResetItemHidden: 'Item di Keranjang Pulihkan & item bawaan/folder yang disembunyikan permanen',
-        confirmResetKeptHeading: 'Tetap aman:',
-        confirmResetKeptCustom: 'Preset tersimpan serta lagu & latar kustom unggahan',
+        confirmHidePermHint: 'File asli di PC atau paket wallpaper tidak akan dihapus. Gunakan Reset untuk menampilkannya lagi.',
+        confirmResetTitle: 'Reset',
+        confirmResetMsg: 'Pilih bagian yang ingin direset:',
+        confirmResetOptSettingsTitle: 'Pengaturan & Item Tersembunyi',
+        confirmResetOptSettingsDesc: 'Tata letak, latar, subtitel, jam, visualizer, audio, Keranjang Pulihkan & item disembunyikan permanen.',
+        confirmResetOptPlaylistsTitle: 'Playlist Kustom & Pilihan Lagu',
+        confirmResetOptPlaylistsDesc: 'Semua playlist kustom dan centang pilihan lagu.',
+        confirmResetOptPresetsTitle: 'Preset Tersimpan',
+        confirmResetOptPresetsDesc: 'Semua preset simpanan pengguna. Preset bawaan tetap aman.',
+        confirmResetOptMediaTitle: 'Lagu & Latar Unggahan',
+        confirmResetOptMediaDesc: 'Hapus permanen lagu, MV, sampul, subtitel & latar unggahan dari penyimpanan wallpaper. Berguna untuk menghemat ruang atau sebelum berhenti berlangganan.',
+        confirmResetOptMediaCount: '$1 lagu, $2 latar',
+        confirmResetKeptHeading: 'Selalu aman:',
         confirmResetKeptPcFiles: 'File asli di Folder Kustom PC Anda',
-        confirmResetHint: 'Konfirmasi ganda: klik Reset Pengaturan di bawah, lalu klik sekali lagi untuk konfirmasi.',
-        confirmResetYes: 'Reset Pengaturan',
+        confirmResetHint: 'Konfirmasi ganda: klik Reset di bawah, lalu klik sekali lagi untuk konfirmasi.',
+        confirmResetNoneSelected: 'Pilih minimal satu opsi untuk direset.',
+        confirmResetYes: 'Reset',
+        resetDoneToast: 'Reset selesai.',
+        resetPartialErrorToast: 'Reset selesai, tetapi $1 item gagal dihapus dari disk.',
         confirmImportTitle: 'Impor Cadangan',
         confirmImportMsg: 'Gabungkan cadangan ini ke pustaka Anda?',
         confirmImportWillHeading: 'Isi cadangan (digabung dengan aman):',
@@ -1534,7 +1569,7 @@ const I18N_STRINGS = Object.freeze({
         addSongDefaultBgLabel: 'Latar Default',
         errDuplicateSong: 'Lagu yang persis sama sudah ada di perpustakaan ("$1").',
         errDeleteFailed: 'Gagal menghapus item. Silakan coba lagi.',
-        confirmEmptyBinMixedHint: 'Salinan unggahan akan dihapus permanen. File bawaan dan folder PC tidak dihapus dan dapat ditampilkan lagi lewat Reset Pengaturan.',
+        confirmEmptyBinMixedHint: 'Salinan unggahan akan dihapus permanen. File bawaan dan folder PC tidak dihapus dan dapat ditampilkan lagi lewat Reset.',
         doneBtn: 'Selesai',
         noDeletedItems: 'Tidak ada item yang dihapus.',
         totalSelectedTime: 'Total Durasi Terpilih',
@@ -1644,7 +1679,7 @@ const I18N_STRINGS = Object.freeze({
         overwriteBtn: 'Timpa',
         deleteBtn: 'Hapus',
         creditsBtn: 'Kredit',
-        resetSettingsBtn: 'Reset Pengaturan',
+        resetSettingsBtn: 'Reset',
         exportCustomBtn: 'Ekspor',
         exportCustomTitle: 'Ekspor lagu, background, pengaturan, preset & playlist kustom (.spbackup)',
         importCustomBtn: 'Impor',
@@ -1691,6 +1726,10 @@ let _confirmDoubleStep = false;
 let _confirmArmed = false;
 let _confirmReturnFocusEl = null;
 let _lastConfirmOptionChecked = false;
+let _lastConfirmCheckedMap = {};
+let _confirmYesDefaultLabel = '';
+let _confirmHasCheckboxes = false;
+let _confirmDefaultHint = '';
 let _dismissedConfirmOnEvent = null;
 let _dismissedRestoreOnEvent = null;
 let _dismissedAddSongOnEvent = null;
@@ -1699,15 +1738,80 @@ function getLastConfirmOptionChecked() {
     return _lastConfirmOptionChecked;
 }
 
-function renderConfirmDetails(details) {
+function getLastConfirmCheckedMap() {
+    return { ..._lastConfirmCheckedMap };
+}
+
+function updateConfirmChecklistState() {
+    if (!confirmDeleteDetails) return;
+    const boxes = Array.from(confirmDeleteDetails.querySelectorAll('input[type="checkbox"][data-confirm-check-id]'));
+    if (!_confirmHasCheckboxes || boxes.length === 0) return;
+    const anyChecked = boxes.some((b) => b.checked);
+    if (confirmDeleteYes) {
+        confirmDeleteYes.disabled = !anyChecked;
+        if (_confirmArmed) {
+            _confirmArmed = false;
+            confirmDeleteYes.classList.remove('is-armed');
+            const span = confirmDeleteYes.querySelector('span');
+            if (span) span.textContent = _confirmYesDefaultLabel;
+            else confirmDeleteYes.textContent = _confirmYesDefaultLabel;
+        }
+    }
+    if (confirmDeleteHint) {
+        const hintText = anyChecked
+            ? _confirmDefaultHint
+            : t('confirmResetNoneSelected', 'Select at least one option to reset.');
+        confirmDeleteHint.textContent = hintText;
+        confirmDeleteHint.style.display = hintText ? 'block' : 'none';
+    }
+}
+
+function renderConfirmDetails(details, checkboxes = null) {
     if (!confirmDeleteDetails) return false;
     confirmDeleteDetails.replaceChildren();
-    if (!Array.isArray(details) || details.length === 0) {
+    confirmDeleteDetails.scrollTop = 0;
+    const hasCheckboxes = Array.isArray(checkboxes) && checkboxes.length > 0;
+    const hasDetails = Array.isArray(details) && details.length > 0;
+    if (!hasCheckboxes && !hasDetails) {
         confirmDeleteDetails.style.display = 'none';
         return false;
     }
     let hasContent = false;
-    for (const group of details) {
+    if (hasCheckboxes) {
+        const listEl = document.createElement('div');
+        listEl.className = 'confirm-checklist';
+        for (const item of checkboxes) {
+            if (!item || !item.id || !item.label) continue;
+            hasContent = true;
+            const row = document.createElement('label');
+            row.className = `confirm-check-item${item.tone === 'danger' ? ' is-danger' : ''}`;
+            const chk = document.createElement('input');
+            chk.type = 'checkbox';
+            chk.checked = Boolean(item.checked);
+            chk.setAttribute('data-confirm-check-id', String(item.id));
+            chk.addEventListener('change', updateConfirmChecklistState);
+
+            const textWrap = document.createElement('span');
+            textWrap.className = 'confirm-check-text';
+            const titleEl = document.createElement('span');
+            titleEl.className = 'confirm-check-title';
+            titleEl.textContent = String(item.label);
+            textWrap.appendChild(titleEl);
+            if (item.desc) {
+                const descEl = document.createElement('span');
+                descEl.className = 'confirm-check-desc';
+                descEl.textContent = String(item.desc);
+                textWrap.appendChild(descEl);
+            }
+            row.appendChild(chk);
+            row.appendChild(textWrap);
+            listEl.appendChild(row);
+        }
+        if (listEl.childElementCount > 0) {
+            confirmDeleteDetails.appendChild(listEl);
+        }
+    }
+    for (const group of (Array.isArray(details) ? details : [])) {
         if (!group || !Array.isArray(group.items) || group.items.length === 0) continue;
         hasContent = true;
         const groupEl = document.createElement('div');
@@ -1771,10 +1875,15 @@ function showDeleteConfirm(opts) {
         _confirmArmed = false;
         _confirmDoubleStep = Boolean(isObj && opts.doubleConfirm);
         _lastConfirmOptionChecked = false;
+        _lastConfirmCheckedMap = {};
+        _confirmDefaultHint = hint;
         _confirmReturnFocusEl = (typeof document !== 'undefined' && document.activeElement instanceof HTMLElement)
             ? document.activeElement
             : null;
-        if (confirmDeleteYes) confirmDeleteYes.classList.remove('is-armed');
+        if (confirmDeleteYes) {
+            confirmDeleteYes.classList.remove('is-armed');
+            confirmDeleteYes.disabled = false;
+        }
 
         let yesLabel = t('confirmDeleteYes', 'Delete');
         let titleText = t('confirmDeleteTitle', 'Confirm Removal');
@@ -1788,8 +1897,8 @@ function showDeleteConfirm(opts) {
             titleText = t('confirmImportTitle', 'Import Backup');
             headerIconClass = 'fas fa-file-import';
         } else if (isReset) {
-            yesLabel = t('confirmResetYes', 'Reset Settings');
-            titleText = t('confirmResetTitle', 'Reset Settings');
+            yesLabel = t('confirmResetYes', 'Reset');
+            titleText = t('confirmResetTitle', 'Reset');
             headerIconClass = 'fas fa-undo';
         } else if (isHide) {
             yesLabel = t('confirmHidePermYes', 'Hide Permanently');
@@ -1810,7 +1919,9 @@ function showDeleteConfirm(opts) {
 
         if (confirmDeleteTitle) confirmDeleteTitle.textContent = titleText;
         if (confirmDeleteMsg) confirmDeleteMsg.textContent = message;
-        const hasDetails = renderConfirmDetails(isObj ? opts.details : null);
+        const checkboxesCfg = isObj && Array.isArray(opts.checkboxes) ? opts.checkboxes : null;
+        _confirmHasCheckboxes = Boolean(checkboxesCfg && checkboxesCfg.length > 0);
+        const hasDetails = renderConfirmDetails(isObj ? opts.details : null, checkboxesCfg);
         confirmDeleteModal.classList.toggle('has-details', hasDetails);
         if (hasDetails) confirmDeleteModal.setAttribute('aria-describedby', 'confirm-delete-details');
         else confirmDeleteModal.removeAttribute('aria-describedby');
@@ -1856,6 +1967,7 @@ function showDeleteConfirm(opts) {
             }
         }
 
+        _confirmYesDefaultLabel = yesLabel;
         if (confirmDeleteYes) {
             const yesIcon = confirmDeleteYes.querySelector('i');
             if (yesIcon) yesIcon.className = headerIconClass;
@@ -1863,12 +1975,17 @@ function showDeleteConfirm(opts) {
             if (span) span.textContent = yesLabel;
             else confirmDeleteYes.textContent = yesLabel;
         }
+        if (_confirmHasCheckboxes) updateConfirmChecklistState();
         if (confirmDeleteNo) {
             const span = confirmDeleteNo.querySelector('span');
             if (span) span.textContent = t('cancelBtn', 'Cancel');
             else confirmDeleteNo.textContent = t('cancelBtn', 'Cancel');
         }
         confirmDeleteModal.classList.add('show');
+        if (typeof confirmDetailsScrollbarCtrl !== 'undefined' && confirmDetailsScrollbarCtrl) {
+            requestAnimationFrame(() => confirmDetailsScrollbarCtrl.update());
+            setTimeout(() => confirmDetailsScrollbarCtrl.update(), 260);
+        }
         if (confirmDeleteNo && typeof confirmDeleteNo.focus === 'function') {
             try { confirmDeleteNo.focus({ preventScroll: true }); } catch {}
         }
@@ -1877,9 +1994,23 @@ function showDeleteConfirm(opts) {
 
 function closeDeleteConfirm(result) {
     _lastConfirmOptionChecked = Boolean(result && confirmDeleteOptionChk && confirmDeleteOptionRow && confirmDeleteOptionRow.style.display !== 'none' && confirmDeleteOptionChk.checked);
+    const checkedMap = {};
+    if (result && confirmDeleteDetails) {
+        confirmDeleteDetails.querySelectorAll('input[type="checkbox"][data-confirm-check-id]').forEach((chk) => {
+            const id = chk.getAttribute('data-confirm-check-id');
+            if (id) checkedMap[id] = Boolean(chk.checked);
+        });
+    }
+    _lastConfirmCheckedMap = checkedMap;
     _confirmDoubleStep = false;
     _confirmArmed = false;
-    if (confirmDeleteYes) confirmDeleteYes.classList.remove('is-armed');
+    _confirmHasCheckboxes = false;
+    _confirmYesDefaultLabel = '';
+    _confirmDefaultHint = '';
+    if (confirmDeleteYes) {
+        confirmDeleteYes.classList.remove('is-armed');
+        confirmDeleteYes.disabled = false;
+    }
     if (confirmDeleteModal) {
         confirmDeleteModal.classList.remove('show', 'has-details');
         confirmDeleteModal.removeAttribute('aria-describedby');
@@ -1913,6 +2044,7 @@ function closeDeleteConfirm(result) {
 if (confirmDeleteYes) {
     confirmDeleteYes.addEventListener('click', (e) => {
         e.stopPropagation();
+        if (confirmDeleteYes.disabled) return;
         if (_confirmDoubleStep && !_confirmArmed) {
             _confirmArmed = true;
             confirmDeleteYes.classList.add('is-armed');
@@ -2638,7 +2770,7 @@ function applyUiLanguage(lang) {
     if (typeof updateJSTClock === 'function') updateJSTClock();
     refreshAllOskLayouts();
     if (resetSettingsBtn) {
-        resetSettingsBtn.innerText = t('resetSettingsBtn', 'Reset Settings');
+        resetSettingsBtn.innerText = t('resetSettingsBtn', 'Reset');
     }
     updateLangButtonVisibility();
     if (typeof renderPlaylist === 'function') renderPlaylist();
@@ -2982,13 +3114,23 @@ function durableStoreSet(key, value) {
 }
 
 function durableStoreDelete(key) {
-    openDurableDb().then((db) => {
-        if (!db) return;
-        try {
-            const tx = db.transaction(DURABLE_KV_STORE, 'readwrite');
-            tx.objectStore(DURABLE_KV_STORE).delete(key);
-        } catch {}
-    }).catch(() => {});
+    return openDurableDb().then((db) => {
+        if (!db) return false;
+        return new Promise((resolve) => {
+            let settled = false;
+            const done = (ok) => { if (!settled) { settled = true; resolve(ok); } };
+            try {
+                const tx = db.transaction(DURABLE_KV_STORE, 'readwrite');
+                tx.oncomplete = () => done(true);
+                tx.onerror = () => done(false);
+                tx.onabort = () => done(false);
+                const req = tx.objectStore(DURABLE_KV_STORE).delete(key);
+                req.onerror = () => done(false);
+            } catch {
+                done(false);
+            }
+        });
+    }).catch(() => false);
 }
 
 function durableStoreClear() {
@@ -3071,6 +3213,25 @@ async function idbDelete(storeName, key) {
             tx.onerror = () => done(false);
             tx.onabort = () => done(false);
             const req = tx.objectStore(storeName).delete(key);
+            req.onerror = () => done(false);
+        } catch {
+            done(false);
+        }
+    });
+}
+
+async function idbClear(storeName) {
+    const db = await openDurableDb();
+    if (!db || !db.objectStoreNames.contains(storeName)) return false;
+    return new Promise((resolve) => {
+        let settled = false;
+        const done = (ok) => { if (!settled) { settled = true; resolve(ok); } };
+        try {
+            const tx = db.transaction(storeName, 'readwrite');
+            tx.oncomplete = () => done(true);
+            tx.onerror = () => done(false);
+            tx.onabort = () => done(false);
+            const req = tx.objectStore(storeName).clear();
             req.onerror = () => done(false);
         } catch {
             done(false);
@@ -4405,7 +4566,7 @@ try {
 
 if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
     const flushAllDurable = () => {
-        if (!isAppInitialized) return;
+        if (!isAppInitialized || isResettingSettings) return;
         saveState();
         saveUserPlaylists();
         if (typeof saveUserPresets === 'function') saveUserPresets();
@@ -9182,115 +9343,329 @@ coverWrapper?.addEventListener('keydown', (e) => {
     }
 });
 
-function performResetSettings() {
+async function performResetSettings(opts = { settings: true, playlists: true, presets: false, media: false }) {
+    if (isResettingSettings) return;
+    const doSettings = Boolean(opts && opts.settings);
+    const doPlaylists = Boolean(opts && opts.playlists);
+    const doPresets = Boolean(opts && opts.presets);
+    const doMedia = Boolean(opts && opts.media);
+    if (!doSettings && !doPlaylists && !doPresets && !doMedia) return;
+
     isResettingSettings = true;
+    let failedDiskDeletes = 0;
+    const currentSongBeforeKey = playlist[currentIndex] ? getSongKey(playlist[currentIndex]) : '';
+
     try {
-        localStorage.removeItem(STORAGE_PLAYLISTS_KEY);
-        localStorage.removeItem(STORAGE_STATE_KEY);
-    } catch {} finally {
+        closeRestoreModal();
+        closeDeleteConfirm(false);
+        creditModal?.classList.remove('show');
+        if (addSongModal?.classList.contains('show') && typeof closeAddSongModal === 'function') closeAddSongModal();
+
+        if (doMedia) {
+            const removedCustomSongKeys = new Set();
+            const removedCustomBgKeys = new Set();
+            for (const s of idbCustomSongs) {
+                const k = getSongKey(s);
+                if (k) removedCustomSongKeys.add(k);
+            }
+            for (const b of idbCustomBgs) {
+                const k = getBgBinKey(b);
+                if (k) removedCustomBgKeys.add(normalizeLegacyBgUrl(k).toLowerCase());
+            }
+            if (localDiskApiAvailable) {
+                for (const s of [...diskCustomSongs]) {
+                    const k = getSongKey(s);
+                    const ok = await purgeDiskSongResources(s);
+                    if (ok) {
+                        if (k) removedCustomSongKeys.add(k);
+                    } else {
+                        failedDiskDeletes++;
+                    }
+                }
+                for (const b of [...diskCustomBgs]) {
+                    const k = getBgBinKey(b);
+                    const ok = await purgeDiskBgResources(b, { skipRebuild: true });
+                    if (ok) {
+                        if (k) removedCustomBgKeys.add(normalizeLegacyBgUrl(k).toLowerCase());
+                    } else {
+                        failedDiskDeletes++;
+                    }
+                }
+            }
+
+            if (!isHttpOrigin()) {
+                for (const urls of idbSongObjectUrls.values()) {
+                    (urls || []).forEach((u) => { try { URL.revokeObjectURL(u); } catch {} });
+                }
+                idbSongObjectUrls.clear();
+                for (const url of idbBgObjectUrls.values()) {
+                    if (url) { try { URL.revokeObjectURL(url); } catch {} }
+                }
+                idbBgObjectUrls.clear();
+                for (const s of idbCustomSongs) {
+                    if (s.genericSubtitle) {
+                        inlineSrtRegistry.delete(s.genericSubtitle);
+                        subtitleCache.delete(s.genericSubtitle);
+                    }
+                    if (s.subtitle && typeof s.subtitle === 'object') {
+                        Object.values(s.subtitle).forEach((k) => {
+                            if (typeof k === 'string' && k.startsWith('idb-srt:')) {
+                                inlineSrtRegistry.delete(k);
+                                subtitleCache.delete(k);
+                            }
+                        });
+                    }
+                    if (s.rawMusicFile) delete karaokeMap[s.rawMusicFile];
+                }
+                await idbClear('custom_songs');
+                await idbClear('custom_bgs');
+                idbCustomSongs = [];
+                idbCustomBgs = [];
+            }
+
+            if (removedCustomSongKeys.size > 0) {
+                for (const k of removedCustomSongKeys) {
+                    deletedSongKeys.delete(k);
+                    permanentlyDeletedSongKeys.delete(k);
+                }
+                if (!doPlaylists && Array.isArray(userPlaylists)) {
+                    for (const pl of userPlaylists) {
+                        if (!pl) continue;
+                        if (Array.isArray(pl.order)) {
+                            pl.order = pl.order.filter((k) => !removedCustomSongKeys.has(k));
+                        }
+                        if (pl.prefs && typeof pl.prefs === 'object') {
+                            for (const k of removedCustomSongKeys) {
+                                delete pl.prefs[k];
+                            }
+                        }
+                        if (pl.currentSongKey && removedCustomSongKeys.has(pl.currentSongKey)) {
+                            pl.currentSongKey = null;
+                        }
+                    }
+                }
+            }
+            if (removedCustomBgKeys.size > 0) {
+                for (const keySet of [deletedBgUrls, permanentlyDeletedBgUrls]) {
+                    for (const u of [...keySet]) {
+                        if (removedCustomBgKeys.has(normalizeLegacyBgUrl(u).toLowerCase())) {
+                            keySet.delete(u);
+                        }
+                    }
+                }
+                for (const s of [...builtinMasterSongs, ...weDirMvSongs, ...diskCustomSongs, ...idbCustomSongs]) {
+                    if (s && typeof s.defaultBgKey === 'string' && s.defaultBgKey) {
+                        const norm = normalizeLegacyBgUrl(s.defaultBgKey).toLowerCase();
+                        if (removedCustomBgKeys.has(norm)) s.defaultBgKey = '';
+                    }
+                }
+            }
+
+            try { localStorage.removeItem(STORAGE_DURATION_KEY); } catch {}
+            allMasterSongs = [...builtinMasterSongs, ...diskCustomSongs, ...weDirMvSongs, ...idbCustomSongs];
+            rebuildPlaylistFromMaster();
+            rebuildAvailableBackgrounds();
+        }
+
+        if (doPresets) {
+            try { localStorage.removeItem(STORAGE_PRESETS_KEY); } catch {}
+            await durableStoreDelete('presets');
+            userPresets = [];
+            if (savedPresetName && !builtinPresets.some((p) => p.name === savedPresetName)) {
+                savedPresetName = null;
+            }
+            populatePresetSelect(savedPresetName || 'Power (Recommended)');
+        }
+
+        if (doSettings) {
+            try {
+                localStorage.removeItem(STORAGE_STATE_KEY);
+                localStorage.removeItem(STORAGE_DURATION_KEY);
+            } catch {}
+            await durableStoreDelete('state');
+            deletedSongKeys.clear();
+            deletedBgUrls.clear();
+            permanentlyDeletedSongKeys.clear();
+            permanentlyDeletedBgUrls.clear();
+            rebuildPlaylistFromMaster();
+            rebuildAvailableBackgrounds();
+            if (!doPlaylists) {
+                const activePl = userPlaylists.find((pl) => pl.id === activePlaylistId) || userPlaylists[0];
+                if (activePl) applyPlaylistEntryToRuntime(activePl);
+            }
+            applyStateObject(DEFAULT_SETTINGS, { preserveUserPlaylists: !doPlaylists });
+            pauseSong();
+            clearPendingResume();
+            if (audio.readyState > 0) {
+                try { audio.currentTime = 0; } catch {}
+            }
+            if (localVideo) {
+                localVideo.pause();
+                if (localVideo.readyState > 0) {
+                    try { localVideo.currentTime = 0; } catch {}
+                }
+                localVideo.style.opacity = '0';
+            }
+            if (videoContainer) videoContainer.style.display = 'none';
+            if (visCheckbox) visCheckbox.checked = DEFAULT_SETTINGS.visEnabled;
+            syncVisualizerVisibility();
+            if (typeof transitionQueue !== 'undefined') transitionQueue.length = 0;
+            plSearchQuery = '';
+            if (plSearchInput) plSearchInput.value = '';
+            if (plSearchClearBtn) plSearchClearBtn.style.display = 'none';
+            if (typeof closePlaylistSearchOsk === 'function') closePlaylistSearchOsk();
+            if (presetOsk) presetOsk.style.display = 'none';
+            if (presetKbdBtn) {
+                presetKbdBtn.classList.remove('active');
+                presetKbdBtn.setAttribute('aria-expanded', 'false');
+            }
+            weContainerOpacityOverride = null;
+            applyContainerOpacityOverride(null);
+            savedPresetName = null;
+            populatePresetSelect('Power (Recommended)');
+            resetBgOrder();
+            pendingBgOrderUrls = null;
+            pendingCurrentBgKey = '';
+            pendingUserChosenBgKey = '';
+            bgGridOffset = 0;
+            isShuffle = false;
+            updateShuffleBtnUI();
+            currentIndex = 0;
+            plOffset = 0;
+        }
+
+        if (doPlaylists) {
+            try { localStorage.removeItem(STORAGE_PLAYLISTS_KEY); } catch {}
+            await durableStoreDelete('playlists');
+            userPlaylists = [];
+            activePlaylistId = 'default';
+            closePlaylistDropdown();
+            playlist.forEach((song) => { song.selected = song.default !== false; });
+            restoreBasePlaylistOrder();
+            ensureInitialPlaylist();
+            syncActivePlaylistFromRuntime();
+            renderPlaylistDropdown();
+            currentIndex = 0;
+            plOffset = 0;
+        }
+
+        updateRestoreButtonsUI();
+
+        if (!doSettings) {
+            if (doMedia) {
+                if (!doPlaylists) {
+                    const activePl = userPlaylists.find((pl) => pl.id === activePlaylistId) || userPlaylists[0];
+                    if (activePl) applyPlaylistEntryToRuntime(activePl);
+                }
+                resetBgOrder();
+                if (currentImageIndex >= availableBackgrounds.length) {
+                    currentImageIndex = availableBackgrounds.length > 1 ? 1 : 0;
+                }
+                if (userChosenBgIndex >= availableBackgrounds.length) {
+                    userChosenBgIndex = 0;
+                }
+            }
+            renderBgGrid();
+            refreshBgSlideshow(true);
+            renderPlaylistDropdown();
+            const matchedIdx = currentSongBeforeKey ? playlist.findIndex((s) => getSongKey(s) === currentSongBeforeKey) : -1;
+            const currentSongStillExists = matchedIdx >= 0;
+            if (doPlaylists || currentIndex >= playlist.length || (doMedia && currentSongBeforeKey && !currentSongStillExists)) {
+                pauseSong();
+                clearPendingResume();
+                currentIndex = 0;
+                plOffset = 0;
+                renderPlaylist();
+                await loadSong(0);
+            } else {
+                if (currentSongStillExists) currentIndex = matchedIdx;
+                renderPlaylist();
+            }
+            saveState();
+            saveUserPlaylists();
+        } else {
+            if (!doPlaylists) {
+                const activePl = userPlaylists.find((pl) => pl.id === activePlaylistId) || userPlaylists[0];
+                if (activePl) applyPlaylistEntryToRuntime(activePl);
+                renderPlaylistDropdown();
+                saveUserPlaylists();
+            }
+            renderBgGrid();
+            refreshBgSlideshow(true);
+            renderPlaylist();
+            await loadSong(0);
+            if (window.lastWeProps && window.wallpaperPropertyListener?.applyUserProperties) {
+                const propsToReplay = { ...window.lastWeProps };
+                delete propsToReplay.custom_bg_dir;
+                delete propsToReplay.custom_mv_dir;
+                window.wallpaperPropertyListener.applyUserProperties(propsToReplay);
+            }
+        }
+    } finally {
         isResettingSettings = false;
     }
-    durableStoreDelete('state');
-    durableStoreDelete('playlists');
-    closeRestoreModal();
-    closeDeleteConfirm(false);
-    creditModal?.classList.remove('show');
-    if (addSongModal?.classList.contains('show') && typeof closeAddSongModal === 'function') closeAddSongModal();
-    deletedSongKeys.clear();
-    deletedBgUrls.clear();
-    permanentlyDeletedSongKeys.clear();
-    permanentlyDeletedBgUrls.clear();
-    rebuildPlaylistFromMaster();
-    userPlaylists = [];
-    activePlaylistId = 'default';
-    closePlaylistDropdown();
-    applyStateObject(DEFAULT_SETTINGS);
-    updateRestoreButtonsUI();
 
-    pauseSong();
-    clearPendingResume();
-    if (audio.readyState > 0) {
-        try { audio.currentTime = 0; } catch {}
-    }
-    if (localVideo) {
-        localVideo.pause();
-        if (localVideo.readyState > 0) {
-            try { localVideo.currentTime = 0; } catch {}
-        }
-        localVideo.style.opacity = '0';
-    }
-    if (videoContainer) videoContainer.style.display = 'none';
-    if (visCheckbox) visCheckbox.checked = DEFAULT_SETTINGS.visEnabled;
-    syncVisualizerVisibility();
-    if (typeof transitionQueue !== 'undefined') transitionQueue.length = 0;
-    plSearchQuery = '';
-    if (plSearchInput) plSearchInput.value = '';
-    if (plSearchClearBtn) plSearchClearBtn.style.display = 'none';
-    if (typeof closePlaylistSearchOsk === 'function') closePlaylistSearchOsk();
-    if (presetOsk) presetOsk.style.display = 'none';
-    if (presetKbdBtn) {
-        presetKbdBtn.classList.remove('active');
-        presetKbdBtn.setAttribute('aria-expanded', 'false');
-    }
-    weContainerOpacityOverride = null;
-    applyContainerOpacityOverride(null);
-    savedPresetName = null;
-
-    playlist.forEach((song) => { song.selected = song.default !== false; });
-    restoreBasePlaylistOrder();
-    ensureInitialPlaylist();
-    syncActivePlaylistFromRuntime();
-    renderPlaylistDropdown();
-    populatePresetSelect('Power (Recommended)');
-    resetBgOrder();
-    pendingBgOrderUrls = null;
-    pendingCurrentBgKey = '';
-    pendingUserChosenBgKey = '';
-    bgGridOffset = 0;
-    renderBgGrid();
-    refreshBgSlideshow(true);
-    isShuffle = false;
-    updateShuffleBtnUI();
-    currentIndex = 0;
-    plOffset = 0;
-    renderPlaylist();
-    loadSong(0).then(() => {
-        if (window.lastWeProps && window.wallpaperPropertyListener?.applyUserProperties) {
-            const propsToReplay = { ...window.lastWeProps };
-            delete propsToReplay.custom_bg_dir;
-            delete propsToReplay.custom_mv_dir;
-            window.wallpaperPropertyListener.applyUserProperties(propsToReplay);
-        }
-    });
+    const toastMsg = failedDiskDeletes > 0
+        ? t('resetPartialErrorToast', 'Reset finished, but $1 item(s) could not be deleted from disk.').replace('$1', String(failedDiskDeletes))
+        : t('resetDoneToast', 'Reset complete.');
+    showUploadToast(toastMsg, resetSettingsBtn, 3200);
 }
 
 resetSettingsBtn?.addEventListener('click', async () => {
+    if (isResettingSettings) return;
+    const uploadedSongsCount = idbCustomSongs.length + (localDiskApiAvailable ? diskCustomSongs.length : 0);
+    const uploadedBgsCount = idbCustomBgs.length + (localDiskApiAvailable ? diskCustomBgs.length : 0);
+    const baseMediaDesc = t('confirmResetOptMediaDesc', 'Permanently erase uploaded songs, MVs, covers, subtitles & backgrounds from wallpaper storage. Frees disk space or cleans data before unsubscribing.');
+    const mediaDesc = (uploadedSongsCount + uploadedBgsCount) > 0
+        ? `${baseMediaDesc} (${t('confirmResetOptMediaCount', '$1 song(s), $2 BG(s)').replace('$1', String(uploadedSongsCount)).replace('$2', String(uploadedBgsCount))})`
+        : baseMediaDesc;
+
     const confirmed = await showDeleteConfirm({
         variant: 'reset',
         doubleConfirm: true,
-        message: t('confirmResetMsg', 'Reset wallpaper settings and lists to default?'),
-        details: [
+        message: t('confirmResetMsg', 'Choose what you want to reset:'),
+        checkboxes: [
             {
-                heading: t('confirmResetWillHeading', 'Will be reset:'),
-                tone: 'danger',
-                items: [
-                    t('confirmResetItemSettings', 'Layout, background, subtitle, clock, visualizer & audio settings (including hidden/deleted items)'),
-                    t('confirmResetItemPlaylists', 'All custom playlists and song selections'),
-                    t('confirmResetItemHidden', 'Soft-deleted items in the Restore Bin & permanently hidden bundled/folder items')
-                ]
+                id: 'settings',
+                label: t('confirmResetOptSettingsTitle', 'Settings & Hidden Items'),
+                desc: t('confirmResetOptSettingsDesc', 'Layout, background, subtitles, clock, visualizer, audio, Restore Bin & permanently hidden items.'),
+                checked: true
             },
             {
-                heading: t('confirmResetKeptHeading', 'Kept safe:'),
+                id: 'playlists',
+                label: t('confirmResetOptPlaylistsTitle', 'Custom Playlists & Selections'),
+                desc: t('confirmResetOptPlaylistsDesc', 'All custom playlists and song checkboxes.'),
+                checked: true
+            },
+            {
+                id: 'presets',
+                label: t('confirmResetOptPresetsTitle', 'Saved Presets'),
+                desc: t('confirmResetOptPresetsDesc', 'All user-saved presets. Built-in presets stay intact.'),
+                checked: false
+            },
+            {
+                id: 'media',
+                label: t('confirmResetOptMediaTitle', 'Uploaded Songs & Backgrounds'),
+                desc: mediaDesc,
+                checked: false,
+                tone: 'danger'
+            }
+        ],
+        details: [
+            {
+                heading: t('confirmResetKeptHeading', 'Always kept safe:'),
                 tone: 'safe',
                 items: [
-                    t('confirmResetKeptCustom', 'Your saved Presets and uploaded custom songs & backgrounds'),
                     t('confirmResetKeptPcFiles', 'Original files in your PC Custom Folders')
                 ]
             }
         ],
-        hint: t('confirmResetHint', 'Double confirmation: click Reset Settings below, then click again to confirm.')
+        hint: t('confirmResetHint', 'Double confirmation: click Reset below, then click again to confirm.')
     });
-    if (confirmed) performResetSettings();
+    if (confirmed) {
+        const checkedMap = getLastConfirmCheckedMap();
+        await performResetSettings(checkedMap);
+    }
 });
 
 /* ==========================================================================
@@ -17330,7 +17705,7 @@ attachManualScrollbar(document.getElementById('preset-custom-options'), {
     thumbEl: document.getElementById('preset-custom-scroll-thumb'),
     overlay: true
 });
-attachManualScrollbar(document.getElementById('confirm-delete-details'), {
+const confirmDetailsScrollbarCtrl = attachManualScrollbar(document.getElementById('confirm-delete-details'), {
     barEl: document.getElementById('confirm-details-scrollbar'),
     trackEl: document.getElementById('confirm-details-scroll-track'),
     thumbEl: document.getElementById('confirm-details-scroll-thumb'),

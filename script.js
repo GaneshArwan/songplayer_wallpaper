@@ -9352,7 +9352,7 @@ async function performResetSettings(opts = { settings: true, playlists: true, pr
     if (!doSettings && !doPlaylists && !doPresets && !doMedia) return;
 
     isResettingSettings = true;
-    let failedDiskDeletes = 0;
+    let failedMediaDeletes = 0;
     const currentSongBeforeKey = playlist[currentIndex] ? getSongKey(playlist[currentIndex]) : '';
 
     try {
@@ -9364,14 +9364,6 @@ async function performResetSettings(opts = { settings: true, playlists: true, pr
         if (doMedia) {
             const removedCustomSongKeys = new Set();
             const removedCustomBgKeys = new Set();
-            for (const s of idbCustomSongs) {
-                const k = getSongKey(s);
-                if (k) removedCustomSongKeys.add(k);
-            }
-            for (const b of idbCustomBgs) {
-                const k = getBgBinKey(b);
-                if (k) removedCustomBgKeys.add(normalizeLegacyBgUrl(k).toLowerCase());
-            }
             if (localDiskApiAvailable) {
                 for (const s of [...diskCustomSongs]) {
                     const k = getSongKey(s);
@@ -9379,7 +9371,7 @@ async function performResetSettings(opts = { settings: true, playlists: true, pr
                     if (ok) {
                         if (k) removedCustomSongKeys.add(k);
                     } else {
-                        failedDiskDeletes++;
+                        failedMediaDeletes++;
                     }
                 }
                 for (const b of [...diskCustomBgs]) {
@@ -9388,39 +9380,54 @@ async function performResetSettings(opts = { settings: true, playlists: true, pr
                     if (ok) {
                         if (k) removedCustomBgKeys.add(normalizeLegacyBgUrl(k).toLowerCase());
                     } else {
-                        failedDiskDeletes++;
+                        failedMediaDeletes++;
                     }
                 }
             }
 
             if (!isHttpOrigin()) {
-                for (const urls of idbSongObjectUrls.values()) {
-                    (urls || []).forEach((u) => { try { URL.revokeObjectURL(u); } catch {} });
-                }
-                idbSongObjectUrls.clear();
-                for (const url of idbBgObjectUrls.values()) {
-                    if (url) { try { URL.revokeObjectURL(url); } catch {} }
-                }
-                idbBgObjectUrls.clear();
-                for (const s of idbCustomSongs) {
-                    if (s.genericSubtitle) {
-                        inlineSrtRegistry.delete(s.genericSubtitle);
-                        subtitleCache.delete(s.genericSubtitle);
+                const songsCleared = await idbClear('custom_songs');
+                if (songsCleared) {
+                    for (const s of idbCustomSongs) {
+                        const k = getSongKey(s);
+                        if (k) removedCustomSongKeys.add(k);
+                        if (s.genericSubtitle) {
+                            inlineSrtRegistry.delete(s.genericSubtitle);
+                            subtitleCache.delete(s.genericSubtitle);
+                        }
+                        if (s.subtitle && typeof s.subtitle === 'object') {
+                            Object.values(s.subtitle).forEach((subKey) => {
+                                if (typeof subKey === 'string' && subKey.startsWith('idb-srt:')) {
+                                    inlineSrtRegistry.delete(subKey);
+                                    subtitleCache.delete(subKey);
+                                }
+                            });
+                        }
+                        if (s.rawMusicFile) delete karaokeMap[s.rawMusicFile];
                     }
-                    if (s.subtitle && typeof s.subtitle === 'object') {
-                        Object.values(s.subtitle).forEach((k) => {
-                            if (typeof k === 'string' && k.startsWith('idb-srt:')) {
-                                inlineSrtRegistry.delete(k);
-                                subtitleCache.delete(k);
-                            }
-                        });
+                    for (const urls of idbSongObjectUrls.values()) {
+                        (urls || []).forEach((u) => { try { URL.revokeObjectURL(u); } catch {} });
                     }
-                    if (s.rawMusicFile) delete karaokeMap[s.rawMusicFile];
+                    idbSongObjectUrls.clear();
+                    idbCustomSongs = [];
+                } else if (idbCustomSongs.length > 0) {
+                    failedMediaDeletes += idbCustomSongs.length;
                 }
-                await idbClear('custom_songs');
-                await idbClear('custom_bgs');
-                idbCustomSongs = [];
-                idbCustomBgs = [];
+
+                const bgsCleared = await idbClear('custom_bgs');
+                if (bgsCleared) {
+                    for (const b of idbCustomBgs) {
+                        const k = getBgBinKey(b);
+                        if (k) removedCustomBgKeys.add(normalizeLegacyBgUrl(k).toLowerCase());
+                    }
+                    for (const url of idbBgObjectUrls.values()) {
+                        if (url) { try { URL.revokeObjectURL(url); } catch {} }
+                    }
+                    idbBgObjectUrls.clear();
+                    idbCustomBgs = [];
+                } else if (idbCustomBgs.length > 0) {
+                    failedMediaDeletes += idbCustomBgs.length;
+                }
             }
 
             if (removedCustomSongKeys.size > 0) {
@@ -9605,8 +9612,8 @@ async function performResetSettings(opts = { settings: true, playlists: true, pr
         isResettingSettings = false;
     }
 
-    const toastMsg = failedDiskDeletes > 0
-        ? t('resetPartialErrorToast', 'Reset finished, but $1 item(s) could not be deleted from disk.').replace('$1', String(failedDiskDeletes))
+    const toastMsg = failedMediaDeletes > 0
+        ? t('resetPartialErrorToast', 'Reset finished, but $1 item(s) could not be deleted from disk.').replace('$1', String(failedMediaDeletes))
         : t('resetDoneToast', 'Reset complete.');
     showUploadToast(toastMsg, resetSettingsBtn, 3200);
 }

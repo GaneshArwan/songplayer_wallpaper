@@ -4680,9 +4680,20 @@ function rebuildAvailableBackgrounds({ selectNewBgUrl = '' } = {}) {
         ? pendingBgOrderUrls
         : bgOrder.map((idx) => getBgBinKey(availableBackgrounds[idx])).filter(Boolean);
 
+    const diskBgUrls = new Set(
+        diskCustomBgs.map((b) => String(b?.bg || '').replace(/\\/g, '/').toLowerCase()).filter(Boolean)
+    );
+    const seenBuiltinUrls = new Set();
+    const dedupedBuiltins = [];
+    for (const b of builtinBackgrounds) {
+        const key = String(b?.bg || '').replace(/\\/g, '/').toLowerCase();
+        if (!key || seenBuiltinUrls.has(key) || diskBgUrls.has(key)) continue;
+        seenBuiltinUrls.add(key);
+        dedupedBuiltins.push(b);
+    }
     availableBackgrounds = [
         { bg: '', thumb: '' },
-        ...builtinBackgrounds,
+        ...dedupedBuiltins,
         ...diskCustomBgs,
         ...weDirBgs,
         ...idbCustomBgs
@@ -4785,7 +4796,7 @@ async function initBackgrounds() {
                     })
                     .filter((entry) => entry.bg !== '');
                 rebuildAvailableBackgrounds();
-                await probeExtraBackgrounds(builtinBackgrounds.length + 1).catch(() => {});
+                // Manifest is authoritative; avoid probing custom bg168+ or shifted built-in indices.
                 return;
             }
         }
@@ -4796,6 +4807,11 @@ async function initBackgrounds() {
 }
 
 async function probeExtraBackgrounds(startIdx) {
+    const knownUrls = new Set(
+        [...builtinBackgrounds, ...diskCustomBgs]
+            .map((b) => String(b?.bg || '').replace(/\\/g, '/').toLowerCase())
+            .filter(Boolean)
+    );
     let idx = startIdx;
     let added = 0;
     while (added < MAX_EXTRA_BG_PROBES) {
@@ -4809,6 +4825,12 @@ async function probeExtraBackgrounds(startIdx) {
             }
         }
         if (!foundBg) break;
+        const normKey = foundBg.toLowerCase();
+        if (knownUrls.has(normKey)) {
+            idx++;
+            continue;
+        }
+        knownUrls.add(normKey);
         builtinBackgrounds.push({ bg: foundBg, thumb: foundBg });
         idx++;
         added++;

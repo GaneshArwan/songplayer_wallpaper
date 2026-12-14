@@ -246,7 +246,7 @@ flowchart LR
 
 | File | Fungsi | Dilacak Git | Digunakan Di |
 | :--- | :--- | :--- | :--- |
-| `data.json` | Metadata 16 lagu bawaan, path aset, dan peta bahasa subtitle | Ya | Boot (`fetch`) + Proteksi hapus |
+| `data.json` | Metadata 27 lagu bawaan, path aset, dan peta bahasa subtitle | Ya | Boot (`fetch`) + Proteksi hapus |
 | `karaoke.json` | Warna multi-penyanyi dan kurva timing karaoke lagu bawaan | Ya | Renderer karaoke wipe |
 | `bg_manifest.json` | 167 path latar `.webp` + koordinat sprite `13x13` (`_thumbs.webp`) | Ya | Grid latar & slideshow |
 | `background/_thumbs.webp` | Satu sprite sheet thumbnail `3120x1755` (`0.93 MB` untuk 167 latar) | Dikecualikan | Tiling CSS `#bg-grid` |

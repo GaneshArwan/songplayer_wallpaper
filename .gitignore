@@ -66,6 +66,7 @@ $RECYCLE.BIN/
 .idea/
 local_config.json
 custom_manifest.json
+.sp_bridge_token.js
 
 # Allow README showcase screenshots and compressed demo clips under docs/media/
 !docs/

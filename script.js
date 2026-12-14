@@ -564,6 +564,7 @@ const I18N_STRINGS = Object.freeze({
         confirmImportYes: 'Import',
         addSongDefaultBgLabel: 'Default BG',
         errDuplicateSong: 'This exact song is already in your library ("$1").',
+        errDuplicateTitle: 'Another built-in song already uses the title "$1".',
         errDeleteFailed: 'Failed to delete item. Please try again.',
         confirmEmptyBinMixedHint: 'Uploaded copies will be erased permanently. Bundled and PC folder files are never deleted and can be shown again via Reset.',
         doneBtn: 'Done',
@@ -683,7 +684,9 @@ const I18N_STRINGS = Object.freeze({
         exportCustomEmpty: 'No custom data to export.',
         exportCustomDone: 'Exported $1 song(s), $2 BG(s), $3 preset(s), $4 playlist(s).',
         exportCustomFailed: 'Failed to export custom backup.',
+        exportBlockedWe: 'Wallpaper Engine blocks browser downloads. Start Run_SongPlayer.bat or export in Chrome/Edge.',
         importCustomDone: 'Imported $1 song(s), $2 BG(s), $3 preset(s), $5 playlist(s) ($4 skipped) + settings.',
+        importCustomDoneNoSettings: 'Imported $1 song(s), $2 BG(s), $3 preset(s), $5 playlist(s) ($4 skipped).',
         importCustomInvalid: 'Invalid or corrupted .spbackup file.',
         filePickerBlockedLocal: 'Wallpaper Engine blocks file picker popups. Open this URL in Chrome/Edge to upload, or drag & drop files in Play in Window.',
         filePickerBlockedWe: 'Wallpaper Engine blocks file picker popups on desktop. Use Play in Window (drag & drop), Local Mode in a browser, or WE Custom Folder settings.',
@@ -815,6 +818,7 @@ const I18N_STRINGS = Object.freeze({
         confirmImportYes: 'インポート',
         addSongDefaultBgLabel: 'デフォルト背景',
         errDuplicateSong: 'この曲はすでにライブラリに存在します（「$1」）。',
+        errDuplicateTitle: '別の内蔵曲がすでに「$1」というタイトルを使用しています。',
         errDeleteFailed: '項目を削除できませんでした。もう一度お試しください。',
         confirmEmptyBinMixedHint: 'アップロード済みのコピーは完全に消去されます。内蔵およびPCフォルダの元ファイルは削除されず、リセットで再表示できます。',
         doneBtn: '完了',
@@ -934,7 +938,9 @@ const I18N_STRINGS = Object.freeze({
         exportCustomEmpty: 'エクスポートできるカスタムデータがありません。',
         exportCustomDone: '曲 $1件・背景 $2件・プリセット $3件・プレイリスト $4件を書き出しました。',
         exportCustomFailed: 'カスタムバックアップのエクスポートに失敗しました。',
+        exportBlockedWe: 'Wallpaper Engine ではブラウザのダウンロードがブロックされます。Run_SongPlayer.bat を起動するか Chrome/Edge で書き出してください。',
         importCustomDone: '曲 $1件・背景 $2件・プリセット $3件・プレイリスト $5件を読込（スキップ $4件）＋設定復元。',
+        importCustomDoneNoSettings: '曲 $1件・背景 $2件・プリセット $3件・プレイリスト $5件を読込（スキップ $4件）。',
         importCustomInvalid: '無効または破損した .spbackup ファイルです。',
         filePickerBlockedLocal: 'Wallpaper Engine はファイル選択ダイアログをブロックします。Chrome/Edge でこの URL を開いてアップロードするか、「ウィンドウで再生」でドラッグ＆ドロップしてください。',
         filePickerBlockedWe: 'Wallpaper Engine のデスクトップ表示ではファイル選択がブロックされます。「ウィンドウで再生」でドラッグ＆ドロップ、ブラウザのローカルモード、または WE のカスタムフォルダ設定を使用してください。',
@@ -1066,6 +1072,7 @@ const I18N_STRINGS = Object.freeze({
         confirmImportYes: '가져오기',
         addSongDefaultBgLabel: '기본 배경',
         errDuplicateSong: '이 곡은 이미 라이브러리에 있습니다 ("$1").',
+        errDuplicateTitle: '다른 기본 곡이 이미 "$1" 제목을 사용하고 있습니다.',
         errDeleteFailed: '항목을 삭제하지 못했습니다. 다시 시도해 주세요.',
         confirmEmptyBinMixedHint: '업로드한 사본은 영구 삭제됩니다. 기본 및 PC 폴더 원본 파일은 삭제되지 않으며 초기화로 다시 표시할 수 있습니다.',
         doneBtn: '완료',
@@ -1185,7 +1192,9 @@ const I18N_STRINGS = Object.freeze({
         exportCustomEmpty: '내보낼 커스텀 데이터가 없습니다.',
         exportCustomDone: '곡 $1개, 배경 $2개, 프리셋 $3개, 재생목록 $4개를 내보냈습니다.',
         exportCustomFailed: '커스텀 백업 내보내기에 실패했습니다.',
+        exportBlockedWe: 'Wallpaper Engine에서는 브라우저 다운로드가 차단됩니다. Run_SongPlayer.bat를 실행하거나 Chrome/Edge에서 내보내세요.',
         importCustomDone: '곡 $1개, 배경 $2개, 프리셋 $3개, 재생목록 $5개 가져오기 완료 ($4개 건너뜀) + 설정 복원.',
+        importCustomDoneNoSettings: '곡 $1개, 배경 $2개, 프리셋 $3개, 재생목록 $5개 가져오기 완료 ($4개 건너뜀).',
         importCustomInvalid: '유효하지 않거나 손상된 .spbackup 파일입니다.',
         filePickerBlockedLocal: 'Wallpaper Engine은 파일 선택 창을 차단합니다. Chrome/Edge에서 이 URL을 열어 업로드하거나 "창에서 재생"에서 드래그 앤 드롭하세요.',
         filePickerBlockedWe: 'Wallpaper Engine 바탕화면 모드에서는 파일 선택 창이 차단됩니다. "창에서 재생"(드래그 앤 드롭), 브라우저 로컬 모드 또는 WE 사용자 지정 폴더 설정을 사용하세요.',
@@ -1317,6 +1326,7 @@ const I18N_STRINGS = Object.freeze({
         confirmImportYes: '导入',
         addSongDefaultBgLabel: '默认背景',
         errDuplicateSong: '这首歌已存在于媒体库中（“$1”）。',
+        errDuplicateTitle: '另一首内置歌曲已使用标题“$1”。',
         errDeleteFailed: '删除项目失败，请重试。',
         confirmEmptyBinMixedHint: '已上传的副本将被永久删除；内置及电脑文件夹中的原文件不会被删除，可通过重置重新显示。',
         doneBtn: '完成',
@@ -1436,7 +1446,9 @@ const I18N_STRINGS = Object.freeze({
         exportCustomEmpty: '没有可导出的自定义数据。',
         exportCustomDone: '已导出 $1 首歌曲、$2 张背景、$3 个预设、$4 个播放列表。',
         exportCustomFailed: '导出自定义备份失败。',
+        exportBlockedWe: 'Wallpaper Engine 会阻止浏览器下载。请运行 Run_SongPlayer.bat 或在 Chrome/Edge 中导出。',
         importCustomDone: '已导入 $1 首歌曲、$2 张背景、$3 个预设、$5 个播放列表（跳过 $4 项）并恢复设置。',
+        importCustomDoneNoSettings: '已导入 $1 首歌曲、$2 张背景、$3 个预设、$5 个播放列表（跳过 $4 项）。',
         importCustomInvalid: '无效或已损坏的 .spbackup 文件。',
         filePickerBlockedLocal: 'Wallpaper Engine 会阻止文件选择弹窗。请在 Chrome/Edge 中打开此网址上传，或在“在窗口中播放”里拖放文件。',
         filePickerBlockedWe: 'Wallpaper Engine 桌面模式会阻止文件选择弹窗。请使用“在窗口中播放”（拖放）、浏览器本地模式，或 WE 自定义文件夹设置。',
@@ -1568,6 +1580,7 @@ const I18N_STRINGS = Object.freeze({
         confirmImportYes: 'Impor',
         addSongDefaultBgLabel: 'Latar Default',
         errDuplicateSong: 'Lagu yang persis sama sudah ada di perpustakaan ("$1").',
+        errDuplicateTitle: 'Lagu bawaan lain sudah menggunakan judul "$1".',
         errDeleteFailed: 'Gagal menghapus item. Silakan coba lagi.',
         confirmEmptyBinMixedHint: 'Salinan unggahan akan dihapus permanen. File bawaan dan folder PC tidak dihapus dan dapat ditampilkan lagi lewat Reset.',
         doneBtn: 'Selesai',
@@ -1687,7 +1700,9 @@ const I18N_STRINGS = Object.freeze({
         exportCustomEmpty: 'Tidak ada data kustom untuk diekspor.',
         exportCustomDone: 'Mengekspor $1 lagu, $2 background, $3 preset, $4 playlist.',
         exportCustomFailed: 'Gagal mengekspor cadangan kustom.',
+        exportBlockedWe: 'Wallpaper Engine memblokir unduhan browser. Jalankan Run_SongPlayer.bat atau ekspor lewat Chrome/Edge.',
         importCustomDone: 'Mengimpor $1 lagu, $2 background, $3 preset, $5 playlist ($4 dilewati) + pengaturan.',
+        importCustomDoneNoSettings: 'Mengimpor $1 lagu, $2 background, $3 preset, $5 playlist ($4 dilewati).',
         importCustomInvalid: 'File .spbackup tidak valid atau rusak.',
         filePickerBlockedLocal: 'Wallpaper Engine memblokir popup pilih file. Buka URL ini di Chrome/Edge untuk unggah, atau seret & lepas file di Play in Window.',
         filePickerBlockedWe: 'Wallpaper Engine memblokir popup pilih file di desktop. Gunakan Play in Window (seret & lepas), Mode Lokal di browser, atau pengaturan Folder Kustom WE.',
@@ -2077,6 +2092,28 @@ document.addEventListener('click', (e) => {
     }
 }, true);
 document.addEventListener('keydown', (e) => {
+    if (e.key === 'Tab') {
+        const activeModal = [confirmDeleteModal, addSongModal, restoreModal, creditModal]
+            .find((m) => m && m.classList.contains('show'));
+        if (activeModal) {
+            const focusables = Array.from(activeModal.querySelectorAll('button:not(:disabled), input:not(:disabled), select:not(:disabled), textarea:not(:disabled), [tabindex]:not([tabindex="-1"])'))
+                .filter((el) => el.offsetParent !== null);
+            if (focusables.length > 0) {
+                const first = focusables[0];
+                const last = focusables[focusables.length - 1];
+                if (e.shiftKey && (document.activeElement === first || !activeModal.contains(document.activeElement))) {
+                    e.preventDefault();
+                    last.focus({ preventScroll: true });
+                } else if (!e.shiftKey && (document.activeElement === last || !activeModal.contains(document.activeElement))) {
+                    e.preventDefault();
+                    first.focus({ preventScroll: true });
+                }
+            } else {
+                e.preventDefault();
+            }
+            return;
+        }
+    }
     if (e.key === 'Escape' && confirmDeleteModal?.classList.contains('show')) {
         e.preventDefault();
         e.stopPropagation();
@@ -2085,6 +2122,7 @@ document.addEventListener('keydown', (e) => {
 });
 
 let currentRestoreMode = 'songs';
+let _restoreReturnFocusEl = null;
 
 function openRestoreModal(mode = 'songs') {
     closeDeleteConfirm(false);
@@ -2092,12 +2130,24 @@ function openRestoreModal(mode = 'songs') {
     creditModal?.classList.remove('show');
     currentRestoreMode = mode;
     if (!restoreModal) return;
+    _restoreReturnFocusEl = (typeof document !== 'undefined' && document.activeElement instanceof HTMLElement) ? document.activeElement : null;
     renderRestoreModal();
     restoreModal.classList.add('show');
+    if (closeRestoreModalBtn && typeof closeRestoreModalBtn.focus === 'function') {
+        try { closeRestoreModalBtn.focus({ preventScroll: true }); } catch {}
+    }
 }
 
 function closeRestoreModal() {
+    const wasOpen = Boolean(restoreModal && restoreModal.classList.contains('show'));
     if (restoreModal) restoreModal.classList.remove('show');
+    if (wasOpen) {
+        const ret = _restoreReturnFocusEl;
+        _restoreReturnFocusEl = null;
+        if (ret && ret.isConnected && typeof ret.focus === 'function') {
+            try { ret.focus({ preventScroll: true }); } catch {}
+        }
+    }
 }
 
 function findBgByBinKey(binKey) {
@@ -2475,7 +2525,7 @@ async function purgeBuiltinBgResources(bgObj, { skipRebuild = false } = {}) {
     builtinBackgrounds = builtinBackgrounds.filter((b) => getBgBinKey(b) !== target);
     if (deletedIdx >= 1) {
         const fallbackDefBg = builtinBackgrounds.length > 0 ? 1 : 0;
-        for (const s of [...builtinMasterSongs, ...allMasterSongs, ...playlist]) {
+        for (const s of new Set([...builtinMasterSongs, ...allMasterSongs, ...playlist])) {
             if (!s || typeof s.default_bg !== 'number') continue;
             if (s.default_bg === deletedIdx) s.default_bg = fallbackDefBg;
             else if (s.default_bg > deletedIdx) s.default_bg -= 1;
@@ -2557,23 +2607,32 @@ let isEmptyingRestoreBin = false;
 async function emptyCurrentRestoreBin() {
     if (isEmptyingRestoreBin) return;
     isEmptyingRestoreBin = true;
+    let hadFailure = false;
     try {
         if (currentRestoreMode === 'songs') {
             for (const k of [...deletedSongKeys]) {
-                await permanentlyDeleteSongByKey(k, { skipUi: true });
+                const ok = await permanentlyDeleteSongByKey(k, { skipUi: true });
+                if (!ok) hadFailure = true;
             }
             updateRestoreButtonsUI();
             saveUserPlaylists();
             saveState();
+            if (deletedSongKeys.size === 0) closeRestoreModal();
+            else renderRestoreModal();
         } else {
             for (const u of [...deletedBgUrls]) {
-                await permanentlyDeleteBgByUrl(u, { skipUi: true, skipRebuild: true });
+                const ok = await permanentlyDeleteBgByUrl(u, { skipUi: true, skipRebuild: true });
+                if (!ok) hadFailure = true;
             }
             rebuildAvailableBackgrounds();
             updateRestoreButtonsUI();
             saveState();
+            if (deletedBgUrls.size === 0) closeRestoreModal();
+            else renderRestoreModal();
         }
-        closeRestoreModal();
+        if (hadFailure) {
+            showUploadToast(t('errDeleteFailed', 'Failed to delete item. Please try again.'));
+        }
     } finally {
         isEmptyingRestoreBin = false;
     }
@@ -4097,7 +4156,11 @@ function migrateLayoutBaselineV3(stateObj) {
 
 function rebuildPlaylistFromMaster() {
     const activeCustomTrack = playlist.find((s) => s && s.isCustomAudioTrack) || null;
-    if (allMasterSongs.length === 0) return;
+    if (allMasterSongs.length === 0) {
+        playlist = activeCustomTrack ? [activeCustomTrack] : [];
+        basePlaylistOrder = playlist.map((s) => getSongKey(s));
+        return;
+    }
     const filtered = allMasterSongs.filter((s) => {
         const k = getSongKey(s);
         return !deletedSongKeys.has(k) && !permanentlyDeletedSongKeys.has(k);
@@ -4191,7 +4254,18 @@ function applyStateObject(rawState, { preserveUserPlaylists = false, playlistsAn
         else restoreBasePlaylistOrder();
     }
 
-    if (playlistsAndDeletesOnly) return;
+    if (playlistsAndDeletesOnly) {
+        if (!appliedPlaylistsPayload) {
+            const actPl = getActivePlaylistObj();
+            const resolvedIdx = actPl ? applyPlaylistEntryToRuntime(actPl) : -1;
+            if (Number.isInteger(resolvedIdx) && resolvedIdx >= 0 && resolvedIdx < playlist.length) {
+                currentIndex = resolvedIdx;
+            } else if (currentIndex < 0 || currentIndex >= playlist.length) {
+                currentIndex = playlist.length > 0 ? 0 : -1;
+            }
+        }
+        return;
+    }
 
     if (!appliedPlaylistsPayload && !preserveUserPlaylists) {
         if (Array.isArray(s.playlistOrder) && playlist.length > 0) {
@@ -4230,6 +4304,14 @@ function applyStateObject(rawState, { preserveUserPlaylists = false, playlistsAn
     }
     if (!appliedPlaylistsPayload && !preserveUserPlaylists && Number.isInteger(s.currentIndex) && s.currentIndex >= 0 && s.currentIndex < playlist.length) {
         currentIndex = s.currentIndex;
+    }
+    if (!appliedPlaylistsPayload && playlist.length > 0 && playlist.every((song) => song && song.selected === undefined)) {
+        const actPl = getActivePlaylistObj();
+        if (actPl) applyPlaylistEntryToRuntime(actPl);
+    }
+    if (currentIndex < 0 || currentIndex >= playlist.length) {
+        const firstSel = playlist.findIndex((song) => song && song.selected);
+        currentIndex = firstSel >= 0 ? firstSel : (playlist.length > 0 ? 0 : -1);
     }
     if (s.repeatMode === 1 || s.repeatMode === 2) repeatMode = s.repeatMode;
     if (s.visEnabled !== undefined && visCheckbox && visContainer) {
@@ -4648,8 +4730,16 @@ function rebuildAvailableBackgrounds({ selectNewBgUrl = '' } = {}) {
                 if (pendingUserChosenBgKey === oldChosenKey) pendingUserChosenBgKey = '';
             }
         }
-        if (currentImageIndex < 1 || currentImageIndex > maxImageCount) currentImageIndex = maxImageCount > 0 ? 1 : 0;
-        if (userChosenBgIndex < 1 || userChosenBgIndex > maxImageCount) userChosenBgIndex = maxImageCount > 0 ? 1 : 0;
+        const visible = getVisibleBgOrder();
+        const fallbackIdx = visible.length > 0 ? visible[0] : (maxImageCount > 0 ? 1 : 0);
+        const curBgKey = (currentImageIndex >= 1 && currentImageIndex <= maxImageCount) ? getBgBinKey(availableBackgrounds[currentImageIndex]) : '';
+        if (currentImageIndex < 1 || currentImageIndex > maxImageCount || (curBgKey && (deletedBgUrls.has(curBgKey) || permanentlyDeletedBgUrls.has(curBgKey)))) {
+            currentImageIndex = fallbackIdx;
+        }
+        const chosenBgKey = (userChosenBgIndex >= 1 && userChosenBgIndex <= maxImageCount) ? getBgBinKey(availableBackgrounds[userChosenBgIndex]) : '';
+        if (userChosenBgIndex < 1 || userChosenBgIndex > maxImageCount || (chosenBgKey && (deletedBgUrls.has(chosenBgKey) || permanentlyDeletedBgUrls.has(chosenBgKey)))) {
+            userChosenBgIndex = fallbackIdx;
+        }
     }
 
     if (isAppInitialized) {
@@ -9564,12 +9654,15 @@ async function performResetSettings(opts = { settings: true, playlists: true, pr
                     const activePl = userPlaylists.find((pl) => pl.id === activePlaylistId) || userPlaylists[0];
                     if (activePl) applyPlaylistEntryToRuntime(activePl);
                 }
-                resetBgOrder();
-                if (currentImageIndex >= availableBackgrounds.length) {
-                    currentImageIndex = availableBackgrounds.length > 1 ? 1 : 0;
+                const visible = getVisibleBgOrder();
+                const fallbackIdx = visible.length > 0 ? visible[0] : (maxImageCount > 0 ? 1 : 0);
+                const curBgKey = (currentImageIndex >= 1 && currentImageIndex <= maxImageCount) ? getBgBinKey(availableBackgrounds[currentImageIndex]) : '';
+                if (currentImageIndex < 1 || currentImageIndex > maxImageCount || (curBgKey && (deletedBgUrls.has(curBgKey) || permanentlyDeletedBgUrls.has(curBgKey)))) {
+                    currentImageIndex = fallbackIdx;
                 }
-                if (userChosenBgIndex >= availableBackgrounds.length) {
-                    userChosenBgIndex = 0;
+                const chosenBgKey = (userChosenBgIndex >= 1 && userChosenBgIndex <= maxImageCount) ? getBgBinKey(availableBackgrounds[userChosenBgIndex]) : '';
+                if (userChosenBgIndex < 1 || userChosenBgIndex > maxImageCount || (chosenBgKey && (deletedBgUrls.has(chosenBgKey) || permanentlyDeletedBgUrls.has(chosenBgKey)))) {
+                    userChosenBgIndex = fallbackIdx;
                 }
             }
             renderBgGrid();
@@ -9587,6 +9680,7 @@ async function performResetSettings(opts = { settings: true, playlists: true, pr
             } else {
                 if (currentSongStillExists) currentIndex = matchedIdx;
                 renderPlaylist();
+                if (doMedia) applyBackground();
             }
             saveState();
             saveUserPlaylists();
@@ -9904,7 +9998,7 @@ function parseASS(rawText) {
         const inlineTag = extractCueSingerTag(plainPrefixCheck);
         if (inlineTag.singer !== 'n') {
             singer = inlineTag.singer;
-            rawAssText = rawAssText.replace(/^\s*(?:\{[^}\r\n]*\})*\s*\[(?:m|male|boy|f|female|girl|a|b|both|duet|all|c|chorus|t|trio|s?[1-8])\]\s*/i, (m) => m.replace(/\[[^\]]+\]\s*$/i, ''));
+            rawAssText = rawAssText.replace(/^\s*(?:\{[^}\r\n]*\}\s*)*\[(?:m|male|boy|f|female|girl|a|b|both|duet|all|c|chorus|t|trio|s?[1-8])\]\s*/i, (m) => m.replace(/\s*\[[^\]]+\]\s*$/i, ''));
         } else {
             const nameVal = colIdx('name') >= 0 ? (parts[colIdx('name')] || '').trim() : '';
             const styleVal = colIdx('style') >= 0 ? (parts[colIdx('style')] || '').trim() : '';
@@ -9917,15 +10011,11 @@ function parseASS(rawText) {
         let lastIdx = 0;
         let m;
         let cleanText = '';
-        let visOffset = 0;
         let kCursorSec = start;
-        const wordEvents = [];
+        const rawWordEvents = [];
         while ((m = overrideRe.exec(rawAssText)) !== null) {
             const chunk = rawAssText.slice(lastIdx, m.index);
-            if (chunk) {
-                cleanText += chunk;
-                visOffset += stripVisibleSubTags(chunk.replace(/\n/g, '')).length;
-            }
+            if (chunk) cleanText += chunk;
             const tagBody = m[1];
             let blockDurSec = 0;
             const kMatches = [...tagBody.matchAll(/\\(?:kf|ko|K|k)(\d+)/g)];
@@ -9933,23 +10023,47 @@ function parseASS(rawText) {
                 blockDurSec += parseInt(km[1], 10) / 100;
             }
             if (blockDurSec > 0) {
-                wordEvents.push({ t: kCursorSec, visOffset });
+                rawWordEvents.push({ t: kCursorSec, cleanIdx: cleanText.length });
                 kCursorSec += blockDurSec;
             }
             lastIdx = m.index + m[0].length;
         }
-        const tail = rawAssText.slice(lastIdx);
-        cleanText += tail;
-        const totalVisLen = visOffset + stripVisibleSubTags(tail.replace(/\n/g, '')).length;
+        cleanText += rawAssText.slice(lastIdx);
+
+        // Compute surviving trimmed line spans so visOffset & totalVisLen match rawJoined exactly
+        const trimmedSpans = [];
+        const cleanLines = [];
+        let lineScanPos = 0;
+        for (const rawLine of cleanText.split('\n')) {
+            const lineStart = lineScanPos;
+            const lineEnd = lineStart + rawLine.length;
+            lineScanPos = lineEnd + 1;
+            const trimmed = rawLine.trim();
+            if (!trimmed) continue;
+            const leadTrim = rawLine.length - rawLine.trimStart().length;
+            trimmedSpans.push({ start: lineStart + leadTrim, end: lineStart + leadTrim + trimmed.length, text: trimmed });
+            cleanLines.push(trimmed);
+        }
+        const rawJoined = cleanLines.join('<br>');
+        if (!stripVisibleSubTags(rawJoined).trim()) continue;
+        const mapCleanIdxToVisOffset = (idx) => {
+            let offset = 0;
+            for (const span of trimmedSpans) {
+                if (idx <= span.start) break;
+                if (idx >= span.end) {
+                    offset += stripVisibleSubTags(span.text).length;
+                } else {
+                    offset += stripVisibleSubTags(span.text.slice(0, idx - span.start)).length;
+                    break;
+                }
+            }
+            return offset;
+        };
+        const totalVisLen = mapCleanIdxToVisOffset(cleanText.length);
+        const wordEvents = rawWordEvents.map((ev) => ({ t: ev.t, visOffset: mapCleanIdxToVisOffset(ev.cleanIdx) }));
         if (wordEvents.length > 0 && kCursorSec > start) {
             wordEvents.push({ t: Math.min(end, kCursorSec), visOffset: totalVisLen });
         }
-        const rawJoined = cleanText
-            .split('\n')
-            .map((l) => l.trim())
-            .filter(Boolean)
-            .join('<br>');
-        if (!stripVisibleSubTags(rawJoined).trim()) continue;
         const wordTimings = buildNormalizedWordTimings(wordEvents, start, end, totalVisLen);
         cues.push({ cueNo: 0, singer, start, end, rawJoined, wordTimings, text: '' });
     }
@@ -9963,10 +10077,11 @@ function parseSRT(rawText) {
         .replace(/\0/g, '')
         .replace(/\r\n/g, '\n')
         .replace(/\r/g, '\n');
-    if (!normalizedText.includes('-->') && (/(?:^|\n)\s*\[Events\]/i.test(normalizedText) || /(?:^|\n)\s*Dialogue\s*:/i.test(normalizedText))) {
+    const hasSrtTimestampLine = /(?:^|\n)\s*(?:\d{1,2}:)?\d{1,2}:\d{2}(?:[.,]\d{1,3})?\s*-->\s*(?:\d{1,2}:)?\d{1,2}:\d{2}/.test(normalizedText);
+    if (!hasSrtTimestampLine && (/(?:^|\n)\s*\[Events\]/i.test(normalizedText) || /(?:^|\n)\s*Dialogue\s*:/i.test(normalizedText))) {
         return parseASS(normalizedText);
     }
-    if (!normalizedText.includes('-->') && /(?:^|\n)\s*\[\d{1,3}:\d{2}(?:[.,]\d{1,3})?\]/.test(normalizedText)) {
+    if (!hasSrtTimestampLine && /(?:^|\n)\s*\[\d{1,3}:\d{2}(?:[.,]\d{1,3})?\]/.test(normalizedText)) {
         return parseLRC(normalizedText);
     }
     const srtText = normalizedText
@@ -10448,7 +10563,7 @@ if (subtitleWidget) {
 
 chkKaraokeWipe?.addEventListener('change', (e) => {
     isKaraokeWipe = e.target.checked;
-    refreshKaraokeLoop();
+    refreshSubtitleScheduler();
     saveState();
 });
 
@@ -13203,18 +13318,35 @@ window.addEventListener('resize', () => {
     if (creditModal?.classList.contains('show')) updateCreditScrollbar();
 });
 
+let _creditReturnFocusEl = null;
+function closeCreditModal() {
+    const wasOpen = Boolean(creditModal && creditModal.classList.contains('show'));
+    creditModal?.classList.remove('show');
+    if (wasOpen) {
+        const ret = _creditReturnFocusEl;
+        _creditReturnFocusEl = null;
+        if (ret && ret.isConnected && typeof ret.focus === 'function') {
+            try { ret.focus({ preventScroll: true }); } catch {}
+        }
+    }
+}
+
 creditBtn?.addEventListener('click', (e) => {
     e.stopPropagation();
     closeDeleteConfirm(false);
     closeRestoreModal();
     if (typeof closeAddSongModal === 'function') closeAddSongModal();
+    _creditReturnFocusEl = (typeof document !== 'undefined' && document.activeElement instanceof HTMLElement) ? document.activeElement : null;
     creditModal?.classList.add('show');
     requestAnimationFrame(updateCreditScrollbar);
+    if (closeCreditBtn && typeof closeCreditBtn.focus === 'function') {
+        try { closeCreditBtn.focus({ preventScroll: true }); } catch {}
+    }
 });
 
 closeCreditBtn?.addEventListener('click', (e) => {
     e.stopPropagation();
-    creditModal?.classList.remove('show');
+    closeCreditModal();
 });
 
 creditModal?.addEventListener('click', (e) => {
@@ -13226,14 +13358,14 @@ document.addEventListener('click', (e) => {
     if (creditModal?.classList.contains('show') && !creditModal.contains(e.target) && !creditBtn?.contains(e.target)) {
         e.preventDefault();
         e.stopPropagation();
-        creditModal.classList.remove('show');
+        closeCreditModal();
     }
 }, true);
 
 document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && !e.defaultPrevented && creditModal?.classList.contains('show')) {
         e.preventDefault();
-        creditModal.classList.remove('show');
+        closeCreditModal();
     }
 });
 
@@ -13695,7 +13827,8 @@ async function addIdbCustomBgFilesImpl(fileList, { selectNewBg = true } = {}) {
                 const regData = await regRes.json();
                 if (!regData || !regData.ok || !regData.entry) throw new Error('Invalid manifest entry');
                 const entry = regData.entry;
-                if (!regData.deduplicated && !diskCustomBgs.some((b) => b.diskId === entry.id)) {
+                const existingDiskBg = diskCustomBgs.find((b) => b.diskId === entry.id);
+                if (!regData.deduplicated && !existingDiskBg) {
                     diskCustomBgs.push({
                         bg: entry.bg,
                         thumb: entry.thumb || entry.bg,
@@ -13707,6 +13840,15 @@ async function addIdbCustomBgFilesImpl(fileList, { selectNewBg = true } = {}) {
                     });
                     lastAddedUrl = entry.bg;
                     addedCount++;
+                } else if (existingDiskBg) {
+                    if (!existingDiskBg.fileSha256 && uploadMeta.sha256) existingDiskBg.fileSha256 = uploadMeta.sha256;
+                    if (!existingDiskBg.fileSize && uploadMeta.size) existingDiskBg.fileSize = uploadMeta.size;
+                    const binKey = getBgBinKey(existingDiskBg);
+                    if (binKey && deletedBgUrls.has(binKey) && !permanentlyDeletedBgUrls.has(binKey)) {
+                        deletedBgUrls.delete(binKey);
+                        lastAddedUrl = existingDiskBg.bg;
+                        addedCount++;
+                    }
                 }
             } catch (err) {
                 if (uploadedPath && !uploadedWasDeduplicated) await cleanupDiskServerPaths([uploadedPath]);
@@ -13730,7 +13872,14 @@ async function addIdbCustomBgFilesImpl(fileList, { selectNewBg = true } = {}) {
 
         const fileSha256 = await computeBlobSha256(file);
         const fileSize = file.size;
-        if (fileSha256 && idbCustomBgs.some((b) => b.fileSha256 === fileSha256 && Number(b.fileSize) === fileSize)) {
+        const existingIdbBg = fileSha256 ? idbCustomBgs.find((b) => b.fileSha256 === fileSha256 && Number(b.fileSize) === fileSize) : null;
+        if (existingIdbBg) {
+            const binKey = getBgBinKey(existingIdbBg);
+            if (binKey && deletedBgUrls.has(binKey) && !permanentlyDeletedBgUrls.has(binKey)) {
+                deletedBgUrls.delete(binKey);
+                lastAddedUrl = existingIdbBg.bg;
+                addedCount++;
+            }
             continue;
         }
         const usedBgNames = new Set([...builtinBackgrounds, ...diskCustomBgs, ...idbCustomBgs].map((b) => String(b?.name || '').trim().toLowerCase()));
@@ -13760,6 +13909,7 @@ async function addIdbCustomBgFilesImpl(fileList, { selectNewBg = true } = {}) {
     }
     if (addedCount > 0) {
         rebuildAvailableBackgrounds({ selectNewBgUrl: selectNewBg ? lastAddedUrl : '' });
+        updateRestoreButtonsUI();
         saveState();
     }
     if (firstErr) {
@@ -14227,8 +14377,9 @@ async function findDuplicateCustomSongByAudio(audioSha256, audioSize, excludeId 
     for (const s of [...diskCustomSongs, ...idbCustomSongs, ...builtinMasterSongs]) {
         if (!s) continue;
         const sid = s.diskId || s.idbId || '';
-        if (excludeId && sid === excludeId) continue;
         const sKey = getSongKey(s);
+        const builtinKey = (!sid && (s.builtinOrigKey || s.musicFile)) ? normBuiltinKey(s.builtinOrigKey || s.musicFile) : '';
+        if (excludeId && (sid === excludeId || sKey === excludeId || (builtinKey && builtinKey === normBuiltinKey(excludeId)))) continue;
         if (permanentlyDeletedSongKeys.has(sKey)) continue;
         let sSha = typeof s.audioSha256 === 'string' ? s.audioSha256 : '';
         let sSz = Number(s.audioSize) || 0;
@@ -14358,8 +14509,13 @@ async function addIdbCustomSongImpl({ audioFile: audioFileArg, coverFile = null,
     if (audioSha256Pre) {
         const dupSong = await findDuplicateCustomSongByAudio(audioSha256Pre, audioFile.size);
         if (dupSong) {
+            const dupKey = getSongKey(dupSong);
+            if (dupKey && deletedSongKeys.has(dupKey)) {
+                restoreSongByKey(dupKey);
+                return dupSong;
+            }
             if (typeof onError === 'function') {
-                onError(t('errDuplicateSong', 'This exact song is already in your library ("$1").').replace('$1', () => String(dupSong.title || 'Song')));
+                onError(t('errDuplicateSong', 'This exact song is already in your library ("$1").').replace('$1', () => String(getDisplayTitle(dupSong) || 'Song')));
             }
             return null;
         }
@@ -14612,7 +14768,7 @@ async function updateIdbCustomSong(idbId, { audioFile = null, coverFile = null, 
             const dupSong = await findDuplicateCustomSongByAudio(nextAudioShaPre, nextAudioBlob.size, idbId);
             if (dupSong) {
                 if (typeof onError === 'function') {
-                    onError(t('errDuplicateSong', 'This exact song is already in your library ("$1").').replace('$1', () => String(dupSong.title || 'Song')));
+                    onError(t('errDuplicateSong', 'This exact song is already in your library ("$1").').replace('$1', () => String(getDisplayTitle(dupSong) || 'Song')));
                 }
                 return null;
             }
@@ -14884,7 +15040,7 @@ async function updateDiskCustomSong(diskId, { audioFile = null, coverFile = null
             const dupSong = await findDuplicateCustomSongByAudio(nextSha, audioProbeBlob.size, diskId);
             if (dupSong) {
                 if (typeof onError === 'function') {
-                    onError(t('errDuplicateSong', 'This exact song is already in your library ("$1").').replace('$1', () => String(dupSong.title || 'Song')));
+                    onError(t('errDuplicateSong', 'This exact song is already in your library ("$1").').replace('$1', () => String(getDisplayTitle(dupSong) || 'Song')));
                 }
                 return null;
             }
@@ -15050,6 +15206,16 @@ async function updateBuiltinSong(musicKey, payload) {
     if (audioFile && audioFile instanceof Blob) {
         const check = validatePickedMediaFile(audioFile, 'audio');
         if (!check.ok) { if (typeof onError === 'function') onError(check.error); return null; }
+        const nextAudioSha = await computeBlobSha256(audioFile);
+        if (nextAudioSha) {
+            const dupSong = await findDuplicateCustomSongByAudio(nextAudioSha, audioFile.size, getSongKey(existing));
+            if (dupSong) {
+                if (typeof onError === 'function') {
+                    onError(t('errDuplicateSong', 'This exact song is already in your library ("$1").').replace('$1', () => String(getDisplayTitle(dupSong) || 'Song')));
+                }
+                return null;
+            }
+        }
         const probed = await probeAudioBlobDuration(audioFile, null);
         if (typeof Audio === 'function' && (!Number.isFinite(probed) || probed <= 0)) {
             if (typeof onError === 'function') onError(t('errCorruptAudio', 'Could not decode audio file (corrupt or unsupported audio stream).'));
@@ -15087,6 +15253,28 @@ async function updateBuiltinSong(musicKey, payload) {
     const prevSubtitleMap = (existing.subtitle && typeof existing.subtitle === 'object') ? existing.subtitle : {};
     const cleanTitle = (typeof title === 'string' && title.trim()) ? title.trim().slice(0, 80) : getDisplayTitle(existing);
     const cleanArtist = typeof artist === 'string' ? artist.trim().slice(0, 80) : getDisplayArtist(existing);
+
+    let prospectiveTitle = existing.title;
+    if (cleanTitle) {
+        if (existing.title && typeof existing.title === 'object') {
+            const vals = Object.values(existing.title).map((v) => String(v || '').trim());
+            if (!vals.includes(cleanTitle)) {
+                prospectiveTitle = { ja: cleanTitle, romaji: cleanTitle, ko: cleanTitle, zh: cleanTitle, id: cleanTitle, en: cleanTitle };
+            }
+        } else {
+            prospectiveTitle = cleanTitle;
+        }
+    }
+    const prospectiveSongKey = getSongKey({ ...existing, title: prospectiveTitle });
+    if (prospectiveSongKey) {
+        const collidingBuiltin = builtinMasterSongs.find((other, i) => i !== existingIdx && other && getSongKey(other) === prospectiveSongKey);
+        if (collidingBuiltin) {
+            if (typeof onError === 'function') {
+                onError(t('errDuplicateTitle', 'Another built-in song already uses the title "$1".').replace('$1', () => String(cleanTitle)));
+            }
+            return null;
+        }
+    }
 
     const uploadedPaths = [];
     try {
@@ -15152,9 +15340,48 @@ async function updateBuiltinSong(musicKey, payload) {
         const newSongKey = getSongKey(updatedSong);
         const isNowActive = Boolean(playlist[currentIndex] && getSongKey(playlist[currentIndex]) === oldSongKey);
         builtinMasterSongs[existingIdx] = { ...updatedSong, builtinOrigKey: updatedSong.musicFile };
-        if (oldSongKey !== newSongKey) {
+        if (oldSongKey && newSongKey && oldSongKey !== newSongKey) {
             const curPlIdx = playlist.findIndex((s) => s && getSongKey(s) === oldSongKey);
             if (curPlIdx >= 0) playlist[curPlIdx] = { ...playlist[curPlIdx], ...updatedSong };
+            if (deletedSongKeys.has(oldSongKey)) { deletedSongKeys.delete(oldSongKey); deletedSongKeys.add(newSongKey); }
+            if (permanentlyDeletedSongKeys.has(oldSongKey)) { permanentlyDeletedSongKeys.delete(oldSongKey); permanentlyDeletedSongKeys.add(newSongKey); }
+            if (Array.isArray(basePlaylistOrder) && basePlaylistOrder.length > 0) {
+                const seenBase = new Set();
+                basePlaylistOrder = basePlaylistOrder.map((k) => (k === oldSongKey ? newSongKey : k)).filter((k) => {
+                    if (seenBase.has(k)) return false;
+                    seenBase.add(k);
+                    return true;
+                });
+            }
+            for (const pl of userPlaylists) {
+                if (Array.isArray(pl.order)) {
+                    const seen = new Set();
+                    pl.order = pl.order.map((k) => (k === oldSongKey ? newSongKey : k)).filter((k) => {
+                        if (seen.has(k)) return false;
+                        seen.add(k);
+                        return true;
+                    });
+                }
+                if (pl.prefs && typeof pl.prefs === 'object' && Object.prototype.hasOwnProperty.call(pl.prefs, oldSongKey)) {
+                    if (!Object.prototype.hasOwnProperty.call(pl.prefs, newSongKey)) pl.prefs[newSongKey] = pl.prefs[oldSongKey];
+                    delete pl.prefs[oldSongKey];
+                }
+                if (pl.currentSongKey === oldSongKey) pl.currentSongKey = newSongKey;
+            }
+            if (Array.isArray(userPresets) && userPresets.length > 0) {
+                const keyMap = new Map([[oldSongKey, newSongKey]]);
+                let pDirty = false;
+                userPresets = userPresets.map((p) => {
+                    if (!p || !p.state) return p;
+                    const remapped = remapTransferStateKeys(p.state, keyMap, new Map());
+                    if (remapped && remapped.currentSongKey === oldSongKey) remapped.currentSongKey = newSongKey;
+                    pDirty = true;
+                    return { ...p, state: remapped || p.state };
+                });
+                if (pDirty) saveUserPresets();
+            }
+            saveUserPlaylists();
+            saveState();
         }
         await rebuildAllMasterSongs();
         const activeIdx = playlist.findIndex((s) => s && getSongKey(s) === newSongKey);
@@ -15171,7 +15398,7 @@ async function updateBuiltinSong(musicKey, payload) {
 const pendingAddSongFiles = { audio: null, cover: null, mv: null, removeCover: false, removeMv: false, defaultBgFile: null, removeDefaultBg: false, srts: Object.create(null) };
 
 async function resolveOrAddDefaultBgFile(file, { withMeta = false } = {}) {
-    const wrap = (key, newlyAdded = false, addedObj = null) => withMeta ? { key, newlyAdded, addedObj } : key;
+    const wrap = (key, newlyAdded = false, addedObj = null, restoredFromBinKey = '') => withMeta ? { key, newlyAdded, addedObj, restoredFromBinKey } : key;
     if (!file || !(file instanceof Blob)) return wrap('');
     const bgSha = await computeBlobSha256(file);
     const bgSize = file.size;
@@ -15181,25 +15408,40 @@ async function resolveOrAddDefaultBgFile(file, { withMeta = false } = {}) {
         );
         if (match) {
             const k = getBgBinKey(match);
+            let restoredFromBinKey = '';
             if (k && deletedBgUrls.has(k)) {
                 deletedBgUrls.delete(k);
+                restoredFromBinKey = k;
                 rebuildAvailableBackgrounds();
                 saveState();
             }
-            return wrap(k, false, null);
+            return wrap(k, false, null, restoredFromBinKey);
         }
     }
+    const targetList = localDiskApiAvailable ? diskCustomBgs : idbCustomBgs;
+    const prevLen = targetList.length;
+    const prevDeletedBgUrls = new Set(deletedBgUrls);
     const addedCount = await addIdbCustomBgFiles([file], { selectNewBg: false });
     if (addedCount > 0) {
         const list = localDiskApiAvailable ? diskCustomBgs : idbCustomBgs;
-        const newest = list[list.length - 1];
-        if (newest) return wrap(getBgBinKey(newest), true, newest);
+        if (list.length > prevLen) {
+            const newest = list[list.length - 1];
+            if (newest) return wrap(getBgBinKey(newest), true, newest, '');
+        }
     }
     if (bgSha && bgSize > 0) {
         const matchAfter = [...diskCustomBgs, ...idbCustomBgs].find(
             (b) => b && b.fileSha256 === bgSha && Number(b.fileSize) === bgSize
         );
-        if (matchAfter) return wrap(getBgBinKey(matchAfter), false, null);
+        if (matchAfter) {
+            const k = getBgBinKey(matchAfter);
+            const restoredFromBinKey = (k && prevDeletedBgUrls.has(k) && !deletedBgUrls.has(k)) ? k : '';
+            return wrap(k, false, null, restoredFromBinKey);
+        }
+    }
+    if (addedCount > 0) {
+        const restoredKey = [...prevDeletedBgUrls].find((k) => !deletedBgUrls.has(k)) || '';
+        if (restoredKey) return wrap(restoredKey, false, null, restoredKey);
     }
     return wrap('');
 }
@@ -15341,15 +15583,21 @@ function resetAddSongForm() {
 }
 
 let editSongOpenSeq = 0;
+let _addSongReturnFocusEl = null;
 
 function openAddSongModal() {
     if (!addSongModal) return;
     editSongOpenSeq++;
     closeDeleteConfirm(false);
     closeRestoreModal();
-    creditModal?.classList.remove('show');
+    if (typeof closeCreditModal === 'function') closeCreditModal();
+    else creditModal?.classList.remove('show');
+    _addSongReturnFocusEl = (typeof document !== 'undefined' && document.activeElement instanceof HTMLElement) ? document.activeElement : null;
     resetAddSongForm();
     addSongModal.classList.add('show');
+    if (addSongTitleInput && typeof addSongTitleInput.focus === 'function') {
+        try { addSongTitleInput.focus({ preventScroll: true }); } catch {}
+    }
 }
 
 async function openEditSongModal(song) {
@@ -15360,7 +15608,9 @@ async function openEditSongModal(song) {
     const seq = ++editSongOpenSeq;
     closeDeleteConfirm(false);
     closeRestoreModal();
-    creditModal?.classList.remove('show');
+    if (typeof closeCreditModal === 'function') closeCreditModal();
+    else creditModal?.classList.remove('show');
+    _addSongReturnFocusEl = (typeof document !== 'undefined' && document.activeElement instanceof HTMLElement) ? document.activeElement : null;
     resetAddSongForm();
     if (isDiskEdit || isBuiltinEdit) {
         editingIdbSongId = isDiskEdit ? song.diskId : (song.builtinOrigKey || song.musicFile);
@@ -15393,6 +15643,9 @@ async function openEditSongModal(song) {
         if (seq !== editSongOpenSeq) return;
         updateAddSongFormUI();
         addSongModal.classList.add('show');
+        if (addSongTitleInput && typeof addSongTitleInput.focus === 'function') {
+            try { addSongTitleInput.focus({ preventScroll: true }); } catch {}
+        }
         return;
     }
     const rec = await idbGet('custom_songs', song.idbId);
@@ -15417,6 +15670,9 @@ async function openEditSongModal(song) {
     }
     updateAddSongFormUI();
     addSongModal.classList.add('show');
+    if (addSongTitleInput && typeof addSongTitleInput.focus === 'function') {
+        try { addSongTitleInput.focus({ preventScroll: true }); } catch {}
+    }
 }
 
 function closeAddSongModal() {
@@ -15438,8 +15694,16 @@ function closeAddSongModal() {
     if (addSongMvInput) addSongMvInput.value = '';
     if (addSongDefaultBgInput) addSongDefaultBgInput.value = '';
     if (addSongSrtInput) addSongSrtInput.value = '';
+    const wasOpen = Boolean(addSongModal && addSongModal.classList.contains('show'));
     addSongModal?.classList.remove('drop-hover');
     addSongModal?.classList.remove('show');
+    if (wasOpen) {
+        const ret = _addSongReturnFocusEl;
+        _addSongReturnFocusEl = null;
+        if (ret && ret.isConnected && typeof ret.focus === 'function') {
+            try { ret.focus({ preventScroll: true }); } catch {}
+        }
+    }
     setTimeout(() => { _dismissedAddSongOnEvent = null; }, 0);
 }
 
@@ -15511,6 +15775,27 @@ let localBridgeToken = '';
 let localBridgeConnected = false;
 let localBridgeLastProbeAt = 0;
 
+function loadLocalBridgeTokenFromFile() {
+    return new Promise((resolve) => {
+        if (typeof document === 'undefined' || window.location?.protocol !== 'file:') {
+            return resolve('');
+        }
+        try { delete window.__SP_BRIDGE_TOKEN; } catch { window.__SP_BRIDGE_TOKEN = ''; }
+        const s = document.createElement('script');
+        s.src = `.sp_bridge_token.js?t=${Date.now()}`;
+        s.async = true;
+        const finish = () => {
+            const tok = typeof window.__SP_BRIDGE_TOKEN === 'string' ? window.__SP_BRIDGE_TOKEN.trim() : '';
+            try { delete window.__SP_BRIDGE_TOKEN; } catch { window.__SP_BRIDGE_TOKEN = ''; }
+            try { s.remove(); } catch {}
+            resolve(tok);
+        };
+        s.onload = finish;
+        s.onerror = finish;
+        (document.head || document.documentElement).appendChild(s);
+    });
+}
+
 async function probeLocalServerBridge(force = false) {
     if (isHttpOrigin()) {
         localBridgeConnected = false;
@@ -15526,21 +15811,28 @@ async function probeLocalServerBridge(force = false) {
         return false;
     }
     try {
-        const res = await fetch(`${LOCAL_BRIDGE_BASE}/api/local/bridge-hello`, {
-            method: 'GET',
-            cache: 'no-store'
-        });
-        if (res.ok) {
-            const data = await res.json();
-            if (data && data.ok && typeof data.token === 'string' && data.token) {
-                localBridgeToken = data.token;
-                localBridgeConnected = true;
-                localBridgeLastProbeAt = 0;
-                if (typeof document !== 'undefined' && document.body) {
-                    document.body.classList.remove('we-no-picker-mode');
-                    document.body.classList.add('we-bridge-mode');
+        const candidateToken = await loadLocalBridgeTokenFromFile();
+        if (candidateToken) {
+            const res = await fetch(`${LOCAL_BRIDGE_BASE}/api/local/bridge-hello`, {
+                method: 'GET',
+                cache: 'no-store',
+                headers: {
+                    'X-SongPlayer-Request': '1',
+                    'X-SongPlayer-Token': candidateToken
                 }
-                return true;
+            });
+            if (res.ok) {
+                const data = await res.json();
+                if (data && data.ok) {
+                    localBridgeToken = candidateToken;
+                    localBridgeConnected = true;
+                    localBridgeLastProbeAt = 0;
+                    if (typeof document !== 'undefined' && document.body) {
+                        document.body.classList.remove('we-no-picker-mode');
+                        document.body.classList.add('we-bridge-mode');
+                    }
+                    return true;
+                }
             }
         }
     } catch {}
@@ -16010,7 +16302,7 @@ document.addEventListener('click', (e) => {
         inp.focus();
     });
     inp.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && !e.isComposing && e.keyCode !== 229) return;
+        if ((e.key === 'Escape' || e.key === 'Tab') && !e.isComposing && e.keyCode !== 229) return;
         e.stopPropagation();
     });
     ['keypress', 'keyup'].forEach((evtName) => {
@@ -16221,6 +16513,16 @@ addSongSaveBtn?.addEventListener('click', async (e) => {
     addSongSaveBtn.disabled = true;
     const saveSeq = editSongOpenSeq;
     let newlyAddedBgObj = null;
+    let restoredBgFromBinKey = '';
+    const rollbackRestoredBg = () => {
+        if (!restoredBgFromBinKey) return;
+        deletedBgUrls.add(restoredBgFromBinKey);
+        rebuildAvailableBackgrounds();
+        renderBgGrid();
+        updateRestoreButtonsUI();
+        saveState();
+        restoredBgFromBinKey = '';
+    };
     try {
         let saveErr = '';
         let resolvedDefaultBgKey = '';
@@ -16240,6 +16542,7 @@ addSongSaveBtn?.addEventListener('click', async (e) => {
             }
             resolvedDefaultBgKey = bgRes.key;
             if (bgRes.newlyAdded) newlyAddedBgObj = bgRes.addedObj;
+            if (bgRes.restoredFromBinKey) restoredBgFromBinKey = bgRes.restoredFromBinKey;
         } else if (isEdit && !snapFiles.removeDefaultBg && typeof snapEditRec?.defaultBgKey === 'string') {
             resolvedDefaultBgKey = snapEditRec.defaultBgKey;
         }
@@ -16268,10 +16571,18 @@ addSongSaveBtn?.addEventListener('click', async (e) => {
                 if (newlyAddedBgObj.isDiskCustom) await purgeDiskBgResources(newlyAddedBgObj);
                 else if (newlyAddedBgObj.isIdbCustom) await purgeIdbBgResources(newlyAddedBgObj);
             }
+            rollbackRestoredBg();
             const errMsg = saveErr || t('errSaveSongFailed', 'Failed to save song (check file format, size limit, or max custom song count).');
             if (saveSeq === editSongOpenSeq) setAddSongSrtError(errMsg);
             else showUploadToast(errMsg, plAddSongBtn || playlistWidget);
             return;
+        }
+        if (saved.defaultBgKey !== resolvedDefaultBgKey) {
+            if (newlyAddedBgObj) {
+                if (newlyAddedBgObj.isDiskCustom) await purgeDiskBgResources(newlyAddedBgObj);
+                else if (newlyAddedBgObj.isIdbCustom) await purgeIdbBgResources(newlyAddedBgObj);
+            }
+            rollbackRestoredBg();
         }
         if (saveSeq === editSongOpenSeq) closeAddSongModal();
     } finally {
@@ -16402,15 +16713,35 @@ wireFileDropTarget(playlistWidget, async (files) => {
         return;
     }
     const singleAudio = audios.length === 1;
+    const usedMvs = new Set();
+    const matchedMvsForAudios = audios.map((a) => {
+        const stemKey = stripFileExt(a.name || '').toLowerCase();
+        const m = mvsByStem.get(stemKey) || (singleAudio && mvs.length === 1 ? mvs[0] : null);
+        if (m) usedMvs.add(m);
+        return m;
+    });
+    const unpairedMvs = mvs.filter((m) => !usedMvs.has(m));
+    const singleSongBatch = (audios.length === 1 && unpairedMvs.length === 0);
     for (let i = 0; i < audios.length; i++) {
         const stemKey = stripFileExt(audios[i].name || '').toLowerCase();
-        const matchedCover = coversByStem.get(stemKey) || (singleAudio && covers.length === 1 ? covers[0] : null);
-        const matchedMv = mvsByStem.get(stemKey) || (singleAudio && mvs.length === 1 ? mvs[0] : null);
-        const matchedSrts = srtsByStem.get(stemKey) || (singleAudio ? allSrtsFlat : null);
+        const matchedCover = coversByStem.get(stemKey) || (singleSongBatch && covers.length === 1 ? covers[0] : null);
+        const matchedMv = matchedMvsForAudios[i];
+        const matchedSrts = srtsByStem.get(stemKey) || (singleSongBatch ? allSrtsFlat : null);
         await addIdbCustomSong({
             audioFile: audios[i],
             coverFile: matchedCover,
             mvFile: matchedMv,
+            srtFilesMap: matchedSrts,
+            onError: (msg) => { if (!lastErr) lastErr = msg; }
+        });
+    }
+    for (let i = 0; i < unpairedMvs.length; i++) {
+        const stemKey = stripFileExt(unpairedMvs[i].name || '').toLowerCase();
+        const matchedCover = coversByStem.get(stemKey) || null;
+        const matchedSrts = srtsByStem.get(stemKey) || null;
+        await addIdbCustomSong({
+            mvFile: unpairedMvs[i],
+            coverFile: matchedCover,
             srtFilesMap: matchedSrts,
             onError: (msg) => { if (!lastErr) lastErr = msg; }
         });
@@ -17001,11 +17332,16 @@ async function exportCustomBackupBundle({ returnBlob = false } = {}) {
 function getPlaylistContentSignature(pl) {
     if (!pl || typeof pl !== 'object') return '[]';
     const checkedSet = new Set();
-    if (pl.prefs && typeof pl.prefs === 'object') {
+    const hasExplicitPrefs = Boolean(pl.prefs && typeof pl.prefs === 'object' && Object.keys(pl.prefs).length > 0);
+    if (hasExplicitPrefs) {
         for (const [k, v] of Object.entries(pl.prefs)) {
             if (typeof k === 'string' && k.length > 0 && v === true) {
                 checkedSet.add(k);
             }
+        }
+    } else if ((pl.isDefault || pl.id === 'default') && Array.isArray(pl.order)) {
+        for (const k of pl.order) {
+            if (typeof k === 'string' && k.length > 0) checkedSet.add(k);
         }
     }
     const orderedChecked = [];
@@ -17098,8 +17434,7 @@ function mergeImportedPlaylists(rawPlaylists, requestedActiveId) {
                         }
                         continue;
                     }
-                    targetName = cand;
-                    break;
+                    if (!targetName) targetName = cand;
                 }
             }
         }
@@ -17198,8 +17533,12 @@ async function importCustomBackupBundle(file, { applySettings = true } = {}) {
             const safeName = ensureFileNameExt(overrideName || part.name, mime, fallbackKind);
             const rawSlice = file.slice(dataStart + part.offset, dataStart + part.offset + part.size, mime);
             if (file.isRemoteBackupFile) {
-                const blob = await rawSlice.blob();
-                return new File([blob], safeName, { type: mime });
+                try {
+                    const blob = await rawSlice.blob();
+                    return new File([blob], safeName, { type: mime });
+                } catch {
+                    return null;
+                }
             }
             return new File([rawSlice], safeName, { type: mime });
         };
@@ -17487,8 +17826,22 @@ async function importCustomBackupBundle(file, { applySettings = true } = {}) {
                     }, { preserveUserPlaylists: false, playlistsAndDeletesOnly: true });
                     if (prevPlayingSongKey) {
                         const keepIdx = playlist.findIndex((s) => getSongKey(s) === prevPlayingSongKey);
-                        if (keepIdx >= 0) currentIndex = keepIdx;
+                        if (keepIdx >= 0) {
+                            currentIndex = keepIdx;
+                        } else if (playlist.length > 0) {
+                            const firstSel = playlist.findIndex((s) => s && s.selected);
+                            currentIndex = firstSel >= 0 ? firstSel : 0;
+                        } else {
+                            currentIndex = -1;
+                        }
+                    } else if (currentIndex < 0 || currentIndex >= playlist.length) {
+                        const firstSel = playlist.findIndex((s) => s && s.selected);
+                        currentIndex = firstSel >= 0 ? firstSel : (playlist.length > 0 ? 0 : -1);
                     }
+                }
+                if (currentIndex < 0 || currentIndex >= playlist.length) {
+                    const firstSel = playlist.findIndex((s) => s && s.selected);
+                    currentIndex = firstSel >= 0 ? firstSel : (playlist.length > 0 ? 0 : -1);
                 }
                 renderPlaylist();
                 renderPlaylistDropdown();
@@ -17526,8 +17879,12 @@ async function importCustomBackupBundle(file, { applySettings = true } = {}) {
                 const errPart = firstError ? `: ${firstError}` : '';
                 showUploadToast(`Imported ${importedSongs} song(s), ${importedBgs} BG(s) — ${failed} failed${skipPart}${errPart}`);
             } else {
+                const doneKey = restoredState ? 'importCustomDone' : 'importCustomDoneNoSettings';
+                const doneFallback = restoredState
+                    ? 'Imported $1 song(s), $2 BG(s), $3 preset(s), $5 playlist(s) ($4 skipped) + settings.'
+                    : 'Imported $1 song(s), $2 BG(s), $3 preset(s), $5 playlist(s) ($4 skipped).';
                 showUploadToast(
-                    t('importCustomDone', 'Imported $1 song(s), $2 BG(s), $3 preset(s), $5 playlist(s) ($4 skipped) + settings.')
+                    t(doneKey, doneFallback)
                         .replace('$1', () => String(importedSongs))
                         .replace('$2', () => String(importedBgs))
                         .replace('$3', () => String(importedPresets))
@@ -17562,7 +17919,11 @@ importCustomBtn?.addEventListener('click', (e) => {
 });
 
 async function handlePickedBackupFile(file) {
-    if (!file || isCustomTransferBusy) return;
+    if (!file) return;
+    if (isCustomTransferBusy) {
+        if (file.isRemoteBackupFile && typeof file.release === 'function') await file.release();
+        return;
+    }
     const manifest = await peekCustomBackupManifest(file);
     if (!manifest) {
         if (file.isRemoteBackupFile && typeof file.release === 'function') await file.release();
@@ -17624,19 +17985,26 @@ function attachManualScrollbar(scrollEl, { barEl, trackEl, thumbEl, watchEl = nu
         const visible = scrollEl.offsetParent !== null && scrollEl.clientHeight > 0;
         const maxScroll = Math.max(0, scrollEl.scrollHeight - scrollEl.clientHeight);
         if (!visible || maxScroll <= 1) {
-            barEl.style.display = 'none';
-            scrollEl.classList.remove('has-manual-scroll');
+            if (barEl.style.display !== 'none') barEl.style.display = 'none';
+            if (scrollEl.classList.contains('has-manual-scroll')) {
+                scrollEl.classList.remove('has-manual-scroll');
+            }
             return;
         }
-        scrollEl.classList.add('has-manual-scroll');
-        barEl.style.display = 'flex';
+        if (!scrollEl.classList.contains('has-manual-scroll')) {
+            scrollEl.classList.add('has-manual-scroll');
+        }
+        if (barEl.style.display !== 'flex') barEl.style.display = 'flex';
         if (overlay) {
             barEl.style.top = `${scrollEl.offsetTop + 3}px`;
             barEl.style.height = `${Math.max(24, scrollEl.offsetHeight - 6)}px`;
         }
         const thumbPct = Math.max(18, Math.min(100, (scrollEl.clientHeight / scrollEl.scrollHeight) * 100));
-        const topPct = (scrollEl.scrollTop / maxScroll) * (100 - thumbPct);
         thumbEl.style.height = `${thumbPct}%`;
+        const trackH = trackEl.clientHeight || trackEl.getBoundingClientRect().height;
+        const actualThumbH = thumbEl.offsetHeight || thumbEl.getBoundingClientRect().height;
+        const effThumbPct = trackH > 0 ? Math.min(100, Math.max(thumbPct, (actualThumbH / trackH) * 100)) : thumbPct;
+        const topPct = (scrollEl.scrollTop / maxScroll) * Math.max(0, 100 - effThumbPct);
         thumbEl.style.top = `${topPct}%`;
     };
 
@@ -17680,13 +18048,21 @@ function attachManualScrollbar(scrollEl, { barEl, trackEl, thumbEl, watchEl = nu
     window.addEventListener('mouseup', stopDrag);
     window.addEventListener('blur', stopDrag);
 
+    let rafPending = false;
+    const scheduleUpdate = () => {
+        if (rafPending) return;
+        rafPending = true;
+        requestAnimationFrame(() => {
+            rafPending = false;
+            update();
+        });
+    };
     scrollEl.addEventListener('scroll', update, { passive: true });
     if (typeof ResizeObserver === 'function') {
-        const ro = new ResizeObserver(() => requestAnimationFrame(update));
+        const ro = new ResizeObserver(scheduleUpdate);
         ro.observe(scrollEl);
     }
     if (typeof MutationObserver === 'function') {
-        const scheduleUpdate = () => requestAnimationFrame(update);
         const mo = new MutationObserver(scheduleUpdate);
         mo.observe(scrollEl, { childList: true, subtree: true, attributes: true, attributeFilter: ['style', 'class'] });
         if (watchEl && watchEl !== scrollEl) {
@@ -17694,7 +18070,7 @@ function attachManualScrollbar(scrollEl, { barEl, trackEl, thumbEl, watchEl = nu
             wmo.observe(watchEl, { attributes: true, attributeFilter: ['style', 'class'] });
         }
     }
-    requestAnimationFrame(update);
+    scheduleUpdate();
     const ctrl = { update };
     manualScrollControllers.push(ctrl);
     return ctrl;

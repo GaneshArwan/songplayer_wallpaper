@@ -553,6 +553,8 @@ function isSafeRasterHeader(buf) {
 }
 const API_TOKEN = crypto.randomBytes(32).toString('hex');
 const API_TOKEN_BUF = Buffer.from(API_TOKEN, 'utf8');
+const BRIDGE_TOKEN = crypto.randomBytes(32).toString('hex');
+const BRIDGE_TOKEN_BUF = Buffer.from(BRIDGE_TOKEN, 'utf8');
 function hasValidApiToken(req) {
     const raw = String(req.headers['x-songplayer-token'] || '').trim();
     if (!raw || raw.length !== API_TOKEN.length) return false;
@@ -562,12 +564,31 @@ function hasValidApiToken(req) {
         return false;
     }
 }
+function hasValidBridgeToken(req) {
+    const raw = String(req.headers['x-songplayer-token'] || '').trim();
+    if (!raw || raw.length !== BRIDGE_TOKEN.length) return false;
+    try {
+        return crypto.timingSafeEqual(Buffer.from(raw, 'utf8'), BRIDGE_TOKEN_BUF);
+    } catch {
+        return false;
+    }
+}
 function isAllowedBridgeOrigin(req, reqPath = '') {
     if (!reqPath.startsWith('/api/local/')) return false;
     const origin = req.headers.origin !== undefined ? String(req.headers.origin).trim().toLowerCase() : '';
     const secFetch = String(req.headers['sec-fetch-site'] || '').trim().toLowerCase();
     if (origin !== 'null' && origin !== 'file://') return false;
-    return !secFetch || secFetch === 'none' || secFetch === 'cross-site';
+    if (!secFetch || secFetch === 'none') {
+        return req.method === 'OPTIONS' || hasValidBridgeToken(req) || hasValidApiToken(req);
+    }
+    if (secFetch === 'cross-site') {
+        if (req.method === 'OPTIONS') {
+            const acrh = String(req.headers['access-control-request-headers'] || '').toLowerCase();
+            return acrh.includes('x-songplayer-token');
+        }
+        return hasValidBridgeToken(req) || hasValidApiToken(req);
+    }
+    return false;
 }
 function getBridgeCorsHeaders(req, reqPath = '') {
     if (isAllowedBridgeOrigin(req, reqPath)) {
@@ -613,9 +634,10 @@ function verifyApiCsrf(req, res, reqPath = '') {
         return false;
     }
     const reqOrigin = req.headers.origin !== undefined ? String(req.headers.origin).trim().toLowerCase() : '';
+    const hasValidToken = hasValidApiToken(req) || (reqPath.startsWith('/api/local/') && hasValidBridgeToken(req));
     if (!ALLOWED_ORIGINS.has(reqOrigin)) {
         if (reqOrigin === '' || reqOrigin === 'null' || (reqOrigin === 'file://' && isAllowedBridgeOrigin(req, reqPath))) {
-            if (!hasValidApiToken(req)) {
+            if (!hasValidToken) {
                 sendApiError(res, 403, reqOrigin === '' ? 'csrf_no_origin_no_token' : 'csrf_null_origin_no_token', null, cors);
                 return false;
             }
@@ -733,13 +755,17 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
         }
         const secFetch = String(req.headers['sec-fetch-site'] || '').trim().toLowerCase();
         if (secFetch && secFetch !== 'same-origin' && secFetch !== 'none' && !isAllowedBridgeOrigin(req, reqPath)) {
-            return sendApiError(res, 403, 'csrf_sec_fetch', null, corsHeaders);
+            return sendApiError(res, 403, 'csrf_sec_fetch');
         }
         const reqOrigin = req.headers.origin !== undefined ? String(req.headers.origin).trim().toLowerCase() : '';
-        if (!ALLOWED_ORIGINS.has(reqOrigin) && reqOrigin !== 'null' && reqOrigin !== '' && !isAllowedBridgeOrigin(req, reqPath)) {
-            return sendApiError(res, 403, 'csrf_origin', null, corsHeaders);
+        const isSameOrigin = ALLOWED_ORIGINS.has(reqOrigin) || (reqOrigin === '' && (!secFetch || secFetch === 'same-origin' || secFetch === 'none'));
+        if (!isSameOrigin && !isAllowedBridgeOrigin(req, reqPath)) {
+            return sendApiError(res, 403, 'csrf_origin');
         }
-        return sendJson(res, 200, { ok: true, token: API_TOKEN }, corsHeaders);
+        if (!isSameOrigin && !hasValidBridgeToken(req) && !hasValidApiToken(req)) {
+            return sendApiError(res, 403, 'bridge_token_required');
+        }
+        return sendJson(res, 200, { ok: true, bridge: true }, corsHeaders);
     }
     if (!verifyApiCsrf(req, res, reqPath)) return;
     const params = new URLSearchParams(rawQuery || '');
@@ -863,6 +889,14 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
                     }
                 }
                 const sliceLen = (endInclusive - start) + 1;
+                const pipePickedReadStream = (rangeOpts) => {
+                    const rs = rangeOpts ? fs.createReadStream(entry.filePath, rangeOpts) : fs.createReadStream(entry.filePath);
+                    const destroyStream = () => { if (!rs.destroyed) { try { rs.destroy(); } catch {} } };
+                    res.on('close', destroyStream);
+                    res.on('error', destroyStream);
+                    rs.on('error', () => { try { res.destroy(); } catch {} });
+                    return rs.pipe(res);
+                };
                 if (sliceLen > MAX_PICKED_SLICE_BYTES) return failEmpty(413, 'slice_too_large');
                 res.writeHead(206, {
                     ...SECURITY_HEADERS,
@@ -875,9 +909,7 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
                     'X-SongPlayer-Server': '1',
                     'X-SongPlayer-Disk-Api': '1'
                 });
-                const rs = fs.createReadStream(entry.filePath, { start, end: endInclusive });
-                rs.on('error', () => { try { res.destroy(); } catch {} });
-                return rs.pipe(res);
+                return pipePickedReadStream({ start, end: endInclusive });
             }
             res.writeHead(200, {
                 ...SECURITY_HEADERS,
@@ -890,6 +922,9 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
                 'X-SongPlayer-Disk-Api': '1'
             });
             const rs = fs.createReadStream(entry.filePath);
+            const destroyStream = () => { if (!rs.destroyed) { try { rs.destroy(); } catch {} } };
+            res.on('close', destroyStream);
+            res.on('error', destroyStream);
             rs.on('error', () => { try { res.destroy(); } catch {} });
             return rs.pipe(res);
         } catch {
@@ -1056,9 +1091,8 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
                     try { fs.unlinkSync(tmpPath); } catch {}
                     return failEmpty(400, 'invalid_destination');
                 }
-                fs.unlinkSync(destPath);
             }
-            fs.renameSync(tmpPath, destPath);
+            renameSyncWithRetry(tmpPath, destPath);
             return sendJson(res, 200, {
                 ok: true,
                 filename: path.basename(destPath),
@@ -1216,18 +1250,30 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
     }
 
     const CHUNKED_UPLOAD_TTL_MS = 10 * 60 * 1000;
+    const destroyChunkedUploadSession = (sess) => {
+        if (!sess || sess.closed) return;
+        sess.closed = true;
+        const onAbort = sess.onAbort;
+        sess.onAbort = null;
+        activeUploads = Math.max(0, activeUploads - 1);
+        const unlinkTmp = () => { try { if (fs.existsSync(sess.tmpPath)) fs.unlinkSync(sess.tmpPath); } catch {} };
+        if (sess.ws && !sess.ws.closed && !sess.ws.destroyed) {
+            sess.ws.once('close', unlinkTmp);
+            try { sess.ws.destroy(); } catch { unlinkTmp(); }
+        } else {
+            unlinkTmp();
+        }
+        if (typeof onAbort === 'function') {
+            try { onAbort(); } catch {}
+        }
+    };
     const pruneStaleChunkedUploads = () => {
         if (!global.__spChunkedUploads || global.__spChunkedUploads.size === 0) return;
         const now = Date.now();
         for (const [id, sess] of global.__spChunkedUploads.entries()) {
             if (!sess || sess.closed || (now - (sess.lastTouch || 0) > CHUNKED_UPLOAD_TTL_MS && !sess.busy)) {
                 global.__spChunkedUploads.delete(id);
-                if (sess && !sess.closed) {
-                    sess.closed = true;
-                    try { sess.ws.destroy(); } catch {}
-                    try { if (fs.existsSync(sess.tmpPath)) fs.unlinkSync(sess.tmpPath); } catch {}
-                    activeUploads = Math.max(0, activeUploads - 1);
-                }
+                destroyChunkedUploadSession(sess);
             }
         }
     };
@@ -1244,6 +1290,7 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
         const origName = String(params.get('name') || 'file');
         const ext = path.extname(origName).toLowerCase();
         if (!rule.exts.has(ext)) return failEmpty(400, 'invalid_ext');
+        pruneStaleChunkedUploads();
         if (activeUploads >= MAX_CONCURRENT_UPLOADS) return failEmpty(429, 'too_many_uploads');
 
         const targetDir = path.join(realRoot, rule.dir);
@@ -1286,22 +1333,38 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
         session.busy = true;
         session.lastTouch = Date.now();
         let aborted = false;
-        const onDrain = () => { if (!aborted) req.resume(); };
+        const onDrain = () => { if (!aborted && !session.closed) req.resume(); };
         session.ws.on('drain', onDrain);
+        let handleExternalAbort = null;
         const done = () => {
-            session.ws.removeListener('drain', onDrain);
+            if (session.ws) session.ws.removeListener('drain', onDrain);
+            if (session.onAbort === handleExternalAbort) session.onAbort = null;
             session.busy = false;
             session.lastTouch = Date.now();
         };
-        req.on('data', (chunk) => {
+        handleExternalAbort = () => {
             if (aborted) return;
-            session.written += chunk.length;
-            if (session.written > session.rule.maxBytes) {
+            aborted = true;
+            done();
+            failEmpty(409, 'upload_aborted');
+            try { req.resume(); } catch {}
+            try { if (!req.destroyed) req.destroy(); } catch {}
+        };
+        session.onAbort = handleExternalAbort;
+        req.on('data', (chunk) => {
+            if (aborted || session.closed || !session.ws || session.ws.destroyed) {
+                if (!aborted) handleExternalAbort();
+                return;
+            }
+            if ((session.written + chunk.length) > session.rule.maxBytes) {
                 aborted = true;
                 req.pause();
                 done();
+                global.__spChunkedUploads?.delete(uploadId);
+                destroyChunkedUploadSession(session);
                 return failEmpty(413, 'too_large');
             }
+            session.written += chunk.length;
             session.hasher.update(chunk);
             if (session.rule.checkImage && session.headBytes < 512) {
                 const need = Math.min(chunk.length, 512 - session.headBytes);
@@ -1310,10 +1373,28 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
             }
             if (!session.ws.write(chunk)) req.pause();
         });
-        req.on('aborted', () => { if (!aborted) { aborted = true; done(); } });
-        req.on('error', () => { if (!aborted) { aborted = true; done(); failEmpty(400, 'req_error'); } });
-        req.on('end', () => {
+        const abortSession = () => {
             if (aborted) return;
+            aborted = true;
+            done();
+            global.__spChunkedUploads?.delete(uploadId);
+            destroyChunkedUploadSession(session);
+        };
+        req.on('aborted', abortSession);
+        req.on('close', () => {
+            if (!aborted && !req.complete) abortSession();
+        });
+        req.on('error', () => {
+            if (!aborted) {
+                abortSession();
+                failEmpty(400, 'req_error');
+            }
+        });
+        req.on('end', () => {
+            if (aborted || session.closed || !session.ws || session.ws.destroyed) {
+                if (!aborted) handleExternalAbort();
+                return;
+            }
             done();
             if (session.writeFailed) return failEmpty(500, 'write_error');
             sendJson(res, 200, { ok: true, written: session.written });
@@ -1330,17 +1411,7 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
         const session = global.__spChunkedUploads && global.__spChunkedUploads.get(uploadId);
         if (session) {
             global.__spChunkedUploads.delete(uploadId);
-            if (!session.closed) {
-                session.closed = true;
-                activeUploads = Math.max(0, activeUploads - 1);
-                const unlinkTmp = () => { try { fs.unlinkSync(session.tmpPath); } catch {} };
-                if (session.ws && !session.ws.closed) {
-                    session.ws.once('close', unlinkTmp);
-                    try { session.ws.destroy(); } catch {}
-                } else {
-                    unlinkTmp();
-                }
-            }
+            destroyChunkedUploadSession(session);
         }
         return sendJson(res, 200, { ok: true });
     }
@@ -1357,7 +1428,7 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
         global.__spChunkedUploads.delete(uploadId);
         session.closed = true;
         const unlinkTmp = () => { try { fs.unlinkSync(session.tmpPath); } catch {} };
-        session.ws.once('close', () => {
+        const finalize = () => {
             activeUploads = Math.max(0, activeUploads - 1);
             if (session.writeFailed || session.written <= 0 || (session.rule.checkImage && !isSafeRasterHeader(Buffer.concat(session.headChunks)))) {
                 unlinkTmp();
@@ -1383,8 +1454,13 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
                 unlinkTmp();
                 failEmpty(500, 'rename_error');
             });
-        });
-        session.ws.end();
+        };
+        if (session.ws.closed || session.ws.destroyed) {
+            queueMicrotask(finalize);
+        } else {
+            session.ws.once('close', finalize);
+            session.ws.end();
+        }
         return;
     }
 
@@ -1415,6 +1491,7 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
         const tmpPath = path.join(realTargetDir, `.upload_${rand}.tmp`);
         const desiredStem = sanitizeMediaFileStem(origName, kind === 'bg' ? 'background' : kind);
 
+        pruneStaleChunkedUploads();
         if (activeUploads >= MAX_CONCURRENT_UPLOADS) return failEmpty(429, 'too_many_uploads');
 
         let ws = null;
@@ -1778,6 +1855,34 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
                 if (!musicFile || (!isPrevPath(musicFile, prev.musicFile) && !verifyUploadedFileExists(musicFile, 'music'))) {
                     return failEmpty(400, 'missing_music');
                 }
+                if (!isPrevPath(musicFile, prev.musicFile)) {
+                    const audioHash = hashRelMediaSync(musicFile, 'music');
+                    if (audioHash && audioHash.sha256 && audioHash.size > 0) {
+                        for (let i = 0; i < songs.length; i++) {
+                            if (i === idx) continue;
+                            const b = songs[i];
+                            if (!b || typeof b.musicFile !== 'string' || !isSafeMediaRelPath(b.musicFile, 'music')) continue;
+                            const bh = hashRelMediaSync(b.musicFile, 'music');
+                            if (bh && bh.size === audioHash.size && bh.sha256 === audioHash.sha256) {
+                                const bTitle = (b.title && typeof b.title === 'object') ? (b.title.en || b.title.ja || b.title.romaji || '') : (b.title || '');
+                                return sendJson(res, 409, { ok: false, error: 'duplicate_audio', existingTitle: String(bTitle || '') });
+                            }
+                        }
+                        const customManifestCheck = readCustomManifestSync({ strict: true, allowOversized: true });
+                        for (const s of customManifestCheck.songs) {
+                            if (!s) continue;
+                            let sSha = typeof s.audioSha256 === 'string' ? s.audioSha256 : '';
+                            let sSize = Number(s.audioSize) || 0;
+                            if ((!sSha || !sSize) && s.musicFile) {
+                                const h = hashRelMediaSync(s.musicFile, s.mvAsAudio ? 'mv' : 'music');
+                                if (h) { sSha = h.sha256; sSize = h.size; }
+                            }
+                            if (sSha === audioHash.sha256 && sSize === audioHash.size) {
+                                return sendJson(res, 409, { ok: false, error: 'duplicate_audio', existingTitle: String(s.title || '') });
+                            }
+                        }
+                    }
+                }
                 const coverImage = typeof body.coverImage === 'string' ? normRel(body.coverImage) : normRel(prev.coverImage);
                 if (coverImage && !isPrevPath(coverImage, prev.coverImage) && !verifyUploadedFileExists(coverImage, 'cover')) {
                     return failEmpty(400, 'missing_cover');
@@ -1813,6 +1918,17 @@ function handleCustomApiRequest(req, res, reqPath, rawQuery) {
                     } else {
                         nextTitle = newTitle;
                     }
+                }
+                const getBuiltinSongKey = (s) => {
+                    if (!s || typeof s !== 'object') return '';
+                    if (s.title && typeof s.title === 'object') {
+                        return String(s.title.ja || s.title.romaji || JSON.stringify(s.title));
+                    }
+                    return String(s.title || s.musicFile || '');
+                };
+                const nextSongKey = getBuiltinSongKey({ ...prev, title: nextTitle, musicFile });
+                if (nextSongKey && songs.some((other, i) => i !== idx && other && getBuiltinSongKey(other) === nextSongKey)) {
+                    return sendJson(res, 409, { ok: false, error: 'duplicate_title' });
                 }
                 const hasArtist = typeof body.artist === 'string';
                 const newArtist = hasArtist ? body.artist.trim().slice(0, 80) : '';
@@ -2431,19 +2547,6 @@ server.keepAliveTimeout = 5000;
 server.maxHeadersCount = 64;
 server.maxConnections = 64;
 
-for (const dirName of Object.keys(MEDIA_DIRS_EXTS)) {
-    try {
-        const dPath = path.join(realRoot, dirName);
-        if (fs.existsSync(dPath)) {
-            for (const entry of fs.readdirSync(dPath)) {
-                if (/^\.upload_[0-9a-f]+\.tmp$/i.test(entry)) {
-                    try { fs.unlinkSync(path.join(dPath, entry)); } catch {}
-                }
-            }
-        }
-    } catch {}
-}
-
 process.on('unhandledRejection', (reason) => {
     logServerError('unhandledRejection', reason);
 });
@@ -2453,7 +2556,55 @@ process.on('uncaughtException', (err) => {
     process.exit(1);
 });
 
-server.listen(port, host);
+const bridgeTokenDirs = [];
+const bridgeTokenDirSeen = new Set();
+const addBridgeTokenDir = (dirPath) => {
+    if (!dirPath) return;
+    try {
+        const resolved = fs.realpathSync(dirPath);
+        const key = process.platform === 'win32' ? resolved.toLowerCase() : resolved;
+        if (!bridgeTokenDirSeen.has(key)) {
+            bridgeTokenDirSeen.add(key);
+            bridgeTokenDirs.push(resolved);
+        }
+    } catch {}
+};
+addBridgeTokenDir(realRoot);
+addBridgeTokenDir(path.resolve(__dirname, '..'));
+const bridgeTokenFilePaths = bridgeTokenDirs.map((dir) => path.join(dir, '.sp_bridge_token.js'));
+const ownedBridgeTokenPaths = [];
+const cleanupBridgeTokenFile = () => {
+    if (ownedBridgeTokenPaths.length === 0) return;
+    const toRemove = ownedBridgeTokenPaths.splice(0, ownedBridgeTokenPaths.length);
+    for (const filePath of toRemove) {
+        try { if (fs.existsSync(filePath)) fs.unlinkSync(filePath); } catch {}
+    }
+};
+process.on('exit', cleanupBridgeTokenFile);
+process.on('SIGINT', () => { cleanupBridgeTokenFile(); process.exit(0); });
+process.on('SIGTERM', () => { cleanupBridgeTokenFile(); process.exit(0); });
+
+server.listen(port, host, () => {
+    const tokenJs = `window.__SP_BRIDGE_TOKEN = ${JSON.stringify(BRIDGE_TOKEN)};\n`;
+    for (const filePath of bridgeTokenFilePaths) {
+        try {
+            fs.writeFileSync(filePath, tokenJs, { encoding: 'utf8', mode: 0o600 });
+            ownedBridgeTokenPaths.push(filePath);
+        } catch {}
+    }
+    for (const dirName of Object.keys(MEDIA_DIRS_EXTS)) {
+        try {
+            const dPath = path.join(realRoot, dirName);
+            if (fs.existsSync(dPath)) {
+                for (const entry of fs.readdirSync(dPath)) {
+                    if (/^\.upload_[0-9a-f]+\.tmp$/i.test(entry)) {
+                        try { fs.unlinkSync(path.join(dPath, entry)); } catch {}
+                    }
+                }
+            }
+        } catch {}
+    }
+});
 
 if (process.env.SONGPLAYER_DISABLE_AUTOCLEAN !== '1') {
     const rawWatchMs = Number(process.env.SONGPLAYER_WATCH_MS || 5000);

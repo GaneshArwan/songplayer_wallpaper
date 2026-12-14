@@ -27,5 +27,6 @@ $res = $dlg.ShowDialog($owner)
 $owner.Dispose()
 
 if ($res -eq [System.Windows.Forms.DialogResult]::OK) {
+    [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
     ConvertTo-Json -InputObject @($dlg.FileNames) -Compress
 }

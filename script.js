@@ -1965,7 +1965,7 @@ function showDeleteConfirm(opts) {
                 if (confirmPreviewThumb) {
                     if (thumb) {
                         confirmPreviewThumb.onerror = () => { confirmPreviewThumb.style.display = 'none'; };
-                        confirmPreviewThumb.src = thumb;
+                        confirmPreviewThumb.src = encodeRelativeAssetUrl(thumb);
                         confirmPreviewThumb.style.display = 'block';
                         confirmPreviewThumb.classList.toggle('is-bg', isBg);
                     } else {
@@ -3596,6 +3596,12 @@ function sanitizeAssetUrl(rawPath, allowFileUrl = false) {
     return normalized;
 }
 
+function encodeRelativeAssetUrl(rawUrl) {
+    if (typeof rawUrl !== 'string' || !rawUrl) return '';
+    if (/^(?:blob:|data:|https?:\/\/|file:\/\/\/|idb-)/i.test(rawUrl)) return rawUrl;
+    return rawUrl.replace(/\\/g, '/').split('/').map((seg) => encodeURIComponent(seg)).join('/');
+}
+
 function sanitizeDisplayImgUrl(rawUrl) {
     if (typeof rawUrl !== 'string') return '';
     const trimmed = rawUrl.trim();
@@ -3617,7 +3623,7 @@ function sanitizeCssUrlValue(url) {
     if (!trimmed || trimmed.toLowerCase() === 'none') return 'none';
     const validated = sanitizeDisplayImgUrl(trimmed);
     if (!validated || /["\r\n\f\\]/.test(validated)) return 'none';
-    const safe = validated.replace(/\\/g, '/').replace(/'/g, '%27');
+    const safe = encodeRelativeAssetUrl(validated.replace(/\\/g, '/')).replace(/'/g, '%27');
     return `url("${safe}")`;
 }
 
@@ -4665,7 +4671,7 @@ function checkImageExists(url) {
         const img = new Image();
         img.onload = () => resolve(true);
         img.onerror = () => resolve(false);
-        img.src = url;
+        img.src = encodeRelativeAssetUrl(url);
     });
 }
 
@@ -5018,7 +5024,7 @@ async function fetchUrlSha256AndSize(url) {
     if (!safe) return null;
     if (urlSha256Cache.has(safe)) return urlSha256Cache.get(safe);
     try {
-        const res = await fetch(safe);
+        const res = await fetch(encodeRelativeAssetUrl(safe));
         if (!res.ok) return null;
         const blob = await res.blob();
         const sha256 = await computeBlobSha256(blob);
@@ -5511,7 +5517,7 @@ async function extractAudioDurations() {
             }, 2000);
             tempAudio.addEventListener('loadedmetadata', onMeta);
             tempAudio.addEventListener('error', onErr);
-            tempAudio.src = song.musicFile;
+            tempAudio.src = encodeRelativeAssetUrl(song.musicFile);
         });
     }
     if (cacheDirty) saveDurationCache(cache);
@@ -6072,7 +6078,7 @@ function setBgImage(imageUrl) {
         }
     };
     img.onerror = finalize;
-    img.src = imageUrl;
+    img.src = encodeRelativeAssetUrl(imageUrl);
     if (img.complete && img.naturalWidth > 0) {
         finalize();
     }
@@ -6186,7 +6192,7 @@ function applyBackground() {
                     refreshBgSlideshow();
                 };
                 currentMvSrc = '';
-                localVideo.src = targetMv;
+                localVideo.src = encodeRelativeAssetUrl(targetMv);
                 localVideo.load();
             }, 50);
         }
@@ -8029,7 +8035,7 @@ async function loadSong(idx) {
     updateLangButtonVisibility({ skipReload: true });
 
     if (song.musicFile) {
-        audio.src = song.musicFile;
+        audio.src = encodeRelativeAssetUrl(song.musicFile);
     } else {
         audio.removeAttribute('src');
         audio.load();
@@ -8047,7 +8053,7 @@ async function loadSong(idx) {
                 coverImg.style.display = 'block';
                 coverFallback.style.display = 'none';
             };
-            coverImg.src = song.coverImage;
+            coverImg.src = encodeRelativeAssetUrl(song.coverImage);
             coverImg.style.display = 'block';
             coverFallback.style.display = 'none';
         } else {
@@ -8058,7 +8064,7 @@ async function loadSong(idx) {
             coverFallback.style.display = 'flex';
         }
     } else if (coverImg) {
-        coverImg.src = song.coverImage || '';
+        coverImg.src = song.coverImage ? encodeRelativeAssetUrl(song.coverImage) : '';
     }
     if (coverBlur) coverBlur.style.backgroundImage = song.coverImage ? sanitizeCssUrlValue(song.coverImage) : 'none';
     if (typeof updateMediaSessionMetadata === 'function') updateMediaSessionMetadata(song);
@@ -8087,7 +8093,7 @@ async function loadSong(idx) {
             mvLoadAbort = () => finish('abort');
             timer = setTimeout(() => finish('fail'), 5000);
             localVideo.onerror = () => finish('fail');
-            const targetHref = new URL(songMv, location.href).href;
+            const targetHref = new URL(encodeRelativeAssetUrl(songMv), location.href).href;
             if (localVideo.src !== targetHref || localVideo.error || localVideo.readyState < 2) {
                 localVideo.onloadeddata = () => {
                     localVideo.defaultPlaybackRate = playbackRate;
@@ -8095,7 +8101,7 @@ async function loadSong(idx) {
                     finish('ok');
                 };
                 currentMvSrc = '';
-                localVideo.src = songMv;
+                localVideo.src = encodeRelativeAssetUrl(songMv);
                 localVideo.load();
             } else {
                 localVideo.defaultPlaybackRate = playbackRate;
@@ -10228,8 +10234,9 @@ async function fetchSubtitles(url, langHint = '') {
         return cacheSubtitles(url, parsed);
     }
     const isFileUrl = url.toLowerCase().startsWith('file:///') || (typeof location !== 'undefined' && location.protocol === 'file:');
+    const fetchUrl = encodeRelativeAssetUrl(url);
     try {
-        const res = await fetch(url);
+        const res = await fetch(fetchUrl);
         if (res.ok) {
             const rawText = typeof res.arrayBuffer === 'function'
                 ? decodeSrtArrayBuffer(await res.arrayBuffer(), langHint)
@@ -10241,7 +10248,7 @@ async function fetchSubtitles(url, langHint = '') {
         if (!isFileUrl) console.warn('Subtitle load failed:', err);
     }
     if (isFileUrl) {
-        const buf = await readSrtViaXhr(url);
+        const buf = await readSrtViaXhr(fetchUrl);
         if (buf) {
             const parsed = parseSRT(decodeSrtArrayBuffer(buf, langHint));
             return cacheSubtitles(url, parsed);
@@ -13758,7 +13765,7 @@ function probeImageBlobValid(blob) {
         const timer = setTimeout(() => done(false), 5000);
         img.onload = () => done(img.naturalWidth > 0 && img.naturalHeight > 0);
         img.onerror = () => done(false);
-        img.src = url;
+        img.src = encodeRelativeAssetUrl(url);
     });
 }
 
@@ -14929,7 +14936,7 @@ async function refreshEditedActiveSongUi(activeIdx, isNowActive, audioChanged, m
                     coverImg.style.display = 'block';
                     coverFallback.style.display = 'none';
                 };
-                coverImg.src = activeSong.coverImage;
+                coverImg.src = encodeRelativeAssetUrl(activeSong.coverImage);
                 coverImg.style.display = 'block';
                 coverFallback.style.display = 'none';
             } else {
@@ -14940,7 +14947,7 @@ async function refreshEditedActiveSongUi(activeIdx, isNowActive, audioChanged, m
                 coverFallback.style.display = 'flex';
             }
         } else if (coverImg) {
-            coverImg.src = activeSong.coverImage || '';
+            coverImg.src = activeSong.coverImage ? encodeRelativeAssetUrl(activeSong.coverImage) : '';
         }
         if (coverBlur) coverBlur.style.backgroundImage = activeSong.coverImage ? sanitizeCssUrlValue(activeSong.coverImage) : 'none';
         updateLangButtonVisibility({ skipReload: true });
@@ -16851,7 +16858,7 @@ function updateMediaSessionMetadata(song) {
     let artwork = [];
     if (safeCover && !safeCover.startsWith('blob:null/')) {
         try {
-            const abs = new URL(safeCover, window.location.href);
+            const abs = new URL(encodeRelativeAssetUrl(safeCover), window.location.href);
             if (/^(?:https?|data|blob):$/i.test(abs.protocol)) artwork = [{ src: abs.href }];
         } catch {}
     }
@@ -17016,7 +17023,7 @@ async function fetchLocalCustomBlob(url) {
     const safe = sanitizeAssetUrl(url, false);
     if (!safe) return null;
     try {
-        const res = await fetch(safe);
+        const res = await fetch(encodeRelativeAssetUrl(safe));
         if (!res.ok) return null;
         const blob = await res.blob();
         return (blob && blob.size > 0) ? blob : null;
@@ -17029,7 +17036,7 @@ async function fetchLocalCustomText(url) {
     const safe = sanitizeAssetUrl(url, false);
     if (!safe) return '';
     try {
-        const res = await fetch(safe);
+        const res = await fetch(encodeRelativeAssetUrl(safe));
         if (!res.ok) return '';
         return await res.text();
     } catch {
@@ -17201,7 +17208,7 @@ async function exportCustomBackupBundle({ returnBlob = false } = {}) {
                     return appendBlob(blob, name, fallbackKind);
                 }
                 try {
-                    const r = await fetch(url, { method: 'HEAD', cache: 'no-store' });
+                    const r = await fetch(encodeRelativeAssetUrl(url), { method: 'HEAD', cache: 'no-store' });
                     if (!r.ok) return null;
                     const size = Number(r.headers.get('content-length') || 0);
                     if (!Number.isInteger(size) || size <= 0) return null;

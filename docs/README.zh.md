@@ -1,6 +1,6 @@
 # 超辉夜姬！ (超かぐや姫！ / Cosmic Princess Kaguya!) — All-in-One 音乐、MV 与卡拉OK壁纸
 
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F63%20clean-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/cacef5b1eb2c6ee0ae3efe4ce3e9465a10949be44f63a8140a03c4db13f5b517)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F65%20clean-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/aad884a173b2c85e27936b2a113c04ae2b7cc3f7eb2a4ac82dc14a8eac23704d)
 
 **语言:** [English](../README.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | **简体中文** | [Bahasa Indonesia](README.id.md)
 

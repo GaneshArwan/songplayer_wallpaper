@@ -8026,8 +8026,11 @@ async function loadSong(idx) {
         }
     });
 
-    if (idx < plOffset) plOffset = idx;
-    else if (idx >= plOffset + PL_LIMIT) plOffset = idx - PL_LIMIT + 1;
+    const visiblePos = getFilteredPlaylistEntries().findIndex((entry) => entry.idx === idx);
+    if (visiblePos >= 0) {
+        if (visiblePos < plOffset) plOffset = visiblePos;
+        else if (visiblePos >= plOffset + PL_LIMIT) plOffset = visiblePos - PL_LIMIT + 1;
+    }
 
     const song = playlist[idx];
     applyMarquee(trackTitle, getDisplayTitle(song));
@@ -8250,8 +8253,9 @@ function shuffleSelectedSongs(avoidFirstKey = null) {
     playlist = [...selected, ...unselected];
     const nextIdx = currentSong ? playlist.indexOf(currentSong) : 0;
     currentIndex = nextIdx >= 0 ? nextIdx : 0;
-    if (currentIndex < plOffset || currentIndex >= plOffset + PL_LIMIT) {
-        plOffset = Math.max(0, currentIndex - Math.floor(PL_LIMIT / 2));
+    const visibleCurPos = getFilteredPlaylistEntries().findIndex((entry) => entry.idx === currentIndex);
+    if (visibleCurPos >= 0 && (visibleCurPos < plOffset || visibleCurPos >= plOffset + PL_LIMIT)) {
+        plOffset = Math.max(0, visibleCurPos - Math.floor(PL_LIMIT / 2));
     }
 }
 
@@ -8268,8 +8272,9 @@ function restoreBasePlaylistOrder() {
     });
     const nextIdx = currentSong ? playlist.indexOf(currentSong) : 0;
     currentIndex = nextIdx >= 0 ? nextIdx : 0;
-    if (currentIndex < plOffset || currentIndex >= plOffset + PL_LIMIT) {
-        plOffset = Math.max(0, currentIndex - Math.floor(PL_LIMIT / 2));
+    const visibleCurPos = getFilteredPlaylistEntries().findIndex((entry) => entry.idx === currentIndex);
+    if (visibleCurPos >= 0 && (visibleCurPos < plOffset || visibleCurPos >= plOffset + PL_LIMIT)) {
+        plOffset = Math.max(0, visibleCurPos - Math.floor(PL_LIMIT / 2));
     }
 }
 
